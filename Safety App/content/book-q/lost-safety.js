@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "If I Get Separated".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/lost-safety.js (0-based). */
+BOOK_QUESTIONS['lost-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): lost at the grocery store ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex looks up, and the grown-up is gone! What do you think Alex will do?', es: '¡Alex levanta la vista y su adulto ya no está! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🧑‍💼', en: 'Find a worker to help', es: 'Buscar a un trabajador para que ayude' },
+          { icon: '🥣', en: 'Keep looking at cereal', es: 'Seguir mirando los cereales' },
+        ],
+        clueWhy: { en: 'Good thinking! People who work at the store can help.', es: '¡Bien pensado! Las personas que trabajan en la tienda pueden ayudar.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What was the cashier wearing?', es: '¿Qué tenía puesto la cajera?' },
+        choices: [
+          { ok: true, icon: '🧑‍🍳', en: 'A store apron', es: 'Un delantal de la tienda' },
+          { icon: '🎉', en: 'A party hat', es: 'Un gorro de fiesta' },
+        ],
+        hint: { en: 'Good try! Look at how Alex knew the cashier worked there.', es: '¡Buen intento! Mira cómo supo Alex que la cajera trabajaba ahí.' },
+        why: { en: 'Yes! The store apron showed that the cashier works at the store.', es: '¡Sí! El delantal de la tienda mostraba que la cajera trabaja ahí.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'The cashier used the store “speaker.” What does a speaker do?', es: 'La cajera usó el “altavoz” de la tienda. ¿Qué hace un altavoz?' },
+        choices: [
+          { ok: true, icon: '🔊', en: 'Makes a voice loud so everyone can hear', es: 'Hace que una voz suene fuerte para que todos oigan' },
+          { icon: '📷', en: 'Takes pictures', es: 'Toma fotos' },
+        ],
+        hint: { en: 'Good try! Think about how the cashier called Alex’s grown-up.', es: '¡Buen intento! Piensa en cómo la cajera llamó al adulto de Alex.' },
+        why: { en: 'Yes! The speaker is loud, so Alex’s grown-up can hear it anywhere in the store.', es: '¡Sí! El altavoz suena fuerte, así que el adulto de Alex lo puede oír en toda la tienda.' } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why did Alex stay right next to the cashier?', es: '¿Por qué Alex se quedó justo al lado de la cajera?' },
+        choices: [
+          { ok: true, icon: '🔎', en: 'So the grown-up could find Alex fast', es: 'Para que su adulto lo encontrara rápido' },
+          { icon: '🍬', en: 'To get some candy', es: 'Para recibir dulces' },
+        ],
+        hint: { en: 'Good try! Look at what the cashier said.', es: '¡Buen intento! Mira lo que dijo la cajera.' },
+        why: { en: 'Yes! The cashier said, “Just stay right here with me.” Staying in one spot makes Alex easy to find.', es: '¡Sí! La cajera dijo: “Solo quédate aquí conmigo.” Quedarse en un lugar hace fácil encontrar a Alex.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 0,
+        q: { en: 'What happened first?', es: '¿Qué pasó primero?' },
+        choices: [
+          { ok: true, icon: '🥣', en: 'Alex stopped to look at cereal', es: 'Alex se detuvo a mirar los cereales' },
+          { icon: '🔊', en: 'The cashier called on the speaker', es: 'La cajera llamó por el altavoz' },
+        ],
+        hint: { en: 'Good try! Think about how the story started.', es: '¡Buen intento! Piensa en cómo empezó el cuento.' },
+        why: { en: 'Yes! First Alex looked at cereal. Later the cashier used the speaker.', es: '¡Sí! Primero Alex miró los cereales. Después la cajera usó el altavoz.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🙋', en: 'If you get lost, ask a worker for help', es: 'Si te pierdes, pídele ayuda a un trabajador' },
+          { icon: '🛒', en: 'If you get lost, keep shopping', es: 'Si te pierdes, sigue comprando' },
+        ],
+        hint: { en: 'Good try! Think about Alex’s rule for next time.', es: '¡Buen intento! Piensa en la regla de Alex para la próxima vez.' },
+        why: { en: 'Yes! Find a worker with a uniform or name tag and ask for help, every time.', es: '¡Sí! Busca a un trabajador con uniforme o gafete y pide ayuda, siempre.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): lost at the amusement park ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Who was Alex at the amusement park with?', es: '¿Con quién estaba Alex en el parque de diversiones?' },
+        choices: [
+          { ok: true, icon: '🏫', en: 'A group from school', es: 'Un grupo de la escuela' },
+          { icon: '👵', en: 'Grandma', es: 'La abuela' },
+          { icon: '⚽', en: 'A soccer team', es: 'Un equipo de fútbol' },
+        ],
+        hint: { en: 'Good try! Look at the very first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! Alex was there with a group from school.', es: '¡Sí! Alex estaba ahí con un grupo de la escuela.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Alex thought, “This is bigger than a store.” What does that tell you?', es: 'Alex pensó: “Esto es más grande que una tienda.” ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '💡', en: 'Alex remembered the store rule and used it in a bigger place', es: 'Alex recordó la regla de la tienda y la usó en un lugar más grande' },
+          { icon: '🛍️', en: 'Alex wanted to go shopping', es: 'Alex quería ir de compras' },
+          { icon: '😴', en: 'Alex thought the park was boring', es: 'Alex pensaba que el parque era aburrido' },
+        ],
+        hint: { en: 'Good try! Read what Alex thought next.', es: '¡Buen intento! Lee lo que Alex pensó después.' },
+        why: { en: 'Yes! Alex thought, “I need to find someone who works here,” just like in a store.', es: '¡Sí! Alex pensó: “necesito encontrar a alguien que trabaje aquí,” igual que en una tienda.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The staff member called Alex’s “chaperone.” What is a chaperone?', es: 'El miembro del personal llamó al “acompañante” de Alex. ¿Qué es un acompañante?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'A grown-up in charge of the group', es: 'Un adulto a cargo del grupo' },
+          { icon: '🎢', en: 'A ride at the park', es: 'Una atracción del parque' },
+          { icon: '🍿', en: 'A snack stand', es: 'Un puesto de comida' },
+        ],
+        hint: { en: 'Good try! Think about who came to get Alex.', es: '¡Buen intento! Piensa en quién vino a buscar a Alex.' },
+        why: { en: 'Yes! The chaperone is the grown-up looking after the school group.', es: '¡Sí! El acompañante es el adulto que cuida al grupo de la escuela.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How was Alex acting while waiting for the chaperone?', es: '¿Cómo estaba Alex mientras esperaba al acompañante?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'Calm', es: 'Tranquilo' },
+          { icon: '😠', en: 'Angry', es: 'Enojado' },
+          { icon: '🤪', en: 'Silly', es: 'Haciendo tonterías' },
+        ],
+        hint: { en: 'Good try! Look at what the park staff said.', es: '¡Buen intento! Mira lo que dijo el personal del parque.' },
+        why: { en: 'Yes! Alex stayed calm, and the staff noticed.', es: '¡Sí! Alex mantuvo la calma, y el personal lo notó.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The staff said, “You’re doing great staying calm.”', es: 'El personal dijo: “Lo estás haciendo muy bien manteniendo la calma.”' },
+            { icon: '🎢', en: 'Alex got on a ride.', es: 'Alex se subió a una atracción.' },
+            { icon: '🚶', en: 'Alex walked away from the help point.', es: 'Alex se alejó del punto de ayuda.' },
+          ],
+          hint: { en: 'Look at what the park staff said.', es: 'Mira lo que dijo el personal del parque.' },
+          why: { en: 'Right! The staff’s words tell us how Alex was doing.', es: '¡Correcto! Las palabras del personal nos dicen cómo estaba Alex.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did the staff member do after Alex came to the help point?', es: '¿Qué hizo el miembro del personal después de que Alex llegó al punto de ayuda?' },
+        choices: [
+          { ok: true, icon: '📻', en: 'Called the chaperone on the radio and stayed with Alex', es: 'Llamó al acompañante por radio y se quedó con Alex' },
+          { icon: '🗺️', en: 'Gave Alex a map to find the group', es: 'Le dio a Alex un mapa para encontrar al grupo' },
+          { icon: '🎟️', en: 'Gave Alex a ticket for a ride', es: 'Le dio a Alex un boleto para una atracción' },
+        ],
+        hint: { en: 'Good try! Look at how the staff member reached the chaperone.', es: '¡Buen intento! Mira cómo el personal se comunicó con el acompañante.' },
+        why: { en: 'Yes! The staff member used the radio and stayed right with Alex.', es: '¡Sí! El miembro del personal usó el radio y se quedó con Alex.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '📍', en: 'In any big, busy place, find staff and stay put', es: 'En cualquier lugar grande y concurrido, busca al personal y quédate quieto' },
+          { icon: '🚫', en: 'Big places are too busy to get help', es: 'Los lugares grandes están demasiado llenos para recibir ayuda' },
+          { icon: '🏠', en: 'Never go to big places', es: 'Nunca vayas a lugares grandes' },
+        ],
+        hint: { en: 'Good try! Think about what Alex asked at the end.', es: '¡Buen intento! Piensa en lo que Alex preguntó al final.' },
+        why: { en: 'Yes! Finding staff and staying put works anywhere big or busy.', es: '¡Sí! Buscar al personal y quedarse quieto funciona en cualquier lugar grande o concurrido.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): lost at a loud concert ----------
+  { questions: [
+      { kind: 'cause', after: 0, look: 0,
+        q: { en: 'Why couldn’t Alex just call the cousin?', es: '¿Por qué Alex no podía simplemente llamar a su primo?' },
+        choices: [
+          { ok: true, icon: '📵', en: 'Phones had no signal because the venue was so crowded', es: 'Los teléfonos no tenían señal porque el lugar estaba muy lleno' },
+          { icon: '🏠', en: 'Alex left the phone at home', es: 'Alex dejó el teléfono en casa' },
+          { icon: '🔋', en: 'The cousin’s phone battery died', es: 'Al teléfono del primo se le acabó la batería' },
+        ],
+        hint: { en: 'Good try! Look at what the first page says about phones.', es: '¡Buen intento! Mira lo que dice la primera página sobre los teléfonos.' },
+        why: { en: 'Yes! The crowd was so big that phones had no signal.', es: '¡Sí! Había tanta gente que los teléfonos no tenían señal.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex wanted “a fixed spot, not the middle of the crowd.” What is a fixed spot?', es: 'Alex quería “un lugar fijo, no el medio de la multitud”. ¿Qué es un lugar fijo?' },
+        choices: [
+          { ok: true, icon: '📍', en: 'A place that stays put, so people know where to look', es: 'Un lugar que no se mueve, así la gente sabe dónde buscar' },
+          { icon: '🔧', en: 'A place that just got repaired', es: 'Un lugar que acaban de arreglar' },
+          { icon: '🌊', en: 'A spot that moves along with the crowd', es: 'Un lugar que se mueve con la multitud' },
+        ],
+        hint: { en: 'Good try! Think about why the middle of a crowd is hard to find.', es: '¡Buen intento! Piensa en por qué es difícil encontrar a alguien en medio de la multitud.' },
+        why: { en: 'Yes! A fixed spot, like the info booth, never moves, so the cousin and staff can check it.', es: '¡Sí! Un lugar fijo, como el mostrador de información, no se mueve, así que el primo y el personal pueden revisarlo.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'How did the info booth staff try to reach the cousin?', es: '¿Cómo trató el personal del mostrador de comunicarse con el primo?' },
+        choices: [
+          { ok: true, icon: '📢', en: 'They paged the cousin over the venue speakers', es: 'Llamaron al primo por los altavoces del lugar' },
+          { icon: '📱', en: 'They sent the cousin a text', es: 'Le mandaron un mensaje de texto al primo' },
+          { icon: '⏰', en: 'They waited for the concert to end', es: 'Esperaron a que terminara el concierto' },
+        ],
+        hint: { en: 'Good try! Remember, phones were not working.', es: '¡Buen intento! Recuerda que los teléfonos no funcionaban.' },
+        why: { en: 'Yes! The staff have a system for this, and they used the venue speakers.', es: '¡Sí! El personal tiene un sistema para esto, y usaron los altavoces del lugar.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'Security said, “That’s smart!” What did security think was smart?', es: 'Seguridad dijo: “¡Qué inteligente!” ¿Qué le pareció inteligente?' },
+        choices: [
+          { ok: true, icon: '🗺️', en: 'Planning a meeting spot before the concert', es: 'Planear un lugar de encuentro antes del concierto' },
+          { icon: '🎤', en: 'Standing close to the stage', es: 'Pararse cerca del escenario' },
+          { icon: '📴', en: 'Turning off the phone', es: 'Apagar el teléfono' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said just before.', es: '¡Buen intento! Mira lo que Alex dijo justo antes.' },
+        why: { en: 'Yes! A plan made ahead of time gives everyone one more place to check.', es: '¡Sí! Un plan hecho de antemano les da a todos un lugar más para revisar.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Security said it right after Alex talked about the planned meeting spot.', es: 'Seguridad lo dijo justo después de que Alex habló del lugar de encuentro planeado.' },
+            { icon: '🎵', en: 'Security said it when the music started.', es: 'Seguridad lo dijo cuando empezó la música.' },
+            { icon: '🧍', en: 'Security said it to the cousin.', es: 'Seguridad se lo dijo al primo.' },
+          ],
+          hint: { en: 'Look at what comes right before “That’s smart!”', es: 'Mira lo que viene justo antes de “¡Qué inteligente!”' },
+          why: { en: 'Right! Security was answering what Alex had just said.', es: '¡Correcto! Seguridad respondía a lo que Alex acababa de decir.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 6,
+        q: { en: 'What did Alex do right after losing sight of the cousin?', es: '¿Qué hizo Alex justo después de perder de vista a su primo?' },
+        choices: [
+          { ok: true, icon: '🏁', en: 'Headed to a staffed info booth near an exit', es: 'Fue a un mostrador de información con personal cerca de una salida' },
+          { icon: '🎶', en: 'Stayed to watch the rest of the concert', es: 'Se quedó a ver el resto del concierto' },
+          { icon: '🚗', en: 'Went outside to wait by the car', es: 'Salió a esperar junto al carro' },
+        ],
+        hint: { en: 'Good try! Look at the summary on the last page.', es: '¡Buen intento! Mira el resumen de la última página.' },
+        why: { en: 'Yes! Alex headed to a staffed info booth near an exit, and staff paged the cousin.', es: '¡Sí! Alex fue a un mostrador de información con personal cerca de una salida, y el personal llamó al primo.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'A plan made ahead and help from staff work best together', es: 'Un plan hecho de antemano y la ayuda del personal funcionan mejor juntos' },
+          { icon: '📱', en: 'Phones always work at big events', es: 'Los teléfonos siempre funcionan en eventos grandes' },
+          { icon: '🧑', en: 'Only grown-ups need a plan', es: 'Solo los adultos necesitan un plan' },
+        ],
+        hint: { en: 'Good try! Think about the two things that helped Alex.', es: '¡Buen intento! Piensa en las dos cosas que ayudaron a Alex.' },
+        why: { en: 'Yes! The meeting-spot plan was a backup, and staff had tools like paging to help even faster.', es: '¡Sí! El lugar de encuentro era un respaldo, y el personal tenía herramientas, como los altavoces, para ayudar aún más rápido.' } },
+    ] },
+] };

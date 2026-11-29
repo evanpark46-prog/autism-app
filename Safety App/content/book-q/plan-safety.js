@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Making a Safety P.L.A.N.".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/plan-safety.js (0-based). */
+BOOK_QUESTIONS['plan-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): playing at a friend’s house after school ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex wants to go play at a friend’s house. What do you think Alex will do first?', es: 'Alex quiere ir a jugar a la casa de un amigo. ¿Qué crees que hará Alex primero?' },
+        choices: [
+          { clue: true, icon: '🙋', en: 'Ask a grown-up', es: 'Preguntarle a un adulto' },
+          { icon: '📞', en: 'Call the friend', es: 'Llamar al amigo' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex had not asked yet, and that is a big clue.', es: '¡Bien pensado! Alex todavía no había preguntado, y esa es una gran pista.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'Alex asked for “permission.” What does that mean?', es: 'Alex pidió “permiso”. ¿Qué quiere decir eso?' },
+        choices: [
+          { ok: true, icon: '✅', en: 'Asking if it is okay', es: 'Preguntar si se puede' },
+          { icon: '🧸', en: 'Asking for a toy', es: 'Pedir un juguete' },
+        ],
+        hint: { en: 'Good try! Think about what Alex asked the grown-up.', es: '¡Buen intento! Piensa en lo que Alex le preguntó al adulto.' },
+        why: { en: 'Yes! Asking for permission means asking a grown-up if it is okay to go.', es: '¡Sí! Pedir permiso quiere decir preguntarle a un adulto si se puede ir.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'Where did Alex want to go?', es: '¿Adónde quería ir Alex?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'A friend’s house', es: 'A la casa de un amigo' },
+          { icon: '📚', en: 'The library', es: 'A la biblioteca' },
+        ],
+        hint: { en: 'Good try! Look at what Alex told the grown-up.', es: '¡Buen intento! Mira lo que Alex le dijo al adulto.' },
+        why: { en: 'Yes! Alex said, “At my friend’s house.”', es: '¡Sí! Alex dijo: “En la casa de mi amigo.”' } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'Why does the grown-up want to know where Alex will be?', es: '¿Por qué el adulto quiere saber dónde estará Alex?' },
+        choices: [
+          { ok: true, icon: '📍', en: 'To know how to find Alex', es: 'Para saber cómo encontrar a Alex' },
+          { icon: '🎉', en: 'To come to the party', es: 'Para ir a la fiesta' },
+        ],
+        hint: { en: 'Good try! Think about what the grown-up might need to do.', es: '¡Buen intento! Piensa en lo que el adulto podría necesitar hacer.' },
+        why: { en: 'Yes! Knowing where you are helps a grown-up find you or reach you.', es: '¡Sí! Saber dónde estás ayuda a un adulto a encontrarte o contactarte.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened first?', es: '¿Qué pasó primero?' },
+        choices: [
+          { ok: true, icon: '🙋', en: 'Alex asked the grown-up', es: 'Alex le preguntó al adulto' },
+          { icon: '👍', en: 'The grown-up said yes', es: 'El adulto dijo que sí' },
+        ],
+        hint: { en: 'Good try! Can a grown-up say yes before someone asks?', es: '¡Buen intento! ¿Puede un adulto decir que sí antes de que alguien pregunte?' },
+        why: { en: 'Yes! First Alex asked. Then the grown-up said yes.', es: '¡Sí! Primero Alex preguntó. Después el adulto dijo que sí.' } },
+      { kind: 'feeling', look: 5,
+        q: { en: 'How did the grown-up feel when Alex told all the details?', es: '¿Cómo se sintió el adulto cuando Alex le contó todos los detalles?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecido' },
+          { icon: '😠', en: 'Angry', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up said.', es: '¡Buen intento! Mira lo que dijo el adulto.' },
+        why: { en: 'Yes! The grown-up said, “Thanks for telling me all that before you left.”', es: '¡Sí! El adulto dijo: “Gracias por decirme todo eso antes de irte.”' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): a new friend’s house and a new driver ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was new about this plan?', es: '¿Qué era nuevo en este plan?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Alex had never been to the friend’s house', es: 'Alex nunca había estado en la casa del amigo' },
+          { icon: '🚲', en: 'Alex had a new bike', es: 'Alex tenía una bicicleta nueva' },
+          { icon: '🏫', en: 'Alex was going to a new school', es: 'Alex iba a una escuela nueva' },
+        ],
+        hint: { en: 'Good try! Look at where Alex was invited.', es: '¡Buen intento! Mira adónde invitaron a Alex.' },
+        why: { en: 'Yes! It was a new friend’s house that Alex hadn’t been to before.', es: '¡Sí! Era la casa de un nuevo amigo donde Alex nunca había estado.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'Who was going to drive?', es: '¿Quién iba a manejar?' },
+        choices: [
+          { ok: true, icon: '🚗', en: 'The new friend’s mom', es: 'La mamá del nuevo amigo' },
+          { icon: '🚌', en: 'A bus driver', es: 'Un chofer de autobús' },
+          { icon: '👴', en: 'Alex’s grandpa', es: 'El abuelo de Alex' },
+        ],
+        hint: { en: 'Good try! Look at what Alex told the parent.', es: '¡Buen intento! Mira lo que Alex le dijo al padre.' },
+        why: { en: 'Yes! Alex said, “their mom is driving.”', es: '¡Sí! Alex dijo: “su mamá va a manejar”.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'Everyone had a plan for “pickup time.” What is pickup time?', es: 'Todos tenían un plan para la “hora de recogida”. ¿Qué es la hora de recogida?' },
+        choices: [
+          { ok: true, icon: '⏰', en: 'When a grown-up comes to get Alex', es: 'Cuando un adulto viene a buscar a Alex' },
+          { icon: '🧹', en: 'When Alex picks up toys', es: 'Cuando Alex recoge los juguetes' },
+          { icon: '🍎', en: 'When lunch starts', es: 'Cuando empieza el almuerzo' },
+        ],
+        hint: { en: 'Good try! Think about how Alex will get home.', es: '¡Buen intento! Piensa en cómo va a volver Alex a casa.' },
+        why: { en: 'Yes! Pickup time is when Alex will be picked up, so everyone knows the plan for getting home.', es: '¡Sí! La hora de recogida es cuando recogen a Alex, así todos saben el plan para volver a casa.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the parent feel about the plan?', es: '¿Cómo se sintió el padre con el plan?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Glad', es: 'Contento' },
+          { icon: '😟', en: 'Worried', es: 'Preocupado' },
+          { icon: '😴', en: 'Bored', es: 'Aburrido' },
+        ],
+        hint: { en: 'Good try! Look at the parent’s first words.', es: '¡Buen intento! Mira las primeras palabras del padre.' },
+        why: { en: 'Yes! The parent was glad the plan was clear, pickup time and all.', es: '¡Sí! El padre estaba contento de que el plan fuera claro, hasta la hora de recogida.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The parent said, “Good thing we worked out the pickup time too.”', es: 'El padre dijo: “Qué bueno que también acordamos la hora de recogida.”' },
+            { icon: '📵', en: 'The parent hung up the phone.', es: 'El padre colgó el teléfono.' },
+            { icon: '🚫', en: 'The parent said no.', es: 'El padre dijo que no.' },
+          ],
+          hint: { en: 'Look at what the parent said.', es: 'Mira lo que dijo el padre.' },
+          why: { en: 'Right! “Good thing” shows the parent was glad.', es: '¡Correcto! “Qué bueno” muestra que el padre estaba contento.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after Alex shared the address and who was driving?', es: '¿Qué pasó después de que Alex compartió la dirección y quién manejaba?' },
+        choices: [
+          { ok: true, icon: '👍', en: 'The parent said yes, and they planned a pickup time', es: 'El padre dijo que sí, y planearon una hora de recogida' },
+          { icon: '🏫', en: 'Alex stayed at school', es: 'Alex se quedó en la escuela' },
+          { icon: '🚫', en: 'The friend’s mom said no', es: 'La mamá del amigo dijo que no' },
+        ],
+        hint: { en: 'Good try! Look at what the parent did after getting the details.', es: '¡Buen intento! Mira lo que hizo el padre después de obtener los detalles.' },
+        why: { en: 'Yes! With those details, the parent said yes, and everyone had a clear plan.', es: '¡Sí! Con esos detalles, el padre dijo que sí, y todos tuvieron un plan claro.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '📝', en: 'Before going somewhere new, check all four parts of P.L.A.N.', es: 'Antes de ir a un lugar nuevo, revisa las cuatro partes del P.L.A.N.' },
+          { icon: '🧒', en: 'Plans are only for grown-ups', es: 'Los planes son solo para adultos' },
+          { icon: '🗺️', en: 'Only ask when the place is far away', es: 'Solo pregunta cuando el lugar queda lejos' },
+        ],
+        hint: { en: 'Good try! Think about Permission, Location, Activity, and Names/Numbers.', es: '¡Buen intento! Piensa en Permiso, Lugar, Actividad y Nombres/Números.' },
+        why: { en: 'Yes! Each part of P.L.A.N. tells your grown-up something different, and together they keep you safe.', es: '¡Sí! Cada parte del P.L.A.N. le dice algo diferente a tu adulto, y juntas te mantienen seguro.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the group chat’s last-minute plan ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Everyone in the group chat seems to be going without checking with parents. What do you predict Alex will do?', es: 'Todos en el chat de grupo parecen ir sin consultar con sus papás. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '📱', en: 'Send a parent a quick message first', es: 'Enviarle primero un mensaje rápido a un padre' },
+          { icon: '🏃', en: 'Head straight over with friends', es: 'Ir directo con los amigos' },
+          { icon: '🔕', en: 'Mute the chat and stay home', es: 'Silenciar el chat y quedarse en casa' },
+        ],
+        clueWhy: { en: 'Good thinking! “Somewhere new” and “last-minute” are clues that a check-in is needed.', es: '¡Bien pensado! “Un lugar nuevo” y “último momento” son pistas de que hay que avisar.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'The friend said, “Everyone’s already heading over, just come!” What was the friend doing?', es: 'El amigo dijo: “¡Todos ya van para allá, solo ven!” ¿Qué estaba haciendo el amigo?' },
+        choices: [
+          { ok: true, icon: '👥', en: 'Pressuring Alex to skip checking in', es: 'Presionando a Alex para que no avisara' },
+          { icon: '📱', en: 'Reminding Alex to text a parent', es: 'Recordándole a Alex que le escribiera a un padre' },
+          { icon: '❌', en: 'Saying the plan was canceled', es: 'Diciendo que el plan se había cancelado' },
+        ],
+        hint: { en: 'Good try! Think about the words “everyone” and “just come.”', es: '¡Buen intento! Piensa en las palabras “todos” y “solo ven”.' },
+        why: { en: 'Yes! “Everyone’s already heading over” is social pressure to go without checking in.', es: '¡Sí! “Todos ya van para allá” es presión social para ir sin avisar.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'As kids get older, plans can become more “spontaneous.” What does spontaneous mean?', es: 'Cuando los niños crecen, los planes pueden volverse más “espontáneos”. ¿Qué quiere decir espontáneo?' },
+        choices: [
+          { ok: true, icon: '⚡', en: 'Made up on the spot, without much planning', es: 'Que se decide en el momento, sin mucha planificación' },
+          { icon: '🗓️', en: 'Planned carefully weeks ahead', es: 'Planeado con cuidado semanas antes' },
+          { icon: '🔁', en: 'Done the same way every time', es: 'Hecho igual cada vez' },
+        ],
+        hint: { en: 'Good try! Think about how the group chat made its plan.', es: '¡Buen intento! Piensa en cómo hizo su plan el chat de grupo.' },
+        why: { en: 'Yes! The group chat’s last-minute meet-up was spontaneous, decided right then.', es: '¡Sí! La reunión de último momento del chat de grupo fue espontánea, decidida en ese momento.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Alex’s parent feel about getting the text?', es: '¿Cómo se sintió el padre de Alex al recibir el mensaje?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecido' },
+          { icon: '😤', en: 'Annoyed', es: 'Molesto' },
+          { icon: '😨', en: 'Frightened', es: 'Asustado' },
+        ],
+        hint: { en: 'Good try! Look at the parent’s first word.', es: '¡Buen intento! Mira la primera palabra del padre.' },
+        why: { en: 'Yes! The parent was thankful, even for a short text.', es: '¡Sí! El padre estaba agradecido, aunque fuera un mensaje corto.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The parent said, “Thanks for the quick text.”', es: 'El padre dijo: “Gracias por el mensaje rápido.”' },
+            { icon: '📵', en: 'The parent didn’t answer.', es: 'El padre no contestó.' },
+            { icon: '🚗', en: 'The parent drove over to get Alex.', es: 'El padre fue en carro a buscar a Alex.' },
+          ],
+          hint: { en: 'Look at what the parent wrote back.', es: 'Mira lo que el padre contestó.' },
+          why: { en: 'Right! “Thanks” shows how the parent felt.', es: '¡Correcto! “Gracias” muestra cómo se sentía el padre.' } } },
+    ],
+    recap: [
+      { kind: 'recall', look: 5,
+        q: { en: 'What time did Alex need to be home?', es: '¿A qué hora tenía que estar Alex en casa?' },
+        choices: [
+          { ok: true, icon: '🕗', en: 'By 8', es: 'A las 8' },
+          { icon: '🕔', en: 'By 5', es: 'A las 5' },
+          { icon: '🕛', en: 'By midnight', es: 'A medianoche' },
+        ],
+        hint: { en: 'Good try! Look at the parent’s reply.', es: '¡Buen intento! Mira la respuesta del padre.' },
+        why: { en: 'Yes! The parent said, “have fun, be home by 8.”', es: '¡Sí! El padre le dio a Alex la hora: las 8.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '📱', en: 'Checking in still matters, even when plans are quick and friends say “just come”', es: 'Avisar sigue importando, aunque los planes sean rápidos y los amigos digan “solo ven”' },
+          { icon: '💬', en: 'Group chats are the best way to make plans', es: 'Los chats de grupo son la mejor forma de hacer planes' },
+          { icon: '🥇', en: 'Always be the first one to get there', es: 'Siempre sé el primero en llegar' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did while everyone else was heading over.', es: '¡Buen intento! Piensa en lo que hizo Alex mientras todos los demás iban para allá.' },
+        why: { en: 'Yes! A quick text lets your grown-up know where you are, and that matters at any age.', es: '¡Sí! Un mensaje rápido le deja saber a tu adulto dónde estás, y eso importa a cualquier edad.' } },
+    ] },
+] };

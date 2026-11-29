@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Finding My Calm".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/selfregulation-safety.js (0-based). */
+BOOK_QUESTIONS['selfregulation-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the loud classroom ----------
+  { questions: [
+      { kind: 'cause', after: 0, look: 0,
+        q: { en: 'Why was it hard for Alex to focus?', es: '¿Por qué le costaba a Alex concentrarse?' },
+        choices: [
+          { ok: true, icon: '🔊', en: 'The classroom was loud', es: 'El salón estaba ruidoso' },
+          { icon: '🌙', en: 'The room was dark', es: 'El salón estaba oscuro' },
+        ],
+        hint: { en: 'Good try! Look at what the classroom was like.', es: '¡Buen intento! Mira cómo estaba el salón.' },
+        why: { en: 'Yes! The classroom was loud, and Alex’s hands started to clench.', es: '¡Sí! El salón estaba ruidoso, y las manos de Alex empezaron a apretarse.' } },
+      { kind: 'predict', after: 2, reveal: 3,
+        q: { en: 'Alex will try slow breaths. How do you think Alex will feel?', es: 'Alex va a respirar despacio. ¿Cómo crees que se sentirá Alex?' },
+        choices: [
+          { clue: true, icon: '😌', en: 'A little calmer', es: 'Un poco más tranquilo' },
+          { icon: '😴', en: 'Very sleepy', es: 'Con mucho sueño' },
+        ],
+        clueWhy: { en: 'Good thinking! Slow breaths can help our bodies calm down.', es: '¡Bien pensado! Respirar despacio puede ayudar al cuerpo a calmarse.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'How many slow breaths did Alex take?', es: '¿Cuántas veces respiró despacio Alex?' },
+        choices: [
+          { ok: true, icon: '🖐️', en: 'Five', es: 'Cinco' },
+          { icon: '✌️', en: 'Two', es: 'Dos' },
+        ],
+        hint: { en: 'Good try! Count the fingers on one hand.', es: '¡Buen intento! Cuenta los dedos de una mano.' },
+        why: { en: 'Yes! Alex took five slow breaths, in through the nose and out through the mouth.', es: '¡Sí! Alex respiró despacio cinco veces, inhalando por la nariz y exhalando por la boca.' } },
+      { kind: 'vocab', after: 5, look: 5,
+        q: { en: 'Alex asked to go to the “quiet corner.” What is a quiet corner?', es: 'Alex pidió ir al “rincón tranquilo”. ¿Qué es un rincón tranquilo?' },
+        choices: [
+          { ok: true, icon: '🤫', en: 'A calm spot with less noise', es: 'Un lugar calmado con menos ruido' },
+          { icon: '🥁', en: 'A spot for loud games', es: 'Un lugar para juegos ruidosos' },
+        ],
+        hint: { en: 'Good try! Think about the word “quiet.”', es: '¡Buen intento! Piensa en la palabra “tranquilo”.' },
+        why: { en: 'Yes! A quiet corner is a calm place to take a short break.', es: '¡Sí! Un rincón tranquilo es un lugar calmado para tomar un descanso corto.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex try first?', es: '¿Qué intentó Alex primero?' },
+        choices: [
+          { ok: true, icon: '🌬️', en: 'Slow breaths', es: 'Respirar despacio' },
+          { icon: '🪑', en: 'A break in the quiet corner', es: 'Un descanso en el rincón tranquilo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did right after noticing the feeling.', es: '¡Buen intento! Piensa en lo que hizo Alex justo después de notar el sentimiento.' },
+        why: { en: 'Yes! First Alex took slow breaths. Then Alex asked for a break.', es: '¡Sí! Primero Alex respiró despacio. Después Alex pidió un descanso.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'Notice big feelings and try a calm-down tool', es: 'Nota los sentimientos grandes y usa algo que te calme' },
+          { icon: '🎉', en: 'Loud rooms are the most fun', es: 'Los salones ruidosos son los más divertidos' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did when the feeling started.', es: '¡Buen intento! Piensa en lo que hizo Alex cuando empezó el sentimiento.' },
+        why: { en: 'Yes! Alex noticed the feeling, breathed slowly, and asked for a break.', es: '¡Sí! Alex notó el sentimiento, respiró despacio y pidió un descanso.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): the birthday party ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What made the party room so loud?', es: '¿Qué hacía que el cuarto de la fiesta fuera tan ruidoso?' },
+        choices: [
+          { ok: true, icon: '🎈', en: 'Balloons popping', es: 'Globos reventando' },
+          { icon: '🎺', en: 'A loud band', es: 'Una banda ruidosa' },
+          { icon: '🐶', en: 'Dogs barking', es: 'Perros ladrando' },
+        ],
+        hint: { en: 'Good try! Look at the first page of the party.', es: '¡Buen intento! Mira la primera página de la fiesta.' },
+        why: { en: 'Yes! The room was bright and loud with balloons popping.', es: '¡Sí! El cuarto estaba brillante y ruidoso con globos reventando.' } },
+      { kind: 'infer', after: 1, look: 0,
+        q: { en: 'Alex felt “the same tight, hot feeling as before.” What does that tell you?', es: 'Alex sintió “la misma sensación apretada y caliente de antes”. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '🔁', en: 'Alex has had this feeling before', es: 'Que Alex ya ha tenido esta sensación antes' },
+          { icon: '🤒', en: 'Alex had a fever', es: 'Que Alex tenía fiebre' },
+          { icon: '☀️', en: 'The sun was too hot', es: 'Que el sol estaba muy caliente' },
+        ],
+        hint: { en: 'Good try! Think about the words “as before.”', es: '¡Buen intento! Piensa en las palabras “de antes”.' },
+        why: { en: 'Yes! “As before” means Alex knew this feeling, so Alex could spot it early.', es: '¡Sí! “De antes” quiere decir que Alex ya conocía esta sensación, así que pudo notarla temprano.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex used a “stress ball.” What is a stress ball?', es: 'Alex usó una “pelota antiestrés”. ¿Qué es una pelota antiestrés?' },
+        choices: [
+          { ok: true, icon: '🤲', en: 'A soft ball you squeeze to feel calmer', es: 'Una pelota suave que aprietas para calmarte' },
+          { icon: '⚾', en: 'A ball for playing catch', es: 'Una pelota para jugar a atrapar' },
+          { icon: '🎈', en: 'A party balloon', es: 'Un globo de fiesta' },
+        ],
+        hint: { en: 'Good try! Look at what Alex did with it.', es: '¡Buen intento! Mira lo que Alex hizo con ella.' },
+        why: { en: 'Yes! Alex squeezed the stress ball to help the feeling calm down.', es: '¡Sí! Alex apretó la pelota antiestrés para ayudar a calmar la sensación.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Alex seem to Mom at the end?', es: '¿Cómo le pareció Alex a mamá al final?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'Calmer', es: 'Más tranquilo' },
+          { icon: '😡', en: 'Upset', es: 'Enojado' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+        ],
+        hint: { en: 'Good try! Look at Mom’s words.', es: '¡Buen intento! Mira las palabras de mamá.' },
+        why: { en: 'Yes! Mom could tell Alex was calmer after using the calm-down tools.', es: '¡Sí! Mamá notó que Alex estaba más tranquilo después de usar sus herramientas calmantes.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Mom said, “You seem calmer now.”', es: 'Mamá dijo: “Te ves más tranquilo ahora.”' },
+            { icon: '🎂', en: 'Mom brought a piece of cake.', es: 'Mamá trajo un pedazo de pastel.' },
+            { icon: '🚗', en: 'Mom took Alex home.', es: 'Mamá llevó a Alex a casa.' },
+          ],
+          hint: { en: 'Look at what Mom said.', es: 'Mira lo que dijo mamá.' },
+          why: { en: 'Right! Mom’s words show what she noticed.', es: '¡Correcto! Las palabras de mamá muestran lo que notó.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex do after feeling steadier?', es: '¿Qué hizo Alex después de sentirse más estable?' },
+        choices: [
+          { ok: true, icon: '🎉', en: 'Went back to the party', es: 'Regresó a la fiesta' },
+          { icon: '🏠', en: 'Went home', es: 'Se fue a casa' },
+          { icon: '🎁', en: 'Opened all the presents', es: 'Abrió todos los regalos' },
+        ],
+        hint: { en: 'Good try! Look at where Alex went next.', es: '¡Buen intento! Mira adónde fue Alex después.' },
+        why: { en: 'Yes! After a minute in the quiet corner, Alex headed back to the party.', es: '¡Sí! Después de un minuto en el rincón tranquilo, Alex regresó a la fiesta.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🧰', en: 'Have a few calm-down tools ready, and use them early', es: 'Ten algunas herramientas calmantes listas y úsalas temprano' },
+          { icon: '🚫', en: 'Never go to birthday parties', es: 'Nunca vayas a fiestas de cumpleaños' },
+          { icon: '🎈', en: 'Pop all the balloons first', es: 'Revienta todos los globos primero' },
+        ],
+        hint: { en: 'Good try! Think about the two things Alex did.', es: '¡Buen intento! Piensa en las dos cosas que hizo Alex.' },
+        why: { en: 'Yes! The stress ball and the quiet corner helped Alex enjoy the party again.', es: '¡Sí! La pelota antiestrés y el rincón tranquilo ayudaron a Alex a disfrutar la fiesta otra vez.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the surprise fire alarm test ----------
+  { questions: [
+      { kind: 'cause', after: 0, look: 0,
+        q: { en: 'Why did the big feeling become too much this time?', es: '¿Por qué el sentimiento grande se volvió demasiado esta vez?' },
+        choices: [
+          { ok: true, icon: '🔔', en: 'A fire alarm test caught Alex by surprise', es: 'Una prueba de alarma de incendios tomó a Alex por sorpresa' },
+          { icon: '📝', en: 'Alex had a hard math test', es: 'Alex tenía un examen de matemáticas difícil' },
+          { icon: '⛈️', en: 'There was a thunderstorm', es: 'Había una tormenta' },
+        ],
+        hint: { en: 'Good try! Look at what surprised Alex at school.', es: '¡Buen intento! Mira lo que sorprendió a Alex en la escuela.' },
+        why: { en: 'Yes! The surprise alarm made the feeling too big for the usual tools.', es: '¡Sí! La alarma sorpresa hizo que el sentimiento fuera demasiado grande para las herramientas usuales.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex’s usual tools are not enough this time. What do you predict Alex will do?', es: 'Las herramientas usuales de Alex no son suficientes esta vez. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🧑‍🏫', en: 'Use a bigger plan with a trusted adult', es: 'Usar un plan más grande con un adulto de confianza' },
+          { icon: '📚', en: 'Try to finish the class work', es: 'Tratar de terminar el trabajo de clase' },
+          { icon: '🔢', en: 'Count to one hundred alone', es: 'Contar hasta cien a solas' },
+        ],
+        clueWhy: { en: 'Good thinking! When a feeling is too big, it helps to have a backup plan.', es: '¡Bien pensado! Cuando un sentimiento es demasiado grande, ayuda tener un plan de respaldo.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 2, look: 1,
+        q: { en: 'Alex went to a “pre-agreed” calm spot. What does pre-agreed mean?', es: 'Alex fue a un lugar tranquilo “acordado de antemano”. ¿Qué quiere decir eso?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'Decided together ahead of time', es: 'Decidido juntos con tiempo, antes' },
+          { icon: '🎲', en: 'Picked by surprise', es: 'Elegido por sorpresa' },
+          { icon: '🔒', en: 'Locked so no one can go in', es: 'Cerrado con llave para que nadie entre' },
+        ],
+        hint: { en: 'Good try! Think about Alex’s family plan.', es: '¡Buen intento! Piensa en el plan de la familia de Alex.' },
+        why: { en: 'Yes! The calm spot was part of a plan made before the big feeling came.', es: '¡Sí! El lugar tranquilo era parte de un plan hecho antes de que llegara el sentimiento grande.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did the teacher react when Alex said it was too much?', es: '¿Cómo reaccionó el maestro cuando Alex dijo que era demasiado?' },
+        choices: [
+          { ok: true, icon: '🤗', en: 'Calm and caring', es: 'Tranquilo y comprensivo' },
+          { icon: '😤', en: 'Annoyed', es: 'Molesto' },
+          { icon: '😲', en: 'Shocked', es: 'Sorprendido' },
+        ],
+        hint: { en: 'Good try! Look at the teacher’s first words.', es: '¡Buen intento! Mira las primeras palabras del maestro.' },
+        why: { en: 'Yes! The teacher stayed calm and helped Alex follow the plan.', es: '¡Sí! El maestro se quedó tranquilo y ayudó a Alex a seguir el plan.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The teacher said, “That’s okay — let’s go to the calm room like your plan says.”', es: 'El maestro dijo: “Está bien — vamos al cuarto de calma como dice tu plan.”' },
+            { icon: '📢', en: 'The teacher told the class to be quiet.', es: 'El maestro le pidió silencio a la clase.' },
+            { icon: '🚪', en: 'The teacher walked away.', es: 'El maestro se fue.' },
+          ],
+          hint: { en: 'Look at what the teacher said to Alex.', es: 'Mira lo que el maestro le dijo a Alex.' },
+          why: { en: 'Right! “That’s okay” shows the teacher was calm and caring.', es: '¡Correcto! “Está bien” muestra que el maestro estaba tranquilo y comprensivo.' } } },
+    ],
+    recap: [
+      { kind: 'infer', look: 5,
+        q: { en: 'Alex said, “Better. I still felt bad it got that big.” What does that show?', es: 'Alex dijo: “Mejor. Todavía me sentí mal de que creciera tanto.” ¿Qué muestra eso?' },
+        choices: [
+          { ok: true, icon: '🌗', en: 'Alex felt two things at once: better, and a little bad', es: 'Que Alex sintió dos cosas a la vez: mejor, y un poco mal' },
+          { icon: '😠', en: 'Alex was angry at the teacher', es: 'Que Alex estaba enojado con el maestro' },
+          { icon: '😀', en: 'Alex felt happy the whole time', es: 'Que Alex estuvo feliz todo el tiempo' },
+        ],
+        hint: { en: 'Good try! Alex used two different words about feelings.', es: '¡Buen intento! Alex usó dos palabras distintas sobre sus sentimientos.' },
+        why: { en: 'Yes! People can feel more than one thing. Alex felt better and still a bit bad, and that is okay.', es: '¡Sí! Las personas pueden sentir más de una cosa. Alex se sentía mejor y todavía un poco mal, y eso está bien.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🛟', en: 'Sometimes feelings get too big, and a backup plan helps', es: 'A veces los sentimientos se vuelven muy grandes, y un plan de respaldo ayuda' },
+          { icon: '🧒', en: 'Big feelings only happen to little kids', es: 'Los sentimientos grandes solo les pasan a los niños pequeños' },
+          { icon: '🔕', en: 'Schools should never test their alarms', es: 'Las escuelas nunca deberían probar sus alarmas' },
+        ],
+        hint: { en: 'Good try! Think about what helped Alex feel steadier.', es: '¡Buen intento! Piensa en lo que ayudó a Alex a sentirse más estable.' },
+        why: { en: 'Yes! The bigger-feelings plan and a trusted adult helped Alex recover.', es: '¡Sí! El plan de sentimientos grandes y un adulto de confianza ayudaron a Alex a recuperarse.' } },
+    ] },
+] };

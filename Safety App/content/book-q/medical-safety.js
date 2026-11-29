@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Going to the Doctor or Dentist".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/medical-safety.js (0-based). */
+BOOK_QUESTIONS['medical-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): a checkup at the doctor’s office ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex is not sure what will happen at the checkup. What do you think Alex will do?', es: 'Alex no sabe qué pasará en el chequeo. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Ask a grown-up what will happen', es: 'Preguntarle a un adulto qué va a pasar' },
+          { icon: '🧸', en: 'Just play with the new toy', es: 'Solo jugar con el juguete nuevo' },
+        ],
+        clueWhy: { en: 'Good thinking! Asking is a great way to feel less unsure.', es: '¡Bien pensado! Preguntar es una gran manera de sentirse más seguro.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'Mom said what the doctor will check. What will the doctor check?', es: 'Mamá dijo lo que el médico va a revisar. ¿Qué va a revisar?' },
+        choices: [
+          { ok: true, icon: '👂', en: 'Ears, heart, and height', es: 'Los oídos, el corazón y la estatura' },
+          { icon: '🦷', en: 'Teeth and toes', es: 'Los dientes y los dedos de los pies' },
+        ],
+        hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo Mamá.' },
+        why: { en: 'Yes! Mom said the doctor will check Alex’s ears, heart, and height.', es: '¡Sí! Mamá dijo que el médico revisará los oídos, el corazón y la estatura de Alex.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The doctor used a “stethoscope.” What is it for?', es: 'El médico usó un “estetoscopio”. ¿Para qué sirve?' },
+        choices: [
+          { ok: true, icon: '❤️', en: 'Listening to your heart', es: 'Para escuchar tu corazón' },
+          { icon: '🪥', en: 'Brushing your teeth', es: 'Para cepillarte los dientes' },
+        ],
+        hint: { en: 'Good try! Look at what the doctor did with it.', es: '¡Buen intento! Mira lo que hizo el médico con él.' },
+        why: { en: 'Yes! The doctor used the stethoscope to listen to Alex’s heart.', es: '¡Sí! El médico usó el estetoscopio para escuchar el corazón de Alex.' } },
+      { kind: 'cause', after: 5, look: 4,
+        q: { en: 'Why might Alex ask for a short break?', es: '¿Por qué Alex podría pedir un descanso corto?' },
+        choices: [
+          { ok: true, icon: '😣', en: 'Something feels uncomfortable', es: 'Algo se siente incómodo' },
+          { icon: '🍎', en: 'Alex wants a snack', es: 'Alex quiere una merienda' },
+        ],
+        hint: { en: 'Good try! Look at what Alex was thinking about.', es: '¡Buen intento! Mira en qué estaba pensando Alex.' },
+        why: { en: 'Yes! If something feels uncomfortable, it is okay to ask for a break.', es: '¡Sí! Si algo se siente incómodo, está bien pedir un descanso.' } },
+    ],
+    recap: [
+      { kind: 'feeling', look: 1,
+        q: { en: 'At the start, how did Alex feel about the visit?', es: 'Al principio, ¿cómo se sentía Alex con la visita?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'A little scared', es: 'Un poco asustado' },
+          { icon: '😠', en: 'Angry', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Alex was not sure what would happen.', es: '¡Buen intento! Alex no sabía qué iba a pasar.' },
+        why: { en: 'Yes! The visit felt a little scary because Alex did not know what would happen.', es: '¡Sí! La visita se sentía un poco aterradora porque Alex no sabía qué iba a pasar.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🙋', en: 'You can ask questions and ask for a break', es: 'Puedes hacer preguntas y pedir un descanso' },
+          { icon: '🤐', en: 'Doctors don’t like questions', es: 'A los médicos no les gustan las preguntas' },
+        ],
+        hint: { en: 'Good try! Look at what the doctor said to Alex.', es: '¡Buen intento! Mira lo que el médico le dijo a Alex.' },
+        why: { en: 'Yes! The doctor said, “Of course, take your time.”', es: '¡Sí! El médico dijo: “Claro, tómate tu tiempo.”' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): loud sounds at the dentist ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'Alex felt “overwhelmed” at the dentist. What does overwhelmed mean?', es: 'Alex se sintió “abrumado” en el dentista. ¿Qué quiere decir abrumado?' },
+        choices: [
+          { ok: true, icon: '🌊', en: 'Feeling like everything is too much', es: 'Sentir que todo es demasiado' },
+          { icon: '😴', en: 'Feeling very sleepy', es: 'Tener mucho sueño' },
+          { icon: '🎉', en: 'Feeling very excited', es: 'Estar muy emocionado' },
+        ],
+        hint: { en: 'Good try! Think about the bright light and the buzzing sound.', es: '¡Buen intento! Piensa en la luz brillante y el sonido que zumbaba.' },
+        why: { en: 'Yes! The light and new sounds felt like too much for Alex.', es: '¡Sí! La luz y los sonidos nuevos se sentían demasiado para Alex.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex ask the dentist to do?', es: '¿Qué le pidió Alex al dentista?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Say what was going to happen before doing it', es: 'Decirle qué iba a hacer antes de hacerlo' },
+          { icon: '🎵', en: 'Play some music', es: 'Poner música' },
+          { icon: '⏩', en: 'Finish really fast', es: 'Terminar muy rápido' },
+        ],
+        hint: { en: 'Good try! Look at Alex’s question to the dentist.', es: '¡Buen intento! Mira la pregunta que Alex le hizo al dentista.' },
+        why: { en: 'Yes! Alex asked, and the dentist said, “I’ll always tell you the next step before I start.”', es: '¡Sí! Alex preguntó, y el dentista dijo: “Claro, siempre te diré el siguiente paso antes de empezar.”' } },
+      { kind: 'cause', after: 3, look: 3,
+        q: { en: 'Why did Alex start to feel much calmer?', es: '¿Por qué Alex empezó a sentirse mucho más tranquilo?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'Alex knew what was coming next', es: 'Alex sabía qué venía después' },
+          { icon: '🏠', en: 'The visit was already over', es: 'La visita ya había terminado' },
+          { icon: '🔕', en: 'The buzzing tool was broken', es: 'La herramienta que zumbaba estaba rota' },
+        ],
+        hint: { en: 'Good try! Look at what the dentist did before using each tool.', es: '¡Buen intento! Mira lo que hizo el dentista antes de usar cada herramienta.' },
+        why: { en: 'Yes! Knowing what was coming helped Alex feel calm.', es: '¡Sí! Saber qué venía ayudó a Alex a sentirse tranquilo.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '🦷', en: 'The dentist explained each tool, like “this one counts your teeth.”', es: 'El dentista explicó cada herramienta, como “esta cuenta tus dientes”.' },
+            { icon: '🚪', en: 'The dentist left the room.', es: 'El dentista se fue del cuarto.' },
+            { icon: '⭐', en: 'Alex got a sticker.', es: 'Alex recibió una calcomanía.' },
+          ],
+          hint: { en: 'Look at what the dentist said about the tools.', es: 'Mira lo que dijo el dentista sobre las herramientas.' },
+          why: { en: 'Right! The dentist told Alex about each tool first.', es: '¡Correcto! El dentista le explicó cada herramienta a Alex primero.' } } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Alex feel when the dentist said to raise a hand to pause?', es: '¿Cómo se sintió Alex cuando el dentista dijo que levantara la mano para pausar?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'A lot better', es: 'Mucho mejor' },
+          { icon: '😢', en: 'Sad', es: 'Triste' },
+          { icon: '😡', en: 'Mad', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said back.', es: '¡Buen intento! Mira lo que contestó Alex.' },
+        why: { en: 'Yes! Alex said, “Okay, that makes me feel a lot better.”', es: '¡Sí! Alex dijo: “Está bien, eso me hace sentir mucho mejor.”' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened right after Alex asked the dentist to explain each step?', es: '¿Qué pasó justo después de que Alex le pidió al dentista que explicara cada paso?' },
+        choices: [
+          { ok: true, icon: '🪥', en: 'The dentist explained each tool before using it', es: 'El dentista explicó cada herramienta antes de usarla' },
+          { icon: '🏠', en: 'Alex went home', es: 'Alex se fue a casa' },
+          { icon: '🔊', en: 'The buzzing got louder', es: 'El zumbido se hizo más fuerte' },
+        ],
+        hint: { en: 'Good try! Think about what the dentist promised.', es: '¡Buen intento! Piensa en lo que prometió el dentista.' },
+        why: { en: 'Yes! The dentist kept the promise and explained each tool first.', es: '¡Sí! El dentista cumplió y explicó cada herramienta primero.' } },
+      { kind: 'theme', look: 1,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💬', en: 'If something feels like too much, say so and ask questions', es: 'Si algo se siente demasiado, dilo y haz preguntas' },
+          { icon: '🦷', en: 'Dentists can never change anything', es: 'Los dentistas nunca pueden cambiar nada' },
+          { icon: '🔊', en: 'Loud sounds always mean danger', es: 'Los sonidos fuertes siempre son peligrosos' },
+        ],
+        hint: { en: 'Good try! Think about what Alex told the dentist.', es: '¡Buen intento! Piensa en lo que Alex le dijo al dentista.' },
+        why: { en: 'Yes! Telling the dentist and asking questions made the visit much easier.', es: '¡Sí! Decirle al dentista y hacer preguntas hizo la visita mucho más fácil.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the rash check ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The doctor needs to check under Alex’s shirt, and Alex feels unsure. What do you predict Alex will do?', es: 'El médico necesita revisar debajo de la camisa de Alex, y Alex se siente inseguro. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '❓', en: 'Ask why, and ask Mom to stay', es: 'Preguntar por qué, y pedir que Mamá se quede' },
+          { icon: '🙂', en: 'Pretend everything feels fine', es: 'Hacer como si todo estuviera bien' },
+          { icon: '📅', en: 'Ask to come back another day', es: 'Pedir volver otro día' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex had learned about body boundaries, and that helps here.', es: '¡Bien pensado! Alex recordó lo que aprendió sobre los límites corporales.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'cause', after: 2, look: 2,
+        q: { en: 'Why did the doctor need to look at Alex’s back?', es: '¿Por qué el médico necesitaba ver la espalda de Alex?' },
+        choices: [
+          { ok: true, icon: '🩹', en: 'To look at the rash and help it get better', es: 'Para ver el sarpullido y ayudar a que mejore' },
+          { icon: '📏', en: 'To measure how tall Alex is', es: 'Para medir la estatura de Alex' },
+          { icon: '🦷', en: 'To count Alex’s teeth', es: 'Para contar los dientes de Alex' },
+        ],
+        hint: { en: 'Good try! Look at the doctor’s answer.', es: '¡Buen intento! Mira la respuesta del médico.' },
+        why: { en: 'Yes! The doctor gave a real health reason: “to help it get better.”', es: '¡Sí! El médico dio una razón de salud real: “para ayudar a que mejore”.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the rash check feel to Alex?', es: '¿Cómo se sintió Alex con la revisión del sarpullido?' },
+        choices: [
+          { ok: true, icon: '😐', en: 'A little strange, but okay', es: 'Un poco extraño, pero bien' },
+          { icon: '😱', en: 'Terrible and scary the whole time', es: 'Horrible y aterrador todo el tiempo' },
+          { icon: '🤩', en: 'Super fun', es: 'Súper divertido' },
+        ],
+        hint: { en: 'Good try! Look at how Alex answered Mom.', es: '¡Buen intento! Mira cómo le contestó Alex a Mamá.' },
+        why: { en: 'Yes! It felt a little strange, but it was okay.', es: '¡Sí! Se sintió un poco extraño, pero estuvo bien.' },
+        then: {
+          q: { en: 'How do you know? What made it feel okay?', es: '¿Cómo lo sabes? ¿Qué hizo que se sintiera bien?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex said, “since you explained it and stayed with me.”', es: 'Alex dijo: “ya que lo explicaste y te quedaste conmigo.”' },
+            { icon: '🍭', en: 'The doctor gave Alex a treat.', es: 'El médico le dio un premio a Alex.' },
+            { icon: '⏱️', en: 'Mom waited outside the room.', es: 'Mamá esperó afuera de la sala.' },
+          ],
+          hint: { en: 'Look at the end of what Alex said.', es: 'Mira el final de lo que dijo Alex.' },
+          why: { en: 'Right! The explaining and Mom staying made the difference.', es: '¡Correcto! Explicar y que Mamá se quedara hicieron la diferencia.' } } },
+      { kind: 'vocab', after: 6, look: 6,
+        q: { en: 'Later, the nurse gave Alex a “routine” shot. What does routine mean?', es: 'Más tarde, la enfermera le puso a Alex una vacuna “de rutina”. ¿Qué quiere decir de rutina?' },
+        choices: [
+          { ok: true, icon: '🔁', en: 'Usual, something done at regular checkups', es: 'Normal, algo que se hace en los chequeos de siempre' },
+          { icon: '🆕', en: 'Brand new, never done before', es: 'Algo nuevo que nunca se ha hecho' },
+          { icon: '🚑', en: 'Only for emergencies', es: 'Solo para emergencias' },
+        ],
+        hint: { en: 'Good try! Think about what usually happens at a checkup.', es: '¡Buen intento! Piensa en lo que pasa siempre en un chequeo.' },
+        why: { en: 'Yes! A routine shot is a usual part of checkups. Even then, Alex could still speak up.', es: '¡Sí! Una vacuna de rutina es parte normal de los chequeos. Aun así, Alex podía hablar.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 2,
+        q: { en: 'What did Alex do before the doctor checked the rash?', es: '¿Qué hizo Alex antes de que el médico revisara el sarpullido?' },
+        choices: [
+          { ok: true, icon: '❓', en: 'Asked why, and asked if Mom could stay', es: 'Preguntó por qué, y si Mamá podía quedarse' },
+          { icon: '💉', en: 'Got a shot from the nurse', es: 'Recibió una vacuna de la enfermera' },
+          { icon: '🗨️', en: 'Told Mom how it felt', es: 'Le contó a Mamá cómo se sintió' },
+        ],
+        hint: { en: 'Good try! The shot and the talk with Mom came later.', es: '¡Buen intento! La vacuna y la charla con Mamá vinieron después.' },
+        why: { en: 'Yes! First Alex asked, “Why do you need to check there, and can Mom stay?”', es: '¡Sí! Primero Alex preguntó: “¿Por qué necesita revisar ahí, y puede quedarse Mamá?”' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'At a checkup, you can ask why, keep your trusted adult close, and speak up if something hurts', es: 'En un chequeo, puedes preguntar por qué, tener cerca a tu adulto de confianza y hablar si algo duele' },
+          { icon: '🚫', en: 'Doctors should never check under your clothes', es: 'Los médicos nunca deben revisar debajo de la ropa' },
+          { icon: '🤐', en: 'A checkup is not a time for questions', es: 'Un chequeo no es momento para preguntas' },
+        ],
+        hint: { en: 'Good try! Think about everything Alex said during the visit.', es: '¡Buen intento! Piensa en todo lo que dijo Alex durante la visita.' },
+        why: { en: 'Yes! Asking, having Mom there, and saying “ouch, that hurt” all kept Alex safe and in charge.', es: '¡Sí! Preguntar, tener a Mamá ahí y decir “ay, eso dolió” ayudaron a Alex a estar seguro y con control.' } },
+    ] },
+] };

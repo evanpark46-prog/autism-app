@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Earthquake Safety".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/earthquake-safety.js (0-based). */
+BOOK_QUESTIONS['earthquake-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): shaking at school ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The ground is shaking! What do you think Alex will do?', es: '¡El suelo está temblando! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🪑', en: 'Get under a desk', es: 'Meterse debajo de un escritorio' },
+          { icon: '🧸', en: 'Keep playing', es: 'Seguir jugando' },
+        ],
+        clueWhy: { en: 'Good thinking! A desk can keep Alex safe.', es: '¡Bien pensado! Un escritorio puede proteger a Alex.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'Alex got under a “sturdy” desk. What does sturdy mean?', es: 'Alex se metió debajo de un escritorio “resistente”. ¿Qué quiere decir resistente?' },
+        choices: [
+          { ok: true, icon: '💪', en: 'Strong and hard to break', es: 'Fuerte y difícil de romper' },
+          { icon: '🍮', en: 'Soft and wobbly', es: 'Blando y que se mueve' },
+        ],
+        hint: { en: 'Good try! Think about what a desk is like.', es: '¡Buen intento! Piensa en cómo es un escritorio.' },
+        why: { en: 'Yes! A sturdy desk is strong, so it keeps Alex safe.', es: '¡Sí! Un escritorio resistente es fuerte, así que protege a Alex.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did the classmate say was rattling?', es: '¿Qué dijo el compañero que estaba sonando?' },
+        choices: [
+          { ok: true, icon: '📚', en: 'The shelves', es: 'Los estantes' },
+          { icon: '🚪', en: 'The door', es: 'La puerta' },
+        ],
+        hint: { en: 'Good try! Look at what the classmate said.', es: '¡Buen intento! Mira lo que dijo el compañero.' },
+        why: { en: 'Yes! The classmate said, “The shelves are rattling.”', es: '¡Sí! El compañero dijo: “Los estantes están sonando.”' } },
+      { kind: 'cause', after: 3, look: 3,
+        q: { en: 'Why did Alex cover their head and neck?', es: '¿Por qué Alex se cubrió la cabeza y el cuello?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'To keep safe from falling things', es: 'Para protegerse de cosas que caen' },
+          { icon: '🧣', en: 'To stay warm', es: 'Para no tener frío' },
+        ],
+        hint: { en: 'Good try! Think about the rattling shelves.', es: '¡Buen intento! Piensa en los estantes que sonaban.' },
+        why: { en: 'Yes! Arms over the head and neck keep Alex safe if something falls.', es: '¡Sí! Los brazos sobre la cabeza y el cuello protegen a Alex si algo cae.' } },
+    ],
+    recap: [
+      { kind: 'feeling', look: 5,
+        q: { en: 'How did the teacher feel when the shaking stopped?', es: '¿Cómo se sintió el maestro cuando el temblor se detuvo?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Proud and happy', es: 'Orgulloso y contento' },
+          { icon: '😠', en: 'Angry', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher said.', es: '¡Buen intento! Mira lo que dijo el maestro.' },
+        why: { en: 'Yes! The teacher said, “Great job everyone.”', es: '¡Sí! El maestro dijo: “Buen trabajo a todos.”' } },
+      { kind: 'theme', look: 3,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'When the ground shakes: drop, cover, hold on', es: 'Cuando tiembla: agáchate, cúbrete y sujétate' },
+          { icon: '👀', en: 'When the ground shakes: go look around', es: 'Cuando tiembla: ve a mirar todo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did under the desk.', es: '¡Buen intento! Piensa en lo que hizo Alex debajo del escritorio.' },
+        why: { en: 'Yes! Drop, cover, and hold on keeps you safe.', es: '¡Sí! Agacharse, cubrirse y sujetarse te mantiene a salvo.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): shaking in the kitchen ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex is near tall cabinets when the shaking starts. What do you predict Alex will do?', es: 'Alex está cerca de gabinetes altos cuando empieza a temblar. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '↩️', en: 'Move away from the cabinets and get low', es: 'Alejarse de los gabinetes y agacharse' },
+          { icon: '🍪', en: 'Grab a snack from the cabinet', es: 'Sacar una merienda del gabinete' },
+          { icon: '📞', en: 'Call a friend on the phone', es: 'Llamar a un amigo por teléfono' },
+        ],
+        clueWhy: { en: 'Good thinking! Tall cabinets could tip or drop things.', es: '¡Bien pensado! Los gabinetes altos podrían volcarse o tirar cosas.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Alex feel when the cabinets were shaking?', es: '¿Cómo se sentía Alex cuando los gabinetes temblaban?' },
+        choices: [
+          { ok: true, icon: '🤔', en: 'Unsure what to do', es: 'Sin saber qué hacer' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+          { icon: '🥳', en: 'Excited to play', es: 'Con ganas de jugar' },
+        ],
+        hint: { en: 'Good try! Look at what Alex asked Mom.', es: '¡Buen intento! Mira lo que Alex le preguntó a mamá.' },
+        why: { en: 'Yes! Alex was not sure, so Alex asked a grown-up.', es: '¡Sí! Alex no estaba seguro, así que le preguntó a un adulto.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex asked, “Should I stay here?”', es: 'Alex preguntó: “¿Debería quedarme aquí?”' },
+            { icon: '🏃', en: 'Alex ran out the door.', es: 'Alex salió corriendo por la puerta.' },
+            { icon: '😂', en: 'Alex laughed.', es: 'Alex se rió.' },
+          ],
+          hint: { en: 'Look at Alex’s question.', es: 'Mira la pregunta de Alex.' },
+          why: { en: 'Right! Asking a question shows Alex was not sure.', es: '¡Correcto! Hacer una pregunta muestra que Alex no estaba seguro.' } } },
+      { kind: 'cause', after: 3, look: 1,
+        q: { en: 'Why did Alex move away from the tall cabinets?', es: '¿Por qué Alex se alejó de los gabinetes altos?' },
+        choices: [
+          { ok: true, icon: '⚠️', en: 'They could tip over or things could fall', es: 'Podían volcarse o podían caer cosas' },
+          { icon: '🔊', en: 'They were too noisy', es: 'Hacían mucho ruido' },
+          { icon: '🧽', en: 'Mom wanted to clean them', es: 'Mamá quería limpiarlos' },
+        ],
+        hint: { en: 'Good try! Think about what tall things can do in a shake.', es: '¡Buen intento! Piensa en lo que pueden hacer las cosas altas en un temblor.' },
+        why: { en: 'Yes! Getting clear of things that could fall or tip keeps Alex safe.', es: '¡Sí! Alejarse de cosas que pueden caer o volcarse protege a Alex.' } },
+      { kind: 'vocab', after: 5, look: 5,
+        q: { en: 'Alex should “avoid” switches. What does avoid mean?', es: 'Alex debe “evitar” los interruptores. ¿Qué quiere decir evitar?' },
+        choices: [
+          { ok: true, icon: '🚫', en: 'Stay away from', es: 'No tocar, alejarse de' },
+          { icon: '💡', en: 'Turn on', es: 'Encender' },
+          { icon: '🔧', en: 'Fix', es: 'Arreglar' },
+        ],
+        hint: { en: 'Good try! Did Alex turn on the light?', es: '¡Buen intento! ¿Alex encendió la luz?' },
+        why: { en: 'Yes! Alex stayed away from switches and just left the area.', es: '¡Sí! Alex no tocó los interruptores y simplemente salió del área.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 4,
+        q: { en: 'What happened after the shaking stopped?', es: '¿Qué pasó después de que el temblor se detuvo?' },
+        choices: [
+          { ok: true, icon: '👃', en: 'Alex smelled gas in the kitchen', es: 'Alex olió gas en la cocina' },
+          { icon: '🍲', en: 'Mom started cooking dinner', es: 'Mamá empezó a cocinar la cena' },
+          { icon: '🏫', en: 'Alex went to school', es: 'Alex se fue a la escuela' },
+        ],
+        hint: { en: 'Good try! Think about the smell.', es: '¡Buen intento! Piensa en el olor.' },
+        why: { en: 'Yes! Alex smelled gas, told a grown-up, and they went outside.', es: '¡Sí! Alex olió gas, le avisó a un adulto y salieron afuera.' } },
+      { kind: 'theme', look: 3,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'Keeping yourself safe matters more than keeping things safe', es: 'Protegerte a ti importa más que proteger las cosas' },
+          { icon: '🍽️', en: 'Save the dishes first', es: 'Primero salva los platos' },
+          { icon: '🏫', en: 'Earthquakes only happen at school', es: 'Los terremotos solo pasan en la escuela' },
+        ],
+        hint: { en: 'Good try! Think about what Alex protected.', es: '¡Buen intento! Piensa en lo que protegió Alex.' },
+        why: { en: 'Yes! Alex moved away and covered up. You come first, not things.', es: '¡Sí! Alex se alejó y se cubrió. Primero estás tú, no las cosas.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): shaking on the playground ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex is near a brick wall and tall trees when strong shaking begins. What do you predict Alex will do?', es: 'Alex está cerca de una pared de ladrillos y árboles altos cuando empieza un temblor fuerte. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🌾', en: 'Move to an open space', es: 'Moverse a un espacio abierto' },
+          { icon: '🌳', en: 'Climb a tree to see better', es: 'Subirse a un árbol para ver mejor' },
+          { icon: '🙈', en: 'Hide behind the trees', es: 'Esconderse detrás de los árboles' },
+        ],
+        clueWhy: { en: 'Good thinking! Walls and trees could fall, so open space is a clue.', es: '¡Bien pensado! Las paredes y los árboles podrían caer, así que el espacio abierto es una pista.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'cause', after: 1, look: 1,
+        q: { en: 'Why is an open area the safest place outside?', es: '¿Por qué un área abierta es el lugar más seguro afuera?' },
+        choices: [
+          { ok: true, icon: '🌾', en: 'Nothing tall can fall on you there', es: 'Ahí no te puede caer nada alto encima' },
+          { icon: '⚽', en: 'It is easier to play there', es: 'Es más fácil jugar ahí' },
+          { icon: '☀️', en: 'It is sunnier there', es: 'Hay más sol ahí' },
+        ],
+        hint: { en: 'Good try! Think about walls, trees and power lines.', es: '¡Buen intento! Piensa en las paredes, los árboles y los cables eléctricos.' },
+        why: { en: 'Yes! Away from walls, trees and power lines, nothing can fall on Alex.', es: '¡Sí! Lejos de paredes, árboles y cables eléctricos, nada le puede caer encima a Alex.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'Alex said it “could be an aftershock.” What is an aftershock?', es: 'Alex dijo que “podría ser una réplica”. ¿Qué es una réplica?' },
+        choices: [
+          { ok: true, icon: '〰️', en: 'More shaking that comes after the first earthquake', es: 'Más temblor que llega después del primer terremoto' },
+          { icon: '🔔', en: 'The bell after recess', es: 'El timbre después del recreo' },
+          { icon: '🌧️', en: 'A rainstorm', es: 'Una tormenta de lluvia' },
+        ],
+        hint: { en: 'Good try! Look at when the ground started shaking again.', es: '¡Buen intento! Mira cuándo la tierra empezó a temblar otra vez.' },
+        why: { en: 'Yes! An aftershock is new shaking after the first quake stops.', es: '¡Sí! Una réplica es un temblor nuevo después de que se detiene el primero.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the friend feel after the shaking?', es: '¿Cómo se sintió el amigo después del temblor?' },
+        choices: [
+          { ok: true, icon: '😮‍💨', en: 'Scared, then glad it stopped', es: 'Con miedo, y después aliviado' },
+          { icon: '🤩', en: 'Excited for more', es: 'Emocionado por más' },
+          { icon: '🥱', en: 'Bored', es: 'Aburrido' },
+        ],
+        hint: { en: 'Good try! Look at the friend’s first word.', es: '¡Buen intento! Mira la primera palabra del amigo.' },
+        why: { en: 'Yes! “Phew” shows the friend was relieved, and “that was scary” shows the fear.', es: '¡Sí! “Uf” muestra alivio, y “eso dio miedo” muestra el susto.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The friend said, “Phew, that was scary.”', es: 'El amigo dijo: “Uf, eso dio miedo.”' },
+            { icon: '🏃', en: 'The friend ran inside.', es: 'El amigo corrió adentro.' },
+            { icon: '😂', en: 'The friend laughed and danced.', es: 'El amigo se rió y bailó.' },
+          ],
+          hint: { en: 'Look at what the friend said.', es: 'Mira lo que dijo el amigo.' },
+          why: { en: 'Right! The friend’s words show the feeling.', es: '¡Correcto! Las palabras del amigo muestran lo que sentía.' } } },
+    ],
+    recap: [
+      { kind: 'infer', look: 5,
+        q: { en: 'The friend asked, “Is it over now?” Alex said, “Not necessarily.” What did Alex mean?', es: 'El amigo preguntó: “¿Ya se acabó?” Alex dijo: “No necesariamente.” ¿Qué quiso decir Alex?' },
+        choices: [
+          { ok: true, icon: '⏳', en: 'It might not be over; more shaking could come', es: 'Que tal vez no se acabó; podría temblar más' },
+          { icon: '✅', en: 'Yes, it is all done for sure', es: 'Que sí, seguro ya terminó' },
+          { icon: '🤷', en: 'Alex did not hear the question', es: 'Que Alex no oyó la pregunta' },
+        ],
+        hint: { en: 'Good try! Look at the rest of what Alex said.', es: '¡Buen intento! Mira el resto de lo que dijo Alex.' },
+        why: { en: 'Yes! Alex said there could be aftershocks, so it is smart to stay alert.', es: '¡Sí! Alex dijo que podría haber réplicas, así que conviene estar alerta.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What does this story teach?', es: '¿Qué enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'Wherever you are, find a safe spot, drop and cover, and stay ready for more shaking', es: 'Estés donde estés, busca un lugar seguro, agáchate y cúbrete, y prepárate por si tiembla más' },
+          { icon: '🪑', en: 'Only a desk can keep you safe', es: 'Solo un escritorio te puede proteger' },
+          { icon: '🌳', en: 'Outside, stand under a tall tree', es: 'Afuera, párate debajo de un árbol alto' },
+        ],
+        hint: { en: 'Good try! Alex had no desk outside. Think about what Alex did instead.', es: '¡Buen intento! Afuera Alex no tenía escritorio. Piensa en lo que hizo Alex.' },
+        why: { en: 'Yes! Alex found open space, dropped and covered, and stayed alert for aftershocks.', es: '¡Sí! Alex buscó un espacio abierto, se agachó y se cubrió, y estuvo alerta a las réplicas.' } },
+    ] },
+] };

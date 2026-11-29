@@ -1,0 +1,187 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Seizure Awareness & Safety".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/seizure-safety.js (0-based). */
+BOOK_QUESTIONS['seizure-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): Riley in class ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Riley is shaking and not answering. What do you think Alex will do?', es: 'Riley está temblando y no responde. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Tell the teacher', es: 'Avisarle al maestro' },
+          { icon: '🖍️', en: 'Keep coloring', es: 'Seguir coloreando' },
+        ],
+        clueWhy: { en: 'Good thinking! The teacher is right there in class to help.', es: '¡Bien pensado! El maestro está ahí en la clase para ayudar.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 1, look: 0,
+        q: { en: 'Riley does not “respond.” What does that mean?', es: 'Riley no “responde”. ¿Qué quiere decir eso?' },
+        choices: [
+          { ok: true, icon: '🤐', en: 'Riley does not answer', es: 'Riley no contesta' },
+          { icon: '🎵', en: 'Riley sings a song', es: 'Riley canta una canción' },
+        ],
+        hint: { en: 'Good try! Look at what happened when the teacher called Riley’s name.', es: '¡Buen intento! Mira lo que pasó cuando el maestro dijo el nombre de Riley.' },
+        why: { en: 'Yes! The teacher called Riley’s name, and Riley did not answer.', es: '¡Sí! El maestro dijo el nombre de Riley, y Riley no contestó.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'Alex asked, “Is Riley going to be okay?” How did Alex feel?', es: 'Alex preguntó: “¿Riley va a estar bien?” ¿Cómo se sentía Alex?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'Worried about Riley', es: 'Preocupado por Riley' },
+          { icon: '🥱', en: 'Bored', es: 'Aburrido' },
+        ],
+        hint: { en: 'Good try! Think about why Alex asked that.', es: '¡Buen intento! Piensa en por qué Alex preguntó eso.' },
+        why: { en: 'Yes! Alex cared about Riley and wanted Riley to be okay.', es: '¡Sí! Alex se preocupaba por Riley y quería que estuviera bien.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What did the teacher do after Alex told?', es: '¿Qué hizo el maestro después de que Alex le avisó?' },
+        choices: [
+          { ok: true, icon: '🪑', en: 'Moved chairs and stayed close to Riley', es: 'Apartó las sillas y se quedó cerca de Riley' },
+          { icon: '🚌', en: 'Sent the class outside to play', es: 'Mandó a la clase a jugar afuera' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher moved.', es: '¡Buen intento! Mira lo que apartó el maestro.' },
+        why: { en: 'Yes! The teacher moved the chairs and stayed close until the shaking stopped.', es: '¡Sí! El maestro apartó las sillas y se quedó cerca hasta que el temblor se detuvo.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 4,
+        q: { en: 'Why did the teacher move the chairs?', es: '¿Por qué apartó las sillas el maestro?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'So Riley would not bump into them and get hurt', es: 'Para que Riley no se golpeara con ellas y se lastimara' },
+          { icon: '🎲', en: 'To make room for a game', es: 'Para hacer espacio para un juego' },
+        ],
+        hint: { en: 'Good try! Think about keeping Riley safe.', es: '¡Buen intento! Piensa en cómo mantener a Riley seguro.' },
+        why: { en: 'Yes! Clearing space keeps Riley from bumping into something.', es: '¡Sí! Despejar el espacio evita que Riley se golpee con algo.' } },
+      { kind: 'theme', look: 1,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'If someone is shaking, stay calm and tell a grown-up fast', es: 'Si alguien está temblando, mantén la calma y avísale rápido a un adulto' },
+          { icon: '🤫', en: 'If someone is shaking, keep it a secret', es: 'Si alguien está temblando, guárdalo en secreto' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did first.', es: '¡Buen intento! Piensa en lo primero que hizo Alex.' },
+        why: { en: 'Yes! Alex stayed calm and told the teacher right away. That was Alex’s job.', es: '¡Sí! Alex mantuvo la calma y le avisó al maestro de inmediato. Ese era el trabajo de Alex.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): Casey at after-school club ----------
+  { questions: [
+      { kind: 'sequence', after: 0, look: 0,
+        q: { en: 'What did Casey do before starting to shake?', es: '¿Qué hizo Casey antes de empezar a temblar?' },
+        choices: [
+          { ok: true, icon: '😶', en: 'Stared blankly and did not answer', es: 'Miró fijamente sin responder' },
+          { icon: '🏃', en: 'Ran around the room', es: 'Corrió por el salón' },
+          { icon: '😂', en: 'Laughed at a joke', es: 'Se rio de un chiste' },
+        ],
+        hint: { en: 'Good try! Look at what Alex noticed first.', es: '¡Buen intento! Mira lo primero que notó Alex.' },
+        why: { en: 'Yes! First Casey stared and did not answer. Then the shaking started.', es: '¡Sí! Primero Casey miró fijamente sin responder. Después empezó a temblar.' } },
+      { kind: 'cause', after: 1, look: 1,
+        q: { en: 'Why should you never put anything in someone’s mouth during a seizure?', es: '¿Por qué nunca hay que poner nada en la boca de alguien durante una convulsión?' },
+        choices: [
+          { ok: true, icon: '🩹', en: 'It can hurt them', es: 'Puede lastimarlo' },
+          { icon: '😴', en: 'It makes them fall asleep', es: 'Hace que se duerman' },
+          { icon: '📋', en: 'It is against the club rules', es: 'Va contra las reglas del club' },
+        ],
+        hint: { en: 'Good try! Look at the reason below Alex’s choice.', es: '¡Buen intento! Mira la razón debajo de la decisión de Alex.' },
+        why: { en: 'Yes! The story says putting something in someone’s mouth during a seizure can hurt them.', es: '¡Sí! El cuento dice que poner algo en la boca de alguien durante una convulsión puede lastimarlo.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'The story calls that idea a “myth.” What is a myth?', es: 'El cuento dice que esa idea es un “mito”. ¿Qué es un mito?' },
+        choices: [
+          { ok: true, icon: '❌', en: 'Something many people believe that is not true', es: 'Algo que mucha gente cree pero que no es verdad' },
+          { icon: '📏', en: 'A safety rule everyone should follow', es: 'Una regla de seguridad que todos deben seguir' },
+          { icon: '💊', en: 'A kind of medicine', es: 'Un tipo de medicina' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said about the other kids’ idea.', es: '¡Buen intento! Mira lo que dijo Alex sobre la idea de los otros niños.' },
+        why: { en: 'Yes! Some kids believed it, but it is not true and not safe.', es: '¡Sí! Algunos niños lo creían, pero no es verdad y no es seguro.' } },
+      { kind: 'feeling', after: 3, look: 3,
+        q: { en: 'How did Casey seem after the shaking stopped?', es: '¿Cómo parecía estar Casey después de que el temblor se detuvo?' },
+        choices: [
+          { ok: true, icon: '😵‍💫', en: 'Tired and confused', es: 'Cansada y confundida' },
+          { icon: '🤸', en: 'Excited and ready to play', es: 'Emocionada y lista para jugar' },
+          { icon: '😠', en: 'Angry at Alex', es: 'Enojada con Alex' },
+        ],
+        hint: { en: 'Good try! Look at how the story describes Casey.', es: '¡Buen intento! Mira cómo describe el cuento a Casey.' },
+        why: { en: 'Yes! After a seizure, Casey felt tired and confused.', es: '¡Sí! Después de la convulsión, Casey se sentía cansada y confundida.' },
+        then: {
+          q: { en: 'How do you know Casey was confused?', es: '¿Cómo sabes que Casey estaba confundida?' },
+          choices: [
+            { ok: true, icon: '❓', en: 'Casey did not remember what happened.', es: 'Casey no recordaba lo que pasó.' },
+            { icon: '🎲', en: 'Casey asked to play a game.', es: 'Casey pidió jugar un juego.' },
+            { icon: '🚪', en: 'Casey ran outside.', es: 'Casey salió corriendo.' },
+          ],
+          hint: { en: 'Look at the end of that page.', es: 'Mira el final de esa página.' },
+          why: { en: 'Right! Not remembering what happened is a sign of being confused.', es: '¡Correcto! No recordar lo que pasó es una señal de estar confundida.' } } },
+    ],
+    recap: [
+      { kind: 'infer', look: 4,
+        q: { en: 'Why is it kind to speak gently and let Casey rest afterward?', es: '¿Por qué es amable hablar con calma y dejar que Casey descanse después?' },
+        choices: [
+          { ok: true, icon: '🛋️', en: 'Casey needs time to feel like themselves again', es: 'Casey necesita tiempo para sentirse como siempre' },
+          { icon: '🚫', en: 'Casey is in trouble', es: 'Casey está en problemas' },
+          { icon: '🔊', en: 'So Casey has to answer lots of questions', es: 'Para que Casey tenga que contestar muchas preguntas' },
+        ],
+        hint: { en: 'Good try! Think about how tired Casey was.', es: '¡Buen intento! Piensa en lo cansada que estaba Casey.' },
+        why: { en: 'Yes! Resting with a calm friend nearby helps Casey feel like themselves again.', es: '¡Sí! Descansar con un amigo tranquilo cerca ayuda a que Casey se sienta como siempre.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'Get a grown-up, keep the space safe, and be kind afterward', es: 'Busca a un adulto, mantén el espacio seguro, y sé amable después' },
+          { icon: '🙅', en: 'Stay away from a friend who had a seizure', es: 'Aléjate de un amigo que tuvo una convulsión' },
+          { icon: '🧒', en: 'Kids should handle a seizure without grown-ups', es: 'Los niños deben encargarse de una convulsión sin adultos' },
+        ],
+        hint: { en: 'Good try! Think about everything Alex did to help Casey.', es: '¡Buen intento! Piensa en todo lo que hizo Alex para ayudar a Casey.' },
+        why: { en: 'Yes! Alex got a grown-up, cleared the space, and treated Casey kindly.', es: '¡Sí! Alex buscó a un adulto, despejó el espacio, y trató a Casey con amabilidad.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): Morgan at sports practice ----------
+  { questions: [
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'In the “Stay, Safe, Side” steps, what does the “Safe” step mean?', es: 'En los pasos “Quédate, Seguro, de Lado”, ¿qué quiere decir el paso “Seguro”?' },
+        choices: [
+          { ok: true, icon: '🧹', en: 'Move away anything hard or sharp nearby', es: 'Apartar cualquier cosa dura o filosa cercana' },
+          { icon: '💧', en: 'Give Morgan a drink of water', es: 'Darle agua a Morgan' },
+          { icon: '🤫', en: 'Ask everyone to be quiet', es: 'Pedir a todos que se callen' },
+        ],
+        hint: { en: 'Good try! Look at the first two things Alex did.', es: '¡Buen intento! Mira las primeras dos cosas que hizo Alex.' },
+        why: { en: 'Yes! Making the area safe means clearing away hard or sharp things.', es: '¡Sí! Hacer que el área sea segura quiere decir apartar las cosas duras o filosas.' } },
+      { kind: 'cause', after: 2, look: 2,
+        q: { en: 'Why can something soft, like a folded jacket, go under Morgan’s head?', es: '¿Por qué se puede poner algo suave, como una chaqueta doblada, bajo la cabeza de Morgan?' },
+        choices: [
+          { ok: true, icon: '🧥', en: 'It helps protect the head', es: 'Ayuda a proteger la cabeza' },
+          { icon: '🛌', en: 'It helps Morgan take a nap', es: 'Ayuda a que Morgan tome una siesta' },
+          { icon: '✋', en: 'It makes the shaking stop', es: 'Hace que el temblor se detenga' },
+        ],
+        hint: { en: 'Good try! Look at the answer to Alex’s question.', es: '¡Buen intento! Mira la respuesta a la pregunta de Alex.' },
+        why: { en: 'Yes! A soft cushion helps protect the head. But never put anything in the mouth.', es: '¡Sí! Un cojín suave ayuda a proteger la cabeza. Pero nunca hay que poner nada en la boca.' } },
+      { kind: 'predict', after: 3, reveal: 4,
+        q: { en: 'The shaking has stopped, but Morgan is not fully awake. Stay and Safe are done. What do you predict comes next?', es: 'El temblor se detuvo, pero Morgan todavía no está completamente despierto. Ya hicieron Quédate y Seguro. ¿Qué predices que sigue?' },
+        choices: [
+          { clue: true, icon: '↪️', en: 'Gently turn Morgan onto one side', es: 'Girar suavemente a Morgan hacia un lado' },
+          { icon: '🥤', en: 'Give Morgan a snack', es: 'Darle una merienda a Morgan' },
+          { icon: '⚽', en: 'Go back to practice', es: 'Volver a la práctica' },
+        ],
+        clueWhy: { en: 'Good thinking! The last step is called “Side.”', es: '¡Bien pensado! El último paso se llama “de Lado”.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'Turning Morgan onto one side keeps the “airway” clear. What is an airway?', es: 'Girar a Morgan hacia un lado mantiene despejada la “vía respiratoria”. ¿Qué es la vía respiratoria?' },
+        choices: [
+          { ok: true, icon: '🫁', en: 'The path air takes when you breathe', es: 'El camino que hace el aire cuando respiras' },
+          { icon: '🚪', en: 'A hallway at the gym', es: 'Un pasillo del gimnasio' },
+          { icon: '✈️', en: 'A path for airplanes', es: 'Un camino para aviones' },
+        ],
+        hint: { en: 'Good try! Look at what the “Side” step helps Morgan do.', es: '¡Buen intento! Mira lo que el paso “de Lado” ayuda a hacer a Morgan.' },
+        why: { en: 'Yes! A clear airway helps Morgan breathe safely while waking up.', es: '¡Sí! Una vía respiratoria despejada ayuda a Morgan a respirar de forma segura mientras despierta.' } },
+    ],
+    recap: [
+      { kind: 'infer', look: 5,
+        q: { en: 'The shaking stopped. Why was it still a good idea to call 911?', es: 'El temblor se detuvo. ¿Por qué era buena idea llamar al 911 de todos modos?' },
+        choices: [
+          { ok: true, icon: '1️⃣', en: 'It was Morgan’s first seizure ever', es: 'Era la primera convulsión de Morgan' },
+          { icon: '🏆', en: 'The team wanted to win the game', es: 'El equipo quería ganar el partido' },
+          { icon: '📣', en: 'The coach was too busy to help', es: 'El entrenador estaba muy ocupado para ayudar' },
+        ],
+        hint: { en: 'Good try! Look at what was new for Morgan.', es: '¡Buen intento! Mira lo que era nuevo para Morgan.' },
+        why: { en: 'Yes! A first-ever seizure is a key reason to get medical help, even after the shaking stops.', es: '¡Sí! Una primera convulsión es una razón clave para pedir ayuda médica, incluso después de que el temblor se detiene.' } },
+      { kind: 'theme', look: 0,
+        q: { en: 'Alex remembered “Stay, Safe, Side” at just the right time. What does this story teach?', es: 'Alex recordó “Quédate, Seguro, de Lado” justo a tiempo. ¿Qué enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'Learning simple steps ahead of time helps you stay calm and help', es: 'Aprender pasos sencillos antes te ayuda a mantener la calma y ayudar' },
+          { icon: '🩺', en: 'Only doctors can help when someone has a seizure', es: 'Solo los doctores pueden ayudar cuando alguien tiene una convulsión' },
+          { icon: '🏟️', en: 'Seizures only happen at sports practice', es: 'Las convulsiones solo pasan en la práctica deportiva' },
+        ],
+        hint: { en: 'Good try! Think about what Alex had heard about before.', es: '¡Buen intento! Piensa en lo que Alex había escuchado antes.' },
+        why: { en: 'Yes! Alex already knew the steps, so Alex knew just what to do.', es: '¡Sí! Alex ya conocía los pasos, así que supo exactamente qué hacer.' } },
+    ] },
+] };

@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Calling for Help in an Emergency".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/emergency-safety.js (0-based). */
+BOOK_QUESTIONS['emergency-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the beeping smoke alarm ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The smoke alarm is beeping! What do you think Alex will do?', es: '¡La alarma de humo está sonando! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🧑', en: 'Go find a grown-up', es: 'Ir a buscar a un adulto' },
+          { icon: '📺', en: 'Keep watching TV', es: 'Seguir viendo la tele' },
+        ],
+        clueWhy: { en: 'Good thinking! The grown-up is not in the room, so Alex can go get them.', es: '¡Bien pensado! El adulto no está en la habitación, así que Alex puede ir a buscarlo.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Mom feel when Alex told her?', es: '¿Cómo se sintió mamá cuando Alex le avisó?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecida' },
+          { icon: '😠', en: 'Angry', es: 'Enojada' },
+        ],
+        hint: { en: 'Good try! Look at Mom’s first words.', es: '¡Buen intento! Mira las primeras palabras de mamá.' },
+        why: { en: 'Yes! Mom said, “Thank you for telling me right away!”', es: '¡Sí! Mamá dijo: “¡Gracias por avisarme de inmediato!”' } },
+      { kind: 'cause', after: 3, look: 3,
+        q: { en: 'Why was the alarm beeping?', es: '¿Por qué estaba sonando la alarma?' },
+        choices: [
+          { ok: true, icon: '🍳', en: 'Food was burning on the stove', es: 'Se estaba quemando comida en la estufa' },
+          { icon: '🚪', en: 'Someone rang the doorbell', es: 'Alguien tocó el timbre' },
+        ],
+        hint: { en: 'Good try! Look at what Mom found in the kitchen.', es: '¡Buen intento! Mira lo que mamá encontró en la cocina.' },
+        why: { en: 'Yes! Burning food on the stove made the alarm beep.', es: '¡Sí! La comida quemándose en la estufa hizo sonar la alarma.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: '911 helps in an “emergency.” What is an emergency?', es: 'El 911 ayuda en una “emergencia”. ¿Qué es una emergencia?' },
+        choices: [
+          { ok: true, icon: '🚨', en: 'Real danger, when help is needed fast', es: 'Un peligro real, cuando se necesita ayuda rápido' },
+          { icon: '🎲', en: 'A time to play a game', es: 'Un momento para jugar' },
+        ],
+        hint: { en: 'Good try! Think about fire, smoke, or someone badly hurt.', es: '¡Buen intento! Piensa en fuego, humo o alguien muy lastimado.' },
+        why: { en: 'Yes! Fire, smoke, or someone badly hurt is an emergency. 911 sends help.', es: '¡Sí! El fuego, el humo o alguien muy lastimado es una emergencia. El 911 envía ayuda.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after Alex told Mom?', es: '¿Qué pasó después de que Alex le avisó a mamá?' },
+        choices: [
+          { ok: true, icon: '🍳', en: 'Mom checked the kitchen and turned off the stove', es: 'Mamá revisó la cocina y apagó la estufa' },
+          { icon: '🚒', en: 'Firefighters came', es: 'Llegaron los bomberos' },
+        ],
+        hint: { en: 'Good try! Firefighters were not in this story.', es: '¡Buen intento! En este cuento no hubo bomberos.' },
+        why: { en: 'Yes! Mom found the burning food and turned it off.', es: '¡Sí! Mamá encontró la comida quemándose y la apagó.' } },
+      { kind: 'theme', look: 3,
+        q: { en: 'What does this story teach?', es: '¿Qué nos enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'When an alarm beeps, tell a grown-up right away', es: 'Cuando suena una alarma, avísale a un adulto de inmediato' },
+          { icon: '🤫', en: 'Stay in your room and be quiet', es: 'Quédate en tu cuarto y en silencio' },
+        ],
+        hint: { en: 'Good try! Think about why Mom thanked Alex.', es: '¡Buen intento! Piensa en por qué mamá le dio las gracias a Alex.' },
+        why: { en: 'Yes! Even when it was nothing serious, telling right away was the right thing.', es: '¡Sí! Aunque no fue grave, avisar de inmediato fue lo correcto.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): Grandma feels dizzy ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What clues showed that Grandma was not okay?', es: '¿Qué pistas mostraron que la abuela no estaba bien?' },
+        choices: [
+          { ok: true, icon: '😵', en: 'She sat down, felt dizzy, and looked pale', es: 'Se sentó, se sintió mareada y se veía pálida' },
+          { icon: '🤧', en: 'She was sneezing a lot', es: 'Estaba estornudando mucho' },
+          { icon: '💃', en: 'She was laughing and dancing', es: 'Estaba riendo y bailando' },
+        ],
+        hint: { en: 'Good try! Look at what Grandma did and how she looked.', es: '¡Buen intento! Mira lo que hizo la abuela y cómo se veía.' },
+        why: { en: 'Yes! Sitting down suddenly, feeling dizzy, and looking pale are big clues.', es: '¡Sí! Sentarse de repente, sentirse mareada y verse pálida son grandes pistas.' } },
+      { kind: 'cause', after: 1, look: 1,
+        q: { en: 'Grandma said she just needed a minute. Why did Alex call for help anyway?', es: 'La abuela dijo que solo necesitaba un minuto. ¿Por qué Alex pidió ayuda de todos modos?' },
+        choices: [
+          { ok: true, icon: '🤒', en: 'She looked very unwell', es: 'Se veía muy mal' },
+          { icon: '📱', en: 'Alex wanted to play with the phone', es: 'Alex quería jugar con el teléfono' },
+          { icon: '👵', en: 'Grandma asked Alex to call', es: 'La abuela le pidió a Alex que llamara' },
+        ],
+        hint: { en: 'Good try! Look at how Grandma looked, not just what she said.', es: '¡Buen intento! Mira cómo se veía la abuela, no solo lo que dijo.' },
+        why: { en: 'Yes! She looked very unwell, and getting help fast matters more than waiting.', es: '¡Sí! Se veía muy mal, y pedir ayuda rápido importa más que esperar.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'A “dispatcher” answered Alex’s call. What is a dispatcher?', es: 'Un “operador” contestó la llamada de Alex. ¿Qué es un operador?' },
+        choices: [
+          { ok: true, icon: '🎧', en: 'The 911 helper who sends help', es: 'La persona del 911 que envía ayuda' },
+          { icon: '🩺', en: 'A doctor at the hospital', es: 'Un doctor del hospital' },
+          { icon: '🏠', en: 'A neighbor next door', es: 'Un vecino de al lado' },
+        ],
+        hint: { en: 'Good try! Look at what the dispatcher said first.', es: '¡Buen intento! Mira lo primero que dijo el operador.' },
+        why: { en: 'Yes! The dispatcher said, “I’m sending help.”', es: '¡Sí! El operador dijo: “Estoy enviando ayuda.”' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the dispatcher feel about the way Alex talked on the phone?', es: '¿Cómo se sintió el operador por la forma en que Alex habló por teléfono?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Pleased', es: 'Contento' },
+          { icon: '😤', en: 'Upset', es: 'Molesto' },
+          { icon: '🥱', en: 'Bored', es: 'Aburrido' },
+        ],
+        hint: { en: 'Good try! Look at what the dispatcher told Alex.', es: '¡Buen intento! Mira lo que el operador le dijo a Alex.' },
+        why: { en: 'Yes! The dispatcher was pleased that Alex stayed calm and clear.', es: '¡Sí! El operador estaba contento porque Alex se mantuvo en calma y habló claro.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The dispatcher said, “You did a great job staying calm and clear.”', es: 'El operador dijo: “Hiciste un gran trabajo manteniendo la calma y siendo claro.”' },
+            { icon: '📵', en: 'The dispatcher said to call back later.', es: 'El operador dijo que volviera a llamar más tarde.' },
+            { icon: '🔇', en: 'The dispatcher stopped talking.', es: 'El operador dejó de hablar.' },
+          ],
+          hint: { en: 'Look at the dispatcher’s words.', es: 'Mira las palabras del operador.' },
+          why: { en: 'Right! “A great job” shows the dispatcher was pleased.', es: '¡Correcto! “Un gran trabajo” muestra que el operador estaba contento.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex do after calling 911?', es: '¿Qué hizo Alex después de llamar al 911?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Stayed calm and answered the dispatcher’s questions', es: 'Se mantuvo en calma y respondió las preguntas del operador' },
+          { icon: '🛌', en: 'Went to take a nap', es: 'Se fue a tomar una siesta' },
+          { icon: '📺', en: 'Turned on the TV', es: 'Prendió la tele' },
+        ],
+        hint: { en: 'Good try! Look at what Alex did on the phone.', es: '¡Buen intento! Mira lo que hizo Alex en el teléfono.' },
+        why: { en: 'Yes! Alex told the address and what was happening.', es: '¡Sí! Alex dio la dirección y contó lo que estaba pasando.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '📞', en: 'If someone looks very sick, call for help fast and say where you are', es: 'Si alguien se ve muy enfermo, pide ayuda rápido y di dónde estás' },
+          { icon: '🙅', en: 'Only call if a grown-up tells you to', es: 'Solo llama si un adulto te lo dice' },
+          { icon: '👫', en: 'Phones are only for calling friends', es: 'Los teléfonos son solo para llamar a amigos' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did for Grandma.', es: '¡Buen intento! Piensa en lo que hizo Alex por la abuela.' },
+        why: { en: 'Yes! Calling fast and telling where you are helps send the right help.', es: '¡Sí! Llamar rápido y decir dónde estás ayuda a enviar la ayuda correcta.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the storm and the loud crash ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The power is out and something crashed outside. What do you predict Alex will do?', es: 'No hay luz y algo hizo un golpe afuera. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '📱', en: 'Stay inside and reach a trusted adult', es: 'Quedarse adentro y contactar a un adulto de confianza' },
+          { icon: '🛏️', en: 'Hide under a blanket and wait', es: 'Esconderse bajo una cobija y esperar' },
+          { icon: '👫', en: 'Call a friend to talk about it', es: 'Llamar a un amigo para hablar de eso' },
+        ],
+        clueWhy: { en: 'Good thinking! When something unexpected happens, a trusted adult can help.', es: '¡Bien pensado! Cuando pasa algo inesperado, un adulto de confianza puede ayudar.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 1, look: 0,
+        q: { en: 'Alex was home alone “as allowed.” What does “as allowed” mean?', es: 'Alex estaba solo en casa “como está permitido”. ¿Qué quiere decir “como está permitido”?' },
+        choices: [
+          { ok: true, icon: '👍', en: 'Alex’s grown-ups had said it was okay', es: 'Los adultos de Alex habían dicho que estaba bien' },
+          { icon: '🙊', en: 'Alex was not supposed to be there', es: 'Alex no debía estar ahí' },
+          { icon: '⏱️', en: 'Alex was in a big hurry', es: 'Alex tenía mucha prisa' },
+        ],
+        hint: { en: 'Good try! Think about what “allowed” means.', es: '¡Buen intento! Piensa en lo que quiere decir “permitido”.' },
+        why: { en: 'Yes! “Allowed” means a grown-up said yes to staying home alone for a short time.', es: '¡Sí! “Permitido” quiere decir que un adulto dijo que sí a quedarse solo un rato corto.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Dad feel when Alex sent a text?', es: '¿Cómo se sintió papá cuando Alex le envió un mensaje?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecido' },
+          { icon: '😠', en: 'Annoyed', es: 'Molesto' },
+          { icon: '😕', en: 'Confused', es: 'Confundido' },
+        ],
+        hint: { en: 'Good try! Look at the end of Dad’s text.', es: '¡Buen intento! Mira el final del mensaje de papá.' },
+        why: { en: 'Yes! Dad was glad to hear what happened from Alex.', es: '¡Sí! Papá se alegró de que Alex le contara lo que pasó.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Dad wrote, “Thanks for telling me!”', es: 'Papá escribió: “¡Gracias por avisarme!”' },
+            { icon: '🚗', en: 'Dad drove home right away.', es: 'Papá manejó a casa de inmediato.' },
+            { icon: '📵', en: 'Dad did not answer.', es: 'Papá no contestó.' },
+          ],
+          hint: { en: 'Look at Dad’s text.', es: 'Mira el mensaje de papá.' },
+          why: { en: 'Right! His words show how he felt.', es: '¡Correcto! Sus palabras muestran cómo se sentía.' } } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What really made the loud crash?', es: '¿Qué hizo en realidad el golpe fuerte?' },
+        choices: [
+          { ok: true, icon: '🌳', en: 'A tree branch falling', es: 'Una rama de árbol que cayó' },
+          { icon: '🪟', en: 'A window breaking', es: 'Una ventana que se rompió' },
+          { icon: '🚗', en: 'A car bumping the house', es: 'Un carro que chocó con la casa' },
+        ],
+        hint: { en: 'Good try! Look at what Dad told Alex.', es: '¡Buen intento! Mira lo que papá le dijo a Alex.' },
+        why: { en: 'Yes! Dad said it was just a tree branch falling.', es: '¡Sí! Papá dijo que solo fue una rama de árbol cayendo.' } },
+    ],
+    recap: [
+      { kind: 'infer', look: 3,
+        q: { en: 'Dad asked Alex to stay inside until the storm passed. Why do you think Dad said that?', es: 'Papá le pidió a Alex que se quedara adentro hasta que pasara la tormenta. ¿Por qué crees que lo dijo?' },
+        choices: [
+          { ok: true, icon: '⛈️', en: 'Being outside in a storm can be unsafe', es: 'Estar afuera en una tormenta puede ser peligroso' },
+          { icon: '🧹', en: 'Dad wanted Alex to clean the house', es: 'Papá quería que Alex limpiara la casa' },
+          { icon: '🚪', en: 'The branch was blocking every door', es: 'La rama estaba bloqueando todas las puertas' },
+        ],
+        hint: { en: 'Good try! Think about what was still happening outside.', es: '¡Buen intento! Piensa en lo que todavía pasaba afuera.' },
+        why: { en: 'Yes! The storm was still going, and inside was the safe place to be.', es: '¡Sí! La tormenta seguía, y adentro era el lugar seguro.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What big idea does this story teach?', es: '¿Qué idea principal enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '📞', en: 'Stay inside, tell a trusted adult, and call 911 if it’s a real emergency', es: 'Quédate adentro, avísale a un adulto de confianza y llama al 911 si es una emergencia real' },
+          { icon: '🌙', en: 'Wait quietly in the dark until morning', es: 'Espera en silencio en la oscuridad hasta la mañana' },
+          { icon: '🧍', en: 'Solve every problem all by yourself', es: 'Resuelve todos los problemas tú solo' },
+        ],
+        hint: { en: 'Good try! Think about Alex’s plan and backup plan.', es: '¡Buen intento! Piensa en el plan de Alex y en su plan de respaldo.' },
+        why: { en: 'Yes! Alex reached Dad first, and knew 911 was the backup in a real emergency.', es: '¡Sí! Alex contactó primero a papá, y sabía que el 911 era el respaldo en una emergencia real.' } },
+    ] },
+] };

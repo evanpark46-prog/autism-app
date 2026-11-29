@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Privacy".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/privacy-safety.js (0-based). */
+BOOK_QUESTIONS['privacy-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): knock first ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The cousin is walking in without knocking! What do you think Alex will do?', es: '¡El primo está entrando sin tocar la puerta! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🚪', en: 'Ask the cousin to knock and wait', es: 'Pedirle al primo que toque y espere' },
+          { icon: '🙈', en: 'Hide in the closet', es: 'Esconderse en el clóset' },
+        ],
+        clueWhy: { en: 'Good thinking! The door was closed, and Alex was changing clothes.', es: '¡Bien pensado! La puerta estaba cerrada, y Alex se estaba cambiando de ropa.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'Alex asked for privacy. What is privacy?', es: 'Alex pidió privacidad. ¿Qué es la privacidad?' },
+        choices: [
+          { ok: true, icon: '🚪', en: 'Time alone, with no one looking', es: 'Un rato a solas, sin que nadie mire' },
+          { icon: '🍪', en: 'A yummy snack', es: 'Una merienda rica' },
+        ],
+        hint: { en: 'Good try! Think about why Alex closed the door.', es: '¡Buen intento! Piensa en por qué Alex cerró la puerta.' },
+        why: { en: 'Yes! Alex was changing clothes and wanted to be alone for a little while.', es: '¡Sí! Alex se estaba cambiando de ropa y quería estar a solas un ratito.' } },
+      { kind: 'cause', after: 2, look: 2,
+        q: { en: 'Why did the cousin say “Sorry”?', es: '¿Por qué el primo dijo “Perdón”?' },
+        choices: [
+          { ok: true, icon: '✊', en: 'The cousin did not knock', es: 'El primo no tocó la puerta' },
+          { icon: '🧸', en: 'The cousin lost a toy', es: 'El primo perdió un juguete' },
+        ],
+        hint: { en: 'Good try! Look at what the cousin said.', es: '¡Buen intento! Mira lo que dijo el primo.' },
+        why: { en: 'Yes! The cousin said, “Sorry, I’ll knock next time!”', es: '¡Sí! El primo dijo: “¡Perdón, tocaré la puerta la próxima vez!”' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What did the cousin do the next time?', es: '¿Qué hizo el primo la próxima vez?' },
+        choices: [
+          { ok: true, icon: '✊', en: 'Knocked and waited', es: 'Tocó la puerta y esperó' },
+          { icon: '🏃', en: 'Ran right in', es: 'Entró corriendo' },
+        ],
+        hint: { en: 'Good try! Look at what the cousin did outside the door.', es: '¡Buen intento! Mira lo que hizo el primo afuera de la puerta.' },
+        why: { en: 'Yes! The cousin knocked and waited outside until Alex was ready.', es: '¡Sí! El primo tocó la puerta y esperó afuera hasta que Alex estuvo listo.' } },
+    ],
+    recap: [
+      { kind: 'feeling', look: 3,
+        q: { en: 'How did Alex feel when the cousin knocked and waited?', es: '¿Cómo se sintió Alex cuando el primo tocó y esperó?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'Comfortable', es: 'Cómodo' },
+          { icon: '😢', en: 'Sad', es: 'Triste' },
+        ],
+        hint: { en: 'Good try! Look at the page where the cousin knocked.', es: '¡Buen intento! Mira la página donde el primo tocó la puerta.' },
+        why: { en: 'Yes! Alex felt comfortable because the cousin knocked and waited.', es: '¡Sí! Alex se sintió cómodo porque el primo tocó y esperó.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'Everyone deserves privacy', es: 'Todos merecen privacidad' },
+          { icon: '🧑', en: 'Only grown-ups get privacy', es: 'Solo los adultos tienen privacidad' },
+        ],
+        hint: { en: 'Good try! Look at what the parent said.', es: '¡Buen intento! Mira lo que dijo el padre.' },
+        why: { en: 'Yes! The parent said everyone deserves privacy, like when changing clothes.', es: '¡Sí! El padre dijo que todos merecen privacidad, como al cambiarse de ropa.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): a question in an online game ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did the classmate in the game want to know?', es: '¿Qué quería saber el compañero en el juego?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Alex’s home address and school', es: 'La dirección de casa de Alex y su escuela' },
+          { icon: '🎮', en: 'Alex’s favorite game', es: 'El juego favorito de Alex' },
+          { icon: '🐶', en: 'The name of Alex’s pet', es: 'El nombre de la mascota de Alex' },
+        ],
+        hint: { en: 'Good try! Look at the first page again.', es: '¡Buen intento! Mira otra vez la primera página.' },
+        why: { en: 'Yes! The classmate asked for Alex’s home address and what school Alex goes to.', es: '¡Sí! El compañero preguntó la dirección de casa de Alex y a qué escuela va.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The page says “personal information.” What does that mean?', es: 'La página dice “información personal”. ¿Qué quiere decir?' },
+        choices: [
+          { ok: true, icon: '🪪', en: 'Facts about you, like where you live', es: 'Datos sobre ti, como dónde vives' },
+          { icon: '🏆', en: 'Tips for winning a game', es: 'Trucos para ganar un juego' },
+          { icon: '🌦️', en: 'News about the weather', es: 'Noticias sobre el clima' },
+        ],
+        hint: { en: 'Good try! Think about what the classmate asked for.', es: '¡Buen intento! Piensa en lo que pidió el compañero.' },
+        why: { en: 'Yes! An address and a school are personal information. They are about you.', es: '¡Sí! La dirección y la escuela son información personal. Son datos sobre ti.' } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'Why should your address and phone number stay private online?', es: '¿Por qué tu dirección y tu número de teléfono deben mantenerse privados en línea?' },
+        choices: [
+          { ok: true, icon: '📍', en: 'They can help a stranger find you in real life', es: 'Pueden ayudar a un desconocido a encontrarte en la vida real' },
+          { icon: '⌨️', en: 'They take too long to type', es: 'Tardan mucho en escribirse' },
+          { icon: '🥱', en: 'They are boring to read', es: 'Son aburridos de leer' },
+        ],
+        hint: { en: 'Good try! Look at the reason on the page.', es: '¡Buen intento! Mira la razón en la página.' },
+        why: { en: 'Yes! Those details can help a stranger find you, so they stay private.', es: '¡Sí! Esos detalles pueden ayudar a un desconocido a encontrarte, así que se mantienen privados.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the parent feel when Alex told about the question?', es: '¿Cómo se sintió el padre cuando Alex le contó sobre la pregunta?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Glad Alex told', es: 'Contento de que Alex le contara' },
+          { icon: '😠', en: 'Angry at Alex', es: 'Enojado con Alex' },
+          { icon: '😴', en: 'Too tired to listen', es: 'Muy cansado para escuchar' },
+        ],
+        hint: { en: 'Good try! Look at what the parent said.', es: '¡Buen intento! Mira lo que dijo el padre.' },
+        why: { en: 'Yes! The parent was glad Alex told about the question.', es: '¡Sí! El padre se alegró de que Alex le contara sobre la pregunta.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The parent said, “Good thing you told me about that question.”', es: 'El padre dijo: “Qué bueno que me contaste sobre esa pregunta.”' },
+            { icon: '📵', en: 'The parent took the game away.', es: 'El padre le quitó el juego.' },
+            { icon: '🚶', en: 'The parent walked away.', es: 'El padre se fue.' },
+          ],
+          hint: { en: 'Look at what the parent said.', es: 'Mira lo que dijo el padre.' },
+          why: { en: 'Right! The parent’s words show how the parent felt.', es: '¡Correcto! Las palabras del padre muestran cómo se sentía.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex do after saying, “I don’t share that kind of info online”?', es: '¿Qué hizo Alex después de decir: “No comparto ese tipo de información en línea”?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Told a parent', es: 'Le contó a un padre' },
+          { icon: '🤫', en: 'Kept it a secret', es: 'Lo guardó en secreto' },
+          { icon: '🎮', en: 'Started a new game', es: 'Empezó un juego nuevo' },
+        ],
+        hint: { en: 'Good try! Look at who Alex talked to.', es: '¡Buen intento! Mira con quién habló Alex.' },
+        why: { en: 'Yes! Alex told a parent, who explained that addresses and schools stay private online.', es: '¡Sí! Alex le contó a un padre, quien explicó que las direcciones y escuelas se mantienen privadas en línea.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🔒', en: 'Keep details that could help someone find you private, and tell a trusted adult', es: 'Mantén privados los datos que podrían ayudar a alguien a encontrarte, y cuéntale a un adulto de confianza' },
+          { icon: '🎨', en: 'Your favorite color is your biggest secret', es: 'Tu color favorito es tu secreto más grande' },
+          { icon: '⏱️', en: 'Online games should be short', es: 'Los juegos en línea deben ser cortos' },
+        ],
+        hint: { en: 'Good try! Think about what the parent explained.', es: '¡Buen intento! Piensa en lo que explicó el padre.' },
+        why: { en: 'Yes! Things like your address or school matter most, and telling an adult keeps you safe.', es: '¡Sí! Cosas como tu dirección o escuela son las que más importan, y contarle a un adulto te mantiene a salvo.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the photo with the school name ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'The friend wanted to post on a “public” account. What does public mean here?', es: 'El amigo quería publicar en una cuenta “pública”. ¿Qué quiere decir pública aquí?' },
+        choices: [
+          { ok: true, icon: '🌍', en: 'Anyone can see it', es: 'Que cualquiera puede verla' },
+          { icon: '👨‍👩‍👧', en: 'Only family can see it', es: 'Que solo la familia puede verla' },
+          { icon: '🔐', en: 'It has a secret password', es: 'Que tiene una contraseña secreta' },
+        ],
+        hint: { en: 'Good try! Think about who could see a public post.', es: '¡Buen intento! Piensa en quién podría ver una publicación pública.' },
+        why: { en: 'Yes! On a public account, anyone, even strangers, can see the photo.', es: '¡Sí! En una cuenta pública, cualquiera, hasta desconocidos, puede ver la foto.' } },
+      { kind: 'predict', after: 1, reveal: 3,
+        q: { en: 'Alex asked the friend to check first and crop out the school name. What do you predict the friend will do?', es: 'Alex le pidió al amigo que consultara primero y recortara el nombre de la escuela. ¿Qué predices que hará el amigo?' },
+        choices: [
+          { clue: true, icon: '✂️', en: 'Agree and crop the school name out', es: 'Aceptar y recortar el nombre de la escuela' },
+          { icon: '📤', en: 'Post the photo anyway', es: 'Publicar la foto de todos modos' },
+          { icon: '😤', en: 'Get mad and leave', es: 'Enojarse e irse' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex’s idea was an easy one for a friend to say yes to.', es: '¡Bien pensado! La idea de Alex era fácil de aceptar para un amigo.' },
+        guessWhy: { en: 'That’s a guess! Keep reading to check.', es: '¡Es una idea! Sigue leyendo para comprobarlo.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'How did Alex feel about the photo being posted?', es: '¿Qué pensaba Alex de que publicaran la foto?' },
+        choices: [
+          { ok: true, icon: '👍', en: 'Okay with it, if the friend checked first and cropped the school name', es: 'Le parecía bien, si el amigo consultaba primero y recortaba el nombre de la escuela' },
+          { icon: '🚫', en: 'Totally against any photo', es: 'Estaba totalmente en contra de cualquier foto' },
+          { icon: '🤷', en: 'Did not care at all', es: 'No le importaba para nada' },
+        ],
+        hint: { en: 'Good try! Look at Alex’s first word to the friend.', es: '¡Buen intento! Mira la primera palabra de Alex al amigo.' },
+        why: { en: 'Yes! Alex was fine with the photo, but wanted to check first and keep the school name out.', es: '¡Sí! A Alex le parecía bien la foto, pero quería que le consultaran y que no se viera el nombre de la escuela.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex said, “Sure, just check with me first and maybe crop out the school name.”', es: 'Alex dijo: “Claro, solo consúltame primero y tal vez recorta el nombre de la escuela.”' },
+            { icon: '📸', en: 'Alex took the phone away.', es: 'Alex le quitó el teléfono.' },
+            { icon: '🙊', en: 'Alex did not answer.', es: 'Alex no contestó.' },
+          ],
+          hint: { en: 'Look at what Alex said.', es: 'Mira lo que dijo Alex.' },
+          why: { en: 'Right! “Sure” shows Alex said yes, with two smart conditions.', es: '¡Correcto! “Claro” muestra que Alex dijo que sí, con dos condiciones inteligentes.' } } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'Why does a school name in the background of a public photo matter?', es: '¿Por qué importa el nombre de una escuela en el fondo de una foto pública?' },
+        choices: [
+          { ok: true, icon: '🗺️', en: 'It can help a stranger figure out where you spend time', es: 'Puede ayudar a un desconocido a descubrir dónde pasas tiempo' },
+          { icon: '🌫️', en: 'It makes the photo blurry', es: 'Hace que la foto se vea borrosa' },
+          { icon: '🔤', en: 'It might be spelled wrong', es: 'Podría estar mal escrito' },
+        ],
+        hint: { en: 'Good try! Think about who could see a public photo.', es: '¡Buen intento! Piensa en quién podría ver una foto pública.' },
+        why: { en: 'Yes! Even a harmless photo can show where you spend time, without meaning to.', es: '¡Sí! Hasta una foto inofensiva puede mostrar dónde pasas tiempo, sin querer.' } },
+    ],
+    recap: [
+      { kind: 'vocab', look: 5,
+        q: { en: 'Background details can “reveal” things by accident. What does reveal mean?', es: 'Los detalles del fondo pueden “revelar” cosas por accidente. ¿Qué quiere decir revelar?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'Show or give away', es: 'Mostrar o dejar ver' },
+          { icon: '🙈', en: 'Hide', es: 'Esconder' },
+          { icon: '🧽', en: 'Erase', es: 'Borrar' },
+        ],
+        hint: { en: 'Good try! Think about why the friend cropped out the school name.', es: '¡Buen intento! Piensa en por qué el amigo recortó el nombre de la escuela.' },
+        why: { en: 'Yes! A school name in a photo can show people where you spend time.', es: '¡Sí! El nombre de una escuela en una foto puede mostrarle a la gente dónde pasas tiempo.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'Another friend says it is overreacting to worry about a school name in a photo. What does this story teach?', es: 'Otro amigo dice que preocuparse por el nombre de una escuela en una foto es exagerar. ¿Qué enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '🔍', en: 'Privacy includes details that show up by accident, like in a photo’s background', es: 'La privacidad incluye detalles que aparecen por accidente, como en el fondo de una foto' },
+          { icon: '💬', en: 'Only the words you type can share private things', es: 'Solo las palabras que escribes pueden compartir cosas privadas' },
+          { icon: '📷', en: 'Friends never need to ask before posting', es: 'Los amigos nunca tienen que preguntar antes de publicar' },
+        ],
+        hint: { en: 'Good try! Think about why cropping was worth it.', es: '¡Buen intento! Piensa en por qué valió la pena recortar.' },
+        why: { en: 'Yes! Privacy is not just what you say. It is also details that show up by accident.', es: '¡Sí! La privacidad no es solo lo que dices. También son los detalles que aparecen por accidente.' } },
+    ] },
+] };

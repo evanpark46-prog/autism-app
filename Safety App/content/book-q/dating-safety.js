@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Healthy Relationships & Dating Safety".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/dating-safety.js (0-based). */
+BOOK_QUESTIONS['dating-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): Jamie asks to hold hands ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Jamie wants to hold hands, but Alex is not sure yet. What do you think Alex will do?', es: 'Jamie quiere tomarse de las manos, pero Alex todavía no está seguro. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '✋', en: 'Say “not yet”', es: 'Decir “todavía no”' },
+          { icon: '🤐', en: 'Say nothing at all', es: 'No decir nada' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex is not sure, and that is a clue.', es: '¡Bien pensado! Alex no está seguro, y eso es una pista.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'Alex said “not yet.” What does “not yet” mean?', es: 'Alex dijo “todavía no”. ¿Qué quiere decir “todavía no”?' },
+        choices: [
+          { ok: true, icon: '⏳', en: 'Not now, maybe later', es: 'Ahora no, quizás más tarde' },
+          { icon: '✅', en: 'Yes, right now', es: 'Sí, ahora mismo' },
+        ],
+        hint: { en: 'Good try! Alex was not sure yet.', es: '¡Buen intento! Alex todavía no estaba seguro.' },
+        why: { en: 'Yes! “Not yet” means not now. Alex was not ready yet.', es: '¡Sí! “Todavía no” quiere decir ahora no. Alex todavía no estaba listo.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Jamie feel when Alex said “not yet”?', es: '¿Cómo se sintió Jamie cuando Alex dijo “todavía no”?' },
+        choices: [
+          { ok: true, icon: '🙂', en: 'Okay with it', es: 'Bien con eso' },
+          { icon: '😠', en: 'Very mad', es: 'Con mucho enojo' },
+        ],
+        hint: { en: 'Good try! Look at what Jamie said.', es: '¡Buen intento! Mira lo que dijo Jamie.' },
+        why: { en: 'Yes! Jamie said, “Oh, okay, no worries!”', es: '¡Sí! Jamie dijo: “¡Ah, está bien, no te preocupes!”' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'A few weeks later, what did Jamie do before holding hands?', es: 'Unas semanas después, ¿qué hizo Jamie antes de tomarse de las manos?' },
+        choices: [
+          { ok: true, icon: '❓', en: 'Asked first and waited', es: 'Preguntó primero y esperó' },
+          { icon: '🤝', en: 'Just took Alex’s hand', es: 'Tomó la mano de Alex sin preguntar' },
+        ],
+        hint: { en: 'Good try! Look at what Jamie did first.', es: '¡Buen intento! Mira lo que hizo Jamie primero.' },
+        why: { en: 'Yes! Jamie asked first and waited for Alex to answer.', es: '¡Sí! Jamie preguntó primero y esperó la respuesta de Alex.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 0,
+        q: { en: 'Why did Alex say “not yet” at first?', es: '¿Por qué Alex dijo “todavía no” al principio?' },
+        choices: [
+          { ok: true, icon: '🤔', en: 'Alex was not sure yet', es: 'Alex todavía no estaba seguro' },
+          { icon: '🍎', en: 'Alex was hungry', es: 'Alex tenía hambre' },
+        ],
+        hint: { en: 'Good try! Look at how the story started.', es: '¡Buen intento! Mira cómo empezó el cuento.' },
+        why: { en: 'Yes! Alex likes Jamie, but was not sure about holding hands yet.', es: '¡Sí! A Alex le gusta Jamie, pero todavía no estaba seguro de tomarse de las manos.' } },
+      { kind: 'theme', look: 1,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'You can say “not yet,” even to someone you like', es: 'Puedes decir “todavía no”, incluso a alguien que te gusta' },
+          { icon: '👍', en: 'You must always say yes to friends', es: 'Siempre tienes que decirles que sí a los amigos' },
+        ],
+        hint: { en: 'Good try! Think about what Alex said to Jamie.', es: '¡Buen intento! Piensa en lo que Alex le dijo a Jamie.' },
+        why: { en: 'Yes! You are always allowed to say not yet, or no.', es: '¡Sí! Siempre puedes decir todavía no, o no.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): Riley’s “if you really liked me” ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did Riley want Alex to do?', es: '¿Qué quería Riley que hiciera Alex?' },
+        choices: [
+          { ok: true, icon: '👥', en: 'Stop hanging out with other friends', es: 'Dejar de pasar tiempo con sus otros amigos' },
+          { icon: '⚽', en: 'Join a sports team together', es: 'Entrar juntos a un equipo de deportes' },
+          { icon: '📚', en: 'Study more for school', es: 'Estudiar más para la escuela' },
+        ],
+        hint: { en: 'Good try! Look at what Riley said.', es: '¡Buen intento! Mira lo que dijo Riley.' },
+        why: { en: 'Yes! Riley wanted Alex to spend all their time with just Riley.', es: '¡Sí! Riley quería que Alex pasara todo su tiempo solo con Riley.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The story calls Riley’s words a “pressure tactic.” What is a pressure tactic?', es: 'El cuento dice que las palabras de Riley son una “táctica de presión”. ¿Qué es una táctica de presión?' },
+        choices: [
+          { ok: true, icon: '👉', en: 'A way of pushing someone to do what you want', es: 'Una manera de empujar a alguien a hacer lo que tú quieres' },
+          { icon: '🎲', en: 'A kind of board game', es: 'Un tipo de juego de mesa' },
+          { icon: '🙏', en: 'A way to say thank you', es: 'Una manera de dar las gracias' },
+        ],
+        hint: { en: 'Good try! Think about what Riley was trying to get Alex to do.', es: '¡Buen intento! Piensa en lo que Riley quería que Alex hiciera.' },
+        why: { en: 'Yes! Riley’s words pushed Alex to give up friends. That is pressure, not real caring.', es: '¡Sí! Las palabras de Riley empujaban a Alex a dejar a sus amigos. Eso es presión, no cariño real.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Why did Alex talk to a trusted friend?', es: '¿Por qué Alex habló con un amigo de confianza?' },
+        choices: [
+          { ok: true, icon: '🤔', en: 'Alex was unsure and wanted help to understand', es: 'Alex no estaba seguro y quería ayuda para entender' },
+          { icon: '🎬', en: 'Alex wanted to plan a movie night', es: 'Alex quería planear una noche de películas' },
+          { icon: '📣', en: 'Alex wanted the friend to tell Riley off', es: 'Alex quería que el amigo regañara a Riley' },
+        ],
+        hint: { en: 'Good try! Look at the question Alex asked.', es: '¡Buen intento! Mira la pregunta que hizo Alex.' },
+        why: { en: 'Yes! Alex wanted to know if it was a real problem.', es: '¡Sí! Alex quería saber si era un problema real.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex asked, “How do I know if it’s a real problem?”', es: 'Alex preguntó: “¿Cómo sé si es un problema real?”' },
+            { icon: '🚶', en: 'Alex walked away from the friend.', es: 'Alex se alejó del amigo.' },
+            { icon: '😂', en: 'Alex laughed and changed the subject.', es: 'Alex se rio y cambió de tema.' },
+          ],
+          hint: { en: 'Look at what Alex said.', es: 'Mira lo que dijo Alex.' },
+          why: { en: 'Right! Asking a question shows Alex wanted help.', es: '¡Correcto! Hacer una pregunta muestra que Alex quería ayuda.' } } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What did Alex do after talking with the trusted friend?', es: '¿Qué hizo Alex después de hablar con el amigo de confianza?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Kept seeing other friends and talked honestly with Riley', es: 'Siguió viendo a otros amigos y habló con honestidad con Riley' },
+          { icon: '🚪', en: 'Stopped seeing all other friends', es: 'Dejó de ver a todos sus otros amigos' },
+          { icon: '🤫', en: 'Never talked to Riley about it', es: 'Nunca habló con Riley sobre eso' },
+        ],
+        hint: { en: 'Good try! Look at what Alex decided.', es: '¡Buen intento! Mira lo que decidió Alex.' },
+        why: { en: 'Yes! Alex kept other friends too, and was honest with Riley about it.', es: '¡Sí! Alex siguió con otros amigos también, y fue honesto con Riley sobre eso.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 5,
+        q: { en: 'Why should Alex watch out for words like “if you really liked me, you would…”?', es: '¿Por qué Alex debe tener cuidado con frases como “si de verdad te gustara, harías…”?' },
+        choices: [
+          { ok: true, icon: '⚠️', en: 'They are often used to pressure someone', es: 'A menudo se usan para presionar a alguien' },
+          { icon: '👋', en: 'They are a polite way to say hello', es: 'Son una manera amable de saludar' },
+          { icon: '🃏', en: 'They are always just jokes', es: 'Siempre son solo bromas' },
+        ],
+        hint: { en: 'Good try! Look at what the story says about these phrases.', es: '¡Buen intento! Mira lo que dice el cuento sobre estas frases.' },
+        why: { en: 'Yes! Noticing the phrase helps you spot pressure, even when it sounds like caring.', es: '¡Sí! Notar la frase te ayuda a ver la presión, incluso cuando parece cariño.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'Someone who cares about you respects your other friendships', es: 'Alguien que te quiere respeta tus otras amistades' },
+          { icon: '🙇', en: 'Always do whatever your partner asks', es: 'Siempre haz todo lo que tu pareja pida' },
+          { icon: '💔', en: 'Dating and friends can never mix', es: 'Salir con alguien y tener amigos nunca se mezclan' },
+        ],
+        hint: { en: 'Good try! Think about what respect looks like.', es: '¡Buen intento! Piensa en cómo se ve el respeto.' },
+        why: { en: 'Yes! Respect means accepting boundaries, like Alex keeping other friends.', es: '¡Sí! El respeto significa aceptar los límites, como que Alex siga con otros amigos.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): a controlling pattern and a safety plan ----------
+  { questions: [
+      { kind: 'feeling', after: 0, look: 0,
+        q: { en: 'How did the partner act when Alex did not reply to texts within a few minutes?', es: '¿Cómo reaccionaba la pareja cuando Alex no respondía los mensajes en pocos minutos?' },
+        choices: [
+          { ok: true, icon: '😠', en: 'Got upset', es: 'Se molestaba' },
+          { icon: '😄', en: 'Laughed it off', es: 'Se reía' },
+          { icon: '🤷', en: 'Did not notice', es: 'No se daba cuenta' },
+        ],
+        hint: { en: 'Good try! Look at what the partner did lately.', es: '¡Buen intento! Mira lo que hacía la pareja últimamente.' },
+        why: { en: 'Yes! The partner got upset over slow replies. That is a clue something is wrong.', es: '¡Sí! La pareja se molestaba por respuestas lentas. Esa es una pista de que algo anda mal.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The story says healthy relationships don’t need constant “monitoring.” What is monitoring?', es: 'El cuento dice que las relaciones sanas no necesitan “vigilancia” constante. ¿Qué es la vigilancia?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'Watching and checking on someone all the time', es: 'Observar y revisar a alguien todo el tiempo' },
+          { icon: '🎁', en: 'Giving someone gifts', es: 'Darle regalos a alguien' },
+          { icon: '📖', en: 'Helping someone with homework', es: 'Ayudar a alguien con la tarea' },
+        ],
+        hint: { en: 'Good try! Think about the partner wanting Alex’s location at all times.', es: '¡Buen intento! Piensa en que la pareja quería saber la ubicación de Alex en todo momento.' },
+        why: { en: 'Yes! Wanting to know where Alex is at all times is monitoring, and it is a warning sign.', es: '¡Sí! Querer saber dónde está Alex en todo momento es vigilancia, y es una señal de alerta.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Why was talking to the school counselor helpful for Alex?', es: '¿Por qué le ayudó a Alex hablar con el consejero escolar?' },
+        choices: [
+          { ok: true, icon: '💡', en: 'Alex had thought the checking was normal, and the counselor helped Alex see it wasn’t', es: 'Alex creía que tanto control era normal, y el consejero le ayudó a ver que no' },
+          { icon: '📱', en: 'The counselor fixed Alex’s phone', es: 'El consejero arregló el teléfono de Alex' },
+          { icon: '⏩', en: 'The counselor told Alex to reply faster', es: 'El consejero le dijo a Alex que respondiera más rápido' },
+        ],
+        hint: { en: 'Good try! Look at what Alex and the counselor said.', es: '¡Buen intento! Mira lo que dijeron Alex y el consejero.' },
+        why: { en: 'Yes! Healthy closeness is about trust, not constant checking.', es: '¡Sí! La cercanía sana se trata de confianza, no de vigilancia constante.' },
+        then: {
+          q: { en: 'How do you know Alex thought it was normal at first?', es: '¿Cómo sabes que al principio Alex creía que era normal?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex said, “I thought this was just how serious relationships work.”', es: 'Alex dijo: “Pensé que así funcionan las relaciones serias.”' },
+            { icon: '🙅', en: 'Alex refused to talk about it.', es: 'Alex no quiso hablar de eso.' },
+            { icon: '📵', en: 'Alex turned off the phone.', es: 'Alex apagó el teléfono.' },
+          ],
+          hint: { en: 'Look at Alex’s words to the counselor.', es: 'Mira las palabras de Alex al consejero.' },
+          why: { en: 'Right! Alex’s own words show what Alex used to believe.', es: '¡Correcto! Las propias palabras de Alex muestran lo que creía antes.' } } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What was in Alex’s safety plan?', es: '¿Qué había en el plan de seguridad de Alex?' },
+        choices: [
+          { ok: true, icon: '🔑', en: 'Telling a friend real plans ahead of time, and a code word to text', es: 'Avisarle a un amigo los planes reales con anticipación, y una palabra clave para escribir' },
+          { icon: '🔒', en: 'Hiding the phone and telling no one', es: 'Esconder el teléfono y no contarle a nadie' },
+          { icon: '📍', en: 'Sharing a location with the partner every hour', es: 'Compartir la ubicación con la pareja cada hora' },
+        ],
+        hint: { en: 'Good try! Look at the plan Alex made with a trusted adult.', es: '¡Buen intento! Mira el plan que hizo Alex con un adulto de confianza.' },
+        why: { en: 'Yes! With the code word, Alex can get picked up without explaining why.', es: '¡Sí! Con la palabra clave, Alex puede pedir que lo recojan sin explicar por qué.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 5,
+        q: { en: 'What did Alex do first?', es: '¿Qué hizo Alex primero?' },
+        choices: [
+          { ok: true, icon: '🔍', en: 'Noticed the controlling pattern', es: 'Notó el patrón de control' },
+          { icon: '🔑', en: 'Set up a code word with a friend', es: 'Organizó una palabra clave con un amigo' },
+          { icon: '🧑‍🏫', en: 'Talked with the counselor', es: 'Habló con el consejero' },
+        ],
+        hint: { en: 'Good try! Think about what had to happen before Alex could ask for help.', es: '¡Buen intento! Piensa en lo que tenía que pasar antes de que Alex pidiera ayuda.' },
+        why: { en: 'Yes! First Alex noticed the pattern. Then Alex talked to the counselor and made a plan.', es: '¡Sí! Primero Alex notó el patrón. Después habló con el consejero e hizo un plan.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'If a relationship ever feels unsafe, what is the most important thing to remember?', es: 'Si una relación alguna vez se siente insegura, ¿qué es lo más importante que hay que recordar?' },
+        choices: [
+          { ok: true, icon: '🛟', en: 'You can always ask for help or leave, without a “good enough” reason', es: 'Siempre puedes pedir ayuda o irte, sin una razón “suficientemente buena”' },
+          { icon: '🧍', en: 'Handle it all alone', es: 'Resolverlo todo solo' },
+          { icon: '⏳', en: 'Wait and see if it gets worse', es: 'Esperar a ver si empeora' },
+        ],
+        hint: { en: 'Good try! Think about who Alex turned to for help.', es: '¡Buen intento! Piensa en a quién le pidió ayuda Alex.' },
+        why: { en: 'Yes! You never need to justify wanting to feel safe, and trusted adults are there to help.', es: '¡Sí! Nunca necesitas justificar querer sentirte seguro, y los adultos de confianza están ahí para ayudar.' } },
+    ] },
+] };

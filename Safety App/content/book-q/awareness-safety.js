@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Being Aware of Your Surroundings".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/awareness-safety.js (0-based). */
+BOOK_QUESTIONS['awareness-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the toy in the parking lot ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'Alex is walking through a “parking lot.” What is a parking lot?', es: 'Alex camina por un “estacionamiento”. ¿Qué es un estacionamiento?' },
+        choices: [
+          { ok: true, icon: '🚗', en: 'A place where cars park', es: 'Un lugar donde se estacionan los carros' },
+          { icon: '🏊', en: 'A place to swim', es: 'Un lugar para nadar' },
+        ],
+        hint: { en: 'Good try! Think about what you see in a parking lot.', es: '¡Buen intento! Piensa en lo que ves en un estacionamiento.' },
+        why: { en: 'Yes! A parking lot is full of cars, and some of them are moving.', es: '¡Sí! Un estacionamiento está lleno de carros, y algunos se están moviendo.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex is looking down at a toy. What do you think Alex will do?', es: 'Alex está mirando un juguete. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '👀', en: 'Put the toy away and look around', es: 'Guardar el juguete y mirar alrededor' },
+          { icon: '🏃', en: 'Run to the car', es: 'Correr hacia el carro' },
+        ],
+        clueWhy: { en: 'Good thinking! Cars are moving, so Alex needs eyes up.', es: '¡Bien pensado! Hay carros moviéndose, así que Alex necesita mirar.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'cause', after: 1, look: 1,
+        q: { en: 'Why should Alex look around in a parking lot?', es: '¿Por qué Alex debe mirar alrededor en un estacionamiento?' },
+        choices: [
+          { ok: true, icon: '🚙', en: 'Cars are moving around', es: 'Hay carros moviéndose' },
+          { icon: '🧸', en: 'To find more toys', es: 'Para encontrar más juguetes' },
+        ],
+        hint: { en: 'Good try! Look at what Alex was thinking.', es: '¡Buen intento! Mira lo que Alex estaba pensando.' },
+        why: { en: 'Yes! Parking lots have cars moving around, so we watch for them.', es: '¡Sí! Los estacionamientos tienen carros moviéndose, así que estamos atentos.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did the grown-up ask Alex to do?', es: '¿Qué le pidió el adulto a Alex?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'Hold hands', es: 'Tomarle la mano' },
+          { icon: '🎵', en: 'Sing a song', es: 'Cantar una canción' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up said.', es: '¡Buen intento! Mira lo que dijo el adulto.' },
+        why: { en: 'Yes! The grown-up said, “Watch out for cars, hold my hand.”', es: '¡Sí! El adulto dijo: “Cuidado con los carros, toma mi mano.”' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex do before crossing the parking lot?', es: '¿Qué hizo Alex antes de cruzar el estacionamiento?' },
+        choices: [
+          { ok: true, icon: '🎒', en: 'Put the toy away', es: 'Guardó el juguete' },
+          { icon: '🛍️', en: 'Got a new toy', es: 'Compró un juguete nuevo' },
+        ],
+        hint: { en: 'Good try! Look at what Alex did with the toy.', es: '¡Buen intento! Mira lo que hizo Alex con el juguete.' },
+        why: { en: 'Yes! First Alex put the toy away. Then Alex looked both ways and held hands.', es: '¡Sí! Primero Alex guardó el juguete. Después miró a ambos lados y tomó la mano.' } },
+      { kind: 'feeling', look: 5,
+        q: { en: 'How did the grown-up feel at the end?', es: '¿Cómo se sintió el adulto al final?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Proud and happy', es: 'Orgulloso y contento' },
+          { icon: '😠', en: 'Angry', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up said.', es: '¡Buen intento! Mira lo que dijo el adulto.' },
+        why: { en: 'Yes! The grown-up said, “Great job watching for cars just now.”', es: '¡Sí! El adulto dijo: “Buen trabajo prestando atención a los carros.”' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): earbuds and the bike ----------
+  { questions: [
+      { kind: 'cause', after: 0, look: 0,
+        q: { en: 'Why didn’t Alex notice the bike at first?', es: '¿Por qué Alex no notó la bicicleta al principio?' },
+        choices: [
+          { ok: true, icon: '🎧', en: 'Alex had both earbuds in, listening to music', es: 'Alex tenía los dos audífonos puestos, escuchando música' },
+          { icon: '📖', en: 'Alex was reading a book', es: 'Alex estaba leyendo un libro' },
+          { icon: '🌙', en: 'It was too dark to see', es: 'Estaba muy oscuro para ver' },
+        ],
+        hint: { en: 'Good try! Look at what Alex was doing on the walk home.', es: '¡Buen intento! Mira lo que hacía Alex de camino a casa.' },
+        why: { en: 'Yes! With both earbuds in, it’s hard to hear what’s coming.', es: '¡Sí! Con los dos audífonos puestos, es difícil oír lo que se acerca.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📄', en: 'The story says Alex was listening to music with both earbuds in.', es: 'El cuento dice que Alex escuchaba música con los dos audífonos puestos.' },
+            { icon: '🔔', en: 'The story says the bike rang its bell.', es: 'El cuento dice que la bicicleta tocó el timbre.' },
+            { icon: '🌧️', en: 'The story says it was raining.', es: 'El cuento dice que estaba lloviendo.' },
+          ],
+          hint: { en: 'Look at the first page again.', es: 'Mira otra vez la primera página.' },
+          why: { en: 'Right! The story tells us about the music and the earbuds.', es: '¡Correcto! El cuento nos habla de la música y los audífonos.' } } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Alex feel when the friend warned about the bike?', es: '¿Qué sintió Alex cuando el amigo le avisó de la bicicleta?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Gratitud' },
+          { icon: '😠', en: 'Angry', es: 'Enojo' },
+          { icon: '🥱', en: 'Bored', es: 'Aburrimiento' },
+        ],
+        hint: { en: 'Good try! Look at Alex’s first word.', es: '¡Buen intento! Mira la primera palabra de Alex.' },
+        why: { en: 'Yes! Alex said, “Thanks,” because the warning helped.', es: '¡Sí! Alex dijo “Gracias” porque el aviso ayudó.' } },
+      { kind: 'predict', after: 2, reveal: 3,
+        q: { en: 'A bike is coming up behind Alex! What do you predict Alex will do?', es: '¡Una bicicleta viene detrás de Alex! ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '↔️', en: 'Step aside to let the bike pass', es: 'Hacerse a un lado para dejar pasar la bicicleta' },
+          { icon: '🔊', en: 'Turn the music up louder', es: 'Subirle más a la música' },
+          { icon: '🏁', en: 'Race the bike', es: 'Echarle una carrera a la bicicleta' },
+        ],
+        clueWhy: { en: 'Good thinking! Now Alex can hear the bike coming.', es: '¡Bien pensado! Ahora Alex puede oír que viene la bicicleta.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'Phones can “distract” you. What does distract mean?', es: 'Los teléfonos pueden “distraerte”. ¿Qué quiere decir distraer?' },
+        choices: [
+          { ok: true, icon: '📱', en: 'Pull your attention away', es: 'Quitarte la atención de lo que pasa' },
+          { icon: '🔭', en: 'Help you see better', es: 'Ayudarte a ver mejor' },
+          { icon: '👟', en: 'Make you walk faster', es: 'Hacerte caminar más rápido' },
+        ],
+        hint: { en: 'Good try! Think about looking down at a screen while walking.', es: '¡Buen intento! Piensa en mirar una pantalla mientras caminas.' },
+        why: { en: 'Yes! A screen can pull your eyes and ears away from what’s around you.', es: '¡Sí! Una pantalla puede quitarles a tus ojos y oídos la atención de lo que hay alrededor.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after Alex switched to one earbud?', es: '¿Qué pasó después de que Alex cambió a un audífono?' },
+        choices: [
+          { ok: true, icon: '🚲', en: 'Alex noticed the bike and stepped aside', es: 'Alex notó la bicicleta y se hizo a un lado' },
+          { icon: '🔊', en: 'Alex turned the music up', es: 'Alex le subió a la música' },
+          { icon: '🏃', en: 'Alex ran the rest of the way home', es: 'Alex corrió el resto del camino a casa' },
+        ],
+        hint: { en: 'Good try! Think about the bike.', es: '¡Buen intento! Piensa en la bicicleta.' },
+        why: { en: 'Yes! With one ear free, Alex noticed the bike and let it pass safely.', es: '¡Sí! Con un oído libre, Alex notó la bicicleta y la dejó pasar sin peligro.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '👂', en: 'Keep your ears and eyes free so you notice what’s around you', es: 'Mantén libres los oídos y los ojos para notar lo que hay a tu alrededor' },
+          { icon: '🎶', en: 'Music is best when it’s loud', es: 'La música es mejor cuando está fuerte' },
+          { icon: '🚫', en: 'Never walk home from school', es: 'Nunca camines a casa desde la escuela' },
+        ],
+        hint: { en: 'Good try! Think about what almost made Alex miss the bike.', es: '¡Buen intento! Piensa en lo que casi hizo que Alex no viera la bicicleta.' },
+        why: { en: 'Yes! Loud music and screens can hide what’s happening. Staying aware keeps you safe.', es: '¡Sí! La música fuerte y las pantallas pueden esconder lo que pasa. Estar atento te mantiene a salvo.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): finding the way at a big mall ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What had nobody in the group paid attention to?', es: '¿En qué no se había fijado nadie del grupo?' },
+        choices: [
+          { ok: true, icon: '🚪', en: 'Which entrance they came in, or any landmarks', es: 'En la entrada por la que llegaron, ni en los puntos de referencia' },
+          { icon: '⏰', en: 'What time the mall closed', es: 'En la hora en que cerraba el centro comercial' },
+          { icon: '💵', en: 'How much money they brought', es: 'En cuánto dinero llevaban' },
+        ],
+        hint: { en: 'Good try! Look at what Alex realized on the first page.', es: '¡Buen intento! Mira de qué se dio cuenta Alex en la primera página.' },
+        why: { en: 'Yes! No one had tracked the entrance or any landmarks along the way.', es: '¡Sí! Nadie se fijó en la entrada ni en ningún punto de referencia en el camino.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Alex says, “I’m not sure.” What does this show about Alex?', es: 'Alex dice: “No estoy seguro.” ¿Qué muestra esto sobre Alex?' },
+        choices: [
+          { ok: true, icon: '🗺️', en: 'Alex is honest about not knowing and looks for a way to find out', es: 'Alex admite que no sabe y busca una forma de averiguarlo' },
+          { icon: '😎', en: 'Alex knows the way perfectly', es: 'Alex conoce el camino perfectamente' },
+          { icon: '👋', en: 'Alex wants to leave the friends behind', es: 'Alex quiere dejar atrás a los amigos' },
+        ],
+        hint: { en: 'Good try! Look at what Alex says right after “I’m not sure.”', es: '¡Buen intento! Mira lo que Alex dice justo después de “No estoy seguro.”' },
+        why: { en: 'Yes! Instead of guessing, Alex suggests a directory map or asking staff.', es: '¡Sí! En vez de adivinar, Alex propone buscar un mapa del directorio o preguntarle al personal.' } },
+      { kind: 'feeling', after: 3, look: 3,
+        q: { en: 'How did the group feel after finding the map and the fountain?', es: '¿Cómo se sintió el grupo después de encontrar el mapa y la fuente?' },
+        choices: [
+          { ok: true, icon: '💪', en: 'More confident', es: 'Con más confianza' },
+          { icon: '😵', en: 'More confused', es: 'Más confundido' },
+          { icon: '😠', en: 'Angry at each other', es: 'Enojados entre ellos' },
+        ],
+        hint: { en: 'Good try! Look at the end of the page.', es: '¡Buen intento! Mira el final de la página.' },
+        why: { en: 'Yes! Knowing where they were made the group feel sure of their way.', es: '¡Sí! Saber dónde estaban hizo que el grupo se sintiera seguro del camino.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📄', en: 'The story says they felt more confident about finding their way around.', es: 'El cuento dice que se sintieron más seguros sobre cómo moverse por el lugar.' },
+            { icon: '🛍️', en: 'The story says they went shopping.', es: 'El cuento dice que se fueron de compras.' },
+            { icon: '📞', en: 'The story says they called home.', es: 'El cuento dice que llamaron a casa.' },
+          ],
+          hint: { en: 'Look at the last words on the page.', es: 'Mira las últimas palabras de la página.' },
+          why: { en: 'Right! The story tells us how they felt.', es: '¡Correcto! El cuento nos dice cómo se sintieron.' } } },
+      { kind: 'vocab', after: 5, look: 5,
+        q: { en: 'The friends were “checking landmarks,” like the fountain. What is a landmark?', es: 'Los amigos estaban “revisando puntos de referencia”, como la fuente. ¿Qué es un punto de referencia?' },
+        choices: [
+          { ok: true, icon: '⛲', en: 'Something easy to spot that helps you know where you are', es: 'Algo fácil de ver que te ayuda a saber dónde estás' },
+          { icon: '🏪', en: 'A store that sells maps', es: 'Una tienda que vende mapas' },
+          { icon: '📏', en: 'A rule for shopping', es: 'Una regla para ir de compras' },
+        ],
+        hint: { en: 'Good try! Think about why the fountain helped.', es: '¡Buen intento! Piensa en por qué ayudó la fuente.' },
+        why: { en: 'Yes! The big fountain by the entrance helps the group find their way back.', es: '¡Sí! La gran fuente junto a la entrada ayuda al grupo a encontrar el camino de regreso.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 4,
+        q: { en: 'Why notice exits and landmarks when nothing seems wrong?', es: '¿Por qué notar salidas y puntos de referencia cuando nada parece estar mal?' },
+        choices: [
+          { ok: true, icon: '🧭', en: 'If something unexpected happens later, you already know where to go', es: 'Si algo inesperado pasa después, ya sabes a dónde ir' },
+          { icon: '📝', en: 'Because there will be a test on it', es: 'Porque habrá un examen sobre eso' },
+          { icon: '🏗️', en: 'Because malls change every day', es: 'Porque los centros comerciales cambian todos los días' },
+        ],
+        hint: { en: 'Good try! Think about being ready before you need it.', es: '¡Buen intento! Piensa en estar preparado antes de necesitarlo.' },
+        why: { en: 'Yes! Building the habit early means you’re prepared if you ever need help.', es: '¡Sí! Formar el hábito desde antes quiere decir que estás preparado si alguna vez necesitas ayuda.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🔄', en: 'Noticing your surroundings is a steady, everyday habit, not a reaction to fear', es: 'Notar lo que te rodea es un hábito constante de todos los días, no una reacción al miedo' },
+          { icon: '🏬', en: 'Big malls are too hard to visit', es: 'Los centros comerciales grandes son muy difíciles de visitar' },
+          { icon: '🙈', en: 'Let your friends do all the noticing', es: 'Deja que tus amigos se fijen en todo' },
+        ],
+        hint: { en: 'Good try! Look at the last thing the story says about awareness.', es: '¡Buen intento! Mira lo último que dice el cuento sobre la atención.' },
+        why: { en: 'Yes! Awareness is a steady habit, so you’re ready no matter what happens.', es: '¡Sí! La atención es un hábito constante, así que estás preparado pase lo que pase.' } },
+    ] },
+] };

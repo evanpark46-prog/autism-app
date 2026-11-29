@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Staying Safe in Bad Weather".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/rainyweather-safety.js (0-based). */
+BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): thunder while playing outside ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'It is raining hard, and Alex hears thunder! What do you think Alex will do?', es: '¡Llueve fuerte y Alex escucha un trueno! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🏠', en: 'Go inside', es: 'Entrar a la casa' },
+          { icon: '💦', en: 'Jump in puddles', es: 'Saltar en los charcos' },
+        ],
+        clueWhy: { en: 'Good thinking! Thunder is a big clue to go inside.', es: '¡Bien pensado! El trueno es una gran pista para entrar.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex’s friend want to do?', es: '¿Qué quería hacer el amigo de Alex?' },
+        choices: [
+          { ok: true, icon: '⚽', en: 'Keep playing', es: 'Seguir jugando' },
+          { icon: '🍎', en: 'Eat a snack', es: 'Comer una merienda' },
+        ],
+        hint: { en: 'Good try! Look at what the friend said.', es: '¡Buen intento! Mira lo que dijo el amigo.' },
+        why: { en: 'Yes! The friend said, “Let’s keep playing!” But Alex heard thunder.', es: '¡Sí! El amigo dijo: “¡Sigamos jugando!” Pero Alex escuchó truenos.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'The rule says, “When thunder roars, go indoors.” What does “indoors” mean?', es: 'La regla dice: “Si hay truenos, adentro.” ¿Qué quiere decir “adentro”?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Inside a house or building', es: 'Dentro de una casa o un edificio' },
+          { icon: '🌳', en: 'Out in the yard', es: 'Afuera en el patio' },
+        ],
+        hint: { en: 'Good try! Think about where Alex went.', es: '¡Buen intento! Piensa en adónde fue Alex.' },
+        why: { en: 'Yes! Indoors means inside, where Alex is safe from the storm.', es: '¡Sí! Adentro quiere decir dentro de la casa, donde Alex está a salvo de la tormenta.' } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'Why do we go inside when we hear thunder?', es: '¿Por qué entramos cuando escuchamos un trueno?' },
+        choices: [
+          { ok: true, icon: '⚡', en: 'Lightning is close by', es: 'El rayo está cerca' },
+          { icon: '🍽️', en: 'It is time for lunch', es: 'Es hora de almorzar' },
+        ],
+        hint: { en: 'Good try! Think about what thunder tells us.', es: '¡Buen intento! Piensa en lo que nos dice el trueno.' },
+        why: { en: 'Yes! If you can hear thunder, lightning is close enough to be dangerous.', es: '¡Sí! Si puedes escuchar un trueno, el rayo está tan cerca que es peligroso.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex do after going inside?', es: '¿Qué hizo Alex después de entrar?' },
+        choices: [
+          { ok: true, icon: '🪟', en: 'Dried off and watched the storm', es: 'Se secó y miró la tormenta' },
+          { icon: '🏃', en: 'Went back out to play', es: 'Volvió a salir a jugar' },
+        ],
+        hint: { en: 'Good try! Look at what Alex did inside.', es: '¡Buen intento! Mira lo que hizo Alex adentro.' },
+        why: { en: 'Yes! Alex dried off and watched the storm through a window, from a distance.', es: '¡Sí! Alex se secó y miró la tormenta por una ventana, a distancia.' } },
+      { kind: 'feeling', look: 5,
+        q: { en: 'How did Mom feel when Alex came inside?', es: '¿Cómo se sintió mamá cuando Alex entró?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Proud and happy', es: 'Orgullosa y contenta' },
+          { icon: '😠', en: 'Angry', es: 'Enojada' },
+        ],
+        hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo mamá.' },
+        why: { en: 'Yes! Mom said, “Good call coming inside as soon as you heard thunder.”', es: '¡Sí! Mamá dijo: “Buena decisión al entrar en cuanto escuchaste el trueno.”' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): walking home in the rain ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'The sidewalk got “slippery.” What does slippery mean?', es: 'La acera se volvió “resbalosa”. ¿Qué quiere decir resbalosa?' },
+        choices: [
+          { ok: true, icon: '🛝', en: 'Easy to slide and fall on', es: 'Fácil para resbalarse y caerse' },
+          { icon: '🪨', en: 'Very bumpy', es: 'Con muchos baches' },
+          { icon: '🔥', en: 'Very hot', es: 'Muy caliente' },
+        ],
+        hint: { en: 'Good try! Think about what rain and puddles do to a sidewalk.', es: '¡Buen intento! Piensa en lo que la lluvia y los charcos le hacen a la acera.' },
+        why: { en: 'Yes! Wet ground is slippery, so feet can slide out from under you.', es: '¡Sí! El suelo mojado es resbaloso, así que los pies se pueden resbalar.' } },
+      { kind: 'cause', after: 2, look: 2,
+        q: { en: 'Why did Alex want to walk instead of race home?', es: '¿Por qué Alex quería caminar en vez de correr a casa?' },
+        choices: [
+          { ok: true, icon: '💧', en: 'Running on wet sidewalks is slippery', es: 'Correr en aceras mojadas es resbaloso' },
+          { icon: '😴', en: 'Alex was too tired to run', es: 'Alex no tenía energía para correr' },
+          { icon: '🌂', en: 'Alex wanted to get wetter', es: 'Alex quería mojarse más' },
+        ],
+        hint: { en: 'Good try! Look at Alex’s answer to the friend.', es: '¡Buen intento! Mira lo que Alex le contestó al amigo.' },
+        why: { en: 'Yes! Alex knew running on a wet sidewalk could make someone slip.', es: '¡Sí! Alex sabía que correr en una acera mojada puede hacer que alguien se resbale.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex said, “Running on wet sidewalks is slippery.”', es: 'Alex dijo: “Correr en aceras mojadas es resbaloso.”' },
+            { icon: '🏁', en: 'Alex said, “Race you home!”', es: 'Alex dijo: “¡Te gano a casa!”' },
+            { icon: '🤐', en: 'Alex did not say anything.', es: 'Alex no dijo nada.' },
+          ],
+          hint: { en: 'Look at what Alex said.', es: 'Mira lo que dijo Alex.' },
+          why: { en: 'Right! Alex’s own words tell us the reason.', es: '¡Correcto! Las palabras de Alex nos dicen la razón.' } } },
+      { kind: 'infer', after: 4, look: 4,
+        q: { en: 'Rain and gray skies make it hard for drivers to see. What does that mean for someone walking?', es: 'La lluvia y el cielo gris hacen difícil que los conductores vean. ¿Qué quiere decir eso para alguien que camina?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'A driver might not notice you, so watch out', es: 'Un conductor podría no notarte, así que ten cuidado' },
+          { icon: '🛑', en: 'Every driver will stop for you', es: 'Todos los conductores se van a detener por ti' },
+          { icon: '🚸', en: 'You can cross anywhere you like', es: 'Puedes cruzar por donde quieras' },
+        ],
+        hint: { en: 'Good try! Think about what happens if a driver can’t see well.', es: '¡Buen intento! Piensa en lo que pasa si un conductor no ve bien.' },
+        why: { en: 'Yes! If drivers can’t see well, walkers need to be extra careful and easy to notice.', es: '¡Sí! Si los conductores no ven bien, quienes caminan deben tener extra cuidado y ser fáciles de notar.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Mom feel when Alex got home?', es: '¿Cómo se sintió mamá cuando Alex llegó a casa?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Glad Alex was safe', es: 'Contenta de que Alex estuviera a salvo' },
+          { icon: '😠', en: 'Upset about the wet clothes', es: 'Molesta por la ropa mojada' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+        ],
+        hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo mamá.' },
+        why: { en: 'Yes! Mom said, “You got a little wet but made it home safe.”', es: '¡Sí! Mamá dijo: “Te mojaste un poco pero llegaste a casa seguro.”' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after Alex decided to walk carefully?', es: '¿Qué pasó después de que Alex decidió caminar con cuidado?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Alex avoided the deep puddles and got home safely', es: 'Alex evitó los charcos profundos y llegó a casa a salvo' },
+          { icon: '💦', en: 'Alex jumped in all the deep puddles', es: 'Alex saltó en todos los charcos profundos' },
+          { icon: '🏁', en: 'Alex won the race home', es: 'Alex ganó la carrera a casa' },
+        ],
+        hint: { en: 'Good try! Alex and the friend did not race.', es: '¡Buen intento! Alex y el amigo no hicieron una carrera.' },
+        why: { en: 'Yes! Alex walked carefully, went around the deep puddles, and got home safe.', es: '¡Sí! Alex caminó con cuidado, rodeó los charcos profundos y llegó a casa a salvo.' } },
+      { kind: 'theme', look: 3,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🚶', en: 'In the rain, walk carefully. A little wet is okay if you get home safe.', es: 'Con lluvia, camina con cuidado. Mojarse un poco está bien si llegas a salvo.' },
+          { icon: '☔', en: 'Rain means you can never go outside', es: 'La lluvia quiere decir que nunca puedes salir' },
+          { icon: '🦆', en: 'Puddles are the best place to play', es: 'Los charcos son el mejor lugar para jugar' },
+        ],
+        hint: { en: 'Good try! Think about how Alex got home.', es: '¡Buen intento! Piensa en cómo llegó Alex a casa.' },
+        why: { en: 'Yes! Getting home safe matters more than staying dry.', es: '¡Sí! Llegar a casa a salvo importa más que no mojarse.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the flood warning ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What two clues told Alex a flood might be coming?', es: '¿Qué dos pistas le dijeron a Alex que podría venir una inundación?' },
+        choices: [
+          { ok: true, icon: '📺', en: 'A weather alert on TV and water pooling near the front door', es: 'Una alerta meteorológica en la televisión y agua acumulándose cerca de la puerta principal' },
+          { icon: '📞', en: 'A phone call and a loud siren', es: 'Una llamada y una sirena fuerte' },
+          { icon: '👟', en: 'Wet shoes and a leaky roof', es: 'Zapatos mojados y un techo con goteras' },
+        ],
+        hint: { en: 'Good try! Look at what Alex heard and what Alex saw.', es: '¡Buen intento! Mira lo que Alex escuchó y lo que Alex vio.' },
+        why: { en: 'Yes! The TV alert and the water by the door were both warning signs.', es: '¡Sí! La alerta en la televisión y el agua junto a la puerta eran señales de aviso.' } },
+      { kind: 'cause', after: 3, look: 3,
+        q: { en: 'Why did the family move important things away from low areas?', es: '¿Por qué la familia movió las cosas importantes lejos de las áreas bajas?' },
+        choices: [
+          { ok: true, icon: '🌊', en: 'Floodwater would reach the low places first', es: 'El agua de la inundación llegaría primero a los lugares bajos' },
+          { icon: '🧹', en: 'They wanted to clean the house', es: 'Querían limpiar la casa' },
+          { icon: '🎉', en: 'They needed room for a party', es: 'Necesitaban espacio para una fiesta' },
+        ],
+        hint: { en: 'Good try! Think about where water goes first.', es: '¡Buen intento! Piensa en adónde llega primero el agua.' },
+        why: { en: 'Yes! Water collects in low spots, so moving things up keeps them dry.', es: '¡Sí! El agua se junta en los lugares bajos, así que subir las cosas las mantiene secas.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'Floodwater can “hide hazards.” What is a hazard?', es: 'El agua de una inundación puede “ocultar peligros”. ¿Qué es un peligro?' },
+        choices: [
+          { ok: true, icon: '⚠️', en: 'Something that could hurt you', es: 'Algo que te podría lastimar' },
+          { icon: '🚤', en: 'A kind of boat', es: 'Un tipo de barco' },
+          { icon: '📰', en: 'A weather report', es: 'Un informe del tiempo' },
+        ],
+        hint: { en: 'Good try! Look at the examples: drop-offs, debris and fast currents.', es: '¡Buen intento! Mira los ejemplos: desniveles, escombros y corrientes rápidas.' },
+        why: { en: 'Yes! Drop-offs, debris and fast currents are hazards you can’t see under the water.', es: '¡Sí! Los desniveles, los escombros y las corrientes rápidas son peligros que no se ven bajo el agua.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Dad feel about Alex telling them about the water?', es: '¿Cómo se sintió papá de que Alex les avisara sobre el agua?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Glad and thankful', es: 'Contento y agradecido' },
+          { icon: '😤', en: 'Annoyed to be bothered', es: 'Molesto porque lo interrumpieron' },
+          { icon: '😕', en: 'Confused', es: 'Confundido' },
+        ],
+        hint: { en: 'Good try! Look at Dad’s words.', es: '¡Buen intento! Mira las palabras de papá.' },
+        why: { en: 'Yes! Dad was glad Alex spoke up right away.', es: '¡Sí! Papá se alegró de que Alex avisara de inmediato.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Dad said, “Good thing you told us about the water pooling.”', es: 'Papá dijo: “Qué bueno que nos avisaste sobre el agua acumulándose.”' },
+            { icon: '📺', en: 'Dad turned off the TV.', es: 'Papá apagó la televisión.' },
+            { icon: '🚪', en: 'Dad went outside to look.', es: 'Papá salió a mirar.' },
+          ],
+          hint: { en: 'Look at what Dad said.', es: 'Mira lo que dijo papá.' },
+          why: { en: 'Right! “Good thing you told us” shows Dad was glad.', es: '¡Correcto! “Qué bueno que nos avisaste” muestra que papá estaba contento.' } } },
+    ],
+    recap: [
+      { kind: 'infer', look: 6,
+        q: { en: 'Even after the warning is lifted, Alex waits for a trusted adult. Why?', es: 'Aun después de que se levanta la alerta, Alex espera a un adulto de confianza. ¿Por qué?' },
+        choices: [
+          { ok: true, icon: '🧑‍🤝‍🧑', en: 'It might not be fully safe yet, and an adult can check', es: 'Puede que todavía no sea del todo seguro, y un adulto puede revisar' },
+          { icon: '🌙', en: 'So Alex can stay up late', es: 'Para que Alex pueda acostarse tarde' },
+          { icon: '🎮', en: 'Because Alex wants to finish a game', es: 'Porque Alex quiere terminar un juego' },
+        ],
+        hint: { en: 'Good try! Think about the water that might still be outside.', es: '¡Buen intento! Piensa en el agua que todavía podría estar afuera.' },
+        why: { en: 'Yes! A trusted adult saying it’s safe is what tells you it’s really safe again.', es: '¡Sí! Que un adulto de confianza diga que es seguro es lo que te dice que realmente lo es.' } },
+      { kind: 'theme', look: 1,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'During a flood warning, tell a grown-up and stay away from the water', es: 'Durante una alerta de inundación, avísale a un adulto y mantente lejos del agua' },
+          { icon: '📺', en: 'TV warnings are only for grown-ups', es: 'Las alertas de la televisión son solo para adultos' },
+          { icon: '⏳', en: 'Only worry once water comes inside', es: 'Solo preocúpate cuando el agua entre a la casa' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did first.', es: '¡Buen intento! Piensa en lo primero que hizo Alex.' },
+        why: { en: 'Yes! Alex noticed the signs, told a grown-up, and stayed clear of the water.', es: '¡Sí! Alex notó las señales, le avisó a un adulto y se mantuvo lejos del agua.' } },
+    ] },
+] };

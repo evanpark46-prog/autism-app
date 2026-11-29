@@ -12,8 +12,11 @@
        show a picture-book spread: the picture on the left page, the words on
        the right. Phones show the picture above the words.
      - Every other lesson: the book is made from the lesson's story steps
-       (content/<id>.js), two pages of words side by side, with questions
-       made from the lesson's decisions.
+       (content/<id>.js), two pages of words side by side, with hand-written
+       reading-comprehension questions from content/book-q/<id>.js (same
+       kinds as the picture books; check them with
+       node tools/check-book-questions.js). A lesson without that file falls
+       back to questions made from the lesson's decisions.
 
    Reading help (all books):
      - big story text with its own size control (A / A+ / A++, saved in
@@ -42,6 +45,36 @@ let bookState = null;
 const BOOK_STORIES = {};
 const BOOK_STORY_IDS = ['stranger-safety'];
 const BOOK_PIC_BASE = 'img/book/';
+// Hand-written reading-comprehension questions for the books made from a
+// lesson's story steps (content/book-q/<id>.js registers BOOK_QUESTIONS[id]).
+// Same question format as the picture books, but `after` / `look` / `reveal`
+// are story STEP numbers (0-based, as in content/<id>.js), and {page:N} in a
+// text means "the page made from step N". Lessons without a file fall back
+// to questions made from the lesson's decisions.
+const BOOK_QUESTIONS = {};
+const BOOK_Q_IDS = [
+  'street-safety', 'lost-safety', 'emergency-safety', 'fire-safety', 'earthquake-safety',
+  'rainyweather-safety', 'selfadvocacy-safety', 'body-boundaries-safety', 'secrets-safety', 'reporting-safety',
+  'awareness-safety', 'plan-safety', 'privacy-safety', 'bullying-safety', 'online-safety',
+  'cyberbullying-safety', 'citizenship-safety', 'rights-safety', 'water-safety', 'home-safety',
+  'bike-safety', 'peer-pressure-safety', 'elopement-safety', 'safehelper-safety', 'medical-safety',
+  'selfregulation-safety', 'firstaid-safety', 'seizure-safety', 'money-safety', 'dating-safety',
+];
+const SB_Q_TRIED = {};
+const SB_Q_LOADING = {};
+function loadBookQuestions(id){
+  if (!BOOK_Q_IDS.includes(id) || BOOK_QUESTIONS[id]) return Promise.resolve();
+  if (!SB_Q_LOADING[id]){
+    SB_Q_LOADING[id] = new Promise(resolve => {
+      const s = document.createElement('script');
+      s.src = `content/book-q/${id}.js`;
+      s.onload = () => resolve();
+      s.onerror = () => resolve(); // fall back to questions made from the decisions
+      document.head.appendChild(s);
+    });
+  }
+  return SB_Q_LOADING[id];
+}
 
 /* ---------- Strings that only this page uses ------------------------------ */
 const SB_UI = {
@@ -175,6 +208,27 @@ function bookReason(feedback){
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
+// In a conversation step, the scenario's right answer is often a quiz line
+// that judges what just happened ("Say telling a grown-up was the right
+// move.", "No, getting an adult was exactly the right move."). In a book that
+// reads like an answer key, so those lines are left out: the characters' own
+// words already tell the story. The reason stays only when it adds something.
+function isQuizVerdict(text){
+  const s = (text || '').trim();
+  return /^(say|decir|di|dile|diga)\b[^.!?]*\b(was|is|were|fue|es|era|son|eran)\b/i.test(s) ||
+    /^(yes|no|s[ií])\b\s*[,!—–-]/i.test(s);
+}
+function verdictReply(text){
+  let s = (text || '').trim().replace(/^(say|decir|di|dile|diga)\s+(that\s+|que\s+)?/i, '');
+  if (!s) return '';
+  s = s.charAt(0).toUpperCase() + s.slice(1);
+  return /[.!?…]["”»]?$/.test(s) ? s : s + '.';
+}
+function isEmptyPraise(why){
+  return !why || /^(that[’']?s )?(exactly|absolutely)?\s*(right|correct|the right|the correct)\b|^(exactamente|eso es|as[ií] es)\b/i.test(why) ||
+    /\b(exactly|exactamente)\b[^.!?]{0,30}\b(right|correct|move|call|choice|approach|correcto|correcta)\b/i.test(why);
+}
+
 /* ---------- Books made from the lesson's story steps ---------------------- */
 // Story pages + question candidates. Each candidate remembers the story page
 // (storyIndex) that holds its answer.
@@ -183,6 +237,7 @@ function buildBookPages(content, levelIndex, name){
   const level = levels[Math.min(levelIndex, levels.length - 1)];
   const pages = [];
   const questions = [];
+  const stepPage = {};   // story step index -> page index
   let lastNarrative = '';
   const addQuestion = (step, kind, context, right, toText, asked) => {
     const wrongs = (step.choices || []).filter(c => !c.correct).map(toText).filter(Boolean);
@@ -192,7 +247,7 @@ function buildBookPages(content, levelIndex, name){
     // pages.length is the index this step's page is about to get.
     questions.push({ kind, asked: asked || '', context, right: rightText, wrongs, why: bookReason(right.feedback), storyIndex: pages.length });
   };
-  (level ? level.steps : []).forEach(step => {
+  (level ? level.steps : []).forEach((step, stepIndex) => {
     const paras = [];
     if (step.type === 'narrative'){
       if (step.text){ paras.push({ text: step.text }); lastNarrative = step.text; }
@@ -219,7 +274,19 @@ function buildBookPages(content, levelIndex, name){
     } else if (step.type === 'dialogue'){
       (step.lines || []).forEach(l => paras.push({ speaker: l.speaker, text: l.text, cls: 'book-line' }));
       const right = (step.choices || []).find(c => c.correct);
-      if (right){
+      if (right && isQuizVerdict(right.text)){
+        // the quiz line becomes the narrator's comment ("Say telling a grown-up
+        // was the right move." -> "Telling a grown-up was the right move."), or,
+        // when Alex has just asked a question, the other character's answer
+        // ("She could still cough — was that important?" -> Parent: "Yes — it meant…")
+        const lines = step.lines || [], last = lines[lines.length - 1];
+        const askedLast = last && /^alex\b/i.test(last.speaker || '') && /\?["”»]?\s*$/.test(last.text || '');
+        const other = lines.slice().reverse().find(l => !/^alex\b/i.test(l.speaker || '') && !/think|piens/i.test(l.speaker || ''));
+        const reply = verdictReply(right.text);
+        if (reply) paras.push(askedLast && other ? { speaker: other.speaker, text: reply, cls: 'book-line' } : { text: reply });
+        const why = bookReason(right.feedback);
+        if (!isEmptyPraise(why)) paras.push({ text: why });
+      } else if (right){
         const said = spokenWords(right.text);
         paras.push(said
           ? { speaker: name, text: said, cls: 'book-line book-safe' }
@@ -232,9 +299,9 @@ function buildBookPages(content, levelIndex, name){
           c => said ? spokenWords(c.text) || c.text : c.text);
       }
     }
-    if (paras.length) pages.push(paras);
+    if (paras.length){ stepPage[stepIndex] = pages.length; pages.push(paras); }
   });
-  return { pages, recap: (level && level.recap) || [], candidates: questions };
+  return { pages, stepPage, recap: (level && level.recap) || [], candidates: questions };
 }
 
 // Splits a decision prompt into the situation ("Someone Alex does not know
@@ -353,6 +420,25 @@ function loadBookStory(id){
   return SB_BOOK_LOADING[id];
 }
 
+// Turns a hand-written question (picture book or content/book-q) into the
+// question shape. pageLeaf maps a page key (page id, or story step number)
+// to its leaf; {page:<key>} in a text becomes that page's number.
+function authoredQuestionMaker(lang, pageLeaf){
+  const L = s => (s == null ? '' : sbPersonal(typeof s === 'string' ? s : (s[lang] != null ? s[lang] : s.en)));
+  const P = s => L(s).replace(/\{page:([\w-]+)\}/g, (m, k) => (pageLeaf[k] != null ? pageLeaf[k] + 1 : m));
+  const leafOf = k => (k != null && pageLeaf[k] != null ? pageLeaf[k] : null);
+  const part = src => ({
+    ask: P(src.q), hint: P(src.hint), why: P(src.why),
+    choices: shuffleBookArray((src.choices || []).map(c => ({ text: P(c), correct: !!c.ok, clue: !!c.clue, icon: c.icon || '' }))),
+  });
+  return src => newQState({
+    kind: src.kind || 'recall', predict: src.kind === 'predict',
+    lookLeaf: leafOf(src.look), revealLeaf: leafOf(src.reveal),
+    clueWhy: P(src.clueWhy), guessWhy: P(src.guessWhy),
+    parts: [part(src)].concat(src.then ? [part(src.then)] : []),
+  });
+}
+
 function buildAuthoredState(id, levelIndex, lang, name, book, meta, title){
   const lv = book.levels[Math.min(levelIndex, book.levels.length - 1)];
   const L = s => (s == null ? '' : sbPersonal(typeof s === 'string' ? s : (s[lang] != null ? s[lang] : s.en)));
@@ -368,19 +454,7 @@ function buildAuthoredState(id, levelIndex, lang, name, book, meta, title){
       pending.push([leaf, src]);
     });
   });
-  // {page:<id>} -> that page's number in this book
-  const P = s => L(s).replace(/\{page:([\w-]+)\}/g, (m, k) => (pageLeaf[k] != null ? pageLeaf[k] + 1 : m));
-  const part = src => ({
-    ask: P(src.q), hint: P(src.hint), why: P(src.why),
-    choices: shuffleBookArray((src.choices || []).map(c => ({ text: P(c), correct: !!c.ok, clue: !!c.clue, icon: c.icon || '' }))),
-  });
-  const toQ = src => newQState({
-    kind: src.kind || 'recall', predict: src.kind === 'predict',
-    lookLeaf: src.look && pageLeaf[src.look] != null ? pageLeaf[src.look] : null,
-    revealLeaf: src.reveal && pageLeaf[src.reveal] != null ? pageLeaf[src.reveal] : null,
-    clueWhy: P(src.clueWhy), guessWhy: P(src.guessWhy),
-    parts: [part(src)].concat(src.then ? [part(src.then)] : []),
-  });
+  const toQ = authoredQuestionMaker(lang, pageLeaf);
   pending.forEach(([leaf, src]) => { leaf.q = toQ(src); });
   const recapQs = (lv.recap || []).map(toQ);
   if (recapQs.length) leaves.push({ type: 'recap' });
@@ -608,16 +682,37 @@ function buildBookState(id, levelIndex, lang, name, content, meta){
   const book = BOOK_STORIES[id];
   if (book && book.levels && book.levels.length) return buildAuthoredState(id, levelIndex, lang, name, book, meta, content.title);
   const built = buildBookPages(content, levelIndex, name);
-  const plan = planQuestions(built.candidates, built.pages.length, levelIndex);
+  const qset = BOOK_QUESTIONS[id] && BOOK_QUESTIONS[id].levels;
+  const handQ = qset && qset[Math.min(levelIndex, qset.length - 1)];
   const leaves = [{ type: 'cover' }];
   const storyLeaf = [];
-  built.pages.forEach((paras, i) => {
-    storyLeaf[i] = leaves.length;
-    leaves.push({ type: 'story', paras });
-    const q = plan.inline.find(x => x.placeAt === i);
-    if (q) leaves.push({ type: 'question', q: derivedQuestion(q, name, storyLeaf[q.storyIndex]) });
-  });
-  const recapQs = plan.recap.map(q => derivedQuestion(q, name, storyLeaf[q.storyIndex]));
+  let recapQs;
+  if (handQ && (handQ.questions || []).length){
+    // hand-written reading questions, each placed after the page made from step `after`
+    const pageLeaf = {}, pending = [], pageStep = {};
+    Object.keys(built.stepPage).forEach(k => { pageStep[built.stepPage[k]] = +k; });
+    built.pages.forEach((paras, i) => {
+      storyLeaf[i] = leaves.length;
+      const step = pageStep[i];
+      if (step != null) pageLeaf[step] = leaves.length;
+      leaves.push({ type: 'story', paras });
+      (handQ.questions || []).filter(q => step != null && q.after === step).forEach(src => {
+        const leaf = { type: 'question', q: null }; leaves.push(leaf); pending.push([leaf, src]);
+      });
+    });
+    const toQ = authoredQuestionMaker(lang, pageLeaf);
+    pending.forEach(([leaf, src]) => { leaf.q = toQ(src); });
+    recapQs = (handQ.recap || []).map(toQ);
+  } else {
+    const plan = planQuestions(built.candidates, built.pages.length, levelIndex);
+    built.pages.forEach((paras, i) => {
+      storyLeaf[i] = leaves.length;
+      leaves.push({ type: 'story', paras });
+      const q = plan.inline.find(x => x.placeAt === i);
+      if (q) leaves.push({ type: 'question', q: derivedQuestion(q, name, storyLeaf[q.storyIndex]) });
+    });
+    recapQs = plan.recap.map(q => derivedQuestion(q, name, storyLeaf[q.storyIndex]));
+  }
   if (recapQs.length) leaves.push({ type: 'recap' });
   leaves.push({ type: 'end' });
   return {
@@ -656,10 +751,11 @@ function renderStoryBook(){
   if (!meta){ root.innerHTML = `<section class="hero"><h1>${escapeHtml(t('book_missing'))}</h1><p><a class="btn btn-primary" href="storybook.html">${escapeHtml(t('book_back_shelf'))}</a></p></section>`; return; }
   const content = getTopicContent(id, lang);
   const needBook = BOOK_STORY_IDS.includes(id) && !BOOK_STORIES[id] && !SB_BOOK_TRIED[id];
-  if (!content || needBook){
+  const needQ = BOOK_Q_IDS.includes(id) && !BOOK_QUESTIONS[id] && !SB_Q_TRIED[id];
+  if (!content || needBook || needQ){
     if (!root.querySelector('.sb')) root.innerHTML = `<div class="card"><p role="status">${escapeHtml(t('review_loading'))}</p></div>`;
-    Promise.all([content ? null : ensureTopicContentLoaded(id), loadBookStory(id)]).then(() => {
-      SB_BOOK_TRIED[id] = true;
+    Promise.all([content ? null : ensureTopicContentLoaded(id), loadBookStory(id), loadBookQuestions(id)]).then(() => {
+      SB_BOOK_TRIED[id] = true; SB_Q_TRIED[id] = true;
       renderStoryBook();
     }).catch(() => {
       root.innerHTML = `<div class="card"><p role="alert">${escapeHtml(t('review_load_error'))}</p></div>`;

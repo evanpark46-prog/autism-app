@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Body Boundaries".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/body-boundaries-safety.js (0-based). */
+BOOK_QUESTIONS['body-boundaries-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): a hug at the family party ----------
+  { questions: [
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'What did Alex offer instead of a hug?', es: '¿Qué ofreció Alex en lugar de un abrazo?' },
+        choices: [
+          { ok: true, icon: '👋', en: 'A wave or a high-five', es: 'Un saludo con la mano o chocar los cinco' },
+          { icon: '🍪', en: 'A cookie', es: 'Una galleta' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said.', es: '¡Buen intento! Mira lo que dijo Alex.' },
+        why: { en: 'Yes! Alex said, “I can wave or give a high-five!”', es: '¡Sí! Alex dijo: “¡puedo saludar con la mano o chocar los cinco!”' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'What is a high-five?', es: '¿Qué es chocar los cinco?' },
+        choices: [
+          { ok: true, icon: '✋', en: 'Two people tap hands up high', es: 'Dos personas se tocan las manos en alto' },
+          { icon: '🤗', en: 'Five big hugs', es: 'Cinco abrazos grandes' },
+        ],
+        hint: { en: 'Good try! Think about the number five and your hand.', es: '¡Buen intento! Piensa en el número cinco y tu mano.' },
+        why: { en: 'Yes! A high-five is a happy hand tap. No hug needed!', es: '¡Sí! Chocar los cinco es tocarse las manos con alegría. ¡No hace falta abrazar!' } },
+      { kind: 'predict', after: 2, reveal: 3,
+        q: { en: 'Alex offered a high-five. What do you think the aunt will do?', es: 'Alex ofreció chocar los cinco. ¿Qué crees que hará la tía?' },
+        choices: [
+          { clue: true, icon: '🙌', en: 'Smile and give a high-five', es: 'Sonreír y chocar los cinco' },
+          { icon: '🚶', en: 'Walk away', es: 'Irse' },
+        ],
+        clueWhy: { en: 'Good thinking! A high-five is a friendly way to say hi.', es: '¡Bien pensado! Chocar los cinco es una forma amistosa de saludar.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'feeling', after: 3, look: 3,
+        q: { en: 'How did Alex feel after the high-five?', es: '¿Cómo se sintió Alex después de chocar los cinco?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Comfortable and happy', es: 'Cómodo y feliz' },
+          { icon: '😠', en: 'Grumpy', es: 'Gruñón' },
+        ],
+        hint: { en: 'Good try! Look at the end of the page.', es: '¡Buen intento! Mira el final de la página.' },
+        why: { en: 'Yes! Alex felt comfortable and happy.', es: '¡Sí! Alex se sintió cómodo y feliz.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 0,
+        q: { en: 'What happened first?', es: '¿Qué pasó primero?' },
+        choices: [
+          { ok: true, icon: '🤗', en: 'The aunt wanted a hug and a kiss', es: 'La tía quería un abrazo y un beso' },
+          { icon: '🙌', en: 'The aunt gave a high-five', es: 'La tía chocó los cinco' },
+        ],
+        hint: { en: 'Good try! Think about how the story started.', es: '¡Buen intento! Piensa en cómo empezó el cuento.' },
+        why: { en: 'Yes! First the aunt wanted a hug. Then they did a high-five instead.', es: '¡Sí! Primero la tía quería un abrazo. Después chocaron los cinco.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'Your body belongs to you', es: 'Tu cuerpo te pertenece' },
+          { icon: '🎉', en: 'Always say yes at parties', es: 'En las fiestas siempre di que sí' },
+        ],
+        hint: { en: 'Good try! Think about whose choice a hug is.', es: '¡Buen intento! Piensa en de quién es la decisión de un abrazo.' },
+        why: { en: 'Yes! It is your body, so you get to decide about hugs.', es: '¡Sí! Es tu cuerpo, así que tú decides sobre los abrazos.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): tickling at school ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did the classmate keep doing?', es: '¿Qué seguía haciendo el compañero?' },
+        choices: [
+          { ok: true, icon: '🤭', en: 'Tickling Alex, even after Alex said “stop”', es: 'Hacerle cosquillas a Alex, aun después de que Alex dijo “basta”' },
+          { icon: '✏️', en: 'Taking Alex’s pencil', es: 'Quitarle el lápiz a Alex' },
+          { icon: '🎤', en: 'Singing loudly in class', es: 'Cantar fuerte en clase' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! The classmate kept tickling, even after Alex said “stop.”', es: '¡Sí! El compañero seguía con las cosquillas, aun después de que Alex dijo “basta.”' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'The classmate said, “I’m just messing around!” What does “messing around” mean?', es: 'El compañero dijo: “Solo estoy jugando.” ¿Qué quiere decir “solo estoy jugando” aquí?' },
+        choices: [
+          { ok: true, icon: '😜', en: 'Just playing or joking', es: 'Que lo hace en broma' },
+          { icon: '🧹', en: 'Cleaning up a mess', es: 'Que está limpiando un desorden' },
+          { icon: '🗺️', en: 'Getting lost', es: 'Que está perdido' },
+        ],
+        hint: { en: 'Good try! Think about why the classmate said “Relax.”', es: '¡Buen intento! Piensa en por qué el compañero dijo “Relájate.”' },
+        why: { en: 'Yes! The classmate thought it was a joke. But it did not feel okay to Alex, so “stop” still means stop.', es: '¡Sí! El compañero creía que era una broma. Pero a Alex no le gustaba, así que “basta” igual quiere decir basta.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What did the teacher do after hearing from Alex?', es: '¿Qué hizo la maestra después de escuchar a Alex?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Talked to the classmate', es: 'Habló con el compañero' },
+          { icon: '🏠', en: 'Sent everyone home', es: 'Mandó a todos a casa' },
+          { icon: '🎨', en: 'Started an art project', es: 'Empezó un proyecto de arte' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher did.', es: '¡Buen intento! Mira lo que hizo la maestra.' },
+        why: { en: 'Yes! The teacher talked to the classmate, and the tickling stopped.', es: '¡Sí! La maestra habló con el compañero, y las cosquillas pararon.' } },
+      { kind: 'feeling', after: 3, look: 3,
+        q: { en: 'How did Alex feel once the classmate stopped?', es: '¿Cómo se sintió Alex cuando el compañero se detuvo?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'Comfortable again', es: 'Cómodo otra vez' },
+          { icon: '😢', en: 'Still upset', es: 'Todavía molesto' },
+          { icon: '😴', en: 'Bored', es: 'Aburrido' },
+        ],
+        hint: { en: 'Good try! Look at the end of the page.', es: '¡Buen intento! Mira el final de la página.' },
+        why: { en: 'Yes! Telling the teacher worked, and Alex felt comfortable again.', es: '¡Sí! Contarle a la maestra funcionó, y Alex se sintió cómodo otra vez.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📖', en: 'The story says, “Alex feels comfortable again.”', es: 'El cuento dice: “Alex se siente cómodo otra vez.”' },
+            { icon: '🏃', en: 'Alex ran out of the classroom.', es: 'Alex salió corriendo del salón.' },
+            { icon: '🎒', en: 'Alex went home early.', es: 'Alex se fue temprano a casa.' },
+          ],
+          hint: { en: 'Look at the last words on the page.', es: 'Mira las últimas palabras de la página.' },
+          why: { en: 'Right! The story tells us exactly how Alex felt.', es: '¡Correcto! El cuento nos dice exactamente cómo se sintió Alex.' } } },
+    ],
+    recap: [
+      { kind: 'cause', look: 5,
+        q: { en: 'Why was Alex not sure about telling the teacher?', es: '¿Por qué Alex no estaba seguro de contarle a la maestra?' },
+        choices: [
+          { ok: true, icon: '🤔', en: 'Alex wasn’t sure it was a big enough deal', es: 'Alex no sabía si era suficientemente importante' },
+          { icon: '🙈', en: 'Alex forgot what happened', es: 'Alex se olvidó de lo que pasó' },
+          { icon: '🚌', en: 'The teacher was on a trip', es: 'La maestra estaba de viaje' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said to the teacher.', es: '¡Buen intento! Mira lo que Alex le dijo a la maestra.' },
+        why: { en: 'Yes! Alex wondered if it was “a big enough deal.” Any touch that doesn’t feel okay is worth telling.', es: '¡Sí! Alex se preguntaba si era “suficientemente importante”. Cualquier toque que no se sienta bien merece contarse.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'How a touch feels to you matters, even if it seems small', es: 'Cómo se siente un toque para ti importa, aunque parezca pequeño' },
+          { icon: '🏫', en: 'Tickling is always fine at school', es: 'Las cosquillas siempre están bien en la escuela' },
+          { icon: '🤐', en: 'Never tell the teacher anything', es: 'Nunca le cuentes nada a la maestra' },
+        ],
+        hint: { en: 'Good try! Think about what the teacher told Alex.', es: '¡Buen intento! Piensa en lo que la maestra le dijo a Alex.' },
+        why: { en: 'Yes! Your feelings about your own body are what matter.', es: '¡Sí! Lo que importa son tus sentimientos sobre tu propio cuerpo.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the older kid’s secret ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did the older kid ask Alex to do?', es: '¿Qué le pidió el chico mayor a Alex?' },
+        choices: [
+          { ok: true, icon: '🤫', en: 'Keep a secret from parents', es: 'Guardar un secreto de sus papás' },
+          { icon: '🚲', en: 'Lend them a bike', es: 'Prestarle una bicicleta' },
+          { icon: '🎂', en: 'Come to a birthday party', es: 'Ir a una fiesta de cumpleaños' },
+        ],
+        hint: { en: 'Good try! Look at what happened after the phone came out.', es: '¡Buen intento! Mira lo que pasó después de lo del teléfono.' },
+        why: { en: 'Yes! The older kid asked Alex to keep it a secret from parents.', es: '¡Sí! El chico mayor le pidió a Alex que lo mantuviera en secreto de sus papás.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The story says something “feels off” to Alex. What does “feels off” mean?', es: 'El cuento dice que algo “se siente extraño” para Alex. ¿Qué quiere decir eso?' },
+        choices: [
+          { ok: true, icon: '🚩', en: 'Something feels not quite right', es: 'Algo no se siente bien' },
+          { icon: '🙂', en: 'Something feels totally normal', es: 'Algo se siente totalmente normal' },
+          { icon: '🎈', en: 'Something feels fun and exciting', es: 'Algo se siente divertido y emocionante' },
+        ],
+        hint: { en: 'Good try! Look at what Alex thought on the next page, too.', es: '¡Buen intento! Mira también lo que Alex pensó en la página siguiente.' },
+        why: { en: 'Yes! Alex’s feeling was a clue: the secret and sitting very close did not seem right.', es: '¡Sí! Lo que sintió Alex era una pista: el secreto y sentarse muy cerca no parecían estar bien.' } },
+      { kind: 'predict', after: 2, reveal: 3,
+        q: { en: 'Alex thought, “I need to leave and tell someone.” Who do you predict Alex will tell?', es: 'Alex pensó: “necesito irme y contarle a alguien.” ¿A quién predices que le contará Alex?' },
+        choices: [
+          { clue: true, icon: '👪', en: 'A parent', es: 'A un papá o una mamá' },
+          { icon: '🐶', en: 'The family dog', es: 'Al perro de la familia' },
+          { icon: '🙊', en: 'Nobody at all', es: 'A nadie' },
+        ],
+        clueWhy: { en: 'Good thinking! The secret was about hiding things from parents, so a parent is a great person to tell.', es: '¡Bien pensado! El secreto era para ocultarles cosas a los papás, así que un papá o una mamá es ideal para contarle.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'feeling', after: 5, look: 3,
+        q: { en: 'How did the parent feel when Alex told?', es: '¿Cómo se sintió el padre cuando Alex le contó?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecido' },
+          { icon: '😠', en: 'Angry at Alex', es: 'Enojado con Alex' },
+          { icon: '📺', en: 'Too busy to listen', es: 'Demasiado ocupado para escuchar' },
+        ],
+        hint: { en: 'Good try! Look at what the parent did first.', es: '¡Buen intento! Mira lo primero que hizo el padre.' },
+        why: { en: 'Yes! The parent thanked Alex and talked about what happens next.', es: '¡Sí! El padre le agradeció a Alex y hablaron sobre lo que pasa después.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The parent said, “Thank you for telling me right away.”', es: 'El padre dijo: “Gracias por contarme de inmediato.”' },
+            { icon: '🚪', en: 'The parent left the room.', es: 'El padre se fue del cuarto.' },
+            { icon: '🤷', en: 'The parent said it was not important.', es: 'El padre dijo que no era importante.' },
+          ],
+          hint: { en: 'Look at what the parent said.', es: 'Mira lo que dijo el padre.' },
+          why: { en: 'Right! The parent’s words show how glad they were that Alex told.', es: '¡Correcto! Las palabras del padre muestran lo contento que estaba de que Alex le contara.' } } },
+    ],
+    recap: [
+      { kind: 'recall', look: 5,
+        q: { en: 'Alex asked, “Are all secrets like that unsafe?” Which kind of secret is a warning sign?', es: 'Alex preguntó: “¿Todos los secretos así son peligrosos?” ¿Qué tipo de secreto es una señal de advertencia?' },
+        choices: [
+          { ok: true, icon: '🚩', en: 'A secret about your body or safety that hides things from parents', es: 'Un secreto sobre tu cuerpo o tu seguridad que les oculta cosas a tus papás' },
+          { icon: '🎁', en: 'Keeping a birthday gift a surprise', es: 'Mantener un regalo de cumpleaños como sorpresa' },
+          { icon: '🤝', en: 'A secret handshake with a friend', es: 'Un saludo secreto con un amigo' },
+        ],
+        hint: { en: 'Good try! Look at the answer to Alex’s question.', es: '¡Buen intento! Mira la respuesta a la pregunta de Alex.' },
+        why: { en: 'Yes! Not every secret is unsafe, but secrets about your body or safety that hide things from parents are a warning sign.', es: '¡Sí! No todos los secretos son peligrosos, pero los secretos sobre tu cuerpo o seguridad que ocultan cosas de tus papás son una señal de advertencia.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Being asked to hide things from parents is worth telling a trusted adult, no matter who asks', es: 'Si te piden ocultarles cosas a tus papás, vale la pena contárselo a un adulto de confianza, sin importar quién lo pida' },
+          { icon: '🕵️', en: 'Only strangers can be a warning sign', es: 'Solo los desconocidos pueden ser una señal de advertencia' },
+          { icon: '🧒', en: 'Older kids always know best', es: 'Los chicos mayores siempre saben más' },
+        ],
+        hint: { en: 'Good try! Think about who asked Alex for the secret.', es: '¡Buen intento! Piensa en quién le pidió el secreto a Alex.' },
+        why: { en: 'Yes! Alex sort of knew the older kid. The request itself is the warning sign, whoever asks.', es: '¡Sí! Alex conocía un poco al chico mayor. La petición en sí es la señal de advertencia, sin importar quién la haga.' } },
+    ] },
+] };

@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Speaking Up for Myself".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/selfadvocacy-safety.js (0-based). */
+BOOK_QUESTIONS['selfadvocacy-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the loud, bright classroom ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'The story says Alex felt “overwhelmed.” What does overwhelmed mean?', es: 'El cuento dice que Alex se sentía “abrumado”. ¿Qué quiere decir abrumado?' },
+        choices: [
+          { ok: true, icon: '😵', en: 'Too much is going on, and it feels hard', es: 'Pasan demasiadas cosas y se siente difícil' },
+          { icon: '😴', en: 'Very sleepy', es: 'Con mucho sueño' },
+        ],
+        hint: { en: 'Good try! Look at what the classroom was like.', es: '¡Buen intento! Mira cómo estaba el salón.' },
+        why: { en: 'Yes! So much noise and light felt like too much for Alex.', es: '¡Sí! Tanto ruido y tanta luz eran demasiado para Alex.' } },
+      { kind: 'cause', after: 1, look: 0,
+        q: { en: 'Why did Alex feel overwhelmed?', es: '¿Por qué Alex se sentía así?' },
+        choices: [
+          { ok: true, icon: '🔊', en: 'The room was loud and bright', es: 'El salón estaba ruidoso y brillante' },
+          { icon: '🍎', en: 'Alex was hungry', es: 'Alex tenía hambre' },
+        ],
+        hint: { en: 'Good try! Think about the noise and the lights.', es: '¡Buen intento! Piensa en el ruido y las luces.' },
+        why: { en: 'Yes! The activity was very loud and very bright.', es: '¡Sí! La actividad era muy ruidosa y muy brillante.' } },
+      { kind: 'predict', after: 2, reveal: 3,
+        q: { en: 'The teacher says Alex can have a break. How do you think Alex will feel after?', es: 'El maestro dice que Alex puede tomar un descanso. ¿Cómo crees que se sentirá Alex después?' },
+        choices: [
+          { clue: true, icon: '😊', en: 'Better', es: 'Mejor' },
+          { icon: '😢', en: 'Worse', es: 'Peor' },
+        ],
+        clueWhy: { en: 'Good thinking! A quiet break can help when things feel like too much.', es: '¡Bien pensado! Un descanso tranquilo puede ayudar cuando todo se siente como demasiado.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What did Alex do after the break?', es: '¿Qué hizo Alex después del descanso?' },
+        choices: [
+          { ok: true, icon: '🧩', en: 'Joined the activity again', es: 'Volvió a la actividad' },
+          { icon: '🏠', en: 'Went home', es: 'Se fue a casa' },
+        ],
+        hint: { en: 'Good try! Look at the end of the page.', es: '¡Buen intento! Mira el final de la página.' },
+        why: { en: 'Yes! Alex rested in a quiet spot, then joined in again, feeling better.', es: '¡Sí! Alex descansó en un lugar tranquilo y luego volvió a la actividad, sintiéndose mejor.' } },
+    ],
+    recap: [
+      { kind: 'feeling', look: 2,
+        q: { en: 'How did the teacher feel when Alex asked for a break?', es: '¿Cómo se sintió el maestro cuando Alex pidió un descanso?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecido' },
+          { icon: '😠', en: 'Upset', es: 'Molesto' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher said.', es: '¡Buen intento! Mira lo que dijo el maestro.' },
+        why: { en: 'Yes! The teacher said, “Thank you for telling me.”', es: '¡Sí! El maestro dijo: “gracias por decírmelo.”' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Tell a grown-up how you feel and what you need', es: 'Dile a un adulto cómo te sientes y qué necesitas' },
+          { icon: '🔮', en: 'Grown-ups can read your mind', es: 'Los adultos pueden leer tu mente' },
+        ],
+        hint: { en: 'Good try! Think about what Alex asked the teacher.', es: '¡Buen intento! Piensa en lo que Alex le preguntó al maestro.' },
+        why: { en: 'Yes! Grown-ups can’t read your mind, so telling them helps them help you.', es: '¡Sí! Los adultos no pueden leer tu mente, así que decirles les ayuda a ayudarte.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): the teasing at lunch ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'When did the teasing happen?', es: '¿Cuándo pasaban las burlas?' },
+        choices: [
+          { ok: true, icon: '🍱', en: 'Every day at lunch', es: 'Todos los días en el almuerzo' },
+          { icon: '🛝', en: 'Only once, at recess', es: 'Solo una vez, en el recreo' },
+          { icon: '🚌', en: 'On the bus ride home', es: 'En el autobús de regreso a casa' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! It happened every day at lunch, so it really started to bother Alex.', es: '¡Sí! Pasaba todos los días en el almuerzo, por eso empezó a molestar mucho a Alex.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'What did the classmate not know before Alex spoke up?', es: '¿Qué no sabía el compañero antes de que Alex hablara?' },
+        choices: [
+          { ok: true, icon: '💡', en: 'That the teasing bothered Alex so much', es: 'Que las burlas le molestaban tanto a Alex' },
+          { icon: '🏷️', en: 'What Alex’s name was', es: 'Cómo se llamaba Alex' },
+          { icon: '🍱', en: 'Where the lunchroom was', es: 'Dónde estaba el comedor' },
+        ],
+        hint: { en: 'Good try! Look at what the classmate said back.', es: '¡Buen intento! Mira lo que contestó el compañero.' },
+        why: { en: 'Yes! Speaking up clearly helped the classmate understand.', es: '¡Sí! Hablar con claridad ayudó al compañero a entender.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The classmate said, “I didn’t realize it bothered you that much.”', es: 'El compañero dijo: “no me di cuenta de que te molestaba tanto.”' },
+            { icon: '😂', en: 'The classmate laughed.', es: 'El compañero se rio.' },
+            { icon: '🧑‍🏫', en: 'The teacher told Alex.', es: 'El maestro se lo dijo a Alex.' },
+          ],
+          hint: { en: 'Look at the classmate’s words.', es: 'Mira las palabras del compañero.' },
+          why: { en: 'Right! The classmate’s own words tell us.', es: '¡Correcto! Las mismas palabras del compañero nos lo dicen.' } } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What happened after Alex let a teacher know?', es: '¿Qué pasó después de que Alex le avisó a un maestro?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'The teacher talked with both students', es: 'El maestro habló con los dos estudiantes' },
+          { icon: '🪑', en: 'Alex had to sit at another table', es: 'Alex tuvo que almorzar en otra mesa' },
+          { icon: '📚', en: 'Everyone got extra homework', es: 'Todos tuvieron tarea extra' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher did.', es: '¡Buen intento! Mira lo que hizo el maestro.' },
+        why: { en: 'Yes! The teacher talked with both students, and the teasing stopped.', es: '¡Sí! El maestro habló con los dos estudiantes, y las burlas se detuvieron.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'Before telling, how did Alex feel about telling the teacher?', es: 'Antes de contarlo, ¿cómo se sentía Alex sobre contarle al maestro?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'Worried it might make things worse', es: 'Con miedo de que empeorara las cosas' },
+          { icon: '🤩', en: 'Excited', es: 'Con mucha emoción' },
+          { icon: '😠', en: 'Angry at the teacher', es: 'Con enojo hacia el maestro' },
+        ],
+        hint: { en: 'Good try! Look at what Alex told the teacher.', es: '¡Buen intento! Mira lo que Alex le dijo al maestro.' },
+        why: { en: 'Yes! Alex said, “I was worried telling you might make it worse.” That worry is normal.', es: '¡Sí! Alex dijo: “Me preocupaba que contarte lo empeorara.” Esa preocupación es normal.' } },
+    ],
+    recap: [
+      { kind: 'vocab', look: 1,
+        q: { en: 'Alex told a “trusted adult.” What is a trusted adult?', es: 'Alex le contó a un “adulto de confianza”. ¿Qué es un adulto de confianza?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'A grown-up you know who helps keep you safe', es: 'Un adulto que conoces y que te ayuda a estar a salvo' },
+          { icon: '🚶', en: 'Any grown-up you see', es: 'Cualquier adulto que veas' },
+          { icon: '🧒', en: 'A kid in your class', es: 'Un niño de tu clase' },
+        ],
+        hint: { en: 'Good try! Think about who Alex told: a teacher.', es: '¡Buen intento! Piensa en a quién le contó Alex: a un maestro.' },
+        why: { en: 'Yes! A teacher is a trusted adult. Trusted adults are there to help.', es: '¡Sí! Un maestro es un adulto de confianza. Los adultos de confianza están ahí para ayudar.' } },
+      { kind: 'theme', look: 3,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Speak up clearly, and tell a trusted adult', es: 'Habla con claridad y cuéntale a un adulto de confianza' },
+          { icon: '🧍', en: 'Handle every problem all by yourself', es: 'Resuelve cada problema tú solo' },
+          { icon: '💥', en: 'Telling always makes things worse', es: 'Contar siempre empeora las cosas' },
+        ],
+        hint: { en: 'Good try! Think about how the teasing stopped.', es: '¡Buen intento! Piensa en cómo se detuvieron las burlas.' },
+        why: { en: 'Yes! Alex said “Please stop” and told a teacher, and the teasing stopped.', es: '¡Sí! Alex dijo “Por favor detente” y le contó a un maestro, y las burlas se detuvieron.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the group project ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was the problem in the group project?', es: '¿Cuál era el problema en el proyecto en grupo?' },
+        choices: [
+          { ok: true, icon: '📋', en: 'Another student kept deciding Alex’s part without asking', es: 'Otro estudiante decidía la parte de Alex sin preguntar' },
+          { icon: '🗂️', en: 'Alex lost the project', es: 'Alex perdió el proyecto' },
+          { icon: '✂️', en: 'The group had no supplies', es: 'Al grupo le faltaban materiales' },
+        ],
+        hint: { en: 'Good try! Look at what the other student kept doing.', es: '¡Buen intento! Mira lo que el otro estudiante seguía haciendo.' },
+        why: { en: 'Yes! The student made choices for Alex’s part, so Alex’s ideas weren’t heard.', es: '¡Sí! El estudiante tomaba decisiones sobre la parte de Alex, y las ideas de Alex no eran escuchadas.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The other student wasn’t mean, just “pushy.” What does pushy mean?', es: 'El otro estudiante no era malo, solo “insistente”. ¿Qué quiere decir insistente?' },
+        choices: [
+          { ok: true, icon: '⏩', en: 'Taking over without letting others have a say', es: 'Querer hacerlo todo a su manera sin dejar opinar a los demás' },
+          { icon: '😈', en: 'Being unkind on purpose', es: 'Ser cruel a propósito' },
+          { icon: '🤫', en: 'Being very shy and quiet', es: 'Ser muy tímido y callado' },
+        ],
+        hint: { en: 'Good try! The story says the student was not being mean.', es: '¡Buen intento! El cuento dice que el estudiante no estaba siendo malo.' },
+        why: { en: 'Yes! The student kept deciding things without asking, but wasn’t trying to be mean.', es: '¡Sí! El estudiante seguía decidiendo sin preguntar, pero no intentaba ser malo.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did the classmate seem to feel when Alex spoke up?', es: '¿Cómo parecía sentirse el compañero cuando Alex habló?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'A little sorry, and happy to work together', es: 'Un poco apenado, y con ganas de trabajar juntos' },
+          { icon: '😠', en: 'Angry and upset', es: 'Enojado y molesto' },
+          { icon: '🥱', en: 'Bored', es: 'Aburrido' },
+        ],
+        hint: { en: 'Good try! Look at what the classmate said.', es: '¡Buen intento! Mira lo que dijo el compañero.' },
+        why: { en: 'Yes! The classmate said sorry and wanted to figure it out together.', es: '¡Sí! El compañero pidió perdón y quiso resolverlo juntos.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The classmate said, “Oh, sure, sorry — let’s figure it out together.”', es: 'El compañero dijo: “Ah, claro, perdón — vamos a resolverlo juntos.”' },
+            { icon: '🚪', en: 'The classmate walked away.', es: 'El compañero se fue.' },
+            { icon: '😂', en: 'The classmate laughed at the idea.', es: 'El compañero se rio de la idea.' },
+          ],
+          hint: { en: 'Look at the classmate’s words.', es: 'Mira las palabras del compañero.' },
+          why: { en: 'Right! “Sorry” and “together” show how the classmate felt.', es: '¡Correcto! “Perdón” y “juntos” muestran cómo se sentía el compañero.' } } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'The story uses the word “self-advocacy.” What does it mean?', es: 'El cuento usa la palabra “autodefensa”. ¿Qué quiere decir?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Speaking up for your own needs', es: 'Hablar por tus propias necesidades' },
+          { icon: '🧍', en: 'Doing everything by yourself', es: 'Hacer todo tú solo' },
+          { icon: '🥋', en: 'Fighting back when someone pushes you', es: 'Pelear cuando alguien te empuja' },
+        ],
+        hint: { en: 'Good try! The page tells you what it means.', es: '¡Buen intento! La página te dice lo que significa.' },
+        why: { en: 'Yes! Self-advocacy means speaking up for your own needs, like being heard.', es: '¡Sí! La autodefensa significa hablar por tus propias necesidades, como ser escuchado.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 3,
+        q: { en: 'Why did the teacher check in with the group?', es: '¿Por qué el maestro revisó cómo iba el grupo?' },
+        choices: [
+          { ok: true, icon: '⚖️', en: 'To make sure both students got a say', es: 'Para asegurarse de que ambos estudiantes tuvieran voz' },
+          { icon: '📝', en: 'To give the group a grade', es: 'Para ponerle una calificación al grupo' },
+          { icon: '🔀', en: 'To move Alex to a new group', es: 'Para cambiar a Alex de grupo' },
+        ],
+        hint: { en: 'Good try! Look at the end of that page.', es: '¡Buen intento! Mira el final de esa página.' },
+        why: { en: 'Yes! The teacher wanted both students to be heard.', es: '¡Sí! El maestro quería que los dos estudiantes fueran escuchados.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '👂', en: 'Being heard matters, even when nothing seems “wrong”', es: 'Ser escuchado importa, aunque nada parezca estar “mal”' },
+          { icon: '📢', en: 'The loudest person should make the choices', es: 'La persona que habla más fuerte debe decidir' },
+          { icon: '🤐', en: 'Being nice means keeping your ideas to yourself', es: 'Ser amable es guardarte tus ideas' },
+        ],
+        hint: { en: 'Good try! Look at what Alex should remember on the last page.', es: '¡Buen intento! Mira lo que Alex debería recordar en la última página.' },
+        why: { en: 'Yes! Feeling unheard is reason enough to speak up, mean or not.', es: '¡Sí! Sentirse ignorado ya es razón suficiente para hablar, haya crueldad o no.' } },
+    ] },
+] };

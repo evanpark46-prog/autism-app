@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Choking & First Aid Basics".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/firstaid-safety.js (0-based). */
+BOOK_QUESTIONS['firstaid-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): Sam coughs at lunch ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Sam is coughing hard! What do you think Alex will do?', es: '¡Sam está tosiendo fuerte! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '📣', en: 'Call a grown-up', es: 'Llamar a un adulto' },
+          { icon: '🥪', en: 'Keep eating lunch', es: 'Seguir comiendo el almuerzo' },
+        ],
+        clueWhy: { en: 'Good thinking! When a friend is in trouble, a grown-up can help.', es: '¡Bien pensado! Cuando un amigo está en problemas, un adulto puede ayudar.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 1, look: 0,
+        q: { en: 'Where did Sam point?', es: '¿Adónde se señaló Sam?' },
+        choices: [
+          { ok: true, icon: '👉', en: 'At the throat', es: 'A la garganta' },
+          { icon: '🦶', en: 'At a foot', es: 'A un pie' },
+        ],
+        hint: { en: 'Good try! Look at what Sam did while coughing.', es: '¡Buen intento! Mira lo que hizo Sam mientras tosía.' },
+        why: { en: 'Yes! Sam coughed hard and pointed at the throat. That was a clue Sam needed help.', es: '¡Sí! Sam tosió fuerte y se señaló la garganta. Esa era una pista de que Sam necesitaba ayuda.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'Alex asked, “Is Sam going to be okay?” How did Alex feel?', es: 'Alex preguntó: “¿Sam va a estar bien?” ¿Cómo se sentía Alex?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'Worried about Sam', es: 'Con preocupación por Sam' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+        ],
+        hint: { en: 'Good try! Think about why Alex asked that.', es: '¡Buen intento! Piensa en por qué Alex preguntó eso.' },
+        why: { en: 'Yes! Alex cared about Sam and wanted to know Sam would be okay.', es: '¡Sí! Alex quería a Sam y quería saber si Sam iba a estar bien.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What happened after the teacher helped Sam?', es: '¿Qué pasó después de que el maestro ayudó a Sam?' },
+        choices: [
+          { ok: true, icon: '😮‍💨', en: 'Sam could breathe again', es: 'Sam pudo respirar otra vez' },
+          { icon: '🏠', en: 'Sam went home', es: 'Sam se fue a casa' },
+        ],
+        hint: { en: 'Good try! Look at how Sam was breathing.', es: '¡Buen intento! Mira cómo respiraba Sam.' },
+        why: { en: 'Yes! After a big cough, Sam started breathing normally again.', es: '¡Sí! Después de una tos fuerte, Sam volvió a respirar normalmente.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 2,
+        q: { en: 'Why did the teacher say “Thank you” to Alex?', es: '¿Por qué el maestro le dijo “Gracias” a Alex?' },
+        choices: [
+          { ok: true, icon: '⚡', en: 'Alex told so fast', es: 'Alex avisó muy rápido' },
+          { icon: '🧹', en: 'Alex cleaned the table', es: 'Alex limpió la mesa' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher said.', es: '¡Buen intento! Mira lo que dijo el maestro.' },
+        why: { en: 'Yes! The teacher said, “Thank you for telling me so fast!”', es: '¡Sí! El maestro dijo: “¡Gracias por avisarme tan rápido!”' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'If someone is hurt, tell a grown-up', es: 'Si alguien está lastimado, avísale a un adulto' },
+          { icon: '🍎', en: 'Always eat lunch fast', es: 'Siempre come rápido el almuerzo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did for Sam.', es: '¡Buen intento! Piensa en lo que hizo Alex por Sam.' },
+        why: { en: 'Yes! For coughing or a cut, a grown-up can help. Telling is the best help.', es: '¡Sí! Si alguien tose así o tiene una cortada, un adulto puede ayudar. Avisar es la mejor ayuda.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): a scraped knee and a cough at lunch ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'Jordan “scrapes” a knee. What does scrape mean?', es: 'Jordan “se raspa” la rodilla. ¿Qué quiere decir rasparse?' },
+        choices: [
+          { ok: true, icon: '🩹', en: 'Rub the skin on something rough and hurt it', es: 'Frotar la piel contra algo áspero y lastimarla' },
+          { icon: '🧼', en: 'Wash it with soap', es: 'Lavarla con jabón' },
+          { icon: '🦵', en: 'Bend it to sit down', es: 'Doblarla para sentarse' },
+        ],
+        hint: { en: 'Good try! Jordan tripped, and the knee was bleeding a little.', es: '¡Buen intento! Jordan se tropezó, y la rodilla sangraba un poco.' },
+        why: { en: 'Yes! Jordan tripped and scraped the knee, so it bled a little.', es: '¡Sí! Jordan se tropezó y se raspó la rodilla, por eso sangraba un poco.' } },
+      { kind: 'cause', after: 1, look: 1,
+        q: { en: 'Why did Alex tell Jordan, before running for help, that Alex would be right back?', es: '¿Por qué Alex le dijo a Jordan, antes de correr por ayuda, que volvía enseguida?' },
+        choices: [
+          { ok: true, icon: '🤗', en: 'To help Jordan feel calm', es: 'Para que Jordan se sintiera tranquilo' },
+          { icon: '🏃', en: 'So Jordan would race Alex', es: 'Para que Jordan echara una carrera con Alex' },
+          { icon: '🍪', en: 'To get Jordan a snack', es: 'Para traerle una merienda a Jordan' },
+        ],
+        hint: { en: 'Good try! Look at how the page says Alex helped Jordan feel.', es: '¡Buen intento! Mira lo que dice la página sobre cómo Alex ayudó a Jordan.' },
+        why: { en: 'Yes! Alex got an adult fast while reassuring Jordan, so Jordan knew help was coming.', es: '¡Sí! Alex buscó a un adulto rápido mientras tranquilizaba a Jordan, así Jordan sabía que venía ayuda.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did the recess aide feel when Alex came to get help?', es: '¿Cómo se sintió el encargado del recreo cuando Alex vino a buscar ayuda?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecido' },
+          { icon: '😠', en: 'Upset', es: 'Molesto' },
+          { icon: '😕', en: 'Confused', es: 'Confundido' },
+        ],
+        hint: { en: 'Good try! Look at the aide’s first word.', es: '¡Buen intento! Mira la primera palabra del encargado.' },
+        why: { en: 'Yes! The aide was glad Alex came so fast.', es: '¡Sí! El encargado se alegró de que Alex viniera tan rápido.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The aide said, “Thanks for coming to get me so fast.”', es: 'El encargado dijo: “Gracias por venir a buscarme tan rápido.”' },
+            { icon: '🚶', en: 'The aide walked away.', es: 'El encargado se fue caminando.' },
+            { icon: '🔔', en: 'The aide rang the bell.', es: 'El encargado tocó la campana.' },
+          ],
+          hint: { en: 'Look at what the aide said.', es: 'Mira lo que dijo el encargado.' },
+          why: { en: 'Right! The aide’s words show how the aide felt.', es: '¡Correcto! Las palabras del encargado muestran cómo se sentía.' } } },
+      { kind: 'infer', after: 4, look: 3,
+        q: { en: 'At lunch, the classmate could not catch their breath or talk. What does that tell you?', es: 'En el almuerzo, el compañero no podía respirar ni hablar. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '🚨', en: 'It was an emergency, and help was needed right away', es: 'Que era una emergencia y necesitaba ayuda de inmediato' },
+          { icon: '🎲', en: 'The classmate was playing a game', es: 'Que el compañero estaba jugando' },
+          { icon: '😌', en: 'The classmate just wanted a rest', es: 'Que el compañero solo quería descansar' },
+        ],
+        hint: { en: 'Good try! Think about what it means when someone can’t breathe or talk.', es: '¡Buen intento! Piensa en lo que significa que alguien no pueda respirar ni hablar.' },
+        why: { en: 'Yes! Not breathing or talking is a big clue that it is serious, so Alex yelled for help.', es: '¡Sí! No poder respirar ni hablar es una gran pista de que es grave, por eso Alex gritó por ayuda.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 0,
+        q: { en: 'What happened first in the story?', es: '¿Qué pasó primero en el cuento?' },
+        choices: [
+          { ok: true, icon: '🦵', en: 'Jordan scraped a knee at recess', es: 'Jordan se raspó la rodilla en el recreo' },
+          { icon: '🥪', en: 'A classmate coughed hard at lunch', es: 'Un compañero tosió fuerte en el almuerzo' },
+          { icon: '🧑‍🏫', en: 'A grown-up helped the classmate at lunch', es: 'Un adulto ayudó al compañero en el almuerzo' },
+        ],
+        hint: { en: 'Good try! Recess came before lunch in this story.', es: '¡Buen intento! En este cuento, el recreo fue antes del almuerzo.' },
+        why: { en: 'Yes! First Jordan got hurt at recess. Later, at lunch, a classmate started coughing.', es: '¡Sí! Primero Jordan se lastimó en el recreo. Más tarde, en el almuerzo, un compañero empezó a toser.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'When someone is hurt, get a grown-up fast and stay ready to help', es: 'Cuando alguien está lastimado, busca a un adulto rápido y quédate listo para ayudar' },
+          { icon: '👫', en: 'Only help friends you know well', es: 'Solo ayuda a los amigos que conoces bien' },
+          { icon: '🏫', en: 'Recess is more fun than lunch', es: 'El recreo es más divertido que el almuerzo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did both times.', es: '¡Buen intento! Piensa en lo que hizo Alex las dos veces.' },
+        why: { en: 'Yes! Both times, Alex got help fast. That is the biggest help a kid can give.', es: '¡Sí! Las dos veces, Alex buscó ayuda rápido. Esa es la mayor ayuda que puede dar un niño.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): choking at a friend’s house ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The little sibling is choking but can still make some sound. What do you predict Alex will do?', es: 'El hermanito se está asfixiando pero todavía puede hacer algo de sonido. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🏃', en: 'Get a grown-up right away', es: 'Buscar a un adulto de inmediato' },
+          { icon: '🥤', en: 'Bring a glass of water', es: 'Traer un vaso de agua' },
+          { icon: '👀', en: 'Watch and wait', es: 'Mirar y esperar' },
+        ],
+        clueWhy: { en: 'Good thinking! Choking is an emergency, even with some sound.', es: '¡Bien pensado! Asfixiarse es una emergencia, aunque haya algo de sonido.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'The little sibling could still cough. What did that mean?', es: 'El hermanito todavía podía toser. ¿Qué significaba eso?' },
+        choices: [
+          { ok: true, icon: '💨', en: 'Some air was still getting through, but a grown-up was still needed', es: 'Que todavía pasaba algo de aire, pero igual hacía falta un adulto' },
+          { icon: '✅', en: 'The danger was completely over', es: 'Que el peligro había pasado por completo' },
+          { icon: '🎭', en: 'The sibling was pretending', es: 'Que el hermanito estaba fingiendo' },
+        ],
+        hint: { en: 'Good try! Look at Alex’s question and the answer.', es: '¡Buen intento! Mira la pregunta de Alex y la respuesta.' },
+        why: { en: 'Yes! Coughing meant some air was getting through, and calling a grown-up right away was still the correct call.', es: '¡Sí! Toser significaba que pasaba algo de aire, y buscar a un adulto de inmediato seguía siendo lo correcto.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📖', en: 'The page says it meant “she still had some air.”', es: 'La página dice que significaba que “todavía tenía algo de aire”.' },
+            { icon: '😄', en: 'The sibling started laughing.', es: 'El hermanito empezó a reírse.' },
+            { icon: '🍽️', en: 'The sibling finished the food.', es: 'El hermanito se terminó la comida.' },
+          ],
+          hint: { en: 'Look at what Alex and the parent talked about.', es: 'Mira lo que hablaron Alex y la madre del amigo.' },
+          why: { en: 'Right! The words on the page explain what the cough meant.', es: '¡Correcto! Las palabras de la página explican lo que significaba la tos.' } } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'Everyone imagined that no adult was “reachable.” What does reachable mean?', es: 'Todos imaginaron que no había ningún adulto “disponible”. ¿Qué quiere decir disponible?' },
+        choices: [
+          { ok: true, icon: '📲', en: 'Able to be found or contacted', es: 'Que se le puede encontrar o llamar' },
+          { icon: '📏', en: 'Tall enough to reach a high shelf', es: 'Lo bastante alto para alcanzar un estante' },
+          { icon: '😴', en: 'Asleep in bed', es: 'Dormido en la cama' },
+        ],
+        hint: { en: 'Good try! Think about a grown-up you could get to or call for help.', es: '¡Buen intento! Piensa en un adulto al que podrías llegar o llamar para pedir ayuda.' },
+        why: { en: 'Yes! If no adult can be found or contacted, Alex would need another way to get help.', es: '¡Sí! Si no se puede encontrar ni llamar a ningún adulto, Alex necesitaría otra forma de conseguir ayuda.' } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'Why should Alex stay on the line with 911?', es: '¿Por qué Alex debe quedarse en la línea con el 911?' },
+        choices: [
+          { ok: true, icon: '📞', en: '911 can guide Alex and send help to the right address', es: 'El 911 puede guiar a Alex y enviar ayuda a la dirección correcta' },
+          { icon: '🎵', en: 'To listen to the hold music', es: 'Para escuchar la música de espera' },
+          { icon: '🔋', en: 'To charge the phone', es: 'Para cargar el teléfono' },
+        ],
+        hint: { en: 'Good try! Look at what 911 can do.', es: '¡Buen intento! Mira lo que puede hacer el 911.' },
+        why: { en: 'Yes! 911 can guide you and send help fast, so clear information like the address matters.', es: '¡Sí! El 911 puede guiarte y enviar ayuda rápido, por eso importa dar información clara como la dirección.' } },
+    ],
+    recap: [
+      { kind: 'feeling', look: 2,
+        q: { en: 'How did the friend’s parent feel about Alex’s quick call for help?', es: '¿Cómo se sintió la madre del amigo cuando Alex le avisó rápido?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Grateful', es: 'Agradecida' },
+          { icon: '😤', en: 'Bothered that Alex interrupted', es: 'Molesta porque Alex la interrumpió' },
+          { icon: '🤷', en: 'Like it did not matter', es: 'Como si no importara' },
+        ],
+        hint: { en: 'Good try! Look at what the parent said first.', es: '¡Buen intento! Mira lo primero que dijo la madre del amigo.' },
+        why: { en: 'Yes! The parent said, “Thank you for calling me right away.”', es: '¡Sí! La madre dijo: “Gracias por avisarme de inmediato.”' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is a kid’s real job in a first-aid emergency?', es: '¿Cuál es el verdadero trabajo de un niño en una emergencia de primeros auxilios?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'Notice, stay calm, get help fast, and give clear information', es: 'Notar, mantener la calma, buscar ayuda rápido y dar información clara' },
+          { icon: '🏥', en: 'Know how to fix every kind of injury', es: 'Saber curar cualquier tipo de herida' },
+          { icon: '🤐', en: 'Stay out of the way and say nothing', es: 'Quedarse a un lado y no decir nada' },
+        ],
+        hint: { en: 'Good try! Look at what Alex remembered at the end.', es: '¡Buen intento! Mira lo que Alex recordó al final.' },
+        why: { en: 'Yes! Noticing, staying calm, and getting help fast is the real skill.', es: '¡Sí! Notar, mantener la calma y buscar ayuda rápido es la verdadera habilidad.' } },
+    ] },
+] };

@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Safe and Unsafe Secrets".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/secrets-safety.js (0-based). */
+BOOK_QUESTIONS['secrets-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the birthday surprise ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was the secret about?', es: '¿De qué se trataba el secreto?' },
+        choices: [
+          { ok: true, icon: '🎁', en: 'A birthday present for Mom', es: 'Un regalo de cumpleaños para mamá' },
+          { icon: '🐶', en: 'A new puppy', es: 'Un perrito nuevo' },
+        ],
+        hint: { en: 'Good try! Look at what the big sibling whispered.', es: '¡Buen intento! Mira lo que susurró el hermano mayor.' },
+        why: { en: 'Yes! The secret was a birthday present for Mom.', es: '¡Sí! El secreto era un regalo de cumpleaños para mamá.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The present was a “surprise.” What is a surprise?', es: 'El regalo era una “sorpresa”. ¿Qué es una sorpresa?' },
+        choices: [
+          { ok: true, icon: '🎉', en: 'A happy thing you find out later', es: 'Algo alegre que descubres después' },
+          { icon: '🎂', en: 'A kind of cake', es: 'Un tipo de pastel' },
+        ],
+        hint: { en: 'Good try! Think about why Mom can’t know yet.', es: '¡Buen intento! Piensa en por qué mamá no puede saberlo todavía.' },
+        why: { en: 'Yes! A surprise is a happy thing that someone finds out later.', es: '¡Sí! Una sorpresa es algo alegre que alguien descubre después.' } },
+      { kind: 'feeling', after: 3, look: 3,
+        q: { en: 'How did everyone feel on Saturday?', es: '¿Cómo se sintieron todos el sábado?' },
+        choices: [
+          { ok: true, icon: '😃', en: 'Happy and surprised', es: 'Felices y sorprendidos' },
+          { icon: '😢', en: 'Sad', es: 'Tristes' },
+        ],
+        hint: { en: 'Good try! Look at what happened when Mom got the present.', es: '¡Buen intento! Mira lo que pasó cuando mamá recibió el regalo.' },
+        why: { en: 'Yes! Everyone was happy and surprised. That is what a safe secret does.', es: '¡Sí! Todos estaban felices y sorprendidos. Eso hace un secreto seguro.' } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why did Alex want to tell someone about the second secret?', es: '¿Por qué Alex quería contarle a alguien el segundo secreto?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'It sounded scary', es: 'Sonaba aterrador' },
+          { icon: '🎈', en: 'It was about a party', es: 'Era sobre una fiesta' },
+        ],
+        hint: { en: 'Good try! Look at what Alex was thinking.', es: '¡Buen intento! Mira lo que Alex estaba pensando.' },
+        why: { en: 'Yes! Alex thought, “That sounds scary — I need to tell someone.”', es: '¡Sí! Alex pensó: “Eso suena aterrador — necesito contarle a alguien.”' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened first?', es: '¿Qué pasó primero?' },
+        choices: [
+          { ok: true, icon: '🤫', en: 'The big sibling told Alex the secret', es: 'El hermano mayor le contó el secreto a Alex' },
+          { icon: '🎁', en: 'Mom opened the present', es: 'Mamá abrió el regalo' },
+        ],
+        hint: { en: 'Good try! Think about how the story started.', es: '¡Buen intento! Piensa en cómo empezó el cuento.' },
+        why: { en: 'Yes! First Alex heard the secret. On Saturday, Mom got the present.', es: '¡Sí! Primero Alex supo el secreto. El sábado, mamá recibió el regalo.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What does this story teach?', es: '¿Qué nos enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Tell a grown-up about scary secrets', es: 'Cuéntale a un adulto los secretos que dan miedo' },
+          { icon: '🔒', en: 'Keep scary secrets to yourself', es: 'Guarda solo para ti los secretos que dan miedo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did with the scary secret.', es: '¡Buen intento! Piensa en lo que hizo Alex con el secreto que daba miedo.' },
+        why: { en: 'Yes! Fun surprises are okay. Scary secrets get told to a trusted grown-up.', es: '¡Sí! Las sorpresas divertidas están bien. Los secretos que dan miedo se le cuentan a un adulto de confianza.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): the broken mug ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did the friend break?', es: '¿Qué rompió el amigo?' },
+        choices: [
+          { ok: true, icon: '☕', en: 'Their mom’s favorite mug', es: 'La taza favorita de su mamá' },
+          { icon: '🪟', en: 'A window', es: 'Una ventana' },
+          { icon: '🚗', en: 'A toy car', es: 'Un carrito de juguete' },
+        ],
+        hint: { en: 'Good try! Look at the friend’s first words.', es: '¡Buen intento! Mira las primeras palabras del amigo.' },
+        why: { en: 'Yes! The friend broke their mom’s favorite mug and hid the pieces.', es: '¡Sí! El amigo rompió la taza favorita de su mamá y escondió los pedazos.' } },
+      { kind: 'infer', after: 1, look: 0,
+        q: { en: 'Why do you think the friend hid the pieces?', es: '¿Por qué crees que el amigo escondió los pedazos?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'The friend was worried their mom would be upset', es: 'El amigo tenía miedo de que su mamá se molestara' },
+          { icon: '🎨', en: 'The friend wanted to make a craft', es: 'El amigo quería hacer una manualidad' },
+          { icon: '✨', en: 'The friend thought the pieces were pretty', es: 'Al amigo le parecían bonitos los pedazos' },
+        ],
+        hint: { en: 'Good try! It was their mom’s favorite mug. How might the friend feel?', es: '¡Buen intento! Era la taza favorita de su mamá. ¿Cómo se sentiría el amigo?' },
+        why: { en: 'Yes! Breaking a favorite thing can feel scary, so the friend tried to hide it.', es: '¡Sí! Romper algo favorito puede dar miedo, así que el amigo intentó esconderlo.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex said, “It was an accident.” What is an accident?', es: 'Alex dijo: “Fue un accidente.” ¿Qué es un accidente?' },
+        choices: [
+          { ok: true, icon: '🙊', en: 'Something that happens by mistake', es: 'Algo que pasa sin querer' },
+          { icon: '🎯', en: 'Something done on purpose', es: 'Algo que se hace a propósito' },
+          { icon: '🎲', en: 'A kind of game', es: 'Un tipo de juego' },
+        ],
+        hint: { en: 'Good try! Did the friend mean to break the mug?', es: '¡Buen intento! ¿El amigo quería romper la taza?' },
+        why: { en: 'Yes! The friend did not mean to break it. It was a mistake.', es: '¡Sí! El amigo no quería romperla. Fue sin querer.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the friend feel after telling their mom?', es: '¿Cómo se sintió el amigo después de contarle a su mamá?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'Relieved and thankful', es: 'Aliviado y agradecido' },
+          { icon: '😠', en: 'Angry at Alex', es: 'Enojado con Alex' },
+          { icon: '😨', en: 'Still very scared', es: 'Todavía con mucho miedo' },
+        ],
+        hint: { en: 'Good try! Look at what the friend said to Alex.', es: '¡Buen intento! Mira lo que el amigo le dijo a Alex.' },
+        why: { en: 'Yes! The friend thanked Alex, and the friend’s mom wasn’t even mad.', es: '¡Sí! El amigo le dio las gracias a Alex, y su mamá ni siquiera se enojó.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The friend said, “Thanks for encouraging me — my mom wasn’t even mad.”', es: 'El amigo dijo: “Gracias por animarme — mi mamá ni siquiera se enojó.”' },
+            { icon: '🏃', en: 'The friend ran away from Alex.', es: 'El amigo se alejó corriendo de Alex.' },
+            { icon: '🤫', en: 'The friend asked Alex to keep a new secret.', es: 'El amigo le pidió a Alex guardar otro secreto.' },
+          ],
+          hint: { en: 'Look at what the friend said.', es: 'Mira lo que dijo el amigo.' },
+          why: { en: 'Right! “Thanks” and “wasn’t even mad” show the friend felt better.', es: '¡Correcto! “Gracias” y “ni siquiera se enojó” muestran que el amigo se sentía mejor.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after Alex encouraged the friend?', es: '¿Qué pasó después de que Alex animó al amigo?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'The friend told their mom, who was glad', es: 'El amigo le contó a su mamá, y ella se alegró' },
+          { icon: '🧴', en: 'The friend glued the mug back together', es: 'El amigo pegó la taza con pegamento' },
+          { icon: '🛍️', en: 'The friend bought a new mug', es: 'El amigo compró una taza nueva' },
+        ],
+        hint: { en: 'Good try! Look at what the friend did next.', es: '¡Buen intento! Mira lo que hizo el amigo después.' },
+        why: { en: 'Yes! The friend told the truth, and the friend’s mom was glad about it.', es: '¡Sí! El amigo dijo la verdad, y su mamá se alegró de que fuera honesto.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🧭', en: 'If a secret is about someone hurt, scared, or in trouble, a trusted adult should know', es: 'Si un secreto es sobre alguien lastimado, asustado o en problemas, un adulto de confianza debe saberlo' },
+          { icon: '🙉', en: 'Never listen to a friend’s secrets', es: 'Nunca escuches los secretos de un amigo' },
+          { icon: '😡', en: 'Grown-ups always get mad', es: 'Los adultos siempre se enojan' },
+        ],
+        hint: { en: 'Good try! Think about the question Alex learned to ask.', es: '¡Buen intento! Piensa en la pregunta que Alex aprendió a hacerse.' },
+        why: { en: 'Yes! Asking “Is someone hurt, scared, or in trouble?” helps sort secrets.', es: '¡Sí! Preguntarse “¿Hay alguien lastimado, asustado o en problemas?” ayuda a distinguir los secretos.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the game and the secret visits ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The adult offers a game, but wants it kept secret from Alex’s parents. What do you predict Alex will do?', es: 'El adulto ofrece un juego, pero quiere que sea un secreto para los papás de Alex. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Say no to the secret and tell a trusted adult', es: 'Decir que no al secreto y contarle a un adulto de confianza' },
+          { icon: '🤔', en: 'Think about it for a few days', es: 'Pensarlo por unos días' },
+          { icon: '👫', en: 'Ask a friend what to do', es: 'Preguntarle a un amigo qué hacer' },
+        ],
+        clueWhy: { en: 'Good thinking! “Don’t tell your parents” is a big clue.', es: '¡Bien pensado! “No le digas a tus papás” es una gran pista.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The adult offered the game “in exchange for” a secret. What does “in exchange for” mean?', es: 'El adulto ofreció el juego “a cambio de” un secreto. ¿Qué quiere decir “a cambio de”?' },
+        choices: [
+          { ok: true, icon: '🔁', en: 'Given only if Alex does something back', es: 'Que se da solo si Alex hace algo a cambio' },
+          { icon: '🆓', en: 'Given for free, with nothing asked', es: 'Que se da gratis, sin pedir nada' },
+          { icon: '🎂', en: 'Given as a birthday present', es: 'Que se da como regalo de cumpleaños' },
+        ],
+        hint: { en: 'Good try! What did the adult want from Alex?', es: '¡Buen intento! ¿Qué quería el adulto de Alex?' },
+        why: { en: 'Yes! The game came with a catch: Alex had to keep a secret.', es: '¡Sí! El juego tenía una condición: Alex tenía que guardar un secreto.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What did the parent do when Alex told?', es: '¿Qué hizo el padre cuando Alex le contó?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'Thanked Alex, took it seriously, and helped keep Alex safe', es: 'Le agradeció a Alex, se lo tomó en serio y ayudó a que Alex estuviera seguro' },
+          { icon: '😠', en: 'Got mad at Alex', es: 'Se enojó con Alex' },
+          { icon: '🤷', en: 'Said to forget about it', es: 'Dijo que lo olvidara' },
+        ],
+        hint: { en: 'Good try! Look at the three things the parent did.', es: '¡Buen intento! Mira las tres cosas que hizo el padre.' },
+        why: { en: 'Yes! The parent thanked Alex, took it seriously, and helped.', es: '¡Sí! El padre le agradeció a Alex, se lo tomó en serio y ayudó.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How was Alex feeling when talking to the parent?', es: '¿Cómo se sentía Alex al hablar con el padre?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'Worried about being in trouble', es: 'Preocupado por estar en problemas' },
+          { icon: '🤩', en: 'Excited about the game', es: 'Emocionado por el juego' },
+          { icon: '😠', en: 'Angry at the parent', es: 'Enojado con el padre' },
+        ],
+        hint: { en: 'Good try! Look at the question Alex asked.', es: '¡Buen intento! Mira la pregunta que hizo Alex.' },
+        why: { en: 'Yes! Alex worried about trouble, but telling is never something to get in trouble for.', es: '¡Sí! Alex tenía miedo de meterse en problemas, pero contar nunca es motivo de problemas.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex asked, “Am I in trouble for almost keeping the secret?”', es: 'Alex preguntó: “¿Estoy en problemas por casi guardar el secreto?”' },
+            { icon: '🎮', en: 'Alex asked when the game would come.', es: 'Alex preguntó cuándo llegaría el juego.' },
+            { icon: '🚪', en: 'Alex walked away from the parent.', es: 'Alex se alejó del padre.' },
+          ],
+          hint: { en: 'Look at Alex’s words.', es: 'Mira las palabras de Alex.' },
+          why: { en: 'Right! Asking “Am I in trouble?” shows Alex was worried.', es: '¡Correcto! Preguntar “¿Estoy en problemas?” muestra que Alex estaba preocupado.' } } },
+    ],
+    recap: [
+      { kind: 'infer', look: 2,
+        q: { en: 'Alex thought, “That doesn’t feel right.” What does that tell you about Alex?', es: 'Alex pensó: “Esto no se siente bien.” ¿Qué te dice eso de Alex?' },
+        choices: [
+          { ok: true, icon: '💡', en: 'Alex listened to an uh-oh feeling inside', es: 'Alex le hizo caso a una sensación de alerta por dentro' },
+          { icon: '🙅', en: 'Alex did not like video games', es: 'A Alex no le gustaban los videojuegos' },
+          { icon: '😴', en: 'Alex was too tired to think', es: 'Alex estaba muy cansado para pensar' },
+        ],
+        hint: { en: 'Good try! Alex wanted the game. So why stop?', es: '¡Buen intento! Alex quería el juego. Entonces, ¿por qué se detuvo?' },
+        why: { en: 'Yes! Alex noticed the secret felt wrong and paid attention to that feeling.', es: '¡Sí! Alex notó que el secreto se sentía mal y le hizo caso a esa sensación.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'Which title fits this story best?', es: '¿Qué título le queda mejor a este cuento?' },
+        choices: [
+          { ok: true, icon: '🚩', en: 'Tell About Gifts That Come With Secrets', es: 'Cuenta sobre los regalos que vienen con secretos' },
+          { icon: '🎮', en: 'The Best Video Game Ever', es: 'El mejor videojuego del mundo' },
+          { icon: '🤞', en: 'How to Keep a Promise', es: 'Cómo cumplir una promesa' },
+        ],
+        hint: { en: 'Good try! Think about what Alex learned from the offer.', es: '¡Buen intento! Piensa en lo que Alex aprendió de la oferta.' },
+        why: { en: 'Yes! A reward plus “don’t tell your parents” is a warning sign, no matter who offers it.', es: '¡Sí! Una recompensa más “no le digas a tus papás” es una señal de advertencia, sin importar quién la ofrezca.' } },
+    ] },
+] };

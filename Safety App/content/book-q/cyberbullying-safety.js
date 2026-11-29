@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Cyberbullying".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/cyberbullying-safety.js (0-based). */
+BOOK_QUESTIONS['cyberbullying-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): a mean message in a game chat ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Someone sent Alex a mean message in a game. What do you think Alex will do?', es: 'Alguien le mandó a Alex un mensaje cruel en un juego. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🧑', en: 'Show a grown-up', es: 'Mostrárselo a un adulto' },
+          { icon: '🎮', en: 'Keep playing with that person', es: 'Seguir jugando con esa persona' },
+        ],
+        clueWhy: { en: 'Good thinking! Grown-ups can help with mean messages.', es: '¡Bien pensado! Los adultos pueden ayudar con los mensajes crueles.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'feeling', after: 1, look: 1,
+        q: { en: 'How did the mean message make Alex feel?', es: '¿Cómo hizo sentir a Alex el mensaje cruel?' },
+        choices: [
+          { ok: true, icon: '😞', en: 'Bad', es: 'Mal' },
+          { icon: '😄', en: 'Happy', es: 'Feliz' },
+        ],
+        hint: { en: 'Good try! Mean words do not feel nice.', es: '¡Buen intento! Las palabras crueles no se sienten bonitas.' },
+        why: { en: 'Yes! The message made Alex feel bad.', es: '¡Sí! El mensaje hizo que Alex se sintiera mal.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'Who did Alex say would see the message?', es: '¿A quién dijo Alex que le iba a mostrar el mensaje?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Alex’s parent', es: 'A su papá' },
+          { icon: '🏫', en: 'The whole class', es: 'A toda la clase' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said.', es: '¡Buen intento! Mira lo que dijo Alex.' },
+        why: { en: 'Yes! Alex said, “I’m showing this to my parent.”', es: '¡Sí! Alex dijo: “Le voy a mostrar esto a mi papá.”' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The grown-up helped Alex “block” the person. What does block mean here?', es: 'El adulto ayudó a Alex a “bloquear” a la persona. ¿Qué quiere decir bloquear aquí?' },
+        choices: [
+          { ok: true, icon: '🚫', en: 'Stop that person from sending Alex messages', es: 'Hacer que esa persona ya no le pueda mandar mensajes a Alex' },
+          { icon: '🧱', en: 'Play with toy blocks', es: 'Jugar con bloques de juguete' },
+        ],
+        hint: { en: 'Good try! Think about the mean messages.', es: '¡Buen intento! Piensa en los mensajes crueles.' },
+        why: { en: 'Yes! Blocking means that person can’t send Alex mean messages anymore.', es: '¡Sí! Bloquear quiere decir que esa persona ya no le puede mandar mensajes crueles a Alex.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 5,
+        q: { en: 'Why was the grown-up glad?', es: '¿Por qué se alegró el adulto?' },
+        choices: [
+          { ok: true, icon: '📱', en: 'Alex showed the message instead of answering', es: 'Alex le mostró el mensaje en vez de responder' },
+          { icon: '🏆', en: 'Alex won the game', es: 'Alex ganó el juego' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up said.', es: '¡Buen intento! Mira lo que dijo el adulto.' },
+        why: { en: 'Yes! The grown-up said, “I’m glad you showed me instead of responding.”', es: '¡Sí! El adulto dijo: “Me alegra que me lo mostraras en vez de responder.”' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💔', en: 'Mean words hurt, even on a screen', es: 'Las palabras crueles lastiman, aun en una pantalla' },
+          { icon: '🎮', en: 'Games are never fun', es: 'Los juegos nunca son divertidos' },
+        ],
+        hint: { en: 'Good try! Think about what the grown-up explained.', es: '¡Buen intento! Piensa en lo que explicó el adulto.' },
+        why: { en: 'Yes! Being mean online is never okay, because it still hurts.', es: '¡Sí! Ser cruel en línea nunca está bien, porque igual lastima.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): a pile-on in the group chat ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was the group chat making fun of?', es: '¿De qué se estaba burlando el chat de grupo?' },
+        choices: [
+          { ok: true, icon: '🖼️', en: 'A photo Alex posted', es: 'De una foto que Alex publicó' },
+          { icon: '👟', en: 'Alex’s new shoes', es: 'De los zapatos nuevos de Alex' },
+          { icon: '✏️', en: 'Alex’s homework', es: 'De la tarea de Alex' },
+        ],
+        hint: { en: 'Good try! Look at how the story starts.', es: '¡Buen intento! Mira cómo empieza el cuento.' },
+        why: { en: 'Yes! Several classmates added mean comments about Alex’s photo.', es: '¡Sí! Varios compañeros agregaron comentarios crueles sobre la foto de Alex.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex’s friend said everyone was “piling on.” What does piling on mean here?', es: 'El amigo de Alex dijo que todos “se están uniendo” en el chat. ¿Qué quiere decir eso aquí?' },
+        choices: [
+          { ok: true, icon: '👥', en: 'Lots of people joining in to be mean', es: 'Muchas personas se suman para ser crueles' },
+          { icon: '🛏️', en: 'Stacking up pillows', es: 'Están apilando almohadas' },
+          { icon: '👏', en: 'Everyone cheering for Alex', es: 'Todos están aplaudiendo a Alex' },
+        ],
+        hint: { en: 'Good try! Think about the mean comments in the chat.', es: '¡Buen intento! Piensa en los comentarios crueles del chat.' },
+        why: { en: 'Yes! Many classmates kept adding mean comments, one after another.', es: '¡Sí! Muchos compañeros seguían agregando comentarios crueles, uno tras otro.' } },
+      { kind: 'infer', after: 3, look: 3,
+        q: { en: 'The parent contacted the school. What does that tell you?', es: 'El padre contactó a la escuela. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '🛡️', en: 'The parent took it seriously and wanted to help', es: 'Que el padre lo tomó en serio y quería ayudar' },
+          { icon: '⏰', en: 'The parent was too busy to listen', es: 'Que el padre estaba muy ocupado para escuchar' },
+          { icon: '😟', en: 'Alex was in trouble', es: 'Que Alex estaba en problemas' },
+        ],
+        hint: { en: 'Good try! Look at what happened after the parent contacted the school.', es: '¡Buen intento! Mira lo que pasó después de que el padre contactó a la escuela.' },
+        why: { en: 'Yes! The parent acted, and the group chat problem got handled.', es: '¡Sí! El padre actuó, y el problema del chat de grupo se resolvió.' } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why were the screenshots so helpful?', es: '¿Por qué ayudaron tanto las capturas de pantalla?' },
+        choices: [
+          { ok: true, icon: '🔍', en: 'They showed the parent exactly what happened', es: 'Le mostraron al padre exactamente qué pasó' },
+          { icon: '✨', en: 'They made the photo look better', es: 'Hicieron que la foto se viera mejor' },
+          { icon: '🗑️', en: 'They erased the mean comments', es: 'Borraron los comentarios crueles' },
+        ],
+        hint: { en: 'Good try! Look at what the parent said about them.', es: '¡Buen intento! Mira lo que dijo el padre sobre ellas.' },
+        why: { en: 'Yes! Clear proof helps a trusted adult take the right action.', es: '¡Sí! Una prueba clara ayuda a un adulto de confianza a tomar la acción correcta.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The parent said, “These screenshots really help me understand what happened.”', es: 'El padre dijo: “Estas capturas de pantalla realmente me ayudan a entender qué pasó.”' },
+            { icon: '📵', en: 'The parent took away the phone.', es: 'El padre le quitó el teléfono.' },
+            { icon: '🤷', en: 'The parent did not look at them.', es: 'El padre no las miró.' },
+          ],
+          hint: { en: 'Look at the parent’s words.', es: 'Mira las palabras del padre.' },
+          why: { en: 'Right! The parent said the screenshots helped.', es: '¡Correcto! El padre dijo que las capturas ayudaban.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened right after Alex showed a parent the screenshots?', es: '¿Qué pasó justo después de que Alex le mostró las capturas de pantalla al padre?' },
+        choices: [
+          { ok: true, icon: '🏫', en: 'The parent contacted the school', es: 'El padre contactó a la escuela' },
+          { icon: '📸', en: 'Alex posted a new photo', es: 'Alex publicó una foto nueva' },
+          { icon: '💬', en: 'Alex joined the chat again', es: 'Alex volvió a entrar al chat' },
+        ],
+        hint: { en: 'Good try! Think about who the parent contacted.', es: '¡Buen intento! Piensa en a quién contactó el padre.' },
+        why: { en: 'Yes! The parent contacted the school, and the problem got addressed.', es: '¡Sí! El padre contactó a la escuela, y el problema se resolvió.' } },
+      { kind: 'theme', look: 1,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '📸', en: 'Save the proof, step away, and tell a trusted adult', es: 'Guarda la prueba, aléjate y cuéntale a un adulto de confianza' },
+          { icon: '🤫', en: 'Keep mean messages a secret', es: 'Guarda en secreto los mensajes crueles' },
+          { icon: '👀', en: 'Stay in the chat and read every comment', es: 'Quédate en el chat y lee todos los comentarios' },
+        ],
+        hint: { en: 'Good try! Think about the three things Alex did.', es: '¡Buen intento! Piensa en las tres cosas que hizo Alex.' },
+        why: { en: 'Yes! Screenshots, leaving the chat, and telling a grown-up got the problem fixed.', es: '¡Sí! Las capturas, salir del chat y contarle a un adulto ayudaron a resolver el problema.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the fake account ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did the fake account use?', es: '¿Qué usaba la cuenta falsa?' },
+        choices: [
+          { ok: true, icon: '🪪', en: 'Alex’s name and photos', es: 'El nombre y las fotos de Alex' },
+          { icon: '📞', en: 'Alex’s phone number', es: 'El número de teléfono de Alex' },
+          { icon: '🐱', en: 'A cartoon cat picture', es: 'El dibujo de un gato' },
+        ],
+        hint: { en: 'Good try! Look at what Alex discovered.', es: '¡Buen intento! Mira lo que descubrió Alex.' },
+        why: { en: 'Yes! Someone used Alex’s name and photos to post made-up messages.', es: '¡Sí! Alguien usó el nombre y las fotos de Alex para publicar mensajes inventados.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The story calls this “impersonation.” What does impersonation mean?', es: 'El cuento llama a esto “suplantación de identidad”. ¿Qué quiere decir?' },
+        choices: [
+          { ok: true, icon: '🎭', en: 'Pretending to be someone else', es: 'Hacerse pasar por otra persona' },
+          { icon: '🤳', en: 'Posting a nice photo of yourself', es: 'Publicar una foto bonita de ti mismo' },
+          { icon: '🔑', en: 'Forgetting your password', es: 'Olvidar tu contraseña' },
+        ],
+        hint: { en: 'Good try! Think about the fake account using Alex’s name.', es: '¡Buen intento! Piensa en la cuenta falsa que usaba el nombre de Alex.' },
+        why: { en: 'Yes! The fake account was pretending to be Alex, which is more than just mean comments.', es: '¡Sí! La cuenta falsa se hacía pasar por Alex, y eso es más que comentarios crueles.' } },
+      { kind: 'predict', after: 2, reveal: 3,
+        q: { en: 'Alex and the parent are reporting the fake account. What do you predict will happen to it?', es: 'Alex y su padre están reportando la cuenta falsa. ¿Qué predices que le pasará?' },
+        choices: [
+          { clue: true, icon: '🗑️', en: 'It gets taken down', es: 'La eliminan' },
+          { icon: '📈', en: 'It keeps posting', es: 'Sigue publicando' },
+          { icon: '🔄', en: 'It changes its name', es: 'Cambia de nombre' },
+        ],
+        clueWhy: { en: 'Good thinking! Reporting tells the platform there is a problem.', es: '¡Bien pensado! Reportar le avisa a la plataforma que hay un problema.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'The fake account was removed. Why was everything not fixed yet?', es: 'La cuenta falsa fue eliminada. ¿Por qué todavía no estaba todo arreglado?' },
+        choices: [
+          { ok: true, icon: '👥', en: 'Classmates had already seen the posts', es: 'Los compañeros ya habían visto las publicaciones' },
+          { icon: '💻', en: 'The account was still online', es: 'La cuenta seguía en línea' },
+          { icon: '🔒', en: 'Alex was locked out of the game', es: 'Alex no podía entrar al juego' },
+        ],
+        hint: { en: 'Good try! The platform did remove the account. Think about who saw it.', es: '¡Buen intento! La plataforma sí eliminó la cuenta. Piensa en quién la vio.' },
+        why: { en: 'Yes! Removing the account can’t undo what people already saw.', es: '¡Sí! Eliminar la cuenta no borra lo que la gente ya vio.' },
+        then: {
+          q: { en: 'How do you know? Who still needed to know?', es: '¿Cómo lo sabes? ¿Quién todavía necesitaba saberlo?' },
+          choices: [
+            { ok: true, icon: '🏫', en: 'The school, since classmates already saw it', es: 'La escuela, ya que los compañeros ya la vieron' },
+            { icon: '🛒', en: 'The store where Alex bought the phone', es: 'La tienda donde compraron el teléfono' },
+            { icon: '🎮', en: 'Alex’s game team', es: 'El equipo de juego de Alex' },
+          ],
+          hint: { en: 'Look at what Alex answered.', es: 'Mira lo que respondió Alex.' },
+          why: { en: 'Right! The school could help with what classmates had seen.', es: '¡Correcto! La escuela podía ayudar con lo que vieron los compañeros.' } } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after the parent reported the account and contacted the school?', es: '¿Qué pasó después de que el padre reportó la cuenta y contactó a la escuela?' },
+        choices: [
+          { ok: true, icon: '✅', en: 'The account was taken down, and the school talked with students', es: 'La cuenta fue eliminada, y la escuela lo abordó con los estudiantes' },
+          { icon: '🆕', en: 'Alex made a brand-new account', es: 'Alex hizo una cuenta nueva' },
+          { icon: '🙈', en: 'Everyone forgot about it on their own', es: 'Todos se olvidaron solos' },
+        ],
+        hint: { en: 'Good try! Look at what the platform and the school did.', es: '¡Buen intento! Mira lo que hicieron la plataforma y la escuela.' },
+        why: { en: 'Yes! The platform removed the account, and the school addressed it with students.', es: '¡Sí! La plataforma eliminó la cuenta, y la escuela lo abordó con los estudiantes.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'A fake account causes two problems, so get both kinds of help: report it and tell a trusted adult', es: 'Una cuenta falsa causa dos problemas, así que busca los dos tipos de ayuda: repórtala y cuéntale a un adulto de confianza' },
+          { icon: '😂', en: 'Fake accounts are just jokes, so laugh along', es: 'Las cuentas falsas son solo bromas, así que ríete' },
+          { icon: '📴', en: 'Never post a photo of yourself again', es: 'Nunca vuelvas a publicar una foto tuya' },
+        ],
+        hint: { en: 'Good try! Think about what the platform did and what the school did.', es: '¡Buen intento! Piensa en lo que hizo la plataforma y lo que hizo la escuela.' },
+        why: { en: 'Yes! The platform removed the account, and trusted adults helped with what classmates saw.', es: '¡Sí! La plataforma eliminó la cuenta, y los adultos de confianza ayudaron con lo que vieron los compañeros.' } },
+    ] },
+] };

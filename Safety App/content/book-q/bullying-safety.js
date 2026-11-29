@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Dealing with Bullying".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/bullying-safety.js (0-based). */
+BOOK_QUESTIONS['bullying-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the mean name at the playground ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'A bigger kid keeps calling Alex a mean name. What do you think Alex will do?', es: 'Un niño más grande sigue llamando a Alex con un apodo feo. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🧑‍🏫', en: 'Say “Stop” and tell a grown-up', es: 'Decir “Basta” y contarle a un adulto' },
+          { icon: '🛝', en: 'Go down the slide', es: 'Bajar por el tobogán' },
+        ],
+        clueWhy: { en: 'Good thinking! It keeps happening, so Alex needs help to make it stop.', es: '¡Bien pensado! Sigue pasando, así que Alex necesita ayuda para que pare.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'feeling', after: 1, look: 1,
+        q: { en: 'How did the mean name make Alex feel?', es: '¿Cómo se sintió Alex con el apodo feo?' },
+        choices: [
+          { ok: true, icon: '😢', en: 'Hurt', es: 'Lastimado' },
+          { icon: '😄', en: 'Happy', es: 'Feliz' },
+        ],
+        hint: { en: 'Good try! Look at what the mean name did to Alex’s feelings.', es: '¡Buen intento! Mira lo que el apodo feo les hizo a los sentimientos de Alex.' },
+        why: { en: 'Yes! The story says it hurts Alex’s feelings.', es: '¡Sí! El cuento dice que lastima los sentimientos de Alex.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex say to the bigger kid?', es: '¿Qué le dijo Alex al niño más grande?' },
+        choices: [
+          { ok: true, icon: '✋', en: '“Stop, that’s not nice.”', es: '“Basta, eso no es amable.”' },
+          { icon: '🧸', en: '“You can have my toy.”', es: '“Puedes quedarte con mi juguete.”' },
+        ],
+        hint: { en: 'Good try! Look at Alex’s words.', es: '¡Buen intento! Mira las palabras de Alex.' },
+        why: { en: 'Yes! Alex said, “Stop, that’s not nice,” and then told the teacher.', es: '¡Sí! Alex dijo: “Basta, eso no es amable”, y luego le contó a la maestra.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What happened after the teacher talked to the other kid?', es: '¿Qué pasó después de que la maestra habló con el otro niño?' },
+        choices: [
+          { ok: true, icon: '🤫', en: 'The name-calling stopped', es: 'Los apodos se detuvieron' },
+          { icon: '🏠', en: 'Alex went home', es: 'Alex se fue a casa' },
+        ],
+        hint: { en: 'Good try! Look at the end of that page.', es: '¡Buen intento! Mira el final de esa página.' },
+        why: { en: 'Yes! The teacher talked to the other kid, and the name-calling stopped.', es: '¡Sí! La maestra habló con el otro niño, y los apodos se detuvieron.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 3,
+        q: { en: 'Why did the name-calling stop?', es: '¿Por qué se detuvieron los apodos?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Alex told the teacher, and the teacher helped', es: 'Alex le contó a la maestra, y la maestra ayudó' },
+          { icon: '🌧️', en: 'It started to rain', es: 'Empezó a llover' },
+        ],
+        hint: { en: 'Good try! Think about who Alex told.', es: '¡Buen intento! Piensa en a quién le contó Alex.' },
+        why: { en: 'Yes! Telling the teacher worked. The teacher talked to the other kid.', es: '¡Sí! Contarle a la maestra funcionó. La maestra habló con el otro niño.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'Bullying is never your fault, and a grown-up can help', es: 'El acoso nunca es tu culpa, y un adulto puede ayudar' },
+          { icon: '🤐', en: 'Keep mean words a secret', es: 'Guarda en secreto las palabras feas' },
+        ],
+        hint: { en: 'Good try! Think about what Alex learned at the end.', es: '¡Buen intento! Piensa en lo que Alex aprendió al final.' },
+        why: { en: 'Yes! It is always the bully’s choice, never Alex’s fault, and telling helps.', es: '¡Sí! Siempre es decisión de quien acosa, nunca culpa de Alex, y contarlo ayuda.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): left out on purpose ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was the group of kids doing to Alex?', es: '¿Qué le hacía a Alex el grupo de niños?' },
+        choices: [
+          { ok: true, icon: '🙈', en: 'Leaving Alex out of games and whispering', es: 'Dejar a Alex fuera de los juegos y susurrar' },
+          { icon: '🥪', en: 'Taking Alex’s lunch', es: 'Quitarle el almuerzo a Alex' },
+          { icon: '🎉', en: 'Planning a party for Alex', es: 'Planear una fiesta para Alex' },
+        ],
+        hint: { en: 'Good try! Look at the first page again.', es: '¡Buen intento! Mira otra vez la primera página.' },
+        why: { en: 'Yes! They left Alex out on purpose and whispered where Alex could see.', es: '¡Sí! Dejaban a Alex fuera a propósito y susurraban donde Alex podía verlos.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The story says this is a “pattern,” not a one-time thing. What does pattern mean here?', es: 'El cuento dice que esto es un “patrón”, no algo de una vez. ¿Qué quiere decir patrón aquí?' },
+        choices: [
+          { ok: true, icon: '🔁', en: 'Something that happens again and again', es: 'Algo que pasa una y otra vez' },
+          { icon: '🔷', en: 'A drawing made of shapes', es: 'Un dibujo hecho de figuras' },
+          { icon: '1️⃣', en: 'Something that happened only once', es: 'Algo que pasó solo una vez' },
+        ],
+        hint: { en: 'Good try! The story says it was happening day after day.', es: '¡Buen intento! El cuento dice que pasaba día tras día.' },
+        why: { en: 'Yes! It happened day after day. That is a pattern.', es: '¡Sí! Pasaba día tras día. Eso es un patrón.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Alex’s friend feel about what the group was doing?', es: '¿Cómo se sentía el amigo de Alex sobre lo que hacía el grupo?' },
+        choices: [
+          { ok: true, icon: '😤', en: 'Upset about it', es: 'Molesto por eso' },
+          { icon: '😆', en: 'Glad about it', es: 'Contento por eso' },
+          { icon: '🥱', en: 'Bored by it', es: 'Aburrido por eso' },
+        ],
+        hint: { en: 'Good try! Look at what the friend said.', es: '¡Buen intento! Mira lo que dijo el amigo.' },
+        why: { en: 'Yes! The friend was upset and stood up for Alex.', es: '¡Sí! El amigo estaba molesto y apoyó a Alex.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The friend said, “…that’s not okay.”', es: 'El amigo dijo: “…eso no está bien.”' },
+            { icon: '😂', en: 'The friend laughed with the group.', es: 'El amigo se rio con el grupo.' },
+            { icon: '🚶', en: 'The friend walked away from Alex.', es: 'El amigo se alejó de Alex.' },
+          ],
+          hint: { en: 'Look at the friend’s words.', es: 'Mira las palabras del amigo.' },
+          why: { en: 'Right! The friend’s words show how the friend felt.', es: '¡Correcto! Las palabras del amigo muestran cómo se sentía.' } } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What happened after Alex told the school counselor?', es: '¿Qué pasó después de que Alex le contó al consejero escolar?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'The counselor worked with the group and helped Alex find kinder friends', es: 'El consejero trabajó con el grupo y ayudó a Alex a conectar con amigos más amables' },
+          { icon: '🏫', en: 'Alex moved to a new school', es: 'Alex se cambió de escuela' },
+          { icon: '📚', en: 'Alex had to stay inside at recess', es: 'Alex tuvo que quedarse adentro en el recreo' },
+        ],
+        hint: { en: 'Good try! Look at what the counselor did.', es: '¡Buen intento! Mira lo que hizo el consejero.' },
+        why: { en: 'Yes! The counselor worked with the group and helped Alex connect with kinder friends.', es: '¡Sí! El consejero trabajó con el grupo y ayudó a Alex a conectar con amigos más amables.' } },
+    ],
+    recap: [
+      { kind: 'infer', look: 5,
+        q: { en: 'Alex asked, “Does it count as bullying if nobody hit me or called me names?” Why do you think Alex asked?', es: 'Alex preguntó: “¿Cuenta como acoso si nadie me golpeó ni me dijo apodos?” ¿Por qué crees que Alex preguntó?' },
+        choices: [
+          { ok: true, icon: '🤔', en: 'Alex wasn’t sure if being left out counted', es: 'Alex no estaba seguro de si ser excluido contaba' },
+          { icon: '🎲', en: 'Alex wanted to start a game', es: 'Alex quería empezar un juego' },
+          { icon: '😴', en: 'Alex was too tired to talk', es: 'Alex estaba muy cansado para hablar' },
+        ],
+        hint: { en: 'Good try! Think about what kind of bullying happened to Alex.', es: '¡Buen intento! Piensa en qué tipo de acoso le pasó a Alex.' },
+        why: { en: 'Yes! Nobody hit Alex or called Alex names, so Alex wondered if it counted. It does!', es: '¡Sí! Nadie golpeó a Alex ni le dijo apodos, así que Alex se preguntó si contaba. ¡Sí cuenta!' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Leaving someone out on purpose, again and again, is bullying too, so tell a trusted adult', es: 'Dejar a alguien fuera a propósito, una y otra vez, también es acoso, así que cuéntale a un adulto de confianza' },
+          { icon: '🤐', en: 'If you are left out, keep it to yourself', es: 'Si te dejan fuera, no se lo cuentes a nadie' },
+          { icon: '👀', en: 'Bullying only matters if a grown-up sees it', es: 'El acoso solo importa si un adulto lo ve' },
+        ],
+        hint: { en: 'Good try! Think about what the counselor said.', es: '¡Buen intento! Piensa en lo que dijo el consejero.' },
+        why: { en: 'Yes! Bullying can be social, like being left out, and it is worth telling an adult.', es: '¡Sí! El acoso puede ser social, como que te dejen fuera, y vale la pena contárselo a un adulto.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): Alex the bystander ----------
+  { questions: [
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The story calls Alex a “bystander.” What is a bystander?', es: 'El cuento dice que Alex es un “testigo”. ¿Qué es un testigo?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'Someone who sees something happen, but it isn’t happening to them', es: 'Alguien que ve algo pasar, pero no le está pasando a esa persona' },
+          { icon: '😈', en: 'The person doing the bullying', es: 'La persona que acosa' },
+          { icon: '🧑‍🏫', en: 'A teacher who stops a fight', es: 'Un maestro que detiene una pelea' },
+        ],
+        hint: { en: 'Good try! Remember, it is not happening to Alex directly.', es: '¡Buen intento! Recuerda que no le está pasando a Alex directamente.' },
+        why: { en: 'Yes! Alex sees the bullying often, but Alex is not the target. That is a bystander.', es: '¡Sí! Alex ve el acoso a menudo, pero no es a quien acosan. Eso es un testigo.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'The classmate said, “Thanks for at least talking to me…” What do the words “at least” suggest?', es: 'El compañero dijo: “Gracias por al menos hablar conmigo…” ¿Qué nos dicen las palabras “al menos”?' },
+        choices: [
+          { ok: true, icon: '😔', en: 'Most other kids were not talking to the classmate', es: 'Que la mayoría de los otros niños no hablaban con el compañero' },
+          { icon: '🗯️', en: 'Alex talked too much', es: 'Que Alex hablaba demasiado' },
+          { icon: '🚪', en: 'The classmate wanted Alex to leave', es: 'Que el compañero quería que Alex se fuera' },
+        ],
+        hint: { en: 'Good try! Think about how being bullied by a group might feel.', es: '¡Buen intento! Piensa en cómo se sentiría ser acosado por un grupo.' },
+        why: { en: 'Yes! “At least” hints that even a little kindness was rare for the classmate.', es: '¡Sí! “Al menos” da una pista de que hasta un poco de amabilidad era raro para el compañero.' } },
+      { kind: 'feeling', after: 3, look: 3,
+        q: { en: 'How did the classmate feel about Alex’s support?', es: '¿Cómo se sintió el compañero con el apoyo de Alex?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecido' },
+          { icon: '😳', en: 'Embarrassed', es: 'Avergonzado' },
+          { icon: '😠', en: 'Angry', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Look at the end of that page.', es: '¡Buen intento! Mira el final de esa página.' },
+        why: { en: 'Yes! The classmate was thankful for Alex’s support.', es: '¡Sí! El compañero estaba agradecido por el apoyo de Alex.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📖', en: 'The story says the classmate appreciates Alex’s support.', es: 'El cuento dice que el compañero aprecia el apoyo de Alex.' },
+            { icon: '👥', en: 'The classmate joined the group.', es: 'El compañero se unió al grupo.' },
+            { icon: '🔇', en: 'The classmate stopped talking to Alex.', es: 'El compañero dejó de hablar con Alex.' },
+          ],
+          hint: { en: 'Look for the word “appreciates.”', es: 'Busca la palabra “aprecia”.' },
+          why: { en: 'Right! To appreciate something is to feel thankful for it.', es: '¡Correcto! Apreciar algo es estar agradecido por ello.' } } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'The story says bullying often keeps going. What is one reason why?', es: 'El cuento dice que el acoso a menudo continúa. ¿Cuál es una razón?' },
+        choices: [
+          { ok: true, icon: '🤐', en: 'Bystanders often don’t say anything', es: 'Los testigos a menudo no dicen nada' },
+          { icon: '📝', en: 'Kids are too busy with homework', es: 'Los niños están muy ocupados con la tarea' },
+          { icon: '🧑‍🏫', en: 'Counselors make it worse', es: 'Los consejeros lo empeoran' },
+        ],
+        hint: { en: 'Good try! Look at what the story says about bystanders.', es: '¡Buen intento! Mira lo que dice el cuento sobre los testigos.' },
+        why: { en: 'Yes! When bystanders stay quiet, bullying has an “audience.” Speaking up can change that.', es: '¡Sí! Cuando los testigos se quedan callados, el acoso tiene “audiencia”. Hablar puede cambiar eso.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 6,
+        q: { en: 'What did the counselor do after Alex told what was witnessed?', es: '¿Qué hizo el consejero después de que Alex le contó lo que había visto?' },
+        choices: [
+          { ok: true, icon: '🗂️', en: 'Addressed it with the group, then checked in with the classmate', es: 'Lo abordó con el grupo, y después revisó con el compañero' },
+          { icon: '🙉', en: 'Told Alex to stay out of it', es: 'Le dijo a Alex que no se metiera' },
+          { icon: '📞', en: 'Called every family at school', es: 'Llamó a todas las familias de la escuela' },
+        ],
+        hint: { en: 'Good try! Think about the order of the story.', es: '¡Buen intento! Piensa en el orden del cuento.' },
+        why: { en: 'Yes! First the counselor talked with the group, and later checked in with the classmate.', es: '¡Sí! Primero el consejero habló con el grupo, y después revisó con el compañero.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🦸', en: 'You can help stop bullying even when it isn’t happening to you', es: 'Puedes ayudar a detener el acoso aunque no te esté pasando a ti' },
+          { icon: '🙋', en: 'Only the person being bullied should tell', es: 'Solo la persona acosada debe contarlo' },
+          { icon: '⏳', en: 'Bullying always stops on its own', es: 'El acoso siempre se detiene solo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex said to the counselor.', es: '¡Buen intento! Piensa en lo que Alex le dijo al consejero.' },
+        why: { en: 'Yes! Alex wasn’t the target, but speaking up as a bystander made a real difference.', es: '¡Sí! A Alex no lo acosaban, pero hablar como testigo hizo una diferencia real.' } },
+    ] },
+] };

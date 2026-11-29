@@ -1,0 +1,187 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Fire Safety".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/fire-safety.js (0-based). */
+BOOK_QUESTIONS['fire-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the fire alarm at school ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The fire alarm is ringing! What do you think Alex will do?', es: '¡Suena la alarma de incendios! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🚶', en: 'Line up and walk outside', es: 'Hacer fila y salir caminando' },
+          { icon: '🙈', en: 'Hide under the desk', es: 'Esconderse debajo del escritorio' },
+        ],
+        clueWhy: { en: 'Good thinking! An alarm means it is time to go outside.', es: '¡Bien pensado! Una alarma quiere decir que hay que salir.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex want to grab?', es: '¿Qué quería agarrar Alex?' },
+        choices: [
+          { ok: true, icon: '🎒', en: 'A backpack', es: 'La mochila' },
+          { icon: '🧸', en: 'A teddy bear', es: 'Un osito de peluche' },
+        ],
+        hint: { en: 'Good try! Look at what Alex asked the teacher.', es: '¡Buen intento! Mira lo que Alex le preguntó a la maestra.' },
+        why: { en: 'Yes! Alex asked about the backpack, but left it behind. Things can wait.', es: '¡Sí! Alex preguntó por la mochila, pero la dejó. Las cosas pueden esperar.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The class went to the “meeting spot.” What is a meeting spot?', es: 'La clase fue al “punto de reunión”. ¿Qué es un punto de reunión?' },
+        choices: [
+          { ok: true, icon: '📍', en: 'The place where everyone goes to be counted', es: 'El lugar donde todos van para que los cuenten' },
+          { icon: '🛝', en: 'A place to play games', es: 'Un lugar para jugar' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher did there.', es: '¡Buen intento! Mira lo que hizo la maestra allí.' },
+        why: { en: 'Yes! At the meeting spot, the teacher checks that everyone is there.', es: '¡Sí! En el punto de reunión, la maestra revisa que estén todos.' } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'Why do we get down low when there is smoke?', es: '¿Por qué nos agachamos cuando hay humo?' },
+        choices: [
+          { ok: true, icon: '⬆️', en: 'Smoke goes up high', es: 'El humo sube' },
+          { icon: '👟', en: 'To tie our shoes', es: 'Para atarnos los zapatos' },
+        ],
+        hint: { en: 'Good try! Think about where smoke goes.', es: '¡Buen intento! Piensa en adónde va el humo.' },
+        why: { en: 'Yes! Smoke rises, so the air down low is easier to breathe.', es: '¡Sí! El humo sube, así que el aire de abajo es más fácil de respirar.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened first?', es: '¿Qué pasó primero?' },
+        choices: [
+          { ok: true, icon: '🔔', en: 'The fire alarm rang', es: 'Sonó la alarma de incendios' },
+          { icon: '📍', en: 'The class got to the meeting spot', es: 'La clase llegó al punto de reunión' },
+        ],
+        hint: { en: 'Good try! Think about how the story started.', es: '¡Buen intento! Piensa en cómo empezó el cuento.' },
+        why: { en: 'Yes! First the alarm rang. Then the class walked to the meeting spot.', es: '¡Sí! Primero sonó la alarma. Después la clase caminó al punto de reunión.' } },
+      { kind: 'feeling', look: 5,
+        q: { en: 'How did the teacher feel when everyone was outside?', es: '¿Cómo se sintió la maestra cuando todos estaban afuera?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Proud and happy', es: 'Orgullosa y contenta' },
+          { icon: '😠', en: 'Angry', es: 'Enojada' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher said.', es: '¡Buen intento! Mira lo que dijo la maestra.' },
+        why: { en: 'Yes! The teacher said, “Good job,” because everyone got out safely.', es: '¡Sí! La maestra dijo “Buen trabajo” porque todos salieron a salvo.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): smoke in the kitchen ----------
+  { questions: [
+      { kind: 'recall', after: 1, look: 0,
+        q: { en: 'What clues told Alex something was wrong?', es: '¿Qué pistas le dijeron a Alex que algo andaba mal?' },
+        choices: [
+          { ok: true, icon: '👃', en: 'A burning smell and a little smoke', es: 'Olor a quemado y un poco de humo' },
+          { icon: '🔔', en: 'The smoke alarm was beeping', es: 'La alarma de humo estaba sonando' },
+          { icon: '💧', en: 'Water on the kitchen floor', es: 'Agua en el piso de la cocina' },
+        ],
+        hint: { en: 'Good try! The alarm had not gone off yet.', es: '¡Buen intento! La alarma todavía no había sonado.' },
+        why: { en: 'Yes! Alex used their nose and eyes, even before any alarm.', es: '¡Sí! Alex usó la nariz y los ojos, aun antes de cualquier alarma.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Mom feel when Alex told her about the smell?', es: '¿Cómo se sintió mamá cuando Alex le contó del olor?' },
+        choices: [
+          { ok: true, icon: '🙏', en: 'Thankful', es: 'Agradecida' },
+          { icon: '😠', en: 'Annoyed', es: 'Molesta' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+        ],
+        hint: { en: 'Good try! Look at Mom’s first word.', es: '¡Buen intento! Mira la primera palabra de mamá.' },
+        why: { en: 'Yes! Mom said “Thanks” because telling right away helps.', es: '¡Sí! Mamá dijo “Gracias” porque avisar enseguida ayuda.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Mom said, “Thanks for telling me right away.”', es: 'Mamá dijo: “Gracias por avisarme enseguida.”' },
+            { icon: '🚪', en: 'Mom left the kitchen.', es: 'Mamá se fue de la cocina.' },
+            { icon: '🍳', en: 'Mom kept cooking.', es: 'Mamá siguió cocinando.' },
+          ],
+          hint: { en: 'Look at what Mom said.', es: 'Mira lo que dijo mamá.' },
+          why: { en: 'Right! Her words show how she felt.', es: '¡Correcto! Sus palabras muestran cómo se sentía.' } } },
+      { kind: 'cause', after: 3, look: 3,
+        q: { en: 'What was making the smoke?', es: '¿Qué estaba haciendo el humo?' },
+        choices: [
+          { ok: true, icon: '🍳', en: 'A pan that got too hot', es: 'Una sartén que se calentó demasiado' },
+          { icon: '🕯️', en: 'A candle', es: 'Una vela' },
+          { icon: '🔥', en: 'The fireplace', es: 'La chimenea' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up found.', es: '¡Buen intento! Mira lo que encontró el adulto.' },
+        why: { en: 'Yes! The pan overheated, so Mom turned off the stove and opened a window.', es: '¡Sí! La sartén se sobrecalentó, así que mamá apagó la estufa y abrió una ventana.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'A hot door during a fire means…', es: 'Una puerta caliente durante un incendio quiere decir…' },
+        choices: [
+          { ok: true, icon: '🔥', en: 'The fire may be right on the other side', es: 'Que el fuego puede estar justo del otro lado' },
+          { icon: '☀️', en: 'The sun is shining on it', es: 'Que le está dando el sol' },
+          { icon: '✅', en: 'It is safe to open', es: 'Que es seguro abrirla' },
+        ],
+        hint: { en: 'Good try! Think about why Alex should keep it closed.', es: '¡Buen intento! Piensa en por qué Alex debe dejarla cerrada.' },
+        why: { en: 'Yes! Heat and smoke at the door are clues that fire is close, so keep it shut.', es: '¡Sí! El calor y el humo en la puerta son pistas de que el fuego está cerca, así que se deja cerrada.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened right after Alex told Mom?', es: '¿Qué pasó justo después de que Alex le contó a mamá?' },
+        choices: [
+          { ok: true, icon: '🪟', en: 'Mom turned off the stove and opened a window', es: 'Mamá apagó la estufa y abrió una ventana' },
+          { icon: '🚒', en: 'Firefighters came', es: 'Llegaron los bomberos' },
+          { icon: '🍪', en: 'They baked cookies', es: 'Hornearon galletas' },
+        ],
+        hint: { en: 'Good try! Firefighters were not in this story.', es: '¡Buen intento! En este cuento no hubo bomberos.' },
+        why: { en: 'Yes! Mom found the pan, turned off the stove, and cleared the smoke.', es: '¡Sí! Mamá encontró la sartén, apagó la estufa y sacó el humo.' } },
+      { kind: 'theme', look: 1,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'If you notice smoke, tell a grown-up right away', es: 'Si notas humo, avísale a un adulto enseguida' },
+          { icon: '⏳', en: 'Always wait for the alarm', es: 'Siempre espera a que suene la alarma' },
+          { icon: '🔍', en: 'Check the stove yourself', es: 'Revisa la estufa tú solo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did first.', es: '¡Buen intento! Piensa en lo primero que hizo Alex.' },
+        why: { en: 'Yes! You do not need an alarm. Noticing and telling keeps everyone safe.', es: '¡Sí! No necesitas una alarma. Notar y avisar mantiene a todos a salvo.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the warm door at night ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The alarm is loud and the door feels warm. What do you predict Alex will do?', es: 'La alarma suena fuerte y la puerta se siente tibia. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🚪', en: 'Keep the door closed and get help', es: 'Dejar la puerta cerrada y pedir ayuda' },
+          { icon: '🏃', en: 'Open the door and run out', es: 'Abrir la puerta y salir corriendo' },
+          { icon: '🛏️', en: 'Go back to sleep', es: 'Volver a dormirse' },
+        ],
+        clueWhy: { en: 'Good thinking! The warm door is a big clue.', es: '¡Bien pensado! La puerta tibia es una gran pista.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 2, look: 1,
+        q: { en: 'Alex covered the “gap” under the door. What is a gap?', es: 'Alex tapó la “rendija” debajo de la puerta. ¿Qué es una rendija?' },
+        choices: [
+          { ok: true, icon: '↔️', en: 'A small open space', es: 'Un espacio pequeño y abierto' },
+          { icon: '🔑', en: 'A lock', es: 'Un candado' },
+          { icon: '🧱', en: 'A thick wall', es: 'Una pared gruesa' },
+        ],
+        hint: { en: 'Good try! Think about how smoke could sneak in.', es: '¡Buen intento! Piensa en cómo podría entrar el humo.' },
+        why: { en: 'Yes! Covering the gap keeps smoke from sneaking under the door.', es: '¡Sí! Tapar la rendija evita que el humo se cuele por debajo.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What did Alex tell the 911 helper?', es: '¿Qué le dijo Alex a la persona del 911?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Which room Alex was in, and the address', es: 'En qué cuarto estaba Alex y la dirección' },
+          { icon: '🎂', en: 'Alex’s birthday', es: 'El cumpleaños de Alex' },
+          { icon: '📺', en: 'A favorite TV show', es: 'Su programa de TV favorito' },
+        ],
+        hint: { en: 'Good try! Think about what firefighters need to know.', es: '¡Buen intento! Piensa en lo que necesitan saber los bomberos.' },
+        why: { en: 'Yes! The room and address told firefighters exactly where to go.', es: '¡Sí! El cuarto y la dirección les dijeron a los bomberos adónde ir.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'The firefighter said Alex did everything right. What does that tell you?', es: 'El bombero dijo que Alex hizo todo bien. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'Staying put and calling helped them find and save Alex', es: 'Quedarse quieto y llamar les ayudó a encontrar y salvar a Alex' },
+          { icon: '🍀', en: 'Alex was just lucky', es: 'Que Alex solo tuvo suerte' },
+          { icon: '🚪', en: 'Alex should have opened the door', es: 'Que Alex debió abrir la puerta' },
+        ],
+        hint: { en: 'Good try! Look at what the firefighter said.', es: '¡Buen intento! Mira lo que dijo el bombero.' },
+        why: { en: 'Yes! Alex’s choices made it easy for the firefighters to help.', es: '¡Sí! Las decisiones de Alex hicieron fácil que los bomberos ayudaran.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 4,
+        q: { en: 'Why should every home have two ways out?', es: '¿Por qué toda casa debe tener dos salidas?' },
+        choices: [
+          { ok: true, icon: '🔀', en: 'A fire could block one way', es: 'Un incendio podría bloquear una salida' },
+          { icon: '🏡', en: 'To make the house bigger', es: 'Para que la casa sea más grande' },
+          { icon: '🎈', en: 'Just for fun', es: 'Solo por diversión' },
+        ],
+        hint: { en: 'Good try! Think about what could happen to one path.', es: '¡Buen intento! Piensa en lo que le podría pasar a un camino.' },
+        why: { en: 'Yes! If one path is blocked, the second one is your backup.', es: '¡Sí! Si un camino está bloqueado, el segundo es tu plan de respaldo.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'A friend says hiding quietly is safest. What does this story teach instead?', es: 'Un amigo dice que esconderse en silencio es lo más seguro. ¿Qué enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '📞', en: 'Be easy to find: signal from a window or stay on the phone with 911', es: 'Haz que te encuentren: haz señas por la ventana o sigue al teléfono con el 911' },
+          { icon: '🤫', en: 'Hide where no one can see you', es: 'Escóndete donde nadie te vea' },
+          { icon: '⏳', en: 'Wait until morning', es: 'Espera hasta la mañana' },
+        ],
+        hint: { en: 'Good try! Think about how the firefighters found Alex.', es: '¡Buen intento! Piensa en cómo encontraron a Alex los bomberos.' },
+        why: { en: 'Yes! Firefighters can only help you if they can find you.', es: '¡Sí! Los bomberos solo te pueden ayudar si te encuentran.' } },
+    ] },
+] };

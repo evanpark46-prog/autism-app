@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Citizenship Safety".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/citizenship-safety.js (0-based). */
+BOOK_QUESTIONS['citizenship-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): a fall at the playground ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'A kid fell down and is crying. What do you think Alex will do?', es: 'Un niño se cayó y está llorando. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🤝', en: 'Help the kid', es: 'Ayudar al niño' },
+          { icon: '🛝', en: 'Go down the slide', es: 'Bajar por el tobogán' },
+        ],
+        clueWhy: { en: 'Good thinking! The kid is crying and needs help.', es: '¡Bien pensado! El niño está llorando y necesita ayuda.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did the kid feel after falling?', es: '¿Cómo se sintió el niño después de caerse?' },
+        choices: [
+          { ok: true, icon: '🤕', en: 'Hurt', es: 'Adolorido' },
+          { icon: '😄', en: 'Happy', es: 'Feliz' },
+        ],
+        hint: { en: 'Good try! Look at what the kid said.', es: '¡Buen intento! Mira lo que dijo el niño.' },
+        why: { en: 'Yes! The kid said, “Ow, that really hurt.”', es: '¡Sí! El niño dijo: “Ay, eso sí dolió.”' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The kid had a small “scrape.” What is a scrape?', es: 'El niño tenía un pequeño “raspón”. ¿Qué es un raspón?' },
+        choices: [
+          { ok: true, icon: '🩹', en: 'A small hurt on the skin', es: 'Una pequeña herida en la piel' },
+          { icon: '🍪', en: 'A kind of snack', es: 'Un tipo de merienda' },
+        ],
+        hint: { en: 'Good try! Think about what can happen when you fall down.', es: '¡Buen intento! Piensa en lo que puede pasar cuando te caes.' },
+        why: { en: 'Yes! A scrape is a small hurt on the skin, and the grown-up helped with it.', es: '¡Sí! Un raspón es una pequeña herida en la piel, y el adulto ayudó con eso.' } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why did the grown-up say “Thanks” to Alex?', es: '¿Por qué el adulto le dijo “Gracias” a Alex?' },
+        choices: [
+          { ok: true, icon: '🏃', en: 'Alex called the grown-up over fast', es: 'Alex llamó rápido al adulto' },
+          { icon: '🧹', en: 'Alex cleaned up the playground', es: 'Alex limpió el patio' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up said.', es: '¡Buen intento! Mira lo que dijo el adulto.' },
+        why: { en: 'Yes! The grown-up said, “Thanks for calling me over so quickly.”', es: '¡Sí! El adulto dijo: “Gracias por llamarme tan rápido.”' } },
+    ],
+    recap: [
+      { kind: 'recall', look: 0,
+        q: { en: 'What were the other kids doing?', es: '¿Qué estaban haciendo los otros niños?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'Just standing and watching', es: 'Solo se quedaban mirando' },
+          { icon: '🙋', en: 'Getting a grown-up', es: 'Buscando a un adulto' },
+        ],
+        hint: { en: 'Good try! Look at the first page of the story.', es: '¡Buen intento! Mira la primera página del cuento.' },
+        why: { en: 'Yes! The other kids just stood and watched. Alex did something to help.', es: '¡Sí! Los otros niños solo se quedaron mirando. Alex hizo algo para ayudar.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'Doing something small can help a lot', es: 'Hacer algo pequeño puede ayudar mucho' },
+          { icon: '🧑‍🏫', en: 'Only grown-ups can help', es: 'Solo los adultos pueden ayudar' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did for the kid.', es: '¡Buen intento! Piensa en lo que Alex hizo por el niño.' },
+        why: { en: 'Yes! Getting a grown-up was small, but it made a real difference.', es: '¡Sí! Buscar a un adulto fue algo pequeño, pero hizo una diferencia real.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): the new student at lunch ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where did the new student sit alone every day?', es: '¿Dónde se sentaba solo el estudiante nuevo todos los días?' },
+        choices: [
+          { ok: true, icon: '🍽️', en: 'At lunch', es: 'En el almuerzo' },
+          { icon: '🚌', en: 'On the bus', es: 'En el autobús' },
+          { icon: '📚', en: 'In the library', es: 'En la biblioteca' },
+        ],
+        hint: { en: 'Good try! Look at the first page of the story.', es: '¡Buen intento! Mira la primera página del cuento.' },
+        why: { en: 'Yes! Alex noticed the new student sitting alone at lunch.', es: '¡Sí! Alex notó al estudiante nuevo sentado solo en el almuerzo.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'A simple “invitation” can make a big difference. What is an invitation?', es: 'Una simple “invitación” puede hacer una gran diferencia. ¿Qué es una invitación?' },
+        choices: [
+          { ok: true, icon: '🙌', en: 'Asking someone to join you', es: 'Pedirle a alguien que se una a ti' },
+          { icon: '📏', en: 'A school rule', es: 'Una regla de la escuela' },
+          { icon: '🥪', en: 'A lunch menu', es: 'Un menú del almuerzo' },
+        ],
+        hint: { en: 'Good try! Think about what Alex asked the new student to do.', es: '¡Buen intento! Piensa en lo que Alex le pidió al estudiante nuevo.' },
+        why: { en: 'Yes! Alex invited the new student to sit with Alex’s group.', es: '¡Sí! Alex invitó al estudiante nuevo a sentarse con su grupo.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'The new student asked, “Are you sure it’s okay if I sit with you?” What does that tell you?', es: 'El estudiante nuevo preguntó: “¿Seguro que está bien si me siento con ustedes?” ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '😮', en: 'The student was surprised to be invited', es: 'Que el estudiante se sorprendió de que lo invitaran' },
+          { icon: '🙅', en: 'The student did not like Alex’s group', es: 'Que al estudiante no le caía bien el grupo de Alex' },
+          { icon: '🪑', en: 'The student wanted to sit alone', es: 'Que el estudiante quería sentarse solo' },
+        ],
+        hint: { en: 'Good try! Look at the student’s first word: “Oh!”', es: '¡Buen intento! Mira la primera palabra del estudiante: “¡Ay!”' },
+        why: { en: 'Yes! No one had invited the new student before, so the invitation was a happy surprise.', es: '¡Sí! Nadie había invitado al estudiante nuevo antes, así que la invitación fue una sorpresa feliz.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How had the new student been feeling before Alex’s invitation?', es: '¿Cómo se había sentido el estudiante nuevo antes de la invitación de Alex?' },
+        choices: [
+          { ok: true, icon: '😔', en: 'Left out', es: 'Excluido' },
+          { icon: '🤩', en: 'Excited', es: 'Emocionado' },
+          { icon: '😠', en: 'Angry', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Look at what the new student told Alex.', es: '¡Buen intento! Mira lo que el estudiante nuevo le dijo a Alex.' },
+        why: { en: 'Yes! Sitting alone every day made the new student feel left out.', es: '¡Sí! Sentarse solo todos los días hizo que el estudiante nuevo se sintiera excluido.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The student said, “Thanks for inviting me, I was feeling really left out.”', es: 'El estudiante dijo: “Gracias por invitarme, me sentía muy excluido.”' },
+            { icon: '🏃', en: 'The student ran away from the table.', es: 'El estudiante se fue corriendo de la mesa.' },
+            { icon: '🎂', en: 'The student talked about a birthday party.', es: 'El estudiante habló de una fiesta de cumpleaños.' },
+          ],
+          hint: { en: 'Look at what the new student said.', es: 'Mira lo que dijo el estudiante nuevo.' },
+          why: { en: 'Right! The student’s own words tell us the feeling.', es: '¡Correcto! Las propias palabras del estudiante nos dicen lo que sentía.' } } },
+    ],
+    recap: [
+      { kind: 'cause', look: 5,
+        q: { en: 'Why did Alex almost not say anything?', es: '¿Por qué Alex casi no dijo nada?' },
+        choices: [
+          { ok: true, icon: '🤷', en: 'Nobody was being mean to the new student', es: 'Nadie estaba siendo cruel con el estudiante nuevo' },
+          { icon: '🍕', en: 'Alex was too busy eating', es: 'Alex estaba muy ocupado comiendo' },
+          { icon: '🙈', en: 'Alex did not see the new student', es: 'Alex no vio al estudiante nuevo' },
+        ],
+        hint: { en: 'Good try! Look at what Alex told the new student.', es: '¡Buen intento! Mira lo que Alex le dijo al estudiante nuevo.' },
+        why: { en: 'Yes! Alex said, “nobody was being mean to you.” But being left out is a reason to help too.', es: '¡Sí! Alex dijo: “nadie estaba siendo cruel contigo”. Pero estar excluido también es una razón para ayudar.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🤗', en: 'Noticing someone left out and including them is a way to help', es: 'Notar a alguien excluido e incluirlo es una forma de ayudar' },
+          { icon: '🪑', en: 'New students should find their own seats', es: 'Los estudiantes nuevos deben buscar su propio asiento' },
+          { icon: '👫', en: 'Always sit with the same friends', es: 'Siempre siéntate con los mismos amigos' },
+        ],
+        hint: { en: 'Good try! Think about how lunch changed for the new student.', es: '¡Buen intento! Piensa en cómo cambió el almuerzo para el estudiante nuevo.' },
+        why: { en: 'Yes! Good citizenship includes noticing loneliness. One invitation helped the new student make friends.', es: '¡Sí! La buena ciudadanía incluye notar la soledad. Una invitación ayudó al estudiante nuevo a hacer amigos.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): a classmate under group pressure ----------
+  { questions: [
+      { kind: 'cause', after: 0, look: 0,
+        q: { en: 'Why was the classmate going along with the group?', es: '¿Por qué el compañero seguía la corriente al grupo?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'Because everyone was watching', es: 'Porque todos estaban mirando' },
+          { icon: '🎉', en: 'Because it looked like fun', es: 'Porque parecía divertido' },
+          { icon: '🧑‍🏫', en: 'Because a teacher said to', es: 'Porque un maestro se lo dijo' },
+        ],
+        hint: { en: 'Good try! Look at the end of the first page.', es: '¡Buen intento! Mira el final de la primera página.' },
+        why: { en: 'Yes! The classmate looked uncomfortable but went along because everyone was watching.', es: '¡Sí! El compañero se veía incómodo, pero seguía la corriente porque todos estaban mirando.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did the classmate feel about what the group wanted?', es: '¿Cómo se sentía el compañero con lo que quería el grupo?' },
+        choices: [
+          { ok: true, icon: '😣', en: 'Uncomfortable', es: 'Incómodo' },
+          { icon: '🤩', en: 'Excited', es: 'Emocionado' },
+          { icon: '😎', en: 'Proud', es: 'Orgulloso' },
+        ],
+        hint: { en: 'Good try! Look at what the classmate said.', es: '¡Buen intento! Mira lo que dijo el compañero.' },
+        why: { en: 'Yes! The classmate felt uncomfortable and did not want to do it.', es: '¡Sí! El compañero se sentía incómodo y no quería hacerlo.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The classmate said, “I don’t really want to do this…”', es: 'El compañero dijo: “No quiero hacer esto realmente…”' },
+            { icon: '😂', en: 'The classmate laughed with the group.', es: 'El compañero se rió con el grupo.' },
+            { icon: '🙋', en: 'The classmate asked to go first.', es: 'El compañero pidió ir primero.' },
+          ],
+          hint: { en: 'Look at the classmate’s words.', es: 'Mira las palabras del compañero.' },
+          why: { en: 'Right! “I don’t really want to do this” shows the feeling.', es: '¡Correcto! “No quiero hacer esto realmente” muestra lo que sentía.' } } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'Alex’s idea gave the classmate “a way out.” What does that mean here?', es: 'La idea de Alex le dio al compañero “una salida”. ¿Qué quiere decir aquí?' },
+        choices: [
+          { ok: true, icon: '🚶', en: 'A chance to leave without doing the thing', es: 'Una oportunidad de irse sin hacer eso' },
+          { icon: '🚪', en: 'The exit door of the building', es: 'La puerta de salida del edificio' },
+          { icon: '🗺️', en: 'A shortcut home', es: 'Un atajo a casa' },
+        ],
+        hint: { en: 'Good try! Think about what Alex suggested doing instead.', es: '¡Buen intento! Piensa en lo que Alex sugirió hacer en su lugar.' },
+        why: { en: 'Yes! Heading somewhere else for a different activity let the classmate step away from the group.', es: '¡Sí! Ir a otro lugar a hacer otra actividad le permitió al compañero alejarse del grupo.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'Alex said, “Everyone else was just watching, so I almost did too.” What does this show?', es: 'Alex dijo: “Todos los demás solo estaban mirando, así que casi hice lo mismo.” ¿Qué muestra esto?' },
+        choices: [
+          { ok: true, icon: '🧲', en: 'Even Alex felt the pull to just watch like the group', es: 'Que incluso Alex sintió la tentación de solo mirar como el grupo' },
+          { icon: '🤷', en: 'Alex did not care about the classmate', es: 'Que a Alex no le importaba el compañero' },
+          { icon: '😈', en: 'Alex wanted the classmate to get in trouble', es: 'Que Alex quería que el compañero se metiera en problemas' },
+        ],
+        hint: { en: 'Good try! Think about the word “almost.”', es: '¡Buen intento! Piensa en la palabra “casi”.' },
+        why: { en: 'Yes! Watching is easy when everyone else does it. Alex noticed that pull and chose to act anyway.', es: '¡Sí! Mirar es fácil cuando todos lo hacen. Alex notó esa tentación y eligió actuar de todos modos.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex do later, after helping the classmate get away?', es: '¿Qué hizo Alex después de ayudar al compañero a alejarse?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'Told a trusted adult what happened', es: 'Le contó a un adulto de confianza lo que pasó' },
+          { icon: '🙊', en: 'Kept it a secret forever', es: 'Lo guardó en secreto para siempre' },
+          { icon: '🗣️', en: 'Asked the group to say sorry', es: 'Le pidió al grupo que pidiera perdón' },
+        ],
+        hint: { en: 'Good try! Look for the word “Later.”', es: '¡Buen intento! Busca la palabra “Después”.' },
+        why: { en: 'Yes! Later, Alex told a trusted adult, who said, “Thanks for telling me what happened.”', es: '¡Sí! Después, Alex se lo contó a un adulto de confianza, que dijo: “Gracias por contarme lo que pasó.”' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💪', en: 'Even when a group is just watching, you can choose to act', es: 'Aunque un grupo solo esté mirando, puedes elegir actuar' },
+          { icon: '📢', en: 'Helping only works if you are very loud', es: 'Ayudar solo funciona si eres muy ruidoso' },
+          { icon: '🚫', en: 'Never try a different activity', es: 'Nunca pruebes una actividad diferente' },
+        ],
+        hint: { en: 'Good try! Think about what the bystander effect is, and what Alex did.', es: '¡Buen intento! Piensa en qué es el efecto espectador, y en lo que hizo Alex.' },
+        why: { en: 'Yes! Knowing about the bystander effect helps you act instead of freezing, and a quiet idea can be enough.', es: '¡Sí! Saber sobre el efecto espectador te ayuda a actuar en lugar de quedarte paralizado, y una idea tranquila puede ser suficiente.' } },
+    ] },
+] };

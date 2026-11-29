@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Handling Peer Pressure".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/peer-pressure-safety.js (0-based). */
+BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): climbing too high at the playground ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The kids say climbing up high is fun. What do you think Alex will do?', es: 'Los niños dicen que subir alto es divertido. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🧍', en: 'Stay down low', es: 'Quedarse abajo' },
+          { icon: '🧗', en: 'Climb to the top', es: 'Subir hasta arriba' },
+        ],
+        clueWhy: { en: 'Good thinking! The kids are climbing higher than allowed, and that is a big clue.', es: '¡Bien pensado! Los niños suben más alto de lo permitido, y esa es una gran pista.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex said, “That’s not allowed.” What does “not allowed” mean?', es: 'Alex dijo: “Eso no está permitido.” ¿Qué quiere decir “no está permitido”?' },
+        choices: [
+          { ok: true, icon: '🚫', en: 'The rules say no', es: 'Las reglas dicen que no' },
+          { icon: '🎈', en: 'It is very fun', es: 'Es muy divertido' },
+        ],
+        hint: { en: 'Good try! Think about the playground rules.', es: '¡Buen intento! Piensa en las reglas del patio.' },
+        why: { en: 'Yes! Not allowed means the rules say no, so Alex stayed down.', es: '¡Sí! No está permitido quiere decir que las reglas dicen que no, así que Alex se quedó abajo.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'Who asked everyone to come down?', es: '¿Quién les pidió a todos que bajaran?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'A teacher', es: 'Un maestro' },
+          { icon: '👮', en: 'A police officer', es: 'Un policía' },
+        ],
+        hint: { en: 'Good try! Look at who noticed the kids.', es: '¡Buen intento! Mira quién notó a los niños.' },
+        why: { en: 'Yes! A teacher noticed and asked everyone to come down safely.', es: '¡Sí! Un maestro lo notó y les pidió a todos que bajaran de forma segura.' } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why did the teacher thank Alex?', es: '¿Por qué el maestro le dio las gracias a Alex?' },
+        choices: [
+          { ok: true, icon: '🧍', en: 'Alex stayed down where it was safe', es: 'Alex se quedó abajo donde era seguro' },
+          { icon: '🏆', en: 'Alex climbed the fastest', es: 'Alex subió más rápido que todos' },
+        ],
+        hint: { en: 'Good try! Look at what the teacher said.', es: '¡Buen intento! Mira lo que dijo el maestro.' },
+        why: { en: 'Yes! The teacher said, “Thanks for staying down where it’s safe.”', es: '¡Sí! El maestro dijo: “Gracias por quedarte abajo donde es seguro.”' } },
+    ],
+    recap: [
+      { kind: 'feeling', look: 3,
+        q: { en: 'How did Alex feel about making the safe choice?', es: '¿Cómo se sintió Alex por tomar la decisión segura?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Good', es: 'Bien' },
+          { icon: '😢', en: 'Sad', es: 'Triste' },
+        ],
+        hint: { en: 'Good try! Look at the page where the teacher came.', es: '¡Buen intento! Mira la página donde llegó el maestro.' },
+        why: { en: 'Yes! Alex felt good about making the safe choice.', es: '¡Sí! Alex se sintió bien por haber tomado la decisión segura.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '💪', en: 'You can make your own safe choice', es: 'Puedes tomar tu propia decisión segura' },
+          { icon: '🧑‍🏫', en: 'Only grown-ups get to choose', es: 'Solo los adultos pueden elegir' },
+        ],
+        hint: { en: 'Good try! Think about what Alex chose, even when other kids climbed.', es: '¡Buen intento! Piensa en lo que eligió Alex, aunque otros niños subieron.' },
+        why: { en: 'Yes! Even when other kids do something, you get to make your own safe choice.', es: '¡Sí! Aunque otros niños hagan algo, tú puedes tomar tu propia decisión segura.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): the dare to skip an assignment ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'The friends “dare” Alex to skip an assignment. What does dare mean here?', es: 'Los amigos “retan” a Alex a saltarse una tarea. ¿Qué quiere decir retar aquí?' },
+        choices: [
+          { ok: true, icon: '👉', en: 'Push someone to do something', es: 'Presionar a alguien para que haga algo' },
+          { icon: '📖', en: 'Help someone with homework', es: 'Ayudar a alguien con la tarea' },
+          { icon: '🙏', en: 'Say thank you', es: 'Dar las gracias' },
+        ],
+        hint: { en: 'Good try! Think about what the friends wanted Alex to do.', es: '¡Buen intento! Piensa en lo que los amigos querían que hiciera Alex.' },
+        why: { en: 'Yes! A dare is trying to get someone to do something, here skipping the assignment.', es: '¡Sí! Retar es tratar de que alguien haga algo, aquí saltarse la tarea.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'Did everyone really skip the assignment?', es: '¿De verdad todos se saltaron la tarea?' },
+        choices: [
+          { ok: true, icon: '✌️', en: 'No, only one or two kids did', es: 'No, solo uno o dos niños' },
+          { icon: '👥', en: 'Yes, every kid did', es: 'Sí, todos los niños' },
+          { icon: '0️⃣', en: 'No, nobody skipped it', es: 'No, nadie se la saltó' },
+        ],
+        hint: { en: 'Good try! Look at what Alex found out later.', es: '¡Buen intento! Mira lo que Alex supo después.' },
+        why: { en: 'Yes! It turned out only one or two kids skipped it, not “everyone.”', es: '¡Sí! Resultó que solo uno o dos niños se la saltaron, no “todos”.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📖', en: 'The story says it turns out only one or two kids skipped it.', es: 'El cuento dice que resulta que solo uno o dos niños se la saltaron.' },
+            { icon: '🧑‍🏫', en: 'The teacher said everyone did the assignment.', es: 'La maestra dijo que todos hicieron la tarea.' },
+            { icon: '💬', en: 'The friends said, “Everyone else already skipped it.”', es: 'Los amigos dijeron: “Todos los demás ya se la saltaron.”' },
+          ],
+          hint: { en: 'Look at what happened later in the story.', es: 'Mira lo que pasó después en el cuento.' },
+          why: { en: 'Right! The friends said “everyone,” but the story shows it was only one or two.', es: '¡Correcto! Los amigos dijeron “todos”, pero el cuento muestra que solo fueron uno o dos.' } } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'The classmate said, “Wait, turns out barely anyone actually skipped it.” How did the classmate feel?', es: 'El compañero dijo: “Espera, resulta que casi nadie se la saltó realmente.” ¿Cómo se sintió el compañero?' },
+        choices: [
+          { ok: true, icon: '😲', en: 'Surprised', es: 'Sorprendido' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+          { icon: '😡', en: 'Angry', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Think about the word “Wait.”', es: '¡Buen intento! Piensa en la palabra “Espera”.' },
+        why: { en: 'Yes! “Wait” shows the classmate did not expect that. They thought everyone had skipped it.', es: '¡Sí! “Espera” muestra que el compañero no se lo esperaba. Creía que todos se la habían saltado.' } },
+      { kind: 'vocab', after: 5, look: 5,
+        q: { en: 'Alex figured “everyone” was “exaggerated.” What does exaggerated mean?', es: 'Alex sospechó que “todos” era una “exageración”. ¿Qué quiere decir exageración?' },
+        choices: [
+          { ok: true, icon: '🎈', en: 'Made to sound bigger than it really is', es: 'Hacer que algo suene más grande de lo que es' },
+          { icon: '🤫', en: 'Said very quietly', es: 'Dicho muy bajito' },
+          { icon: '✅', en: 'Completely true', es: 'Totalmente cierto' },
+        ],
+        hint: { en: 'Good try! Was it really everyone?', es: '¡Buen intento! ¿De verdad fueron todos?' },
+        why: { en: 'Yes! The friends said “everyone,” but it was barely anyone. That is an exaggeration.', es: '¡Sí! Los amigos dijeron “todos”, pero casi nadie lo hizo. Eso es una exageración.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What did Alex do after the friends’ dare?', es: '¿Qué hizo Alex después del reto de los amigos?' },
+        choices: [
+          { ok: true, icon: '📝', en: 'Completed the assignment', es: 'Completó la tarea' },
+          { icon: '🏠', en: 'Went home early', es: 'Se fue temprano a casa' },
+          { icon: '🙈', en: 'Hid from the teacher', es: 'Se escondió de la maestra' },
+        ],
+        hint: { en: 'Good try! Look at the page after Alex answered the friends.', es: '¡Buen intento! Mira la página después de que Alex les contestó a los amigos.' },
+        why: { en: 'Yes! Alex completed the assignment and stuck with that choice.', es: '¡Sí! Alex completó la tarea y mantuvo su decisión.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🧠', en: '“Everyone is doing it” is not a good reason to do something', es: '“Todos lo están haciendo” no es una buena razón para hacer algo' },
+          { icon: '📚', en: 'Assignments are not a big deal', es: 'Las tareas no son gran cosa' },
+          { icon: '🎲', en: 'Dares are just fun games', es: 'Los retos son solo juegos divertidos' },
+        ],
+        hint: { en: 'Good try! Think about what “everyone” really turned out to be.', es: '¡Buen intento! Piensa en lo que resultó ser “todos” en realidad.' },
+        why: { en: 'Yes! “Everyone” is often exaggerated, and even if it were true, it would not make it right for you.', es: '¡Sí! “Todos” a menudo es una exageración, y aunque fuera cierto, no lo haría correcto para ti.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): pressure and teasing at a party ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'The group wanted Alex to try something “risky.” What does risky mean?', es: 'El grupo quería que Alex intentara algo “riesgoso”. ¿Qué quiere decir riesgoso?' },
+        choices: [
+          { ok: true, icon: '⚠️', en: 'Likely to cause harm or trouble', es: 'Que puede causar daño o problemas' },
+          { icon: '🥱', en: 'Very boring', es: 'Muy aburrido' },
+          { icon: '🛡️', en: 'Easy and safe', es: 'Fácil y seguro' },
+        ],
+        hint: { en: 'Good try! Alex knew it wasn’t a good idea.', es: '¡Buen intento! Alex sabía que no era una buena idea.' },
+        why: { en: 'Yes! Risky means it could lead to harm or trouble, which is why Alex knew it wasn’t a good idea.', es: '¡Sí! Riesgoso quiere decir que puede causar daño o problemas, por eso Alex sabía que no era una buena idea.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'After saying no, what did Alex plan to do?', es: 'Después de decir que no, ¿qué planeaba hacer Alex?' },
+        choices: [
+          { ok: true, icon: '🧑‍🤝‍🧑', en: 'To find another friend', es: 'A buscar a otro amigo' },
+          { icon: '🏠', en: 'Home to bed', es: 'A casa a dormir' },
+          { icon: '🍰', en: 'To get some cake', es: 'A buscar pastel' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said to the classmate.', es: '¡Buen intento! Mira lo que Alex le dijo al compañero.' },
+        why: { en: 'Yes! Alex said, “No thanks, I’m going to go find my other friend.”', es: '¡Sí! Alex dijo: “No gracias, voy a buscar a mi otro amigo.”' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What happened right after Alex calmly said no?', es: '¿Qué pasó justo después de que Alex dijo que no con calma?' },
+        choices: [
+          { ok: true, icon: '⏳', en: 'A couple of kids teased briefly, then the moment passed', es: 'Un par de niños se burlaron brevemente, y luego el momento pasó' },
+          { icon: '👏', en: 'Everyone cheered for Alex', es: 'Todos aplaudieron a Alex' },
+          { icon: '🎶', en: 'The party ended right away', es: 'La fiesta terminó enseguida' },
+        ],
+        hint: { en: 'Good try! Look for the word “briefly.”', es: '¡Buen intento! Busca la palabra “brevemente”.' },
+        why: { en: 'Yes! The teasing was brief. Alex found another friend nearby, and the moment passed.', es: '¡Sí! Las burlas fueron breves. Alex encontró a otro amigo cerca, y el momento pasó.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Alex feel while the group was pushing?', es: '¿Cómo se sintió Alex mientras el grupo presionaba?' },
+        choices: [
+          { ok: true, icon: '😬', en: 'Worried about being called a baby', es: 'Preocupado de que le dijeran bebé' },
+          { icon: '😆', en: 'Excited to try it', es: 'Emocionado por intentarlo' },
+          { icon: '🥱', en: 'Bored by the party', es: 'Aburrido de la fiesta' },
+        ],
+        hint: { en: 'Good try! Look at what Alex told the friend afterward.', es: '¡Buen intento! Mira lo que Alex le contó al amigo después.' },
+        why: { en: 'Yes! Being called a baby worried Alex, but Alex still said no.', es: '¡Sí! A Alex le preocupaba que le dijeran bebé, pero aun así dijo que no.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex said, “I almost gave in because I didn’t want to be called a baby.”', es: 'Alex dijo: “Casi cedí porque no quería que me dijeran bebé.”' },
+            { icon: '😂', en: 'Alex laughed along with the group.', es: 'Alex se rió con el grupo.' },
+            { icon: '🚪', en: 'Alex left the party right away.', es: 'Alex se fue de la fiesta enseguida.' },
+          ],
+          hint: { en: 'Look at Alex’s words to the friend.', es: 'Mira las palabras de Alex al amigo.' },
+          why: { en: 'Right! “I almost gave in” shows how strong the pressure felt.', es: '¡Correcto! “Casi cedí” muestra lo fuerte que se sentía la presión.' } } },
+    ],
+    recap: [
+      { kind: 'infer', look: 5,
+        q: { en: 'The friend asked, “I saw what happened, are you okay?” What does that show about the friend?', es: 'El amigo preguntó: “Vi lo que pasó, ¿estás bien?” ¿Qué muestra eso del amigo?' },
+        choices: [
+          { ok: true, icon: '💛', en: 'The friend cared about Alex', es: 'Que el amigo se preocupaba por Alex' },
+          { icon: '😏', en: 'The friend was part of the teasing', es: 'Que el amigo era parte de las burlas' },
+          { icon: '🚶', en: 'The friend wanted to leave the party', es: 'Que el amigo quería irse de la fiesta' },
+        ],
+        hint: { en: 'Good try! Think about why someone asks “are you okay?”', es: '¡Buen intento! Piensa en por qué alguien pregunta “¿estás bien?”' },
+        why: { en: 'Yes! Checking in shows the friend cared. Finding a trusted person nearby helped Alex.', es: '¡Sí! Preguntar muestra que el amigo se preocupaba. Buscar a una persona de confianza cerca ayudó a Alex.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '✋', en: 'A calm, firm no works, even when others tease', es: 'Un no calmado y firme funciona, aunque otros se burlen' },
+          { icon: '🎉', en: 'Parties are never fun', es: 'Las fiestas nunca son divertidas' },
+          { icon: '🧑‍🏫', en: 'Only grown-ups can say no', es: 'Solo los adultos pueden decir que no' },
+        ],
+        hint: { en: 'Good try! Think about how Alex said no, and what happened next.', es: '¡Buen intento! Piensa en cómo dijo que no Alex, y en lo que pasó después.' },
+        why: { en: 'Yes! Phrases like “don’t be a baby” are a tactic, not a real reason. Alex stayed calm and the moment passed.', es: '¡Sí! Frases como “no seas bebé” son una táctica, no una razón real. Alex se mantuvo tranquilo y el momento pasó.' } },
+    ] },
+] };

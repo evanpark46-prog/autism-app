@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Home Safety".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/home-safety.js (0-based). */
+BOOK_QUESTIONS['home-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the doorbell and the stairs ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Someone Alex doesn’t know is at the door! What do you think Alex will do?', es: '¡Alguien que Alex no conoce está en la puerta! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🧑', en: 'Get a grown-up', es: 'Buscar a un adulto' },
+          { icon: '🧸', en: 'Keep playing with toys', es: 'Seguir jugando con los juguetes' },
+        ],
+        clueWhy: { en: 'Good thinking! A grown-up can take care of the door.', es: '¡Bien pensado! Un adulto se puede encargar de la puerta.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 1, look: 0,
+        q: { en: 'Alex saw someone “unfamiliar” outside. What does unfamiliar mean?', es: 'Alex vio a alguien “desconocido” afuera. ¿Qué quiere decir desconocido?' },
+        choices: [
+          { ok: true, icon: '❓', en: 'Someone Alex does not know', es: 'Alguien que Alex no conoce' },
+          { icon: '🤗', en: 'Alex’s best friend', es: 'El mejor amigo de Alex' },
+        ],
+        hint: { en: 'Good try! Look at the next page. It says it another way.', es: '¡Buen intento! Mira la página siguiente. Lo dice de otra forma.' },
+        why: { en: 'Yes! Unfamiliar means someone Alex doesn’t know.', es: '¡Sí! Desconocido quiere decir alguien que Alex no conoce.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did the grown-up feel?', es: '¿Cómo se sintió el adulto?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Glad', es: 'Contento' },
+          { icon: '😠', en: 'Mad', es: 'Enojado' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up said.', es: '¡Buen intento! Mira lo que dijo el adulto.' },
+        why: { en: 'Yes! The grown-up said, “Good thing you didn’t open the door.”', es: '¡Sí! El adulto dijo: “Qué bueno que no abriste la puerta.”' } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why did Alex want to walk instead of race?', es: '¿Por qué Alex quería caminar en vez de echar una carrera?' },
+        choices: [
+          { ok: true, icon: '🪜', en: 'To be safe near the stairs', es: 'Para estar seguro cerca de las escaleras' },
+          { icon: '😴', en: 'Alex was too sleepy', es: 'Alex tenía mucho sueño' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said.', es: '¡Buen intento! Mira lo que dijo Alex.' },
+        why: { en: 'Yes! Alex said, “Let’s walk carefully instead, especially near the stairs.”', es: '¡Sí! Alex dijo: “Mejor caminemos con cuidado, especialmente cerca de las escaleras.”' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after Alex got a grown-up?', es: '¿Qué pasó después de que Alex buscó a un adulto?' },
+        choices: [
+          { ok: true, icon: '🚪', en: 'The grown-up took care of the door', es: 'El adulto se encargó de la puerta' },
+          { icon: '🛝', en: 'Alex went outside to play', es: 'Alex salió a jugar' },
+        ],
+        hint: { en: 'Good try! Alex stayed inside.', es: '¡Buen intento! Alex se quedó adentro.' },
+        why: { en: 'Yes! The grown-up handled the door, and Alex stayed safely inside.', es: '¡Sí! El adulto se encargó de la puerta, y Alex se quedó seguro adentro.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Make careful choices to stay safe at home', es: 'Toma decisiones cuidadosas para estar seguro en casa' },
+          { icon: '🏃', en: 'Play tag in the kitchen', es: 'Juega a la mancha en la cocina' },
+        ],
+        hint: { en: 'Good try! Think about the door and the stairs.', es: '¡Buen intento! Piensa en la puerta y las escaleras.' },
+        why: { en: 'Yes! Alex got a grown-up for the door and walked carefully by the stairs.', es: '¡Sí! Alex buscó a un adulto para la puerta y caminó con cuidado cerca de las escaleras.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): cooking with a big sibling ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was the older sibling about to do?', es: '¿Qué estaba a punto de hacer el hermano mayor?' },
+        choices: [
+          { ok: true, icon: '🍳', en: 'Cook on the stove without a parent knowing', es: 'Cocinar en la estufa sin que un padre lo supiera' },
+          { icon: '📚', en: 'Do homework', es: 'Hacer la tarea' },
+          { icon: '📺', en: 'Watch TV', es: 'Ver televisión' },
+        ],
+        hint: { en: 'Good try! Look at what Alex noticed.', es: '¡Buen intento! Mira lo que notó Alex.' },
+        why: { en: 'Yes! The sibling was going to use the stove, and no parent knew.', es: '¡Sí! El hermano iba a usar la estufa, y ningún padre lo sabía.' } },
+      { kind: 'predict', after: 2, reveal: 3,
+        q: { en: 'Alex said, “Let’s text her to check first.” What do you predict will happen?', es: 'Alex dijo: “Mejor mandémosle un mensaje para consultar primero.” ¿Qué predices que pasará?' },
+        choices: [
+          { clue: true, icon: '📱', en: 'The sibling texts Mom', es: 'El hermano le manda un mensaje a mamá' },
+          { icon: '🍳', en: 'The sibling cooks anyway', es: 'El hermano cocina de todos modos' },
+          { icon: '🎮', en: 'They forget about cooking and play a game', es: 'Se olvidan de cocinar y juegan un juego' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex gave a good idea, and big siblings can listen.', es: '¡Bien pensado! Alex dio una buena idea, y los hermanos mayores pueden escuchar.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The parent gave “safety reminders.” What is a reminder?', es: 'El padre dio “recordatorios de seguridad”. ¿Qué es un recordatorio?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'Something that helps you remember', es: 'Algo que te ayuda a recordar' },
+          { icon: '🏆', en: 'A prize', es: 'Un premio' },
+          { icon: '📖', en: 'A recipe', es: 'Una receta' },
+        ],
+        hint: { en: 'Good try! Look inside the word: remind.', es: '¡Buen intento! Mira dentro de la palabra: recordar.' },
+        why: { en: 'Yes! The parent helped them remember how to cook safely.', es: '¡Sí! El padre les ayudó a recordar cómo cocinar de forma segura.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Alex feel about having to ask?', es: '¿Cómo se sentía Alex por tener que preguntar?' },
+        choices: [
+          { ok: true, icon: '🤔', en: 'Not sure why they needed to', es: 'Sin entender por qué tenían que hacerlo' },
+          { icon: '😱', en: 'Scared of the stove', es: 'Con miedo de la estufa' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+        ],
+        hint: { en: 'Good try! Look at Alex’s question.', es: '¡Buen intento! Mira la pregunta de Alex.' },
+        why: { en: 'Yes! Alex wondered why they had to ask. The answer: it is a safety habit at any age.', es: '¡Sí! Alex se preguntaba por qué tenían que preguntar. La respuesta: es un hábito de seguridad a cualquier edad.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Alex asked, “Why did we even need to ask, since we’re not little kids?”', es: 'Alex preguntó: “¿Por qué tuvimos que preguntar, si ya no somos tan pequeños?”' },
+            { icon: '🏃', en: 'Alex ran out of the kitchen.', es: 'Alex salió corriendo de la cocina.' },
+            { icon: '🛏️', en: 'Alex went to take a nap.', es: 'Alex se fue a dormir una siesta.' },
+          ],
+          hint: { en: 'Look at what Alex asked.', es: 'Mira lo que preguntó Alex.' },
+          why: { en: 'Right! Alex’s question shows what Alex was wondering.', es: '¡Correcto! La pregunta de Alex muestra lo que se preguntaba.' } } },
+    ],
+    recap: [
+      { kind: 'cause', look: 4,
+        q: { en: 'Why does using the stove usually need a parent’s okay?', es: '¿Por qué usar la estufa usualmente necesita el visto bueno de un padre?' },
+        choices: [
+          { ok: true, icon: '🔥', en: 'Stoves can cause burns or fire', es: 'Las estufas pueden causar quemaduras o incendios' },
+          { icon: '😋', en: 'So the food tastes better', es: 'Para que la comida sepa mejor' },
+          { icon: '📱', en: 'Because parents like getting texts', es: 'Porque a los padres les gustan los mensajes' },
+        ],
+        hint: { en: 'Good try! Think about the real risks.', es: '¡Buen intento! Piensa en los riesgos reales.' },
+        why: { en: 'Yes! Burns and fire are real risks, so checking in makes sense.', es: '¡Sí! Las quemaduras y los incendios son riesgos reales, así que consultar tiene sentido.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '✅', en: 'Checking in about the stove is a smart habit at any age', es: 'Consultar sobre la estufa es un hábito inteligente a cualquier edad' },
+          { icon: '🙅', en: 'Big kids never need to ask', es: 'Los niños grandes nunca tienen que preguntar' },
+          { icon: '👩‍🍳', en: 'Only parents can ever cook', es: 'Solo los padres pueden cocinar' },
+        ],
+        hint: { en: 'Good try! They did get to cook. Think about what they did first.', es: '¡Buen intento! Sí pudieron cocinar. Piensa en lo que hicieron primero.' },
+        why: { en: 'Yes! They checked first, and then cooked together safely.', es: '¡Sí! Primero consultaron, y después cocinaron juntos de forma segura.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): a small fire on the stove ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'Alex was home alone “with permission.” What does that mean?', es: 'Alex estaba solo en casa “con permiso”. ¿Qué quiere decir eso?' },
+        choices: [
+          { ok: true, icon: '👍', en: 'A parent said it was okay', es: 'Un padre dijo que estaba bien' },
+          { icon: '🤫', en: 'Alex snuck home', es: 'Alex llegó a casa a escondidas' },
+          { icon: '🧑‍🍼', en: 'A babysitter was there', es: 'Había una niñera' },
+        ],
+        hint: { en: 'Good try! Permission means someone said yes.', es: '¡Buen intento! Permiso quiere decir que alguien dijo que sí.' },
+        why: { en: 'Yes! Alex was allowed to be home alone for a while.', es: '¡Sí! Alex tenía permiso para estar solo en casa un rato.' } },
+      { kind: 'recall', after: 1, look: 0,
+        q: { en: 'Where did the small fire start?', es: '¿Dónde empezó el pequeño incendio?' },
+        choices: [
+          { ok: true, icon: '🍳', en: 'On the stove', es: 'En la estufa' },
+          { icon: '🪵', en: 'In the fireplace', es: 'En la chimenea' },
+          { icon: '🚗', en: 'In the garage', es: 'En el garaje' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! Something left on the stove started the fire.', es: '¡Sí! Algo que quedó en la estufa empezó el incendio.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Alex thought, “I know how to turn off this burner safely.” Why does that matter?', es: 'Alex pensó: “Sé cómo apagar esta hornilla de forma segura.” ¿Por qué importa eso?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'Alex only acted because it was simple and Alex knew how', es: 'Alex solo actuó porque era simple y sabía cómo hacerlo' },
+          { icon: '🦸', en: 'Alex wanted to show off', es: 'Alex quería presumir' },
+          { icon: '📵', en: 'Alex did not want to call anyone', es: 'Alex no quería llamar a nadie' },
+        ],
+        hint: { en: 'Good try! Think about knowing your limits.', es: '¡Buen intento! Piensa en conocer tus límites.' },
+        why: { en: 'Yes! Act only if it is simple and safe and you know how. If unsure, get out and call 911.', es: '¡Sí! Actúa solo si es simple y seguro y sabes cómo. Si tienes dudas, sal y llama al 911.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the parent feel about Alex’s call?', es: '¿Cómo se sintió el padre con la llamada de Alex?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Glad', es: 'Contento' },
+          { icon: '😒', en: 'Annoyed', es: 'Fastidiado' },
+          { icon: '😠', en: 'Angry about the stove', es: 'Enojado por la estufa' },
+        ],
+        hint: { en: 'Good try! Look at the parent’s first words.', es: '¡Buen intento! Mira las primeras palabras del padre.' },
+        why: { en: 'Yes! The parent was glad Alex called, even though the fire was already out.', es: '¡Sí! El padre se alegró de que Alex llamara, aunque el fuego ya se había apagado.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The parent said, “I’m glad you called to tell me, even though it was already out.”', es: 'El padre dijo: “Me alegra que me llamaras para contarme, aunque ya se había apagado.”' },
+            { icon: '📵', en: 'The parent hung up fast.', es: 'El padre colgó rápido.' },
+            { icon: '🔇', en: 'The parent did not answer.', es: 'El padre no contestó.' },
+          ],
+          hint: { en: 'Look at what the parent said.', es: 'Mira lo que dijo el padre.' },
+          why: { en: 'Right! The parent’s words show the feeling.', es: '¡Correcto! Las palabras del padre muestran lo que sentía.' } } },
+    ],
+    recap: [
+      { kind: 'cause', look: 6,
+        q: { en: 'Why can water make some kitchen fires worse?', es: '¿Por qué el agua puede empeorar algunos incendios de cocina?' },
+        choices: [
+          { ok: true, icon: '💦', en: 'Water can spread a grease fire', es: 'El agua puede esparcir un incendio de grasa' },
+          { icon: '🧊', en: 'Water is too cold', es: 'El agua está muy fría' },
+          { icon: '🫧', en: 'Water makes bubbles', es: 'El agua hace burbujas' },
+        ],
+        hint: { en: 'Good try! Look for the word “grease.”', es: '¡Buen intento! Busca la palabra “grasa”.' },
+        why: { en: 'Yes! Water can spread a grease fire instead of smothering it.', es: '¡Sí! El agua puede esparcir un incendio de grasa en lugar de sofocarlo.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What does this story teach?', es: '¿Qué enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '📞', en: 'You’re never wrong for calling, even if things turn out fine', es: 'Nunca te equivocas por llamar, aunque todo termine bien' },
+          { icon: '🔥', en: 'Only call if the fire is still burning', es: 'Solo llama si el fuego sigue encendido' },
+          { icon: '⚠️', en: 'Calling means you are in trouble', es: 'Llamar quiere decir que estás en problemas' },
+        ],
+        hint: { en: 'Good try! Think about what the parent said.', es: '¡Buen intento! Piensa en lo que dijo el padre.' },
+        why: { en: 'Yes! Calling is always okay. Grown-ups want to know.', es: '¡Sí! Llamar siempre está bien. Los adultos quieren saber.' } },
+    ] },
+] };

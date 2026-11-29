@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Knowing My Rights".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/rights-safety.js (0-based). */
+BOOK_QUESTIONS['rights-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): a turn to share ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The group keeps talking over Alex. What do you think Alex will do?', es: 'El grupo sigue hablando sin dejar que Alex termine. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🙋', en: 'Ask to finish the idea', es: 'Pedir terminar su idea' },
+          { icon: '🚶', en: 'Walk out of the room', es: 'Salir del salón' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex had an idea to share.', es: '¡Bien pensado! Alex tenía una idea para compartir.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 1, look: 0,
+        q: { en: 'What did Alex do to share an idea?', es: '¿Qué hizo Alex para compartir una idea?' },
+        choices: [
+          { ok: true, icon: '✋', en: 'Raised a hand', es: 'Levantó la mano' },
+          { icon: '🎵', en: 'Sang a song', es: 'Cantó una canción' },
+        ],
+        hint: { en: 'Good try! Look at the first page again.', es: '¡Buen intento! Mira otra vez la primera página.' },
+        why: { en: 'Yes! Alex raised a hand to share an idea.', es: '¡Sí! Alex levantó la mano para compartir una idea.' } },
+      { kind: 'cause', after: 2, look: 2,
+        q: { en: 'Why did the classmate say, “Wait, let Alex finish talking!”?', es: '¿Por qué el compañero dijo: “¡Esperen, dejen que Alex termine de hablar!”?' },
+        choices: [
+          { ok: true, icon: '👂', en: 'So Alex could finish the idea', es: 'Para que Alex pudiera terminar su idea' },
+          { icon: '🛝', en: 'To go out and play', es: 'Para salir a jugar' },
+        ],
+        hint: { en: 'Good try! Look at what the classmate said.', es: '¡Buen intento! Mira lo que dijo el compañero.' },
+        why: { en: 'Yes! The classmate wanted the group to let Alex finish.', es: '¡Sí! El compañero quería que el grupo dejara terminar a Alex.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The teacher made sure everyone got a “turn.” What is a turn?', es: 'La maestra se aseguró de que todos tuvieran un “turno”. ¿Qué es un turno?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Your time to talk or play', es: 'Tu momento para hablar o jugar' },
+          { icon: '🌀', en: 'A spin in a circle', es: 'Una vuelta en círculo' },
+        ],
+        hint: { en: 'Good try! Think about sharing ideas one at a time.', es: '¡Buen intento! Piensa en compartir ideas uno a la vez.' },
+        why: { en: 'Yes! A turn is your time. Everyone got a turn to share, even Alex.', es: '¡Sí! Un turno es tu momento. Todos tuvieron un turno para compartir, también Alex.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened first?', es: '¿Qué pasó primero?' },
+        choices: [
+          { ok: true, icon: '✋', en: 'Alex raised a hand', es: 'Alex levantó la mano' },
+          { icon: '🧑‍🏫', en: 'The teacher gave everyone a turn', es: 'La maestra les dio un turno a todos' },
+        ],
+        hint: { en: 'Good try! Think about how the story started.', es: '¡Buen intento! Piensa en cómo empezó el cuento.' },
+        why: { en: 'Yes! First Alex raised a hand. Later the teacher made sure everyone got a turn.', es: '¡Sí! Primero Alex levantó la mano. Después la maestra se aseguró de que todos tuvieran un turno.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '📣', en: 'Every kid has the right to be heard', es: 'Todo niño tiene el derecho de ser escuchado' },
+          { icon: '🔊', en: 'Only loud kids get heard', es: 'Solo escuchan a los niños que gritan' },
+        ],
+        hint: { en: 'Good try! Think about what the teacher did for everyone.', es: '¡Buen intento! Piensa en lo que hizo la maestra por todos.' },
+        why: { en: 'Yes! Every kid has the right to a voice, and that includes Alex.', es: '¡Sí! Todo niño tiene el derecho a una voz, y eso incluye a Alex.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): sitting out without a reason ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What kept happening to Alex?', es: '¿Qué le seguía pasando a Alex?' },
+        choices: [
+          { ok: true, icon: '🪑', en: 'The coach made Alex sit out, with no reason given', es: 'El entrenador hacía que Alex se quedara sentado, sin dar una razón' },
+          { icon: '🏅', en: 'The coach made Alex team captain', es: 'El entrenador nombraba a Alex capitán del equipo' },
+          { icon: '🌧️', en: 'The games kept getting rained out', es: 'Los juegos se cancelaban por la lluvia' },
+        ],
+        hint: { en: 'Good try! Look at what the coach kept doing.', es: '¡Buen intento! Mira lo que el entrenador seguía haciendo.' },
+        why: { en: 'Yes! The coach kept making Alex sit out without ever explaining why.', es: '¡Sí! El entrenador seguía haciendo que Alex se quedara sentado sin nunca explicar por qué.' } },
+      { kind: 'feeling', after: 1, look: 1,
+        q: { en: 'How did sitting out feel to Alex?', es: '¿Cómo se sentía para Alex quedarse sentado?' },
+        choices: [
+          { ok: true, icon: '⚖️', en: 'It did not feel fair', es: 'No se sentía justo' },
+          { icon: '😄', en: 'It felt like fun', es: 'Se sentía divertido' },
+          { icon: '😌', en: 'It felt restful', es: 'Se sentía como un descanso' },
+        ],
+        hint: { en: 'Good try! Look at what Alex was thinking.', es: '¡Buen intento! Mira lo que Alex estaba pensando.' },
+        why: { en: 'Yes! Alex did not understand why, and it did not feel fair.', es: '¡Sí! Alex no entendía por qué, y no se sentía justo.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📖', en: 'The page says “it doesn’t feel fair.”', es: 'La página dice “no se siente justo”.' },
+            { icon: '😆', en: 'Alex laughed on the bench.', es: 'Alex se rió en la banca.' },
+            { icon: '🧃', en: 'Alex asked for a juice box.', es: 'Alex pidió un jugo.' },
+          ],
+          hint: { en: 'Look at what Alex was thinking.', es: 'Mira lo que Alex estaba pensando.' },
+          why: { en: 'Right! The words on the page tell us how it felt.', es: '¡Correcto! Las palabras de la página nos dicen cómo se sentía.' } } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex asked the coach “respectfully.” What does respectfully mean?', es: 'Alex le preguntó al entrenador “respetuosamente”. ¿Qué quiere decir respetuosamente?' },
+        choices: [
+          { ok: true, icon: '🙂', en: 'In a calm, polite way', es: 'De forma tranquila y amable' },
+          { icon: '😡', en: 'In a loud, angry way', es: 'De forma fuerte y enojada' },
+          { icon: '🤫', en: 'In a secret way', es: 'De forma secreta' },
+        ],
+        hint: { en: 'Good try! Look at how Alex asked the question.', es: '¡Buen intento! Mira cómo hizo Alex la pregunta.' },
+        why: { en: 'Yes! Alex said, “Coach, can you help me understand why I keep sitting out?” That is calm and polite.', es: '¡Sí! Alex dijo: “Entrenador, ¿me puede ayudar a entender por qué sigo sin jugar?” Eso es tranquilo y amable.' } },
+      { kind: 'infer', after: 3, look: 3,
+        q: { en: 'After the parent talked with the coach, things became “clearer and fairer.” What does that tell you?', es: 'Después de que el padre habló con el entrenador, las cosas se volvieron “más claras y justas”. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '💡', en: 'Asking and telling a parent helped fix the problem', es: 'Que preguntar y contarle a un padre ayudó a arreglar el problema' },
+          { icon: '🚪', en: 'Alex left the team', es: 'Que Alex dejó el equipo' },
+          { icon: '🔁', en: 'Nothing changed at all', es: 'Que nada cambió' },
+        ],
+        hint: { en: 'Good try! Think about what “fairer” means.', es: '¡Buen intento! Piensa en lo que quiere decir “más justas”.' },
+        why: { en: 'Yes! Alex spoke up, the grown-ups talked, and things got better.', es: '¡Sí! Alex habló, los adultos conversaron, y las cosas mejoraron.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 3,
+        q: { en: 'What happened after Alex told a parent?', es: '¿Qué pasó después de que Alex le contó a un padre?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'The parent talked with the coach', es: 'El padre habló con el entrenador' },
+          { icon: '🏆', en: 'The team won a trophy', es: 'El equipo ganó un trofeo' },
+          { icon: '🏠', en: 'Alex stayed home from practice', es: 'Alex se quedó en casa sin ir a la práctica' },
+        ],
+        hint: { en: 'Good try! Look at what the parent did.', es: '¡Buen intento! Mira lo que hizo el padre.' },
+        why: { en: 'Yes! The parent talked with the coach, and things became clearer and fairer.', es: '¡Sí! El padre habló con el entrenador, y las cosas se volvieron más claras y justas.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '❓', en: 'It’s okay to ask “why” respectfully when something feels unfair', es: 'Está bien preguntar “por qué” respetuosamente cuando algo se siente injusto' },
+          { icon: '📢', en: 'Yelling is the best way to be heard', es: 'Gritar es la mejor forma de que te escuchen' },
+          { icon: '⚽', en: 'Sports are only for the best players', es: 'Los deportes son solo para los mejores jugadores' },
+        ],
+        hint: { en: 'Good try! Think about how Alex asked the coach.', es: '¡Buen intento! Piensa en cómo Alex le preguntó al entrenador.' },
+        why: { en: 'Yes! Asking “why” respectfully is a healthy, reasonable thing to do.', es: '¡Sí! Preguntar “por qué” respetuosamente es algo saludable y razonable.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): rights at home, too ----------
+  { questions: [
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'A family member “dismisses” Alex’s feelings. What does dismiss mean here?', es: 'Un familiar “descarta” los sentimientos de Alex. ¿Qué quiere decir descartar aquí?' },
+        choices: [
+          { ok: true, icon: '🤚', en: 'To treat something as not important', es: 'Tratar algo como si no fuera importante' },
+          { icon: '👂', en: 'To listen very carefully', es: 'Escuchar con mucha atención' },
+          { icon: '📝', en: 'To write something down', es: 'Escribir algo' },
+        ],
+        hint: { en: 'Good try! Look at what the family member calls Alex’s feelings.', es: '¡Buen intento! Mira cómo llama el familiar a los sentimientos de Alex.' },
+        why: { en: 'Yes! Calling feelings “not a big deal” treats them as unimportant.', es: '¡Sí! Decir “no es gran cosa” de los sentimientos los trata como si no importaran.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'What does the family member’s answer show?', es: '¿Qué muestra la respuesta del familiar?' },
+        choices: [
+          { ok: true, icon: '💭', en: 'The family member had not known how much it hurt', es: 'Que el familiar no sabía cuánto dolía' },
+          { icon: '🙉', en: 'The family member did not want to listen', es: 'Que el familiar no quería escuchar' },
+          { icon: '😠', en: 'The family member was angry at Alex', es: 'Que el familiar estaba enojado con Alex' },
+        ],
+        hint: { en: 'Good try! Look at what the family member said.', es: '¡Buen intento! Mira lo que dijo el familiar.' },
+        why: { en: 'Yes! Calmly naming the feeling helped the family member understand.', es: '¡Sí! Nombrar el sentimiento con calma ayudó al familiar a entender.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'The family member said, “I didn’t realize that’s how it felt.”', es: 'El familiar dijo: “No me di cuenta de que se sentía así.”' },
+            { icon: '🚪', en: 'The family member left the room.', es: 'El familiar salió del cuarto.' },
+            { icon: '📺', en: 'The family member turned on the TV.', es: 'El familiar prendió la tele.' },
+          ],
+          hint: { en: 'Look at what the family member said.', es: 'Mira lo que dijo el familiar.' },
+          why: { en: 'Right! “I didn’t realize” means the family member had not known.', es: '¡Correcto! “No me di cuenta” quiere decir que el familiar no lo sabía.' } } },
+      { kind: 'cause', after: 3, look: 3,
+        q: { en: 'Why did Alex also talk to a school counselor?', es: '¿Por qué Alex también habló con un consejero escolar?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'Things did not fully change right away', es: 'Las cosas no cambiaron completamente de inmediato' },
+          { icon: '📚', en: 'Alex needed help with homework', es: 'Alex necesitaba ayuda con la tarea' },
+          { icon: '🎒', en: 'Alex lost a backpack at school', es: 'Alex perdió la mochila en la escuela' },
+        ],
+        hint: { en: 'Good try! Look at what happened after Alex explained the feeling.', es: '¡Buen intento! Mira lo que pasó después de que Alex explicó el sentimiento.' },
+        why: { en: 'Yes! It did not fully change right away, so Alex got ongoing support from the counselor.', es: '¡Sí! No cambió completamente de inmediato, así que Alex recibió apoyo continuo del consejero.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did the counselor feel when Alex came to talk?', es: '¿Cómo se sintió el consejero cuando Alex vino a hablar?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Glad Alex came', es: 'Contento de que Alex viniera' },
+          { icon: '😒', en: 'Bothered by the visit', es: 'Molesto por la visita' },
+          { icon: '🥱', en: 'Bored by the problem', es: 'Aburrido con el problema' },
+        ],
+        hint: { en: 'Good try! Look at the counselor’s words.', es: '¡Buen intento! Mira las palabras del consejero.' },
+        why: { en: 'Yes! The counselor said, “I’m glad you talked to me about this too.”', es: '¡Sí! El consejero dijo: “Me alegra que también hablaras conmigo sobre esto.”' } },
+    ],
+    recap: [
+      { kind: 'recall', look: 0,
+        q: { en: 'Which right was on the Kids’ Bill of Rights?', es: '¿Qué derecho estaba en la Declaración de Derechos de los Niños?' },
+        choices: [
+          { ok: true, icon: '📣', en: 'Having a voice', es: 'Tener voz' },
+          { icon: '🍭', en: 'Getting a treat every day', es: 'Recibir un dulce todos los días' },
+          { icon: '🏆', en: 'Always winning', es: 'Ganar siempre' },
+        ],
+        hint: { en: 'Good try! Look at the list Alex learned about at school.', es: '¡Buen intento! Mira la lista que Alex aprendió en la escuela.' },
+        why: { en: 'Yes! The list named safety, respect, being yourself, having a voice, and childhood.', es: '¡Sí! La lista mencionaba seguridad, respeto, ser tú mismo, tener voz, y la niñez.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'A friend says there’s no point telling a counselor, since it’s just a family thing. What does this story teach?', es: 'Un amigo dice que no tiene sentido hablar de esto con un consejero, ya que es solo un asunto familiar. ¿Qué enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Rights apply everywhere, including at home', es: 'Los derechos aplican en todos lados, incluyendo en casa' },
+          { icon: '🤐', en: 'Family problems must stay a secret', es: 'Los problemas de familia deben ser secreto' },
+          { icon: '🏫', en: 'Counselors only help with schoolwork', es: 'Los consejeros solo ayudan con las tareas' },
+        ],
+        hint: { en: 'Good try! Think about what Alex learned about rights.', es: '¡Buen intento! Piensa en lo que Alex aprendió sobre los derechos.' },
+        why: { en: 'Yes! Rights are not just for school. It is okay to get another trusted adult’s help with a family pattern.', es: '¡Sí! Los derechos no son solo para la escuela. Está bien pedir ayuda a otro adulto de confianza con un patrón en la familia.' } },
+    ] },
+] };

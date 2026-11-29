@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Staying With My Safe Adult".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/elopement-safety.js (0-based). */
+BOOK_QUESTIONS['elopement-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the balloons at the grocery store ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex wants to see the big balloons! What do you think Alex will do?', es: '¡Alex quiere ver los globos grandes! ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🙋', en: 'Ask Mom first', es: 'Preguntarle primero a Mamá' },
+          { icon: '🍪', en: 'Ask for a snack', es: 'Pedir una merienda' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex is with Mom, so Alex can check with Mom.', es: '¡Bien pensado! Alex está con Mamá, así que puede preguntarle a Mamá.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Mom say when Alex asked?', es: '¿Qué dijo Mamá cuando Alex le preguntó?' },
+        choices: [
+          { ok: true, icon: '👣', en: '“Sure, let’s walk over together.”', es: '“Claro, vamos caminando juntos.”' },
+          { icon: '✋', en: '“No, not today.”', es: '“No, hoy no.”' },
+        ],
+        hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo Mamá.' },
+        why: { en: 'Yes! Mom said yes, and they walked over together.', es: '¡Sí! Mamá dijo que sí, y caminaron juntos.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'After Mom said yes, what did they do next?', es: 'Después de que Mamá dijo que sí, ¿qué hicieron?' },
+        choices: [
+          { ok: true, icon: '🎈', en: 'Walked to the balloons together', es: 'Caminaron juntos hacia los globos' },
+          { icon: '🏠', en: 'Went home', es: 'Se fueron a casa' },
+        ],
+        hint: { en: 'Good try! Look at where they walked.', es: '¡Buen intento! Mira adónde caminaron.' },
+        why: { en: 'Yes! They walked to the balloons together.', es: '¡Sí! Caminaron juntos hacia los globos.' } },
+      { kind: 'cause', after: 5, look: 3,
+        q: { en: 'Why did Alex tell Mom before going to the next aisle?', es: '¿Por qué Alex le avisó a Mamá antes de ir al siguiente pasillo?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'So Mom can always see Alex', es: 'Para que Mamá siempre pueda ver a Alex' },
+          { icon: '🍭', en: 'To get a treat', es: 'Para recibir un dulce' },
+        ],
+        hint: { en: 'Good try! Look at Mom’s rule.', es: '¡Buen intento! Mira la regla de Mamá.' },
+        why: { en: 'Yes! Mom’s rule is to always stay where Mom can see Alex.', es: '¡Sí! La regla de Mamá es siempre quedarse donde Mamá pueda ver a Alex.' } },
+    ],
+    recap: [
+      { kind: 'feeling', look: 0,
+        q: { en: 'How did Alex feel when Alex saw the balloons?', es: '¿Cómo se sintió Alex cuando vio los globos?' },
+        choices: [
+          { ok: true, icon: '🤩', en: 'Excited', es: 'Emocionado' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+        ],
+        hint: { en: 'Good try! Look at what Alex wanted to do.', es: '¡Buen intento! Mira lo que Alex quería hacer.' },
+        why: { en: 'Yes! Alex wanted to run over and look right away. That is excited!', es: '¡Sí! Alex quería correr a verlos de inmediato. ¡Eso es estar emocionado!' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Ask your grown-up before you go', es: 'Pregúntale a tu adulto antes de ir' },
+          { icon: '💨', en: 'Go fast so you don’t miss things', es: 'Ve rápido para no perderte nada' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did each time.', es: '¡Buen intento! Piensa en lo que hizo Alex cada vez.' },
+        why: { en: 'Yes! Alex checked with Mom first, even for a quick trip.', es: '¡Sí! Alex le avisó primero a Mamá, aunque fuera algo rápido.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): the trail at the park ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex wants to explore the trail, but Dad is not close by. What do you think Alex will do?', es: 'Alex quiere explorar el sendero, pero Papá no está cerca. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🔍', en: 'Stop and find Dad first', es: 'Detenerse y buscar primero a Papá' },
+          { icon: '🛝', en: 'Go play on the swings', es: 'Ir a jugar en los columpios' },
+          { icon: '🌳', en: 'Take a nap under a tree', es: 'Tomar una siesta bajo un árbol' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex noticed Dad was not close, and that is a big clue.', es: '¡Bien pensado! Alex notó que Papá no estaba cerca, y esa es una gran pista.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex ask Dad?', es: '¿Qué le preguntó Alex a Papá?' },
+        choices: [
+          { ok: true, icon: '🥾', en: '“Can we check out that trail together?”', es: '“¿Podemos explorar ese sendero juntos?”' },
+          { icon: '🏠', en: '“Can we go home now?”', es: '“¿Podemos irnos a casa ya?”' },
+          { icon: '🍎', en: '“Can I have a snack?”', es: '“¿Me das una merienda?”' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said out loud.', es: '¡Buen intento! Mira lo que Alex dijo en voz alta.' },
+        why: { en: 'Yes! Alex asked to check out the trail together.', es: '¡Sí! Alex pidió explorar el sendero juntos.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'Alex and Dad “explore” the trail. What does explore mean?', es: 'Alex y Papá “exploran” el sendero. ¿Qué quiere decir explorar?' },
+        choices: [
+          { ok: true, icon: '🧭', en: 'Go and look around to see what is there', es: 'Ir y mirar alrededor para ver qué hay' },
+          { icon: '🧹', en: 'Clean it up', es: 'Limpiarlo' },
+          { icon: '🏁', en: 'Run a race on it', es: 'Hacer una carrera en él' },
+        ],
+        hint: { en: 'Good try! Think about why a new trail looks fun.', es: '¡Buen intento! Piensa en por qué un sendero nuevo se ve divertido.' },
+        why: { en: 'Yes! To explore is to look around a new place, and Alex and Dad did it together.', es: '¡Sí! Explorar es mirar un lugar nuevo, y Alex y Papá lo hicieron juntos.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'How did Dad feel when Dad could not see Alex for a second?', es: '¿Cómo se sintió Papá cuando no pudo ver a Alex por un segundo?' },
+        choices: [
+          { ok: true, icon: '😟', en: 'Worried', es: 'Preocupado' },
+          { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
+          { icon: '😂', en: 'Silly', es: 'Bromista' },
+        ],
+        hint: { en: 'Good try! Look at what Dad said.', es: '¡Buen intento! Mira lo que dijo Papá.' },
+        why: { en: 'Yes! Dad was worried when Alex was out of sight.', es: '¡Sí! Papá se preocupó cuando no veía a Alex.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Dad said, “Oh no, I couldn’t see you for a second!”', es: 'Papá dijo: “¡No pude verte por un segundo!”' },
+            { icon: '😄', en: 'Dad laughed and kept walking.', es: 'Papá se rio y siguió caminando.' },
+            { icon: '🥪', en: 'Dad said it was time for lunch.', es: 'Papá dijo que era hora de almorzar.' },
+          ],
+          hint: { en: 'Look at what Dad said.', es: 'Mira lo que dijo Papá.' },
+          why: { en: 'Right! Dad’s words show how he felt.', es: '¡Correcto! Las palabras de Papá muestran cómo se sentía.' } } },
+    ],
+    recap: [
+      { kind: 'cause', look: 5,
+        q: { en: 'Why did Alex stop right where Alex was?', es: '¿Por qué Alex se detuvo justo donde estaba?' },
+        choices: [
+          { ok: true, icon: '🔎', en: 'So Dad could find Alex', es: 'Para que Papá pudiera encontrar a Alex' },
+          { icon: '🐦', en: 'To look at a bird', es: 'Para mirar un pájaro' },
+          { icon: '🥱', en: 'Alex was too tired to walk', es: 'Alex estaba muy cansado para caminar' },
+        ],
+        hint: { en: 'Good try! Look at what Alex told Dad.', es: '¡Buen intento! Mira lo que Alex le dijo a Papá.' },
+        why: { en: 'Yes! Alex said, “I stopped right where I was so you could find me.”', es: '¡Sí! Alex dijo: “Me detuve justo donde estaba para que pudieras encontrarme.”' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🧍', en: 'Stay with your grown-up, and if you can’t see them, stop and stay put', es: 'Quédate con tu adulto, y si no lo ves, detente y quédate ahí' },
+          { icon: '🗺️', en: 'Explore new places on your own', es: 'Explora lugares nuevos tú solo' },
+          { icon: '🚫', en: 'Trails are only for grown-ups', es: 'Los senderos son solo para adultos' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did before and on the trail.', es: '¡Buen intento! Piensa en lo que hizo Alex antes y en el sendero.' },
+        why: { en: 'Yes! Alex found Dad first, and stopped in place to be easy to find.', es: '¡Sí! Alex buscó primero a Papá, y se quedó quieto para que fuera fácil encontrarlo.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the crowded fair with Grandma ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The urge to run to the music is strong, and the crowd is thick. What do you predict Alex will do?', es: 'El impulso de correr hacia la música es fuerte, y la multitud es densa. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🤝', en: 'Pause and ask Grandma to go together', es: 'Detenerse y pedirle a la Abuela ir juntos' },
+          { icon: '🎡', en: 'Ride the Ferris wheel instead', es: 'Subirse a la rueda de la fortuna' },
+          { icon: '🌭', en: 'Buy a snack at the food stand', es: 'Comprar algo en el puesto de comida' },
+        ],
+        clueWhy: { en: 'Good thinking! A thick crowd and Grandma nearby are big clues.', es: '¡Bien pensado! La multitud densa y la Abuela cerca son grandes pistas.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 1, look: 0,
+        q: { en: 'The story says the crowd is “thick.” What does that mean here?', es: 'El cuento dice que la multitud es “densa”. ¿Qué quiere decir aquí?' },
+        choices: [
+          { ok: true, icon: '👥', en: 'Lots of people packed close together', es: 'Mucha gente muy junta' },
+          { icon: '🧥', en: 'The people are wearing heavy coats', es: 'La gente lleva abrigos gruesos' },
+          { icon: '🧍', en: 'Only a few people are there', es: 'Hay muy poca gente' },
+        ],
+        hint: { en: 'Good try! Think about why it would be hard to run there.', es: '¡Buen intento! Piensa en por qué sería difícil correr ahí.' },
+        why: { en: 'Yes! A thick crowd is full of people, so it is easy to get separated.', es: '¡Sí! Una multitud densa está llena de gente, así que es fácil separarse.' } },
+      { kind: 'infer', after: 3, look: 3,
+        q: { en: 'When they got separated, Alex remembered the family’s plan right away. What does that tell you?', es: 'Cuando se separaron, Alex recordó enseguida el plan de la familia. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'The family had talked about what to do before', es: 'La familia ya había hablado de qué hacer' },
+          { icon: '🎟️', en: 'Alex had been to this fair many times', es: 'Alex había ido a esta feria muchas veces' },
+          { icon: '🍀', en: 'Alex was just lucky', es: 'Alex solo tuvo suerte' },
+        ],
+        hint: { en: 'Good try! Look at whose plan it was.', es: '¡Buen intento! Mira de quién era el plan.' },
+        why: { en: 'Yes! It was the family’s plan, made ahead of time, so Alex knew the steps.', es: '¡Sí! Era el plan de la familia, hecho antes, así que Alex sabía los pasos.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📋', en: 'The story calls it “the family’s plan”: stop, stay, and look for a safe helper.', es: 'El cuento lo llama “el plan de la familia”: detenerse, quedarse, y buscar un ayudante seguro.' },
+            { icon: '🗺️', en: 'Alex read a map of the fair.', es: 'Alex leyó un mapa de la feria.' },
+            { icon: '📣', en: 'A worker read the plan out loud.', es: 'Un trabajador leyó el plan en voz alta.' },
+          ],
+          hint: { en: 'Look at what Alex remembered.', es: 'Mira lo que Alex recordó.' },
+          why: { en: 'Right! A family plan is made together, before anyone gets lost.', es: '¡Correcto! Un plan de familia se hace juntos, antes de que alguien se pierda.' } } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why did the helper ask what Grandma looks like?', es: '¿Por qué el ayudante preguntó cómo es la Abuela?' },
+        choices: [
+          { ok: true, icon: '👵', en: 'So they would know who to look for', es: 'Para saber a quién buscar' },
+          { icon: '🎨', en: 'To draw a picture for fun', es: 'Para hacer un dibujo por diversión' },
+          { icon: '🎤', en: 'To ask her to sing on the stage', es: 'Para pedirle que cante en el escenario' },
+        ],
+        hint: { en: 'Good try! Look at what the helper said first.', es: '¡Buen intento! Mira lo que dijo primero el ayudante.' },
+        why: { en: 'Yes! The helper said, “Let’s find her together,” so they needed to know what Grandma looks like.', es: '¡Sí! El ayudante dijo: “Vamos a buscarla juntos”, así que necesitaba saber cómo es la Abuela.' } },
+    ],
+    recap: [
+      { kind: 'sequence', look: 6,
+        q: { en: 'What happened just before Alex and Grandma got separated?', es: '¿Qué pasó justo antes de que Alex y la Abuela se separaran?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'Alex paused and asked to walk to the music with Grandma', es: 'Alex se detuvo y pidió caminar hacia la música con la Abuela' },
+          { icon: '🎠', en: 'Alex went on a ride alone', es: 'Alex se subió solo a un juego' },
+          { icon: '🚗', en: 'Grandma went to get the car', es: 'La Abuela fue a buscar el carro' },
+        ],
+        hint: { en: 'Good try! Think about the order of the story.', es: '¡Buen intento! Piensa en el orden del cuento.' },
+        why: { en: 'Yes! First Alex felt the urge, then paused and asked Grandma, and then they got separated near the food stand.', es: '¡Sí! Primero Alex sintió el impulso, luego se detuvo y le pidió a la Abuela, y después se separaron cerca del puesto de comida.' } },
+      { kind: 'theme', look: 6,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🛑', en: 'Pause when you feel an urge to run, and if you get separated, stop, stay, and find a safe helper', es: 'Detente cuando sientas el impulso de correr, y si te separas, quédate quieto y busca un ayudante seguro' },
+          { icon: '🎪', en: 'Fairs are too crowded to have fun', es: 'Las ferias tienen demasiada gente para divertirse' },
+          { icon: '⚡', en: 'A strong urge always has to be followed', es: 'Siempre hay que hacer caso a un impulso fuerte' },
+        ],
+        hint: { en: 'Good try! Think about the two times Alex made a safe choice.', es: '¡Buen intento! Piensa en las dos veces que Alex tomó una decisión segura.' },
+        why: { en: 'Yes! Alex handled the urge, and then used the family plan to get help.', es: '¡Sí! Alex manejó el impulso, y después usó el plan de la familia para pedir ayuda.' } },
+    ] },
+] };

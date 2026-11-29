@@ -1,0 +1,196 @@
+/* Hero Stories: hand-written reading-comprehension questions for "Money & Scam Safety".
+   Format: see BOOK_QUESTIONS in js/page-storybook.js and content/books/stranger-safety.js.
+   after / look / reveal = story step numbers in content/money-safety.js (0-based). */
+BOOK_QUESTIONS['money-safety'] = { levels: [
+  // ---------- Level 0 (Pre-K–K): the gift card phone call ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'How did the voice on the phone want to be paid?', es: '¿Cómo quería la voz del teléfono que le pagaran?' },
+        choices: [
+          { ok: true, icon: '🎁', en: 'With a gift card', es: 'Con una tarjeta de regalo' },
+          { icon: '🍪', en: 'With cookies', es: 'Con galletas' },
+        ],
+        hint: { en: 'Good try! Look at what the voice said.', es: '¡Buen intento! Mira lo que dijo la voz.' },
+        why: { en: 'Yes! The voice wanted a gift card, right now.', es: '¡Sí! La voz quería una tarjeta de regalo, ahora mismo.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The voice wants money right now. What do you think Alex will do?', es: 'La voz quiere dinero ahora mismo. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Tell a grown-up', es: 'Avisarle a un adulto' },
+          { icon: '⚽', en: 'Go play outside', es: 'Salir a jugar' },
+        ],
+        clueWhy: { en: 'Good thinking! Money talk is a job for grown-ups.', es: '¡Bien pensado! Los temas de dinero son cosa de adultos.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Mom feel when Alex told her?', es: '¿Cómo se sintió Mamá cuando Alex le contó?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Proud', es: 'Orgullosa' },
+          { icon: '😠', en: 'Mad', es: 'Enojada' },
+        ],
+        hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo Mamá.' },
+        why: { en: 'Yes! Mom said, “You did the right thing telling me.”', es: '¡Sí! Mamá dijo: “Hiciste bien en decírmelo.”' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex asked, “Was that a trick?” What is a trick here?', es: 'Alex preguntó: “¿Eso fue un engaño?” ¿Qué es un engaño?' },
+        choices: [
+          { ok: true, icon: '🎭', en: 'Something that fools you', es: 'Algo que te quiere hacer creer una mentira' },
+          { icon: '🎩', en: 'A magic show', es: 'Un show de magia' },
+        ],
+        hint: { en: 'Good try! Think about the phone call.', es: '¡Buen intento! Piensa en la llamada.' },
+        why: { en: 'Yes! The call was a trick. It tried to fool Alex into paying.', es: '¡Sí! La llamada fue un engaño. Quería que Alex pagara.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 3,
+        q: { en: 'How did Mom know the call was a trick?', es: '¿Cómo supo Mamá que la llamada era un engaño?' },
+        choices: [
+          { ok: true, icon: '🎁', en: 'Real companies never ask for gift cards on the phone', es: 'Las empresas reales nunca piden tarjetas de regalo por teléfono' },
+          { icon: '📱', en: 'The phone was broken', es: 'El teléfono estaba roto' },
+        ],
+        hint: { en: 'Good try! Look at what Mom explained.', es: '¡Buen intento! Mira lo que explicó Mamá.' },
+        why: { en: 'Yes! Real companies never ask for surprise payments with a gift card.', es: '¡Sí! Las empresas reales nunca piden pagos sorpresa con una tarjeta de regalo.' } },
+      { kind: 'theme', look: 4,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🧑', en: 'If someone asks for money, tell a grown-up', es: 'Si alguien te pide dinero, avísale a un adulto' },
+          { icon: '📞', en: 'Answer every phone call fast', es: 'Contesta rápido todas las llamadas' },
+        ],
+        hint: { en: 'Good try! Think about what Alex did each time.', es: '¡Buen intento! Piensa en lo que hizo Alex cada vez.' },
+        why: { en: 'Yes! Calls or prizes, Alex checks with a grown-up first.', es: '¡Sí! Llamadas o premios, Alex consulta primero con un adulto.' } },
+    ] },
+
+  // ---------- Level 1 (grades 1–3): the password text and the secret message ----------
+  { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did the text ask Alex to send?', es: '¿Qué le pidió el mensaje a Alex que enviara?' },
+        choices: [
+          { ok: true, icon: '🔑', en: 'Alex’s password', es: 'La contraseña de Alex' },
+          { icon: '🎨', en: 'Alex’s favorite color', es: 'El color favorito de Alex' },
+          { icon: '📷', en: 'A photo of Alex’s pet', es: 'Una foto de la mascota de Alex' },
+        ],
+        hint: { en: 'Good try! Look at the words in the text.', es: '¡Buen intento! Mira las palabras del mensaje.' },
+        why: { en: 'Yes! The text said to reply with a password right now.', es: '¡Sí! El mensaje decía que respondiera con la contraseña ahora mismo.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'The story says “act now” messages are a big “red flag.” What is a red flag here?', es: 'El cuento dice que los mensajes urgentes son una gran “señal de alerta”. ¿Qué es una señal de alerta?' },
+        choices: [
+          { ok: true, icon: '🚩', en: 'A warning sign that something is wrong', es: 'Una señal de que algo anda mal' },
+          { icon: '🏁', en: 'A flag at the end of a race', es: 'Una bandera al final de una carrera' },
+          { icon: '🎉', en: 'A sign of good news', es: 'Una señal de buenas noticias' },
+        ],
+        hint: { en: 'Good try! Think about why Alex did not reply.', es: '¡Buen intento! Piensa en por qué Alex no respondió.' },
+        why: { en: 'Yes! A red flag warns you to stop and get help.', es: '¡Sí! Una señal de alerta te avisa que debes parar y pedir ayuda.' } },
+      { kind: 'feeling', after: 2, look: 2,
+        q: { en: 'How did Dad feel about seeing the text?', es: '¿Cómo se sintió Papá al ver el mensaje?' },
+        choices: [
+          { ok: true, icon: '👍', en: 'Glad to see it', es: 'Contento de verlo' },
+          { icon: '😠', en: 'Upset with Alex', es: 'Molesto con Alex' },
+          { icon: '😴', en: 'Too tired to look', es: 'Muy cansado para mirar' },
+        ],
+        hint: { en: 'Good try! Look at what Dad said.', es: '¡Buen intento! Mira lo que dijo Papá.' },
+        why: { en: 'Yes! Dad was glad Alex shared the text.', es: '¡Sí! Papá estaba contento de que Alex le mostrara el mensaje.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '💬', en: 'Dad said, “Good call showing me this.”', es: 'Papá dijo: “Buena decisión mostrarme esto.”' },
+            { icon: '📵', en: 'Dad turned off the phone.', es: 'Papá apagó el teléfono.' },
+            { icon: '🚪', en: 'Dad left the room.', es: 'Papá se fue del cuarto.' },
+          ],
+          hint: { en: 'Look at Dad’s words.', es: 'Mira las palabras de Papá.' },
+          why: { en: 'Right! “Good call” means Alex made a smart choice.', es: '¡Correcto! “Buena decisión” quiere decir que Alex eligió bien.' } } },
+      { kind: 'infer', after: 4, look: 4,
+        q: { en: 'The online message said, “Don’t tell your parents.” What does that tell Alex?', es: 'El mensaje en línea decía: “No le digas a tus padres.” ¿Qué le dice eso a Alex?' },
+        choices: [
+          { ok: true, icon: '⚠️', en: 'It is a warning sign, because safe requests don’t need secrets', es: 'Es una señal de alerta, porque los pedidos seguros no necesitan secretos' },
+          { icon: '🎁', en: 'It is a surprise present for the parents', es: 'Es un regalo sorpresa para los padres' },
+          { icon: '🤝', en: 'The sender must be a good friend', es: 'Quien lo envía debe ser un buen amigo' },
+        ],
+        hint: { en: 'Good try! Think about who could help Alex.', es: '¡Buen intento! Piensa en quién podría ayudar a Alex.' },
+        why: { en: 'Yes! Asking to keep money stuff secret from a grown-up is itself a big warning sign.', es: '¡Sí! Pedir que guardes en secreto algo de dinero es, en sí mismo, una gran señal de alerta.' } },
+    ],
+    recap: [
+      { kind: 'cause', look: 2,
+        q: { en: 'Why did the text tell Alex to hurry so much?', es: '¿Por qué el mensaje le decía a Alex que se apurara tanto?' },
+        choices: [
+          { ok: true, icon: '⏩', en: 'So Alex would not stop to think or ask for help', es: 'Para que Alex no se detuviera a pensar ni a pedir ayuda' },
+          { icon: '🔋', en: 'Because the phone battery was low', es: 'Porque la batería del teléfono estaba baja' },
+          { icon: '🏆', en: 'Because Alex was winning a race', es: 'Porque Alex iba ganando una carrera' },
+        ],
+        hint: { en: 'Good try! Look at what Alex learned from Dad.', es: '¡Buen intento! Mira lo que Alex aprendió con Papá.' },
+        why: { en: 'Yes! Rushing you is part of the trick.', es: '¡Sí! Apurarte es parte del engaño.' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
+        choices: [
+          { ok: true, icon: '🚩', en: 'Rushing and secrets are warning signs, so show a grown-up', es: 'Las prisas y los secretos son señales de alerta, así que muéstraselo a un adulto' },
+          { icon: '📲', en: 'Only phone calls can be tricks, not texts', es: 'Solo las llamadas pueden ser engaños, no los mensajes' },
+          { icon: '⚡', en: 'Always answer messages as fast as you can', es: 'Siempre responde los mensajes lo más rápido posible' },
+        ],
+        hint: { en: 'Good try! Think about what both tricks had in common.', es: '¡Buen intento! Piensa en lo que tenían en común los dos engaños.' },
+        why: { en: 'Yes! Both tricks rushed Alex or asked for a secret. A grown-up can help.', es: '¡Sí! Los dos engaños apuraban a Alex o pedían un secreto. Un adulto puede ayudar.' } },
+    ] },
+
+  // ---------- Level 2 (grade 4+): the fake relative and the fake company ----------
+  { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The caller says to send money fast and keep it secret. What do you predict Alex will do?', es: 'Quien llama dice que envíe dinero rápido y que lo guarde en secreto. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '📞', en: 'Check with the relative or a trusted grown-up first', es: 'Verificar primero con el familiar o con un adulto de confianza' },
+          { icon: '🤐', en: 'Promise to keep the secret', es: 'Prometer guardar el secreto' },
+          { icon: '⏳', en: 'Wait for the caller to call again', es: 'Esperar a que vuelvan a llamar' },
+        ],
+        clueWhy: { en: 'Good thinking! Secrecy and hurry are clues to slow down and check.', es: '¡Bien pensado! El secreto y la prisa son pistas para ir despacio y verificar.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'Alex asked, “How did they seem so convincing?” What does convincing mean?', es: 'Alex preguntó: “¿Cómo pareció tan convincente?” ¿Qué quiere decir convincente?' },
+        choices: [
+          { ok: true, icon: '🤔', en: 'Making you believe something is true', es: 'Que te hace creer que algo es verdad' },
+          { icon: '📢', en: 'Very loud', es: 'Muy ruidoso' },
+          { icon: '🥱', en: 'Boring and slow', es: 'Aburrido y lento' },
+        ],
+        hint: { en: 'Good try! The caller made it sound real.', es: '¡Buen intento! Quien llamó hizo que sonara real.' },
+        why: { en: 'Yes! The caller seemed real, but it was not really Alex’s relative.', es: '¡Sí! Quien llamó parecía real, pero no era realmente un familiar de Alex.' } },
+      { kind: 'cause', after: 2, look: 2,
+        q: { en: 'Why do scams feel so urgent and emotional?', es: '¿Por qué los engaños se sienten tan urgentes y emocionales?' },
+        choices: [
+          { ok: true, icon: '🎯', en: 'They are made that way on purpose, to stop people from thinking it through', es: 'Están hechos así a propósito, para que la gente no lo piense bien' },
+          { icon: '😢', en: 'Because the caller is truly in trouble', es: 'Porque quien llama de verdad está en problemas' },
+          { icon: '📶', en: 'Because phone calls make voices sound sad', es: 'Porque las llamadas hacen que las voces suenen tristes' },
+        ],
+        hint: { en: 'Good try! Look at what Alex learned about the trick.', es: '¡Buen intento! Mira lo que Alex aprendió sobre el engaño.' },
+        why: { en: 'Yes! That emotional pressure is the trick itself.', es: '¡Sí! Esa presión emocional es el engaño mismo.' } },
+      { kind: 'infer', after: 4, look: 4,
+        q: { en: 'Why shouldn’t Alex use the “fix it now” link to check the message?', es: '¿Por qué Alex no debería usar el enlace para “arreglarlo ahora” para verificar el mensaje?' },
+        choices: [
+          { ok: true, icon: '🔗', en: 'The link comes from the message itself, which might be the trick', es: 'El enlace viene del mismo mensaje, que podría ser el engaño' },
+          { icon: '🐢', en: 'Links are too slow', es: 'Los enlaces son muy lentos' },
+          { icon: '🏢', en: 'The company has no website', es: 'La empresa no tiene sitio web' },
+        ],
+        hint: { en: 'Good try! Think about where the link came from.', es: '¡Buen intento! Piensa en de dónde vino el enlace.' },
+        why: { en: 'Yes! You can’t check a message by trusting the message. Go to the real source.', es: '¡Sí! No puedes verificar un mensaje confiando en el mismo mensaje. Ve a la fuente real.' },
+        then: {
+          q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
+          choices: [
+            { ok: true, icon: '📖', en: 'The story says to go directly to the source, not through the message’s link.', es: 'El cuento dice que hay que ir directamente a la fuente, no a través del enlace del mensaje.' },
+            { icon: '🖱️', en: 'The story says links always work.', es: 'El cuento dice que los enlaces siempre funcionan.' },
+            { icon: '🔇', en: 'The story says to delete every message.', es: 'El cuento dice que hay que borrar todos los mensajes.' },
+          ],
+          hint: { en: 'Look at the safe way to check.', es: 'Mira la forma segura de verificar.' },
+          why: { en: 'Right! The real website, the real app, or a grown-up is the safe way to check.', es: '¡Correcto! El sitio web real, la app real o un adulto son la forma segura de verificar.' } } },
+    ],
+    recap: [
+      { kind: 'recall', look: 2,
+        q: { en: 'What did the grown-up find out about the caller?', es: '¿Qué descubrió el adulto sobre quien llamó?' },
+        choices: [
+          { ok: true, icon: '🎭', en: 'It wasn’t really Alex’s relative', es: 'No era realmente un familiar de Alex' },
+          { icon: '👵', en: 'It was a relative who needed help', es: 'Era un familiar que necesitaba ayuda' },
+          { icon: '☎️', en: 'It was a wrong number', es: 'Era un número equivocado' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up said.', es: '¡Buen intento! Mira lo que dijo el adulto.' },
+        why: { en: 'Yes! The grown-up said, “That wasn’t really your relative.”', es: '¡Sí! El adulto dijo: “Esa persona no era realmente tu familiar.”' } },
+      { kind: 'theme', look: 5,
+        q: { en: 'A friend says scams are easy to spot because they sound fake. What does this story teach instead?', es: 'Un amigo dice que los engaños son fáciles de notar porque suenan falsos. ¿Qué enseña este cuento?' },
+        choices: [
+          { ok: true, icon: '🔍', en: 'Scams can sound real, so slow down and verify on your own', es: 'Los engaños pueden sonar reales, así que ve despacio y verifica por tu cuenta' },
+          { icon: '✅', en: 'If a message looks official, it is real', es: 'Si un mensaje se ve oficial, es real' },
+          { icon: '🙊', en: 'Keep money problems secret from family', es: 'Guarda en secreto los problemas de dinero de tu familia' },
+        ],
+        hint: { en: 'Good try! Think about how convincing the caller seemed.', es: '¡Buen intento! Piensa en lo convincente que parecía quien llamó.' },
+        why: { en: 'Yes! Urgency, secrecy, and “just trust me” are the signs. Check on your own or with a grown-up.', es: '¡Sí! La urgencia, el secreto y el “solo confía en mí” son las señales. Verifica por tu cuenta o con un adulto.' } },
+    ] },
+] };
