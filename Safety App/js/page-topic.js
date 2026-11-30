@@ -383,8 +383,15 @@ function initTopicPage(){
       ['level2_label', 'level2_desc'],
       ['level3_label', 'level3_desc'],
     ];
-    const hasMovie = typeof MOVIE_EPISODES !== 'undefined' && MOVIE_EPISODES[meta.id] && typeof movieIntro === 'function';
+    const hasFilm = typeof FILM_EPISODES !== 'undefined' && FILM_EPISODES[meta.id] && typeof movieIntro === 'function';
+    const hasMovie = hasFilm || (typeof MOVIE_EPISODES !== 'undefined' && MOVIE_EPISODES[meta.id] && typeof movieIntro === 'function');
     const es = getLang() === 'es';
+    if (hasFilm){   // this lesson's Hero Movie replaces the scenario story (the story still makes the Hero Stories book)
+      panel.innerHTML = `<div class="story-movie" data-movie-inline></div>
+        <p class="book-topic-link"><a href="storybook.html?id=${encodeURIComponent(meta.id)}&level=0">${escapeHtml(t('book_topic_link'))}</a></p>`;
+      movieIntro(panel.querySelector('[data-movie-inline]'), meta.id);
+      return;
+    }
     panel.innerHTML = `
       ${hasMovie ? `<div class="story-movie" data-movie-inline></div>` : ''}
       <div class="story-stage">
@@ -1694,6 +1701,7 @@ function initTopicPage(){
   // Lessons with an interactive Hero Movie (js/movie-data.js) get a big link above the video.
   function addHeroMovieCallout(panel){
     if (typeof MOVIE_EPISODES === 'undefined' || !MOVIE_EPISODES[meta.id] || panel.querySelector('.hero-movie-callout')) return;
+    if (typeof FILM_EPISODES !== 'undefined' && FILM_EPISODES[meta.id]) return;   // the film has its own tab
     const es = getLang() === 'es';
     panel.insertAdjacentHTML('afterbegin', `<a class="hero-movie-callout comic-panel" href="movie.html?id=${meta.id}">
       <span class="hero-movie-callout__icon" aria-hidden="true">🎬</span>
@@ -2049,9 +2057,18 @@ function initTopicPage(){
     </div>`;
   animateHeroLanding(storyPanel);
 
+  // A lesson with a Hero Movie film: the film replaces the scenario, gets the first tab and opens first.
+  const hasFilm = typeof FILM_EPISODES !== 'undefined' && !!FILM_EPISODES[meta.id];
+  function labelFilmTab(){
+    const tab = document.getElementById('tab-story'); if (!tab || !hasFilm) return;
+    tab.innerHTML = `<span>🎬 ${getLang() === 'es' ? 'Película de héroes' : 'Hero Movie'}</span>`;
+    if (tab.parentNode.firstElementChild !== tab) tab.parentNode.insertBefore(tab, tab.parentNode.firstElementChild);
+  }
+  labelFilmTab();
+  window.addEventListener('safetylib:langchange', labelFilmTab);
   ensureTopicContentLoaded(meta.id).then(() => {
     renderHero();
-    setActiveTab('video');
+    setActiveTab(hasFilm ? 'story' : 'video');
   }).catch(() => {
     if (storyPanel) storyPanel.innerHTML = `<p class="center">${t('topic_load_error')}</p>`;
   });

@@ -145,6 +145,7 @@ class FilmPlayer {
   }
   ending(){
     const ep = this.ep, box = this.el.ask, tip = ep.heroTip[this.lang] || ep.heroTip.en, n = ep.questions.length;
+    if (typeof trackEvent === 'function') trackEvent(this.id, 'level_complete', { level: 0, film: true });   // a finished film counts as a finished lesson (badges, certificate)
     if (typeof saveMovieProgress === 'function') saveMovieProgress(this.id, { done: true, stars: Math.max(this.stars, ((movieProgress()[this.id]) || {}).stars || 0), sticker: true });
     box.innerHTML = `<div class="movie-end film-end comic-panel">
       <div class="movie-end__sticker"><span class="movie-end__badge">${typeof movieHeroFull === 'function' ? movieHeroFull(this.id, ep.theme) : ''}</span><span class="movie-end__ribbon">${mvEsc(ep.sticker[this.lang] || ep.sticker.en)}</span></div>

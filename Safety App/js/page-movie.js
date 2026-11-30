@@ -34,7 +34,8 @@ function movieHeroFull(id, theme){ return typeof animalHeroSvg === 'function' ? 
 
 function movieShelf(root){
   const lang = getLang(), U = MOVIE_UI[lang] || MOVIE_UI.en, prog = movieProgress();
-  const cards = Object.entries(MOVIE_EPISODES).map(([id, ep]) => `
+  const films = typeof FILM_EPISODES !== 'undefined' ? FILM_EPISODES : {};
+  const cards = Object.entries(Object.assign({}, MOVIE_EPISODES, films)).sort((a, b) => (a[1].n || 99) - (b[1].n || 99)).map(([id, ep]) => `
     <a class="movie-card comic-panel" href="movie.html?id=${id}">
       <span class="movie-card__hero">${movieHeroHead(id, ep.theme)}</span>
       <span class="movie-card__ep">${U.episode} ${ep.n}</span>
@@ -44,7 +45,7 @@ function movieShelf(root){
   root.innerHTML = `<section class="movie-shelf"><h1 class="page-title">🎬 ${U.movie}s</h1><p class="lead">${U.lead}</p><div class="movie-shelf__grid">${cards}</div></section>`;
 }
 function movieIntro(root, id){
-  const ep = MOVIE_EPISODES[id], lang = getLang(), U = MOVIE_UI[lang] || MOVIE_UI.en, o = movieOpts();
+  const ep = (typeof FILM_EPISODES !== 'undefined' && FILM_EPISODES[id]) || MOVIE_EPISODES[id], lang = getLang(), U = MOVIE_UI[lang] || MOVIE_UI.en, o = movieOpts();
   root.innerHTML = `<section class="movie-intro">
     <div class="movie-intro__card comic-panel">
       <div class="movie-intro__hero">${movieHeroFull(id, ep.theme)}</div>
