@@ -314,7 +314,7 @@ const TOPIC_SUMMARY = {
             "question": "The stranger asks the character to keep a secret from their parents. Is that a safe sign?",
             "choices": [
               {
-                "text": "No — trusted adults don’t need to be kept secret from parents.",
+                "text": "No — trusted adults don’t ask kids to keep secrets from their parents.",
                 "correct": true
               },
               {
@@ -1670,7 +1670,7 @@ const TOPIC_SUMMARY = {
             "question": "El desconocido le pide al personaje que guarde un secreto de sus padres. ¿Es eso una señal segura?",
             "choices": [
               {
-                "text": "No — los adultos de confianza no necesitan que se les oculten secretos a los padres.",
+                "text": "No — los adultos de confianza no les piden a los niños que les guarden secretos a sus padres.",
                 "correct": true
               },
               {
@@ -1706,7 +1706,7 @@ const TOPIC_SUMMARY = {
             "question": "La señal de cruzar se encendió. ¿Es seguro cruzar sin mirar?",
             "choices": [
               {
-                "text": "No — igual hay que mirar a la izquierda, derecha, e izquierda otra vez.",
+                "text": "No — igual hay que mirar a la izquierda, a la derecha y a la izquierda otra vez.",
                 "correct": true
               },
               {
@@ -1782,7 +1782,7 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Solo que está asustado.",
+                "text": "Solo que tiene miedo.",
                 "correct": false
               }
             ]
@@ -1875,7 +1875,7 @@ const TOPIC_SUMMARY = {
           },
           {
             "time": 60,
-            "question": "El personaje está afuera sin un escritorio cerca. ¿Cuál es el movimiento más seguro?",
+            "question": "El personaje está afuera sin un escritorio cerca. ¿Qué es lo más seguro?",
             "choices": [
               {
                 "text": "Moverse a un área abierta lejos de paredes y árboles.",
@@ -1927,7 +1927,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "selfadvocacy-safety": {
-      "title": "Hablar por mí mismo",
+      "title": "Hablar por mí",
       "tagline": "Está bien decir cuando algo se siente mal o cuando necesitas ayuda.",
       "video": {
         "checkpoints": [
@@ -2110,7 +2110,7 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Mantener la promesa sin importar qué.",
+                "text": "Cumplir la promesa, pase lo que pase.",
                 "correct": false
               }
             ]
@@ -2120,7 +2120,7 @@ const TOPIC_SUMMARY = {
     },
     "reporting-safety": {
       "title": "Acusar vs. Contar",
-      "tagline": "Saber cuándo pedir ayuda a un adulto y cuándo manejar algo pequeño tú mismo.",
+      "tagline": "Saber cuándo pedir ayuda a un adulto y cuándo resolver algo pequeño por tu cuenta.",
       "video": {
         "checkpoints": [
           {
@@ -2146,14 +2146,14 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "No meterse en sus propios asuntos.",
+                "text": "No meterse, porque no es asunto suyo.",
                 "correct": false
               }
             ]
           },
           {
             "time": 140,
-            "question": "El personaje no está totalmente seguro si algo es un problema grande. ¿Cuál es la opción más segura?",
+            "question": "El personaje no está totalmente seguro de si algo es un problema grande. ¿Cuál es la opción más segura?",
             "choices": [
               {
                 "text": "Contarle a un adulto de confianza de todos modos — siempre está bien verificar.",
@@ -2178,7 +2178,7 @@ const TOPIC_SUMMARY = {
             "question": "El personaje mira un juguete mientras camina por un estacionamiento. ¿Qué debería hacer?",
             "choices": [
               {
-                "text": "Mirar hacia arriba y tomar la mano de un adulto.",
+                "text": "Levantar la vista y tomar la mano de un adulto.",
                 "correct": true
               },
               {
@@ -2225,7 +2225,7 @@ const TOPIC_SUMMARY = {
           },
           {
             "time": 55,
-            "question": "Todos en un chat de grupo van a un lugar nuevo sin preguntarle a sus papás. ¿Qué debería hacer el personaje?",
+            "question": "Todos en un chat de grupo van a un lugar nuevo sin preguntarles a sus papás. ¿Qué debería hacer el personaje?",
             "choices": [
               {
                 "text": "Avisarle rápidamente a un adulto de confianza primero.",
@@ -2314,7 +2314,7 @@ const TOPIC_SUMMARY = {
     },
     "online-safety": {
       "title": "Estar seguro en línea",
-      "tagline": "Hábitos inteligentes para usar internet, apps, y videojuegos.",
+      "tagline": "Hábitos inteligentes para usar internet, apps y videojuegos.",
       "video": {
         "checkpoints": [
           {
@@ -2362,21 +2362,21 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Enviar un mensaje más cruel de vuelta.",
+                "text": "Responder con un mensaje más cruel.",
                 "correct": false
               }
             ]
           },
           {
             "time": 60,
-            "question": "Un chat de grupo se une con comentarios crueles. ¿Qué debería hacer el personaje?",
+            "question": "En un chat de grupo, muchos se suman para escribir comentarios crueles. ¿Qué debería hacer el personaje?",
             "choices": [
               {
                 "text": "Guardar capturas de pantalla y contarle a un adulto de confianza.",
                 "correct": true
               },
               {
-                "text": "Discutir de vuelta en el chat.",
+                "text": "Discutir en el chat.",
                 "correct": false
               }
             ]
@@ -2386,11 +2386,11 @@ const TOPIC_SUMMARY = {
             "question": "Alguien crea una cuenta falsa haciéndose pasar por el personaje. ¿Qué debería hacer?",
             "choices": [
               {
-                "text": "Tomar una captura de pantalla, reportarla, y contarle a un adulto de confianza.",
+                "text": "Tomar una captura de pantalla, reportarla y contarle a un adulto de confianza.",
                 "correct": true
               },
               {
-                "text": "Crear una cuenta falsa de vuelta para desquitarse.",
+                "text": "Crear otra cuenta falsa para desquitarse.",
                 "correct": false
               }
             ]
@@ -2436,7 +2436,7 @@ const TOPIC_SUMMARY = {
             "question": "Un niño se cae en el patio y otros niños solo miran. ¿Qué debería hacer el personaje?",
             "choices": [
               {
-                "text": "Revisar cómo está y buscar a un adulto.",
+                "text": "Ver cómo está y buscar a un adulto.",
                 "correct": true
               },
               {
@@ -2464,7 +2464,7 @@ const TOPIC_SUMMARY = {
     },
     "rights-safety": {
       "title": "Conocer mis derechos",
-      "tagline": "Todo niño tiene el derecho de estar seguro, ser respetado, y ser escuchado.",
+      "tagline": "Todos los niños tienen derecho a estar a salvo, a ser respetados y a ser escuchados.",
       "video": {
         "checkpoints": [
           {
@@ -2476,17 +2476,17 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Rendirse respecto a compartir ideas.",
+                "text": "Dejar de compartir ideas.",
                 "correct": false
               }
             ]
           },
           {
             "time": 55,
-            "question": "Un entrenador sigue dejando al personaje en el banquillo sin explicación. ¿Cuál es una buena opción?",
+            "question": "Un entrenador sigue dejando al personaje en la banca sin explicación. ¿Cuál es una buena opción?",
             "choices": [
               {
-                "text": "Preguntar respetuosamente por qué, y contarle a un padre.",
+                "text": "Preguntar respetuosamente por qué, y contarle a mamá o papá.",
                 "correct": true
               },
               {
@@ -2500,7 +2500,7 @@ const TOPIC_SUMMARY = {
     },
     "water-safety": {
       "title": "Seguridad en el agua",
-      "tagline": "Mantenerse seguro en piscinas, lagos, y la playa.",
+      "tagline": "Cómo mantenerse a salvo en piscinas, lagos y la playa.",
       "video": {
         "checkpoints": [
           {
@@ -2562,7 +2562,7 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Intentar manejarlo solo sin importar qué.",
+                "text": "Intentar manejarlo sin ayuda, pase lo que pase.",
                 "correct": false
               }
             ]
@@ -2572,7 +2572,7 @@ const TOPIC_SUMMARY = {
     },
     "bike-safety": {
       "title": "Seguridad en bicicleta",
-      "tagline": "Andar en bicicleta de forma segura — cascos, señales de mano, y vigilar el tráfico.",
+      "tagline": "Andar en bicicleta de forma segura — cascos, señales de mano y vigilar el tráfico.",
       "video": {
         "checkpoints": [
           {
@@ -2594,7 +2594,7 @@ const TOPIC_SUMMARY = {
             "question": "Un carro sale en reversa de una entrada y no ha visto al personaje. ¿Qué debería hacer?",
             "choices": [
               {
-                "text": "Reducir la velocidad o detenerse hasta ser notado.",
+                "text": "Reducir la velocidad o detenerse hasta que el conductor se dé cuenta.",
                 "correct": true
               },
               {
@@ -2622,7 +2622,7 @@ const TOPIC_SUMMARY = {
             "question": "El personaje quiere girar a la izquierda entre el tráfico. ¿Qué debería hacer primero?",
             "choices": [
               {
-                "text": "Mirar hacia atrás, señalizar con el brazo, y verificar que esté despejado.",
+                "text": "Mirar hacia atrás, señalizar con el brazo y verificar que esté despejado.",
                 "correct": true
               },
               {
@@ -2650,7 +2650,7 @@ const TOPIC_SUMMARY = {
             "question": "La cadena del personaje se afloja mientras anda en bicicleta. ¿Cuál es la opción más segura?",
             "choices": [
               {
-                "text": "Detenerse de forma segura, bajarse de la bicicleta, y avisarle a un adulto.",
+                "text": "Detenerse de forma segura, bajarse de la bicicleta y avisarle a un adulto.",
                 "correct": true
               },
               {
@@ -2713,7 +2713,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "elopement-safety": {
-      "title": "Quedarme con mi Adulto de Confianza",
+      "title": "Quedarme con mi adulto de confianza",
       "tagline": "Qué hacer para estar seguro y ser fácil de encontrar, dondequiera que vayas.",
       "video": {
         "checkpoints": [
@@ -2812,7 +2812,7 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Simplemente negarse sin importar qué.",
+                "text": "Simplemente negarse pase lo que pase.",
                 "correct": false
               }
             ]
@@ -2821,13 +2821,13 @@ const TOPIC_SUMMARY = {
       }
     },
     "selfregulation-safety": {
-      "title": "Encontrar Mi Calma",
+      "title": "Encontrar mi calma",
       "tagline": "Notar sentimientos grandes y usar estrategias calmantes antes de que sean demasiado.",
       "video": {
         "checkpoints": [
           {
             "time": 20,
-            "question": "El personaje nota que empieza una sensación apretada y caliente. ¿Qué debería hacer?",
+            "question": "El personaje nota que empieza una sensación de tensión y calor. ¿Qué debería hacer?",
             "choices": [
               {
                 "text": "Usar una estrategia calmante de inmediato.",
@@ -2857,13 +2857,13 @@ const TOPIC_SUMMARY = {
       }
     },
     "firstaid-safety": {
-      "title": "Primeros Auxilios y Asfixia",
-      "tagline": "Qué notar y hacer si alguien se está asfixiando, se corta o se lastima.",
+      "title": "Atragantamiento y primeros auxilios",
+      "tagline": "Qué notar y qué hacer si alguien se atraganta, se corta o se lastima.",
       "video": {
         "checkpoints": [
           {
             "time": 20,
-            "question": "Un compañero empieza a asfixiarse y no puede hablar. ¿Qué debería hacer el personaje?",
+            "question": "Un compañero empieza a atragantarse y no puede hablar. ¿Qué debería hacer el personaje?",
             "choices": [
               {
                 "text": "Buscar a un adulto o llamar al 911 de inmediato.",
@@ -2884,7 +2884,7 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Limpiarla él mismo.",
+                "text": "Limpiarla por su cuenta.",
                 "correct": false
               }
             ]
@@ -2893,7 +2893,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "seizure-safety": {
-      "title": "Convulsiones: Reconocerlas y Ayudar",
+      "title": "Convulsiones: reconocerlas y ayudar",
       "tagline": "Qué notar y hacer si alguien cerca de ti tiene una convulsión.",
       "video": {
         "checkpoints": [
@@ -2902,7 +2902,7 @@ const TOPIC_SUMMARY = {
             "question": "Un compañero empieza a temblar y no responde. ¿Qué debería hacer el personaje primero?",
             "choices": [
               {
-                "text": "Mantener la calma, avisar a un adulto, y despejar el área.",
+                "text": "Mantener la calma, avisar a un adulto y despejar el área.",
                 "correct": true
               },
               {
@@ -2949,7 +2949,7 @@ const TOPIC_SUMMARY = {
           },
           {
             "time": 55,
-            "question": "Un mensaje pide mantener un pedido de dinero en secreto de los padres. ¿Qué significa eso?",
+            "question": "Un mensaje pide ocultarles a los padres un pedido de dinero. ¿Qué significa eso?",
             "choices": [
               {
                 "text": "Es una señal de alerta.",
@@ -2978,7 +2978,7 @@ const TOPIC_SUMMARY = {
                 "correct": true
               },
               {
-                "text": "Significa que de verdad le importa.",
+                "text": "Significa que de verdad le importas.",
                 "correct": false
               }
             ]

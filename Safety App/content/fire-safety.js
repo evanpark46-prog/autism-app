@@ -24,7 +24,7 @@
               "text": "The fire alarm is ringing. What’s the safest thing to do?",
               "choices": [
                 {
-                  "text": "Wait to grab your backpack and finish what you’re doing first.",
+                  "text": "Stop to grab your backpack and finish what you’re doing first.",
                   "correct": false,
                   "outcome": [
                     "Alex stops to grab the backpack.",
@@ -117,7 +117,7 @@
               "lines": [
                 {
                   "speaker": "Teacher",
-                  "text": "Good job staying low, everyone’s out safely."
+                  "text": "Good job walking out calmly — everyone’s out safely."
                 },
                 {
                   "speaker": "Alex",
@@ -249,7 +249,7 @@
               "type": "narrative",
               "illustration": "fire-safe",
               "kicker": "Step 2",
-              "text": "Alex’s grown-up finds a pan that overheated, turns off the stove, and opens a window to clear the smoke.",
+              "text": "Mom finds a pan that overheated, turns off the stove, and opens a window to clear the smoke.",
               "cta": "story_next"
             },
             {
@@ -259,7 +259,7 @@
               "text": "If you’re ever caught in a room with a closed door during a fire, what should you check before opening it?",
               "choices": [
                 {
-                  "text": "Feel if the door is hot, and look for smoke coming through the gaps, before opening it.",
+                  "text": "Feel the door with the back of your hand to see if it’s hot, and look for smoke coming through the gaps, before opening it.",
                   "correct": true,
                   "feedback": "Yes — a hot door or smoke coming through the edges means fire may be right outside, so you’d keep it closed and find another way or signal for help."
                 },
@@ -302,7 +302,7 @@
                 {
                   "text": "Keep it closed and find another way out, or call for help.",
                   "correct": true,
-                  "feedback": "Exactly right — a hot door means stay put, seal gaps, and call for help."
+                  "feedback": "Exactly right — a hot door means keep it closed. Use another way out if there is one; if not, stay put, seal the gaps, and call for help."
                 }
               ],
               "replySpeaker": "Mom"
@@ -621,12 +621,12 @@
               "text": "La alarma de incendios está sonando. ¿Qué es lo más seguro que se puede hacer?",
               "choices": [
                 {
-                  "text": "Esperar para agarrar la mochila y terminar lo que estaba haciendo.",
+                  "text": "Detenerse a agarrar la mochila y terminar primero lo que estaba haciendo.",
                   "correct": false,
                   "outcome": [
                     "Alex se detiene a agarrar la mochila.",
                     "La clase sale sin Alex.",
-                    "Alex está solo en el salón. El maestro no lo encuentra."
+                    "Alex está a solas en el salón. El maestro no encuentra a Alex."
                   ],
                   "feedback": "Cuando suena la alarma de incendios, sal de inmediato — las mochilas y el trabajo sin terminar siempre pueden esperar."
                 },
@@ -674,7 +674,7 @@
                 {
                   "text": "No, sal de inmediato sin detenerte.",
                   "correct": true,
-                  "feedback": "Exactamente — nada vale la pena detenerse por ello durante una alarma de incendios."
+                  "feedback": "Exacto — durante una alarma de incendios, no vale la pena detenerse por nada."
                 }
               ]
             },
@@ -694,17 +694,17 @@
                 {
                   "text": "Agacharte y cubrirte la boca y la nariz, ya que el humo sube.",
                   "correct": true,
-                  "feedback": "Exactamente — el humo sube, así que quedarte agachado te ayuda a respirar aire más limpio mientras sales."
+                  "feedback": "Exactamente — el humo sube, así que quedarte cerca del piso te ayuda a respirar aire más limpio mientras sales."
                 },
                 {
-                  "text": "Pararte derecho y caminar normalmente por el humo.",
+                  "text": "Quedarte de pie y caminar normalmente por el humo.",
                   "correct": false,
                   "outcome": [
-                    "Alex se para derecho en el humo.",
+                    "Alex se queda de pie en medio del humo.",
                     "Alex respira el humo y tose.",
                     "Es difícil respirar, así que Alex tiene que parar."
                   ],
-                  "feedback": "Pararte derecho en medio del humo significa respirar más de él — quedarte agachado es más seguro."
+                  "feedback": "Estar de pie en medio del humo significa respirar más humo — quedarte cerca del piso es más seguro."
                 }
               ]
             },
@@ -714,7 +714,7 @@
               "lines": [
                 {
                   "speaker": "Maestro",
-                  "text": "Buen trabajo quedándote agachado, todos salieron a salvo."
+                  "text": "Buen trabajo saliendo con calma — todos salieron a salvo."
                 },
                 {
                   "speaker": "Alex",
@@ -735,7 +735,7 @@
                 {
                   "text": "Ir al punto de encuentro asignado y avisarle a un maestro o miembro del personal.",
                   "correct": true,
-                  "feedback": "Sí — el punto de encuentro es exactamente donde ir para que te encuentren y te cuenten."
+                  "feedback": "Sí — el punto de encuentro es justo donde debes ir para que te encuentren y sepan que estás ahí."
                 }
               ],
               "replySpeaker": "Maestro"
@@ -764,7 +764,7 @@
           "recap": [
             "Cuando suena la alarma de incendios, sal de inmediato — no te detengas por tus pertenencias.",
             "Camina rápido y con calma; no corras ni empujes.",
-            "Ve al punto de encuentro asignado de tu clase afuera para que puedan contarte.",
+            "Ve al punto de encuentro asignado de tu clase afuera para que el maestro sepa que estás ahí.",
             "Si hay humo, agáchate y cúbrete la boca y la nariz.",
             "Un punto de encuentro conocido ayuda al maestro a revisar que todos estén a salvo."
           ]
@@ -797,17 +797,17 @@
                 {
                   "text": "Avisarle a un adulto de inmediato sobre el humo y el olor.",
                   "correct": true,
-                  "feedback": "Correcto — notar el humo tú mismo y avisarle a un adulto de inmediato es igual de importante que reaccionar a una alarma."
+                  "feedback": "Correcto — notar el humo por tu cuenta y avisarle a un adulto de inmediato es igual de importante que reaccionar a una alarma."
                 },
                 {
                   "text": "Abrir el horno o revisar la estufa para ver qué está pasando.",
                   "correct": false,
                   "outcome": [
                     "Alex abre el horno para mirar adentro.",
-                    "Una bocanada de humo caliente le sale a la cara.",
-                    "Alex tose y salta hacia atrás, y todavía ningún adulto sabe."
+                    "Una bocanada de humo caliente le da a Alex en la cara.",
+                    "Alex tose y salta hacia atrás, y todavía ningún adulto lo sabe."
                   ],
-                  "feedback": "Investigar la fuente tú mismo no es seguro — deja que un adulto lo revise."
+                  "feedback": "Investigar por tu cuenta de dónde viene el humo no es seguro — deja que un adulto lo revise."
                 }
               ]
             },
@@ -821,19 +821,19 @@
                 },
                 {
                   "speaker": "Mamá",
-                  "text": "Gracias por decírmelo de inmediato, revisemos juntos."
+                  "text": "Gracias por decírmelo de inmediato. Revisemos tú y yo."
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber revisado la estufa solo primero.",
+                  "text": "Decir que Alex debería haber revisado la estufa sin ayuda primero.",
                   "correct": false,
                   "outcome": [
-                    "Alex piensa: “La próxima vez, debería revisar la estufa solo.”",
-                    "La próxima vez, Alex se acerca solo a la sartén caliente.",
+                    "Alex piensa: “La próxima vez, debería revisar la estufa por mi cuenta.”",
+                    "La próxima vez, Alex se acerca a la sartén caliente sin un adulto.",
                     "La mano de Alex queda cerca del calor, sin ningún adulto para ayudar."
                   ],
-                  "feedback": "Revisarla solo no es seguro — avisarle a un adulto de inmediato fue lo correcto."
+                  "feedback": "Revisarla sin un adulto no es seguro — avisarle a un adulto de inmediato fue lo correcto."
                 },
                 {
                   "text": "Decir que avisarle a un adulto de inmediato fue lo correcto.",
@@ -846,17 +846,17 @@
               "type": "narrative",
               "illustration": "fire-safe",
               "kicker": "Paso 2",
-              "text": "El adulto de Alex encuentra una sartén que se sobrecalentó, apaga la estufa, y abre una ventana para que salga el humo.",
+              "text": "Mamá encuentra una sartén que se sobrecalentó, apaga la estufa y abre una ventana para que salga el humo.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "fire-safe",
               "kicker": "Una pregunta más",
-              "text": "Si alguna vez quedas atrapado en una habitación con la puerta cerrada durante un incendio, ¿qué deberías revisar antes de abrirla?",
+              "text": "Si alguna vez no puedes salir de una habitación con la puerta cerrada durante un incendio, ¿qué deberías revisar antes de abrirla?",
               "choices": [
                 {
-                  "text": "Sentir si la puerta está caliente, y buscar humo saliendo por las rendijas, antes de abrirla.",
+                  "text": "Tocar la puerta con el dorso de la mano para ver si está caliente, y buscar humo saliendo por las rendijas, antes de abrirla.",
                   "correct": true,
                   "feedback": "Sí — una puerta caliente o humo saliendo por los bordes significa que el fuego podría estar justo afuera, así que la mantendrías cerrada y buscarías otra salida o pedirías ayuda."
                 },
@@ -878,7 +878,7 @@
               "lines": [
                 {
                   "speaker": "Mamá",
-                  "text": "Qué bueno que atrapamos esa sartén a tiempo."
+                  "text": "Qué bueno que nos dimos cuenta a tiempo de lo de la sartén."
                 },
                 {
                   "speaker": "Alex",
@@ -899,7 +899,7 @@
                 {
                   "text": "Mantenerla cerrada y buscar otra salida, o pedir ayuda.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — una puerta caliente significa quedarse, sellar rendijas y pedir ayuda."
+                  "feedback": "¡Así es! Una puerta caliente significa mantenerla cerrada. Usa otra salida si la hay; si no, quédate en el cuarto, sella las rendijas y pide ayuda."
                 }
               ],
               "replySpeaker": "Mamá"
@@ -911,7 +911,7 @@
               "text": "Toca una idea a la izquierda, luego toca lo que significa a la derecha.",
               "pairs": [
                 {
-                  "left": "Investigar un incendio tú solo",
+                  "left": "Investigar un incendio por tu cuenta",
                   "right": "Puede ser peligroso — es trabajo de un adulto"
                 },
                 {
@@ -927,7 +927,7 @@
           ],
           "recap": [
             "No necesitas esperar a que suene una alarma — avísale a un adulto sobre humo u olores a quemado de inmediato.",
-            "Nunca investigues un incendio o su origen tú solo.",
+            "Nunca investigues un incendio o su origen por tu cuenta.",
             "Antes de abrir una puerta cerrada durante un incendio, revisa si está caliente o si sale humo por los bordes.",
             "Si una puerta está caliente o tiene humo, mantenla cerrada y busca otra salida o llama al 911.",
             "Investigar un incendio siempre es trabajo de un adulto, no tuyo."
@@ -939,7 +939,7 @@
               "type": "narrative",
               "illustration": "fire-alert",
               "kicker": "Paso 1",
-              "text": "Alex está dormido en casa cuando una alarma de humo lo despierta en medio de la noche. La puerta de la habitación se siente caliente.",
+              "text": "Alex duerme en casa cuando, en medio de la noche, una alarma de humo suena y despierta a Alex. La puerta de la habitación se siente caliente.",
               "cta": "story_next"
             },
             {
@@ -967,9 +967,9 @@
                   "text": "Esconderse debajo de la cama y esperar en silencio.",
                   "correct": false,
                   "outcome": [
-                    "Alex se mete debajo de la cama y se queda muy callado.",
+                    "Alex se mete debajo de la cama y no hace ningún ruido.",
                     "Los bomberos entran llamando, pero no pueden ver ni oír a Alex.",
-                    "Tienen que seguir buscando, y cada minuto escondido hace más difícil salir."
+                    "Tienen que seguir buscando, y cada minuto debajo de la cama hace más difícil salir."
                   ],
                   "feedback": "Esconderte hace que sea mucho más difícil que los bomberos te encuentren — es más seguro pedir ayuda desde una ventana o llamar al 911."
                 }
@@ -1051,7 +1051,7 @@
               ],
               "choices": [
                 {
-                  "text": "Porque una salida siempre es suficiente, sin importar qué.",
+                  "text": "Porque una salida siempre es suficiente, pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que una salida siempre es suficiente.",
@@ -1063,7 +1063,7 @@
                 {
                   "text": "Porque un incendio podría bloquear un camino, así que una ruta de respaldo importa.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — una segunda salida es un respaldo real, no solo una formalidad."
+                  "feedback": "¡Así es! Una segunda salida es un respaldo real, no solo una formalidad."
                 }
               ],
               "replySpeaker": "Bombero"
@@ -1077,32 +1077,32 @@
                 "Alex mantuvo la puerta cerrada y llamó al 911 en vez de abrirla.",
                 "Los bomberos llegaron y ayudaron a Alex a salir con seguridad por la ventana."
               ],
-              "text": "Un amigo después dice que Alex debería haberse escondido en algún lugar seguro y callado en vez de llamar. ¿Qué debería recordar Alex?",
+              "text": "Un amigo después dice que Alex debería haberse escondido en algún lugar seguro y silencioso en vez de llamar. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Quedarse lo más callado y escondido posible es la forma más segura de esperar a los bomberos.",
+                  "text": "No hacer ruido y esconderse bien es la forma más segura de esperar a los bomberos.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a creer que esconderse en silencio es la mejor forma de esperar.",
                     "En una emergencia futura, Alex se esconde en un clóset en vez de llamar o pedir ayuda.",
-                    "Los bomberos no saben en qué cuarto está Alex, así que encontrarlo tarda mucho más."
+                    "Los bomberos no saben en qué cuarto está Alex, así que encontrar a Alex tarda mucho más."
                   ],
-                  "feedback": "Quedarte escondido hace que sea más difícil encontrarte — pedir ayuda es mucho más seguro."
+                  "feedback": "Esconderte hace que sea más difícil encontrarte — pedir ayuda es mucho más seguro."
                 },
                 {
                   "text": "Pedir ayuda desde una ventana, o quedarte al teléfono con el 911, es lo que realmente ayuda a los bomberos a encontrarte.",
                   "correct": true,
-                  "feedback": "Exactamente — ser visible o alcanzable es lo que realmente ayuda a los bomberos a encontrarte."
+                  "feedback": "Exactamente — que te vean o puedan comunicarse contigo es lo que realmente ayuda a los bomberos a encontrarte."
                 }
               ]
             }
           ],
           "recap": [
             "Si una puerta se siente caliente durante un incendio, no la abras — el fuego podría estar justo afuera.",
-            "Si quedas atrapado en una habitación, sella las rendijas bajo la puerta, pide ayuda desde una ventana si es posible, y llama al 911.",
+            "Si no puedes salir de una habitación, sella las rendijas bajo la puerta, pide ayuda desde una ventana si es posible, y llama al 911.",
             "Esconderse hace más difícil que los bomberos te encuentren — pedir ayuda es más seguro.",
             "Conoce al menos dos salidas de tu casa en caso de que un camino esté bloqueado.",
-            "Ser visible o alcanzable es lo que realmente ayuda a los bomberos a encontrarte."
+            "Que te vean o puedan comunicarse contigo es lo que realmente ayuda a los bomberos a encontrarte."
           ]
         }
       ]

@@ -5,7 +5,7 @@ BOOK_QUESTIONS['lost-safety'] = { levels: [
   // ---------- Level 0 (Pre-K–K): lost at the grocery store ----------
   { questions: [
       { kind: 'predict', after: 0, reveal: 1,
-        q: { en: 'Alex looks up, and the grown-up is gone! What do you think Alex will do?', es: '¡Alex levanta la vista y su adulto ya no está! ¿Qué crees que hará Alex?' },
+        q: { en: 'Alex looks up, and Mom is gone! What do you think Alex will do?', es: '¡Alex levanta la vista y su mamá ya no está! ¿Qué crees que hará Alex?' },
         choices: [
           { clue: true, icon: '🧑‍💼', en: 'Find a worker to help', es: 'Buscar a un trabajador para que ayude' },
           { icon: '🥣', en: 'Keep looking at cereal', es: 'Seguir mirando los cereales' },
@@ -31,7 +31,7 @@ BOOK_QUESTIONS['lost-safety'] = { levels: [
       { kind: 'cause', after: 5, look: 5,
         q: { en: 'Why did Alex stay right next to the cashier?', es: '¿Por qué Alex se quedó justo al lado de la cajera?' },
         choices: [
-          { ok: true, icon: '🔎', en: 'So the grown-up could find Alex fast', es: 'Para que su adulto lo encontrara rápido' },
+          { ok: true, icon: '🔎', en: 'So the grown-up could find Alex fast', es: 'Para que su adulto encontrara a Alex rápido' },
           { icon: '🍬', en: 'To get some candy', es: 'Para recibir dulces' },
         ],
         hint: { en: 'Good try! Look at what the cashier said.', es: '¡Buen intento! Mira lo que dijo la cajera.' },
@@ -88,8 +88,8 @@ BOOK_QUESTIONS['lost-safety'] = { levels: [
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How was Alex acting while waiting for the chaperone?', es: '¿Cómo estaba Alex mientras esperaba al acompañante?' },
         choices: [
-          { ok: true, icon: '😌', en: 'Calm', es: 'Tranquilo' },
-          { icon: '😠', en: 'Angry', es: 'Enojado' },
+          { ok: true, icon: '😌', en: 'Calm', es: 'Con calma' },
+          { icon: '😠', en: 'Angry', es: 'Con enojo' },
           { icon: '🤪', en: 'Silly', es: 'Haciendo tonterías' },
         ],
         hint: { en: 'Good try! Look at what the park staff said.', es: '¡Buen intento! Mira lo que dijo el personal del parque.' },
@@ -117,12 +117,12 @@ BOOK_QUESTIONS['lost-safety'] = { levels: [
       { kind: 'theme', look: 5,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
-          { ok: true, icon: '📍', en: 'In any big, busy place, find staff and stay put', es: 'En cualquier lugar grande y concurrido, busca al personal y quédate quieto' },
+          { ok: true, icon: '📍', en: 'In any big, busy place, find staff and stay put', es: 'En cualquier lugar grande y concurrido, busca al personal y quédate en un lugar' },
           { icon: '🚫', en: 'Big places are too busy to get help', es: 'Los lugares grandes están demasiado llenos para recibir ayuda' },
           { icon: '🏠', en: 'Never go to big places', es: 'Nunca vayas a lugares grandes' },
         ],
         hint: { en: 'Good try! Think about what Alex asked at the end.', es: '¡Buen intento! Piensa en lo que Alex preguntó al final.' },
-        why: { en: 'Yes! Finding staff and staying put works anywhere big or busy.', es: '¡Sí! Buscar al personal y quedarse quieto funciona en cualquier lugar grande o concurrido.' } },
+        why: { en: 'Yes! Finding staff and staying put works anywhere big or busy.', es: '¡Sí! Buscar al personal y quedarse en un lugar funciona en cualquier lugar grande o concurrido.' } },
     ] },
 
   // ---------- Level 2 (grade 4+): lost at a loud concert ----------
@@ -153,7 +153,7 @@ BOOK_QUESTIONS['lost-safety'] = { levels: [
           { icon: '⏰', en: 'They waited for the concert to end', es: 'Esperaron a que terminara el concierto' },
         ],
         hint: { en: 'Good try! Remember, phones were not working.', es: '¡Buen intento! Recuerda que los teléfonos no funcionaban.' },
-        why: { en: 'Yes! The staff have a system for this, and they used the venue speakers.', es: '¡Sí! El personal tiene un sistema para esto, y usaron los altavoces del lugar.' } },
+        why: { en: 'Yes! The staff have a system for this, and they used the venue speakers.', es: '¡Sí! El personal tiene un sistema para esto, y usó los altavoces del lugar.' } },
       { kind: 'infer', after: 5, look: 5,
         q: { en: 'Security said, “That’s smart!” What did security think was smart?', es: 'Seguridad dijo: “¡Qué inteligente!” ¿Qué le pareció inteligente?' },
         choices: [

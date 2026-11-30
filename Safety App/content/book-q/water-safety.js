@@ -11,7 +11,7 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
           { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
         ],
         hint: { en: 'Good try! Look at how the story starts.', es: '¡Buen intento! Mira cómo empieza el cuento.' },
-        why: { en: 'Yes! Alex was excited to jump in. The pool looked fun!', es: '¡Sí! Alex estaba emocionado de saltar. ¡La piscina se veía divertida!' } },
+        why: { en: 'Yes! Alex was excited to jump in. The pool looked fun!', es: '¡Sí! Alex tenía muchas ganas de saltar. ¡La piscina se veía divertida!' } },
       { kind: 'vocab', after: 1, look: 0,
         q: { en: 'There was no “lifeguard” at the pool. What is a lifeguard?', es: 'No había “salvavidas” en la piscina. ¿Qué es un salvavidas?' },
         choices: [
@@ -50,7 +50,7 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
           { ok: true, icon: '👀', en: 'Swim with a grown-up watching, every time', es: 'Nada con un adulto mirando, cada vez' },
-          { icon: '☀️', en: 'Swim only on sunny days', es: 'Nada solo en días de sol' },
+          { icon: '☀️', en: 'Swim only on sunny days', es: 'Nada únicamente en días de sol' },
         ],
         hint: { en: 'Good try! Think about what Alex waited for.', es: '¡Buen intento! Piensa en qué esperó Alex.' },
         why: { en: 'Yes! Water is fun and safe when a grown-up is watching.', es: '¡Sí! El agua es divertida y segura cuando un adulto está mirando.' } },
@@ -72,7 +72,7 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         choices: [
           { ok: true, icon: '🧠', en: 'Alex thinks about safety, even when friends want something else', es: 'Alex piensa en la seguridad, aunque sus amigos quieran otra cosa' },
           { icon: '😒', en: 'Alex does not like swimming with friends', es: 'A Alex no le gusta nadar con sus amigos' },
-          { icon: '🥱', en: 'Alex was too tired to swim', es: 'Alex estaba muy cansado para nadar' },
+          { icon: '🥱', en: 'Alex was too tired to swim', es: 'Alex no tenía energía para nadar' },
         ],
         hint: { en: 'Good try! Alex still wanted to swim with the friends.', es: '¡Buen intento! Alex sí quería nadar con sus amigos.' },
         why: { en: 'Yes! Alex kept swimming with the friends, just in the safe area.', es: '¡Sí! Alex siguió nadando con sus amigos, pero en el área segura.' } },
@@ -97,12 +97,12 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'The lifeguard said, “Good job staying in the marked area.”', es: 'El salvavidas dijo: “Buen trabajo quedándote en el área marcada.”' },
+            { ok: true, icon: '💬', en: 'The lifeguard said, “Good job staying in the marked area.”', es: 'El salvavidas dijo: “¡Muy bien, te quedaste en el área marcada!”' },
             { icon: '📣', en: 'The lifeguard blew a whistle at Alex.', es: 'El salvavidas le pitó a Alex con el silbato.' },
             { icon: '🚶', en: 'The lifeguard walked away.', es: 'El salvavidas se fue caminando.' },
           ],
           hint: { en: 'Look at what the lifeguard said.', es: 'Mira lo que dijo el salvavidas.' },
-          why: { en: 'Right! “Good job” shows the lifeguard was pleased.', es: '¡Correcto! “Buen trabajo” muestra que el salvavidas estaba contento.' } } },
+          why: { en: 'Right! “Good job” shows the lifeguard was pleased.', es: '¡Correcto! “Muy bien” muestra que el salvavidas estaba contento.' } } },
     ],
     recap: [
       { kind: 'cause', look: 4,
@@ -122,7 +122,7 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
           { icon: '🙈', en: 'Swim where no one can see you', es: 'Nada donde nadie te vea' },
         ],
         hint: { en: 'Good try! Think about why Alex stayed inside the buoys.', es: '¡Buen intento! Piensa en por qué Alex se quedó dentro de las boyas.' },
-        why: { en: 'Yes! The watched area may feel smaller, but it is where help can reach you.', es: '¡Sí! El área vigilada puede sentirse más pequeña, pero ahí te puede llegar la ayuda.' } },
+        why: { en: 'Yes! The watched area may feel smaller, but it is where help can reach you.', es: '¡Sí! El área vigilada puede parecer más pequeña, pero ahí te puede llegar la ayuda.' } },
     ] },
 
   // ---------- Level 2 (grade 4+): the current in the lake ----------
@@ -131,8 +131,8 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         q: { en: 'How did Alex start to feel when the current pulled?', es: '¿Cómo empezó a sentirse Alex cuando la corriente jaló?' },
         choices: [
           { ok: true, icon: '😰', en: 'A little panicked', es: 'Con un poco de pánico' },
-          { icon: '😎', en: 'Totally relaxed', es: 'Completamente relajado' },
-          { icon: '🥱', en: 'Bored', es: 'Aburrido' },
+          { icon: '😎', en: 'Totally relaxed', es: 'Con mucha calma' },
+          { icon: '🥱', en: 'Bored', es: 'Con aburrimiento' },
         ],
         hint: { en: 'Good try! The current was faster than Alex expected.', es: '¡Buen intento! La corriente era más rápida de lo que Alex esperaba.' },
         why: { en: 'Yes! The strong current surprised Alex, so Alex felt a little panicked.', es: '¡Sí! La corriente fuerte sorprendió a Alex, así que sintió un poco de pánico.' } },
@@ -140,7 +140,7 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         q: { en: 'Alex feels the pull and a little panic. What do you predict Alex will do?', es: 'Alex siente el tirón y un poco de pánico. ¿Qué predices que hará Alex?' },
         choices: [
           { clue: true, icon: '👋', en: 'Try to stay calm and call for help', es: 'Tratar de mantener la calma y pedir ayuda' },
-          { icon: '🤫', en: 'Stay quiet and wait for it to stop', es: 'Quedarse callado y esperar a que pare' },
+          { icon: '🤫', en: 'Stay quiet and wait for it to stop', es: 'Quedarse en silencio y esperar a que pare' },
           { icon: '➡️', en: 'Swim farther out into the lake', es: 'Nadar más lejos, hacia el centro del lago' },
         ],
         clueWhy: { en: 'Good thinking! A surprise in the water is a time to get help.', es: '¡Bien pensado! Una sorpresa en el agua es momento de pedir ayuda.' },
@@ -166,7 +166,7 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
       { kind: 'infer', after: 5, look: 5,
         q: { en: 'The lifeguard said, “Good thing you stayed calm.” What does that tell you?', es: 'El salvavidas dijo: “Qué bueno que mantuviste la calma.” ¿Qué te dice eso?' },
         choices: [
-          { ok: true, icon: '🧠', en: 'Alex’s calm choices helped Alex get safe', es: 'Las decisiones calmadas de Alex ayudaron a que Alex quedara a salvo' },
+          { ok: true, icon: '🧠', en: 'Alex’s calm choices helped Alex get safe', es: 'Tomar decisiones con calma ayudó a que Alex quedara a salvo' },
           { icon: '🍀', en: 'Alex was just lucky', es: 'Que Alex solo tuvo suerte' },
           { icon: '🏁', en: 'Alex should have raced straight back', es: 'Que Alex debió volver directo, a toda prisa' },
         ],
@@ -197,9 +197,9 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         choices: [
           { ok: true, icon: '🛟', en: 'In a current: stay calm, call for help, and swim sideways out of the pull', es: 'En una corriente: mantén la calma, pide ayuda y nada de lado para salir del tirón' },
           { icon: '🏅', en: 'Only weak swimmers get caught in currents', es: 'Solo los que nadan mal quedan atrapados en corrientes' },
-          { icon: '🤐', en: 'Keep quiet so no one worries', es: 'Quédate callado para que nadie se preocupe' },
+          { icon: '🤐', en: 'Keep quiet so no one worries', es: 'No digas nada para que nadie se preocupe' },
         ],
         hint: { en: 'Good try! Think about the three things Alex did.', es: '¡Buen intento! Piensa en las tres cosas que hizo Alex.' },
-        why: { en: 'Yes! Calm, call, and swim parallel: that is how Alex got clear until help arrived.', es: '¡Sí! Calma, pedir ayuda y nadar en paralelo: así salió Alex hasta que llegó la ayuda.' } },
+        why: { en: 'Yes! Calm, call, and swim parallel: that is how Alex got out of the current while help was on the way.', es: '¡Sí! Calma, pedir ayuda y nadar en paralelo: así salió Alex de la corriente mientras llegaba la ayuda.' } },
     ] },
 ] };

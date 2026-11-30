@@ -205,7 +205,7 @@
                   "text": "Say it was probably true and Alex should have hurried.",
                   "correct": false,
                   "outcome": [
-                    "Alex believes the rush was real and next time Alex should hurry.",
+                    "Alex believes the rush was real and decides to hurry next time.",
                     "When the next hurry-up message comes, Alex answers fast without asking anyone.",
                     "Alex gets tricked, because the rush was the trick all along."
                   ],
@@ -255,7 +255,7 @@
               "text": "What’s the pattern in both of these tricks?",
               "choices": [
                 {
-                  "text": "They rush you and ask you to keep it secret from someone who could help.",
+                  "text": "They pressure you — by rushing you or by asking you to keep it secret from someone who could help.",
                   "correct": true,
                   "feedback": "Exactly right — rushing and secrecy are the two biggest warning signs."
                 },
@@ -267,7 +267,7 @@
                     "When a new message asks Alex to hurry and keep a secret, Alex goes along with it.",
                     "Alex misses the warning signs and gets tricked again."
                   ],
-                  "feedback": "Both had big warning signs: rushing and asking for secrecy."
+                  "feedback": "Both had big warning signs: one rushed Alex, and one asked Alex to keep a secret."
                 }
               ]
             }
@@ -276,7 +276,7 @@
             "Urgent messages that say “hurry” or “act now” are a red flag for a money trick.",
             "Never share a password with anyone, no matter how the message is worded.",
             "If a message asks you to keep a money request secret from a grown-up, that’s a warning sign.",
-            "These tricks can come by phone, text, or online messages, not just calls.",
+            "These tricks can come by text or online message, not just phone calls.",
             "Show any message like this to a grown-up, even if you didn’t respond to it."
           ]
         },
@@ -296,7 +296,7 @@
               "text": "The caller sounds like it could be a relative in trouble, asking for secrecy and quick money. What’s the safest response?",
               "choices": [
                 {
-                  "text": "Say you’ll check and call that relative back directly using a number you already have, or tell a trusted grown-up right away.",
+                  "text": "Say you’ll check, then call that relative back directly using a number you already have, and tell a trusted grown-up right away.",
                   "correct": true,
                   "feedback": "Yes — verifying independently, not through the caller, is exactly the safe move."
                 },
@@ -438,7 +438,7 @@
       },
       {
         "front": "How should you verify a suspicious call from a “relative” or “company”?",
-        "back": "Contact them independently using a number or way you already trust — not through the suspicious message."
+        "back": "Contact them independently using a number or way you already trust — not through the suspicious call or message."
       },
       {
         "front": "Should you click a link inside a suspicious message?",
@@ -508,7 +508,7 @@
                 {
                   "text": "Colgar, o decir “necesito consultar con un adulto”, y avisarle a un adulto de inmediato.",
                   "correct": true,
-                  "feedback": "Sí — consultar primero con un adulto es exactamente correcto."
+                  "feedback": "Sí — consultar primero con un adulto es justo lo correcto."
                 },
                 {
                   "text": "Intentar encontrar una tarjeta de regalo para ayudar de inmediato.",
@@ -516,19 +516,19 @@
                   "outcome": [
                     "Alex busca una tarjeta de regalo.",
                     "La persona dice: “Rápido, léeme los números.”",
-                    "El dinero se pierde. Ningún adulto sabe."
+                    "El dinero se pierde. Ningún adulto lo sabe."
                   ],
                   "feedback": "Nunca intentes pagar nada tú mismo — avísale a un adulto primero."
                 },
                 {
-                  "text": "Darle a la persona que llama tu nombre y dirección porque preguntó amablemente.",
+                  "text": "Darle a la persona que llama tu nombre y dirección porque lo pidió amablemente.",
                   "correct": false,
                   "outcome": [
                     "Alex le da su nombre y dirección.",
                     "La persona lo anota y dice gracias.",
                     "Ahora un desconocido sabe dónde vive Alex."
                   ],
-                  "feedback": "No es seguro dar información personal a alguien desconocido que llama — avísale a un adulto en cambio."
+                  "feedback": "No es seguro dar información personal a alguien desconocido que llama — mejor avísale a un adulto."
                 }
               ]
             },
@@ -547,12 +547,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, las cuentas reales no se pagan con tarjetas de regalo por teléfono.",
+                  "text": "Decir que sí: las cuentas reales no se pagan con tarjetas de regalo por teléfono.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese es un engaño común."
+                  "feedback": "¡Exacto! Ese es un engaño común."
                 },
                 {
-                  "text": "Decir que tal vez era verdad y Alex debería haberlo pagado.",
+                  "text": "Decir que tal vez era verdad y que Alex debería haberlo pagado.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que la llamada era real.",
@@ -609,7 +609,7 @@
                 },
                 {
                   "left": "Consultar con un adulto primero",
-                  "right": "Lo seguro de hacer con cualquier pedido de dinero"
+                  "right": "Lo más seguro ante cualquier pedido de dinero"
                 }
               ]
             }
@@ -618,8 +618,8 @@
             "Si alguien te pide pagar con una tarjeta de regalo, es un engaño común — avísale a un adulto.",
             "Las cuentas y premios reales no funcionan así — consulta con un adulto primero, siempre.",
             "Nunca le des tu nombre, dirección o contraseñas a alguien que te llama o escribe sin esperarlo.",
-            "Nunca es tu trabajo pagar dinero por tu cuenta para nada.",
-            "Consultar con un adulto primero es lo seguro de hacer con cualquier pedido de dinero."
+            "Nunca te toca a ti pagar nada por tu cuenta.",
+            "Consultar primero con un adulto es lo más seguro ante cualquier pedido de dinero."
           ]
         },
         {
@@ -650,7 +650,7 @@
                     "Otra persona entra a la cuenta de Alex y cambia la contraseña.",
                     "Ahora Alex no puede entrar, y un desconocido está usando la cuenta."
                   ],
-                  "feedback": "Nunca comparta una contraseña, aunque un mensaje diga que hay que apurarse — esa urgencia es el engaño."
+                  "feedback": "Nunca compartas una contraseña, aunque un mensaje diga que hay que apurarse — esa urgencia es el engaño."
                 },
                 {
                   "text": "Ignorarlo y no mencionárselo a nadie.",
@@ -660,7 +660,7 @@
                     "Al día siguiente llega otro mensaje engañoso, y parece aún más real.",
                     "Ningún adulto sabe del engaño, así que nadie está cuidando a Alex."
                   ],
-                  "feedback": "Es mejor avisarle a un adulto, aunque no hayas respondido, para que sepan del engaño."
+                  "feedback": "Es mejor avisarle a un adulto, aunque no hayas respondido, para que sepa del engaño."
                 }
               ]
             },
@@ -670,7 +670,7 @@
               "lines": [
                 {
                   "speaker": "Papá",
-                  "text": "Buena decisión mostrarme esto."
+                  "text": "Hiciste bien en mostrarme esto."
                 },
                 {
                   "speaker": "Alex",
@@ -684,7 +684,7 @@
                   "feedback": "Exactamente — apurarte es parte del engaño."
                 },
                 {
-                  "text": "Decir que probablemente era verdad y Alex debería haberse apurado.",
+                  "text": "Decir que probablemente era verdad y que Alex debería haberse apurado.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que la prisa era real y que la próxima vez debe apurarse.",
@@ -706,15 +706,15 @@
               "type": "decision",
               "illustration": "money-safe",
               "kicker": "Una pregunta más",
-              "text": "El mensaje le pide a Alex mantenerlo en secreto de sus padres. ¿Qué le dice eso a Alex?",
+              "text": "El mensaje le pide a Alex que no se lo cuente a sus padres. ¿Qué le dice eso a Alex?",
               "choices": [
                 {
-                  "text": "Pedir que mantengas algo de dinero en secreto de un adulto es en sí mismo una gran señal de alerta.",
+                  "text": "Que te pidan ocultarle a un adulto algo de dinero ya es, por sí solo, una gran señal de alerta.",
                   "correct": true,
-                  "feedback": "Sí — los pedidos reales y seguros no necesitan mantenerse en secreto de un adulto de confianza."
+                  "feedback": "Sí — a un adulto de confianza no hay que ocultarle los pedidos reales y seguros."
                 },
                 {
-                  "text": "Está bien mantenerlo en secreto ya que preguntaron amablemente.",
+                  "text": "Está bien mantenerlo en secreto ya que lo pidieron amablemente.",
                   "correct": false,
                   "outcome": [
                     "Alex guarda el secreto y envía el código de la tarjeta de regalo.",
@@ -731,15 +731,15 @@
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
                 "Un mensaje le pidió a Alex responder con una contraseña de inmediato.",
-                "Alex se lo mostró a un adulto en cambio.",
+                "En cambio, Alex se lo mostró a un adulto.",
                 "Otro mensaje le pidió a Alex mantener en secreto un pedido de dinero."
               ],
               "text": "¿Cuál es el patrón en ambos engaños?",
               "choices": [
                 {
-                  "text": "Te apuran y te piden mantenerlo en secreto de alguien que podría ayudar.",
+                  "text": "Te presionan: te apuran o te piden que se lo ocultes a alguien que podría ayudarte.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — apurar y pedir secreto son las dos señales de alerta más grandes."
+                  "feedback": "¡Exacto! Apurar y pedir secreto son las dos señales de alerta más grandes."
                 },
                 {
                   "text": "Ambos son pedidos totalmente normales.",
@@ -749,7 +749,7 @@
                     "Cuando un nuevo mensaje le pide apurarse y guardar un secreto, Alex le hace caso.",
                     "Alex no ve las señales de alerta y cae en otro engaño."
                   ],
-                  "feedback": "Ambos tenían grandes señales de alerta: apurar y pedir secreto."
+                  "feedback": "Ambos tenían grandes señales de alerta: uno apuraba a Alex y el otro le pedía guardar un secreto."
                 }
               ]
             }
@@ -757,8 +757,8 @@
           "recap": [
             "Los mensajes urgentes que dicen “apúrate” o “actúa ahora” son una señal de alerta de un engaño de dinero.",
             "Nunca compartas una contraseña con nadie, sin importar cómo esté redactado el mensaje.",
-            "Si un mensaje te pide mantener un pedido de dinero en secreto de un adulto, eso es una señal de alerta.",
-            "Estos engaños pueden llegar por teléfono, texto o mensajes en línea, no solo llamadas.",
+            "Si un mensaje te pide ocultarle a un adulto un pedido de dinero, eso es una señal de alerta.",
+            "Estos engaños pueden llegar por mensaje de texto o en línea, no solo por llamadas.",
             "Muéstrale cualquier mensaje así a un adulto, aunque no hayas respondido."
           ]
         },
@@ -768,17 +768,17 @@
               "type": "narrative",
               "illustration": "money-alert",
               "kicker": "Paso 1",
-              "text": "Alex recibe una llamada de alguien que dice ser un familiar en problemas, pidiendo enviar dinero de inmediato y no decírselo a nadie más de la familia.",
+              "text": "Alex recibe una llamada de alguien que dice ser un familiar en problemas, que pide que le envíen dinero de inmediato y que no se lo digan a nadie más de la familia.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "money-alert",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "La persona que llama suena como si pudiera ser un familiar en problemas, pidiendo secreto y dinero rápido. ¿Cuál es la respuesta más segura?",
+              "text": "La persona que llama parece un familiar en problemas y pide secreto y dinero rápido. ¿Cuál es la respuesta más segura?",
               "choices": [
                 {
-                  "text": "Decir que vas a verificar y llamar a ese familiar directamente usando un número que ya tienes, o avisarle a un adulto de confianza de inmediato.",
+                  "text": "Decir que vas a verificar, llamar a ese familiar directamente a un número que ya tienes y avisarle a un adulto de confianza de inmediato.",
                   "correct": true,
                   "feedback": "Sí — verificar de forma independiente, no a través de quien llama, es exactamente la decisión segura."
                 },
@@ -790,7 +790,7 @@
                     "Más tarde, Alex descubre que su familiar real estuvo seguro en casa todo el tiempo.",
                     "El dinero se perdió y no se puede recuperar, y Alex tiene que contarle a la familia lo que pasó."
                   ],
-                  "feedback": "La urgencia y el secreto son exactamente en lo que confían los estafadores — verifica primero en cambio."
+                  "feedback": "La urgencia y el secreto son justo lo que usan los estafadores — mejor verifica primero."
                 },
                 {
                   "text": "Hacerle más preguntas a quien llama para decidir si es real.",
@@ -814,7 +814,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Cómo pareció tan convincente?"
+                  "text": "¿Cómo pudo sonar tan convincente?"
                 }
               ],
               "choices": [
@@ -871,16 +871,16 @@
               "illustration": "money-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Alguien que llamaba fingió ser un familiar pidiendo dinero secreto y urgente.",
-                "Alex verificó de forma independiente en lugar de enviar algo.",
-                "Un mensaje decía ser de una empresa real con un enlace para “arreglarlo ahora”."
+                "Alguien llamó, fingió ser un familiar y pidió dinero urgente y en secreto.",
+                "Alex verificó de forma independiente en lugar de enviar nada.",
+                "Un mensaje que decía ser de una empresa real traía un enlace para “arreglarlo ahora”."
               ],
               "text": "¿Cuál es el patrón que conecta todos estos engaños?",
               "choices": [
                 {
                   "text": "Crean urgencia y secreto, y te piden confiar en ellos directamente en lugar de verificar de forma independiente.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — urgencia, secreto y evitar la verificación independiente son el centro de la mayoría de los engaños de dinero."
+                  "feedback": "¡Exacto! La urgencia, el secreto y evitar la verificación independiente son el centro de la mayoría de los engaños de dinero."
                 },
                 {
                   "text": "Son todos completamente diferentes sin nada en común.",
@@ -888,7 +888,7 @@
                   "outcome": [
                     "Alex ve cada engaño como algo totalmente separado y nuevo.",
                     "Cuando aparece un engaño nuevo de otra forma, Alex no reconoce la misma urgencia y el mismo secreto.",
-                    "Como Alex no ve el patrón, tiene que descifrar cada engaño desde cero — y algunos logran engañarlo."
+                    "Como Alex no ve el patrón, tiene que descifrar cada engaño desde cero — y cae en algunos."
                   ],
                   "feedback": "En realidad comparten un patrón: urgencia, secreto y desalentar la verificación independiente."
                 }
@@ -897,9 +897,9 @@
           ],
           "recap": [
             "Los estafadores pueden fingir ser familiares o empresas reales — sonar convincente no es prueba de que sean reales.",
-            "La urgencia y el secreto son las dos herramientas más grandes que usan los estafadores para evitar que lo pienses bien.",
+            "La urgencia y el secreto son las dos herramientas principales que usan los estafadores para evitar que lo pienses bien.",
             "Siempre verifica de forma independiente — llama a un número en el que ya confías, no uses la información de contacto del mensaje sospechoso mismo.",
-            "Nunca hagas clic en un enlace dentro de un mensaje sospechoso — ve directamente al sitio web o app real en cambio.",
+            "Nunca hagas clic en un enlace dentro de un mensaje sospechoso — mejor ve directamente al sitio web o app real.",
             "Consultar con un adulto primero siempre es la decisión segura, aunque un mensaje intente hacerte sentir que no hay tiempo."
           ]
         }
@@ -916,18 +916,18 @@
       },
       {
         "front": "Un mensaje pide tu contraseña ahora mismo. ¿Qué deberías hacer?",
-        "back": "Nunca compartas una contraseña — muéstrale el mensaje a un adulto en cambio."
+        "back": "Nunca compartas una contraseña — mejor muéstrale el mensaje a un adulto."
       },
       {
         "front": "¿Cómo deberías verificar una llamada sospechosa de un “familiar” o “empresa”?",
-        "back": "Contáctalos de forma independiente usando un número o forma en la que ya confías — no a través del mensaje sospechoso."
+        "back": "Contáctalos de forma independiente usando un número o una forma en la que ya confías — no a través de la llamada o el mensaje sospechoso."
       },
       {
         "front": "¿Deberías hacer clic en un enlace dentro de un mensaje sospechoso?",
-        "back": "No — ve directamente al sitio web o app real en cambio."
+        "back": "No — mejor ve directamente al sitio web o app real."
       },
       {
-        "front": "¿Cuál es el movimiento más seguro con cualquier pedido de dinero?",
+        "front": "¿Qué es lo más seguro que puedes hacer primero ante cualquier pedido de dinero?",
         "back": "Consultar con un adulto antes de hacer nada."
       }
     ],
@@ -951,7 +951,7 @@
         },
         {
           "time": 55,
-          "question": "Un mensaje pide mantener un pedido de dinero en secreto de los padres. ¿Qué significa eso?",
+          "question": "Un mensaje pide ocultarles a los padres un pedido de dinero. ¿Qué significa eso?",
           "choices": [
             {
               "text": "Es una señal de alerta.",

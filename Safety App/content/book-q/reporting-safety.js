@@ -106,7 +106,7 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
     ],
     recap: [
       { kind: 'infer', look: 5,
-        q: { en: 'Alex said, “I wasn’t sure if telling you was the same as tattling.” What was Alex worried about?', es: 'Alex dijo: “No estaba segura si contarte era lo mismo que acusar.” ¿Qué le preocupaba a Alex?' },
+        q: { en: 'Alex said, “I wasn’t sure if telling you was the same as tattling.” What was Alex worried about?', es: 'Alex dijo: “No sabía si contarte era lo mismo que acusar.” ¿Qué le preocupaba a Alex?' },
         choices: [
           { ok: true, icon: '🤔', en: 'That telling might be tattling', es: 'Que contar fuera lo mismo que acusar' },
           { icon: '⏰', en: 'That recess was over', es: 'Que el recreo ya se había acabado' },
@@ -157,16 +157,16 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How did Alex feel about telling?', es: '¿Cómo se sentía Alex por haberlo contado?' },
         choices: [
-          { ok: true, icon: '🤔', en: 'Not totally sure something was wrong', es: 'Sin estar totalmente seguro de que algo estuviera mal' },
-          { icon: '💯', en: 'Completely certain', es: 'Completamente seguro' },
-          { icon: '😠', en: 'Angry at the classmate', es: 'Enojado con el compañero' },
+          { ok: true, icon: '🤔', en: 'Not totally sure something was wrong', es: 'Sin tener la certeza de que algo estuviera mal' },
+          { icon: '💯', en: 'Completely certain', es: 'Con total certeza' },
+          { icon: '😠', en: 'Angry at the classmate', es: 'Con enojo hacia el compañero' },
         ],
         hint: { en: 'Good try! Look at what Alex said to the counselor.', es: '¡Buen intento! Mira lo que Alex le dijo al consejero.' },
         why: { en: 'Yes! Alex was unsure, and told anyway. That was brave.', es: '¡Sí! Alex tenía dudas y lo contó de todos modos. Eso fue valiente.' },
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'Alex said, “I wasn’t totally sure something was wrong, though.”', es: 'Alex dijo: “No estaba totalmente segura de que algo estuviera mal, aunque.”' },
+            { ok: true, icon: '💬', en: 'Alex said, “I wasn’t totally sure something was wrong, though.”', es: 'Alex dijo: “Pero no tenía la certeza de que algo estuviera mal.”' },
             { icon: '🏃', en: 'Alex ran out of the office.', es: 'Alex salió corriendo de la oficina.' },
             { icon: '🎉', en: 'Alex cheered.', es: 'Alex festejó.' },
           ],
@@ -175,7 +175,7 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
     ],
     recap: [
       { kind: 'cause', look: 6,
-        q: { en: 'Why is it worth telling a trusted adult even when you’re not sure?', es: '¿Por qué vale la pena contarle a un adulto de confianza aunque no estés seguro?' },
+        q: { en: 'Why is it worth telling a trusted adult even when you’re not sure?', es: '¿Por qué vale la pena contarle a un adulto de confianza aunque no tengas la certeza?' },
         choices: [
           { ok: true, icon: '🔑', en: 'An adult can’t look into a worry they don’t know about', es: 'Un adulto no puede investigar una preocupación que no conoce' },
           { icon: '📖', en: 'Adults like to hear stories', es: 'A los adultos les gusta oír cuentos' },
@@ -187,7 +187,7 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
           { ok: true, icon: '🗣️', en: 'You don’t need proof to tell a trusted adult about a real worry', es: 'No necesitas pruebas para contarle a un adulto de confianza una preocupación real' },
-          { icon: '🧩', en: 'Solve big problems all by yourself', es: 'Resuelve los problemas grandes tú solo' },
+          { icon: '🧩', en: 'Solve big problems all by yourself', es: 'Resuelve los problemas grandes sin ayuda de nadie' },
           { icon: '🙅', en: 'Counselors only help with homework', es: 'Los consejeros solo ayudan con la tarea' },
         ],
         hint: { en: 'Good try! Think about what the counselor’s job is.', es: '¡Buen intento! Piensa en cuál es el trabajo del consejero.' },

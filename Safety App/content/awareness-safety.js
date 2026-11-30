@@ -46,7 +46,7 @@
               "lines": [
                 {
                   "speaker": "Grown-up",
-                  "text": "Watch out for cars, hold my hand."
+                  "text": "Watch out for cars. Hold my hand."
                 },
                 {
                   "speaker": "Alex",
@@ -93,7 +93,7 @@
                   "text": "Only inside your own bedroom.",
                   "correct": false,
                   "outcome": [
-                    "Alex thinks only the bedroom is calm and safe.",
+                    "Alex thinks only the bedroom needs extra attention.",
                     "Alex walks by the street without looking.",
                     "A bike zooms by close. Alex gets a big scare."
                   ],
@@ -436,7 +436,7 @@
                 {
                   "text": "Say building the habit before anything happens means you’re prepared either way.",
                   "correct": true,
-                  "feedback": "Exactly right — that’s exactly why it’s a smart, steady habit."
+                  "feedback": "Exactly right — that’s why it’s a smart, steady habit."
                 }
               ],
               "replySpeaker": "Friend"
@@ -560,7 +560,7 @@
               "type": "decision",
               "illustration": "awareness-scan",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Los estacionamientos tienen carros moviéndose. ¿Qué es lo más seguro que Alex puede hacer?",
+              "text": "En los estacionamientos hay carros en movimiento. ¿Qué es lo más seguro que Alex puede hacer?",
               "choices": [
                 {
                   "text": "Seguir mirando el juguete ya que el adulto está ahí.",
@@ -570,7 +570,7 @@
                     "Un carro sale en reversa cerca de Alex.",
                     "El adulto jala a Alex rápido. El carro pita."
                   ],
-                  "feedback": "Aunque haya un adulto cerca, es importante mirar hacia arriba y prestar atención en un estacionamiento, ya que los carros pueden moverse inesperadamente."
+                  "feedback": "Aunque haya un adulto cerca, es importante levantar la vista y prestar atención en un estacionamiento, ya que los carros pueden moverse en cualquier momento."
                 },
                 {
                   "text": "Guardar el juguete por ahora y mirar alrededor, tomando la mano del adulto.",
@@ -601,12 +601,12 @@
                     "Un carro empieza a moverse cerca de Alex.",
                     "El conductor no ve a Alex. El adulto tiene que correr a agarrar a Alex."
                   ],
-                  "feedback": "Aunque haya un adulto cerca, Alex también necesita estar atento — los estacionamientos necesitan la atención de todos."
+                  "feedback": "Aunque haya un adulto cerca, Alex también necesita prestar atención — en los estacionamientos todos tienen que estar pendientes."
                 },
                 {
                   "text": "Decir que guardar el juguete y tomar la mano fue la decisión correcta.",
                   "correct": true,
-                  "feedback": "Sí — guardar el juguete y tomar la mano es exactamente correcto en un estacionamiento."
+                  "feedback": "Sí — guardar el juguete y tomar la mano es justo lo correcto en un estacionamiento."
                 }
               ]
             },
@@ -614,7 +614,7 @@
               "type": "narrative",
               "illustration": "awareness-safe",
               "kicker": "Paso 2",
-              "text": "Alex guarda el juguete, mira en ambas direcciones, y cruza el estacionamiento de la mano de forma segura.",
+              "text": "Alex guarda el juguete, mira a ambos lados y cruza el estacionamiento de la mano, con cuidado.",
               "cta": "story_next"
             },
             {
@@ -624,19 +624,19 @@
               "text": "¿Cuáles son algunos lugares donde es extra importante mirar alrededor y prestar atención?",
               "choices": [
                 {
-                  "text": "Estacionamientos, calles, y otros lugares donde se mueven carros o bicicletas.",
+                  "text": "Estacionamientos, calles y otros lugares donde se mueven carros o bicicletas.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — cualquier lugar con carros o bicicletas en movimiento necesita atención extra."
+                  "feedback": "Exacto — cualquier lugar con carros o bicicletas en movimiento necesita atención extra."
                 },
                 {
                   "text": "Solo dentro de tu propia habitación.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que solo su habitación importa.",
+                    "Alex cree que solo su habitación necesita atención extra.",
                     "Alex camina junto a la calle sin mirar.",
                     "Una bicicleta pasa muy cerca. Alex se asusta mucho."
                   ],
-                  "feedback": "Una habitación suele ser tranquila, pero los lugares con carros en movimiento, bicicletas, o mucha gente necesitan más atención."
+                  "feedback": "Una habitación suele ser tranquila, pero los lugares con carros en movimiento, bicicletas o mucha gente necesitan más atención."
                 }
               ]
             },
@@ -658,7 +658,7 @@
                   "text": "Decir que sí, solo los estacionamientos necesitan atención extra.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que solo los estacionamientos importan.",
+                    "Alex cree que solo hay que tener cuidado en los estacionamientos.",
                     "En la acera, Alex mira el juguete otra vez.",
                     "Una bicicleta casi choca con Alex. El ciclista tiene que frenar rápido."
                   ],
@@ -667,7 +667,7 @@
                 {
                   "text": "Decir que no, cualquier lugar con carros o bicicletas en movimiento necesita atención extra.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esa regla aplica en cualquier lugar con vehículos en movimiento."
+                  "feedback": "Exacto — esa regla aplica en cualquier lugar con vehículos en movimiento."
                 }
               ],
               "replySpeaker": "Adulto"
@@ -694,9 +694,9 @@
             }
           ],
           "recap": [
-            "Mira hacia arriba y presta atención en estacionamientos y otros lugares con carros en movimiento.",
+            "Levanta la vista y presta atención en estacionamientos y otros lugares con carros en movimiento.",
             "Toma la mano de un adulto de confianza en lugares concurridos o complicados.",
-            "Está bien disfrutar un juguete o juego, solo que no mientras deberías estar viendo el tráfico.",
+            "Está bien disfrutar un juguete o un juego, pero no cuando tienes que fijarte en el tráfico.",
             "Prestar atención te ayuda a notar cosas antes de que se conviertan en un problema.",
             "El hábito de prestar atención aplica en cualquier lugar con vehículos en movimiento, no solo estacionamientos."
           ]
@@ -707,7 +707,7 @@
               "type": "narrative",
               "illustration": "awareness-scan",
               "kicker": "Paso 1",
-              "text": "Alex camina a casa desde la escuela escuchando música con ambos audífonos puestos, sin notar una bicicleta que se acerca desde atrás en la acera.",
+              "text": "Alex camina de la escuela a casa escuchando música con los dos audífonos puestos, sin notar una bicicleta que se acerca por detrás en la acera.",
               "cta": "story_next"
             },
             {
@@ -724,7 +724,7 @@
                     "La persona en bicicleta toca el timbre, pero Alex no lo oye.",
                     "La bicicleta tiene que esquivar a Alex, y Alex salta del susto y casi se cae."
                   ],
-                  "feedback": "Tener ambos oídos cubiertos hace mucho más difícil notar bicicletas, carros, o personas acercándose — incluso en una acera."
+                  "feedback": "Tener los dos oídos tapados hace mucho más difícil notar bicicletas, carros o personas que se acercan — incluso en una acera."
                 },
                 {
                   "text": "Mantener el volumen bajo, o usar solo un audífono, especialmente cerca de calles o cruces.",
@@ -760,7 +760,7 @@
                 {
                   "text": "Decir que mantener un oído libre ayudó a Alex a notar la bicicleta.",
                   "correct": true,
-                  "feedback": "Sí — mantener un oído libre es exactamente lo que ayudó a Alex a estar consciente."
+                  "feedback": "Sí — mantener un oído libre es justo lo que ayudó a Alex a darse cuenta de lo que pasaba."
                 }
               ]
             },
@@ -768,7 +768,7 @@
               "type": "narrative",
               "illustration": "awareness-safe",
               "kicker": "Paso 2",
-              "text": "Alex cambia a un audífono, nota que se acerca la bicicleta, y se hace a un lado con seguridad para dejarla pasar.",
+              "text": "Alex cambia a un solo audífono, nota que se acerca la bicicleta y se hace a un lado para dejarla pasar sin peligro.",
               "cta": "story_next"
             },
             {
@@ -790,7 +790,7 @@
                     "Alex camina a casa mirando un juego en la pantalla.",
                     "Alex baja de la acera sin mirar, y un carro tiene que frenar rápido."
                   ],
-                  "feedback": "Los dispositivos definitivamente pueden afectar tu atención — a través del sonido, de mirar la pantalla, o ambos."
+                  "feedback": "Los dispositivos sí pueden afectar tu atención — por el sonido, por mirar la pantalla o por las dos cosas."
                 }
               ]
             },
@@ -813,7 +813,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que las pantallas no distraen y sigue mirando el teléfono mientras camina.",
-                    "Alex no ve a un niño en patineta que viene en dirección contraria.",
+                    "Alex no ve a un niño en scooter que viene en dirección contraria.",
                     "Chocan, y el teléfono de Alex se cae y la pantalla se rompe."
                   ],
                   "feedback": "Sí distrae de verdad — mirar hacia abajo es otra forma de perderte de tu entorno."
@@ -821,7 +821,7 @@
                 {
                   "text": "Decir que mirar hacia abajo a una pantalla mientras caminas es otra forma de perderte de lo que pasa alrededor.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — las pantallas pueden distraer por sonido y por la vista."
+                  "feedback": "Exacto — las pantallas pueden distraer por el oído y por la vista."
                 }
               ],
               "replySpeaker": "Amigo"
@@ -850,7 +850,7 @@
           "recap": [
             "Mantén un oído libre, o el volumen bajo, especialmente cerca de calles.",
             "Evita mirar hacia abajo a una pantalla mientras caminas, especialmente en áreas concurridas o desconocidas.",
-            "Estar consciente significa notar personas, vehículos, y cosas a tu alrededor, no solo lo que está justo frente a ti.",
+            "Prestar atención significa notar personas, vehículos y cosas a tu alrededor, no solo lo que está justo frente a ti.",
             "Unos segundos de atención pueden ayudarte a evitar muchos problemas.",
             "Los peligros pueden acercarse desde cualquier dirección, no solo desde adelante."
           ]
@@ -876,14 +876,14 @@
                   "outcome": [
                     "El grupo sigue vagando, esperando que algo se vea conocido.",
                     "Todos los pasillos empiezan a verse iguales, y terminan al otro lado del centro comercial.",
-                    "Ahora van tarde para que los recojan, los teléfonos tienen poca batería, y el conductor da vueltas por el estacionamiento buscándolos."
+                    "Ahora llegan tarde a donde los van a recoger, los teléfonos tienen poca batería y el conductor da vueltas por el estacionamiento buscándolos."
                   ],
-                  "feedback": "Esperar reconocer el camino de vuelta no es un plan confiable en un lugar grande y desconocido — es más inteligente buscar activamente puntos de referencia o pedirle direcciones al personal."
+                  "feedback": "Esperar reconocer el camino de vuelta no es un plan confiable en un lugar grande y desconocido — es más inteligente buscar puntos de referencia o pedirle indicaciones al personal para llegar a un lugar conocido."
                 },
                 {
-                  "text": "Buscar un mapa del directorio, un punto de referencia reconocible, o pedirle a un miembro del personal que ayude a orientarse.",
+                  "text": "Buscar un mapa del centro comercial o un punto de referencia fácil de reconocer, o pedirle a un miembro del personal que ayude a orientarse.",
                   "correct": true,
-                  "feedback": "Sí — usar activamente un directorio, un punto de referencia, o un miembro del personal para orientarse es una forma inteligente de estar consciente en un lugar desconocido."
+                  "feedback": "Sí — usar un mapa, un punto de referencia o a un miembro del personal para orientarse es una forma inteligente de prestar atención en un lugar desconocido."
                 }
               ]
             },
@@ -897,7 +897,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No estoy seguro, busquemos un mapa del directorio o preguntémosle al personal."
+                  "text": "No sé. Busquemos un mapa del centro comercial o preguntémosle al personal."
                 }
               ],
               "choices": [
@@ -912,7 +912,7 @@
                   "feedback": "Vagar y esperar no es confiable en un lugar grande y desconocido — buscar un directorio o preguntar al personal es más inteligente."
                 },
                 {
-                  "text": "Decir que buscar un mapa del directorio o preguntar al personal fue la decisión inteligente.",
+                  "text": "Decir que buscar un mapa del centro comercial o preguntar al personal fue la decisión inteligente.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la forma inteligente de orientarse."
                 }
@@ -922,17 +922,17 @@
               "type": "narrative",
               "illustration": "awareness-safe",
               "kicker": "Paso 2",
-              "text": "El grupo encuentra un mapa del directorio, nota una gran fuente cerca de su entrada, y se siente más seguro sobre cómo moverse por el lugar.",
+              "text": "El grupo encuentra un mapa del centro comercial, se fija en una gran fuente cerca de su entrada y ya se siente con más confianza para moverse por el lugar.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "awareness-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué es inteligente notar periódicamente las salidas, puntos de referencia, o áreas con personal cuando estás en un lugar nuevo, aunque nada parezca estar mal?",
+              "text": "¿Por qué es inteligente fijarse de vez en cuando en las salidas, los puntos de referencia o las áreas con personal cuando estás en un lugar nuevo, aunque nada parezca estar mal?",
               "choices": [
                 {
-                  "text": "Porque si algo inesperado pasa después, ya sabrás a dónde ir para pedir ayuda o seguridad.",
+                  "text": "Porque si algo inesperado pasa después, ya sabrás a dónde ir para pedir ayuda o ponerte a salvo.",
                   "correct": true,
                   "feedback": "Exactamente — desarrollar este hábito antes de que algo salga mal significa que estás preparado si alguna vez lo necesitas."
                 },
@@ -975,7 +975,7 @@
                 {
                   "text": "Decir que desarrollar el hábito antes de que pase algo significa estar preparado de cualquier manera.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esa es exactamente la razón por la que es un hábito inteligente y constante."
+                  "feedback": "Exacto — por eso es un hábito inteligente y constante."
                 }
               ],
               "replySpeaker": "Amigo"
@@ -985,9 +985,9 @@
               "illustration": "awareness-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "El grupo de Alex se dio cuenta de que nadie había seguido su entrada ni ningún punto de referencia en un centro comercial desconocido.",
-                "El grupo encontró un mapa del directorio y notó una fuente cerca de su entrada.",
-                "El grupo se sintió más seguro sobre cómo moverse por el lugar."
+                "El grupo de Alex se dio cuenta de que en un centro comercial desconocido nadie se había fijado en la entrada ni en ningún punto de referencia.",
+                "El grupo encontró un mapa del centro comercial y se fijó en una fuente cerca de su entrada.",
+                "El grupo se sintió con más confianza para moverse por el lugar."
               ],
               "text": "Un amigo después dice que no tiene sentido notar puntos de referencia a menos que algo malo ya esté pasando. ¿Qué debería recordar Alex?",
               "choices": [
@@ -995,11 +995,11 @@
                   "text": "Los puntos de referencia y las salidas solo vale la pena notarlos una vez que ya te sientes inseguro.",
                   "correct": false,
                   "outcome": [
-                    "Alex está de acuerdo y decide notar las salidas solo cuando ya se sienta inseguro.",
-                    "Más tarde, una multitud se pone ruidosa y empuja, y Alex empieza a sentirse incómodo.",
+                    "Alex está de acuerdo y decide fijarse en las salidas solo cuando ya sienta peligro.",
+                    "Más tarde, una multitud se pone ruidosa y empuja, y Alex empieza a sentir inquietud.",
                     "Alex tiene que buscar una salida en medio de la multitud y termina caminando en la dirección equivocada, más adentro."
                   ],
-                  "feedback": "Esperar hasta sentirte inseguro le quita el propósito — el hábito funciona mejor cuando se desarrolla con anticipación."
+                  "feedback": "Esperar a sentirte en peligro no sirve — el hábito funciona mejor cuando se desarrolla con anticipación."
                 },
                 {
                   "text": "Notar puntos de referencia con anticipación significa estar preparado sin importar qué pase.",
@@ -1010,10 +1010,10 @@
             }
           ],
           "recap": [
-            "En un lugar grande o desconocido, nota los puntos de referencia, salidas, y áreas con personal mientras avanzas.",
-            "Usa un mapa del directorio o pregúntale al personal si no estás seguro de dónde estás.",
+            "En un lugar grande o desconocido, fíjate en los puntos de referencia, las salidas y las áreas con personal mientras avanzas.",
+            "Usa un mapa del lugar o pregúntale al personal si no sabes dónde estás.",
             "Desarrollar este hábito antes de que algo salga mal significa que estás preparado si algo pasa.",
-            "Estar consciente no es sobre esperar cosas malas — es un hábito constante que ayuda en cualquier situación.",
+            "Prestar atención no se trata de esperar cosas malas — es un hábito constante que ayuda en cualquier situación.",
             "Este hábito funciona mejor cuando se desarrolla con anticipación, no solo cuando ya te sientes inseguro."
           ]
         }
@@ -1021,12 +1021,12 @@
     },
     "flashcards": [
       {
-        "front": "¿Por qué deberías mirar hacia arriba en lugar de a un juguete en un estacionamiento?",
+        "front": "¿Por qué deberías levantar la vista del juguete en un estacionamiento?",
         "back": "Para poder notar carros en movimiento y mantenerte seguro."
       },
       {
         "front": "¿Por qué es más seguro mantener un oído libre de audífonos cerca de calles?",
-        "back": "Para poder escuchar carros, bicicletas, o personas acercándose."
+        "back": "Para poder escuchar carros, bicicletas o personas que se acercan."
       },
       {
         "front": "¿Cuál es un riesgo de mirar hacia abajo a tu teléfono mientras caminas?",
@@ -1034,14 +1034,14 @@
       },
       {
         "front": "En un lugar nuevo y grande, ¿qué es inteligente notar mientras avanzas?",
-        "back": "Puntos de referencia, salidas, y áreas con personal."
+        "back": "Puntos de referencia, salidas y áreas con personal."
       },
       {
         "front": "¿Qué puedes hacer si no estás seguro de dónde estás en un edificio grande?",
-        "back": "Revisar un mapa del directorio o preguntarle a un miembro del personal."
+        "back": "Mirar un mapa del lugar o preguntarle a un miembro del personal."
       },
       {
-        "front": "¿Es prestar atención a tu entorno solo útil cuando algo malo ya está pasando?",
+        "front": "¿Prestar atención a tu entorno solo sirve cuando algo malo ya está pasando?",
         "back": "No — es un hábito que te ayuda a estar preparado para cualquier cosa."
       }
     ],
@@ -1054,7 +1054,7 @@
           "question": "El personaje mira un juguete mientras camina por un estacionamiento. ¿Qué debería hacer?",
           "choices": [
             {
-              "text": "Mirar hacia arriba y tomar la mano de un adulto.",
+              "text": "Levantar la vista y tomar la mano de un adulto.",
               "correct": true
             },
             {

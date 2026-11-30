@@ -36,7 +36,7 @@
                 {
                   "text": "Find a grown-up right away and tell them the alarm is going off.",
                   "correct": true,
-                  "feedback": "Yes! Getting a grown-up immediately is always the right first move when an alarm goes off."
+                  "feedback": "Yes! Getting a grown-up right away is the right first move when an alarm goes off. If you ever see smoke or fire, get outside fast."
                 },
                 {
                   "text": "Try to turn the alarm off by pulling out the battery.",
@@ -60,7 +60,7 @@
                 },
                 {
                   "speaker": "Mom",
-                  "text": "Thank you for telling me right away! Let’s go check the kitchen together."
+                  "text": "Thank you for telling me right away! Stay by the front door while I check the kitchen."
                 }
               ],
               "choices": [
@@ -97,7 +97,7 @@
                 {
                   "text": "911 (or the local emergency number).",
                   "correct": true,
-                  "feedback": "Exactly right. 911 connects you to people whose job is to help in emergencies."
+                  "feedback": "Exactly right. 911 connects you to people whose job is to help in emergencies. If there’s fire or smoke, get outside first, then call."
                 },
                 {
                   "text": "A friend’s cell phone number.",
@@ -138,7 +138,7 @@
                 {
                   "text": "Call 911 (or the local emergency number) right away.",
                   "correct": true,
-                  "feedback": "Exactly — that’s exactly what 911 is there for."
+                  "feedback": "Exactly — that’s what 911 is there for. If there’s smoke or fire, get outside first, then call."
                 }
               ],
               "replySpeaker": "Mom"
@@ -198,7 +198,7 @@
                   "feedback": "Waiting and hoping isn’t safe when someone looks seriously unwell — it’s better to get help right away, even if they say they’re okay."
                 },
                 {
-                  "text": "Call 911 (or a parent immediately) and stay nearby to help however an adult on the phone says to.",
+                  "text": "Call 911 or a parent right away, and stay nearby to help the way the adult on the phone says.",
                   "correct": true,
                   "feedback": "Right — when someone looks seriously unwell, calling for help quickly matters more than waiting to see."
                 },
@@ -414,7 +414,7 @@
               "type": "narrative",
               "illustration": "emergency-help",
               "kicker": "Step 2",
-              "text": "Alex reaches a parent by text, who confirms it was just a tree branch falling and asks Alex to stay inside until the storm passes.",
+              "text": "Alex reaches Dad by text and stays inside until the storm passes, just as Dad asked. Then Dad checks and finds it was just a tree branch falling.",
               "cta": "story_next"
             },
             {
@@ -467,7 +467,7 @@
                 {
                   "text": "Say calling 911 directly is the right move if it’s a real emergency.",
                   "correct": true,
-                  "feedback": "Exactly right — that’s exactly the correct backup plan."
+                  "feedback": "Exactly right — that’s the correct backup plan."
                 }
               ],
               "replySpeaker": "Dad"
@@ -479,7 +479,7 @@
               "stepsSoFar": [
                 "The power went out during a storm and Alex heard a loud crash outside.",
                 "Alex stayed inside and texted a trusted adult instead of going outside to check.",
-                "Alex’s dad confirmed it was just a tree branch and asked Alex to stay inside."
+                "Alex stayed inside until the storm passed, and Dad found out it was just a tree branch."
               ],
               "text": "A friend later says texting about a tree branch was silly since it turned out to be nothing. What should Alex remember?",
               "choices": [
@@ -606,7 +606,7 @@
                 {
                   "text": "Buscar a un adulto de inmediato y decirle que la alarma está sonando.",
                   "correct": true,
-                  "feedback": "¡Sí! Buscar a un adulto de inmediato siempre es la acción correcta cuando suena una alarma."
+                  "feedback": "¡Sí! Buscar a un adulto de inmediato es lo primero que hay que hacer cuando suena una alarma. Si alguna vez ves humo o fuego, sal afuera rápido."
                 },
                 {
                   "text": "Intentar apagar la alarma quitándole la batería.",
@@ -630,7 +630,7 @@
                 },
                 {
                   "speaker": "Mamá",
-                  "text": "¡Gracias por avisarme de inmediato! Vamos a revisar la cocina juntos."
+                  "text": "¡Gracias por avisarme de inmediato! Quédate junto a la puerta de entrada mientras reviso la cocina."
                 }
               ],
               "choices": [
@@ -667,7 +667,7 @@
                 {
                   "text": "Al 911 (o el número de emergencia local).",
                   "correct": true,
-                  "feedback": "Exactamente correcto. El 911 te conecta con personas cuyo trabajo es ayudar en emergencias."
+                  "feedback": "Exactamente correcto. El 911 te conecta con personas cuyo trabajo es ayudar en emergencias. Si hay fuego o humo, primero sal afuera y luego llama."
                 },
                 {
                   "text": "Al número de celular de un amigo.",
@@ -708,7 +708,7 @@
                 {
                   "text": "Llamar al 911 (o al número de emergencia local) de inmediato.",
                   "correct": true,
-                  "feedback": "Exactamente — eso es exactamente para lo que existe el 911."
+                  "feedback": "Exactamente — para eso existe el 911. Si hay humo o fuego, primero sal afuera y luego llama."
                 }
               ],
               "replySpeaker": "Mamá"
@@ -724,8 +724,8 @@
                   "right": "Siempre significa: busca a un adulto de inmediato"
                 },
                 {
-                  "left": "Intentar arreglar o silenciar una alarma tú mismo",
-                  "right": "No es trabajo de un niño"
+                  "left": "Intentar arreglar o silenciar una alarma por tu cuenta",
+                  "right": "Es trabajo de un adulto, no tuyo"
                 },
                 {
                   "left": "Llamar al 911 cuando tienes dudas",
@@ -736,7 +736,7 @@
           ],
           "recap": [
             "Que suene una alarma siempre significa: busca a un adulto de inmediato.",
-            "No intentes arreglar o silenciar una alarma tú mismo.",
+            "No intentes arreglar o silenciar una alarma por tu cuenta.",
             "En una emergencia real sin ningún adulto cerca, llama al 911 (o tu número de emergencia local).",
             "Avisar rápido a un adulto, aunque resulte no ser grave, siempre es la decisión correcta.",
             "Nunca te equivocas por llamar al 911 cuando tienes dudas."
@@ -748,7 +748,7 @@
               "type": "narrative",
               "illustration": "emergency-call",
               "kicker": "Paso 1",
-              "text": "Alex está en casa con su abuela, quien de repente se sienta, dice que se siente mareada, y se ve pálida.",
+              "text": "Alex está en casa con su abuela, quien de repente se sienta, dice que se siente mareada y se ve pálida.",
               "cta": "story_next"
             },
             {
@@ -761,16 +761,16 @@
                   "text": "Esperar en silencio para ver si se siente mejor por sí sola.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado esperando a ver si la abuela se siente mejor.",
+                    "Alex se queda en silencio esperando a ver si la abuela se siente mejor.",
                     "La abuela se marea más y tiene que acostarse en el sofá.",
                     "Pasan los minutos, y nadie que pueda ayudar sabe que la abuela está mal."
                   ],
-                  "feedback": "Esperar y confiar en que mejore no es seguro cuando alguien se ve gravemente mal — es mejor pedir ayuda de inmediato, aunque digan que están bien."
+                  "feedback": "Esperar y confiar en que mejore no es seguro cuando alguien se ve gravemente mal — es mejor pedir ayuda de inmediato, aunque diga que está bien."
                 },
                 {
-                  "text": "Llamar al 911 (o a un padre de inmediato) y quedarse cerca para ayudar según lo que diga un adulto por teléfono.",
+                  "text": "Llamar al 911 o a mamá o papá de inmediato, y quedarse cerca para ayudar como diga el adulto por teléfono.",
                   "correct": true,
-                  "feedback": "Correcto — cuando alguien se ve gravemente mal, llamar por ayuda rápido importa más que esperar a ver."
+                  "feedback": "Correcto — cuando alguien se ve gravemente mal, pedir ayuda rápido importa más que esperar a ver."
                 },
                 {
                   "text": "Salir a buscar a un vecino y tardar mucho tiempo decidiendo a qué casa ir.",
@@ -820,7 +820,7 @@
               "type": "narrative",
               "illustration": "emergency-help",
               "kicker": "Paso 2",
-              "text": "Alex llama al 911, se mantiene calmado, y responde las preguntas del operador sobre la dirección y lo que está pasando.",
+              "text": "Alex llama al 911, mantiene la calma y responde las preguntas del operador sobre la dirección y lo que está pasando.",
               "cta": "story_next"
             },
             {
@@ -852,7 +852,7 @@
               "lines": [
                 {
                   "speaker": "Operador",
-                  "text": "Hiciste un gran trabajo manteniendo la calma y siendo claro. La ayuda ya casi llega."
+                  "text": "Hiciste un gran trabajo manteniendo la calma y hablando con claridad. La ayuda ya casi llega."
                 },
                 {
                   "speaker": "Alex",
@@ -868,7 +868,7 @@
                     "El operador iba a decirle a Alex cómo ayudar a la abuela y abrir la puerta.",
                     "La abuela todavía necesita ayuda, y la puerta sigue cerrada con llave cuando llegan los paramédicos."
                   ],
-                  "feedback": "Es más seguro quedarse en la línea y seguir las instrucciones del operador hasta que digan que está bien colgar."
+                  "feedback": "Es más seguro quedarse en la línea y seguir las instrucciones del operador hasta que te diga que está bien colgar."
                 },
                 {
                   "text": "Quedarse en la línea y seguir las instrucciones del operador.",
@@ -894,7 +894,7 @@
                 },
                 {
                   "left": "Responder las preguntas del operador",
-                  "right": "Les ayuda a enviar exactamente el tipo correcto de ayuda"
+                  "right": "Le ayuda a enviar exactamente el tipo correcto de ayuda"
                 }
               ]
             }
@@ -903,8 +903,8 @@
             "Si alguien se ve gravemente mal, es más seguro pedir ayuda rápido que esperar a ver.",
             "Los operadores del 911 están entrenados para ayudarte a mantener la calma y saber qué hacer después.",
             "La información más importante que debes dar es tu ubicación y lo que está pasando.",
-            "Quedarte en el teléfono y seguir las instrucciones del operador les ayuda a ayudarte.",
-            "Tus respuestas a las preguntas del operador les ayudan a enviar exactamente la ayuda correcta."
+            "Quedarte en el teléfono y seguir las instrucciones del operador le ayuda a ayudarte.",
+            "Tus respuestas a las preguntas del operador le ayudan a enviar exactamente la ayuda correcta."
           ]
         },
         {
@@ -913,7 +913,7 @@
               "type": "narrative",
               "illustration": "emergency-call",
               "kicker": "Paso 1",
-              "text": "Alex está solo en casa por un rato corto (como está permitido) cuando de repente se va la luz durante una tormenta, y Alex escucha un golpe fuerte afuera.",
+              "text": "Alex está a solas en casa por un rato corto (como está permitido) cuando de repente se va la luz durante una tormenta, y Alex escucha un golpe fuerte afuera.",
               "cta": "story_next"
             },
             {
@@ -933,7 +933,7 @@
                   "feedback": "Salir durante una tormenta para investigar no es seguro — es mejor quedarse adentro y avisar primero a un adulto de confianza."
                 },
                 {
-                  "text": "Quedarse adentro, buscar una linterna, y llamar o enviar un mensaje a un adulto de confianza para contarle lo que pasó.",
+                  "text": "Quedarse adentro, buscar una linterna y llamar o enviar un mensaje a un adulto de confianza para contarle lo que pasó.",
                   "correct": true,
                   "feedback": "Sí — quedarse adentro y contactar primero a un adulto de confianza es lo más seguro cuando algo inesperado pasa durante una tormenta."
                 },
@@ -969,7 +969,7 @@
                   "outcome": [
                     "Alex sale de todos modos, solo para revisar rápido.",
                     "La lluvia y el viento empujan fuerte, y hay ramas regadas por el patio en la oscuridad.",
-                    "Alex no puede ver por dónde es seguro pisar y tiene que regresar corriendo, mojado y asustado, después de ignorar el mensaje de papá."
+                    "Alex no puede ver por dónde es seguro pisar y tiene que regresar corriendo, con la ropa mojada y mucho susto, después de ignorar el mensaje de papá."
                   ],
                   "feedback": "Salir durante una tormenta para revisar no es seguro — quedarse adentro y esperar es la opción más segura."
                 },
@@ -984,7 +984,7 @@
               "type": "narrative",
               "illustration": "emergency-help",
               "kicker": "Paso 2",
-              "text": "Alex contacta a su papá por mensaje, quien confirma que solo fue una rama de árbol cayendo y le pide a Alex que se quede adentro hasta que pase la tormenta.",
+              "text": "Alex contacta a papá por mensaje y se queda adentro hasta que pasa la tormenta, como papá le pidió. Después, papá revisa y descubre que solo fue una rama de árbol que cayó.",
               "cta": "story_next"
             },
             {
@@ -1004,9 +1004,9 @@
                   "outcome": [
                     "Alex sigue llamando al mismo número una y otra vez y no hace nada más.",
                     "Nadie contesta, y los minutos siguen pasando.",
-                    "La emergencia sigue, y todavía nadie ha llamado a la ayuda entrenada."
+                    "La emergencia sigue, y todavía nadie ha llamado a las personas entrenadas para ayudar."
                   ],
-                  "feedback": "Si realmente es una emergencia, no solo sigas intentando un número — llama directamente al 911 para que la ayuda entrenada esté en camino."
+                  "feedback": "Si realmente es una emergencia, no solo sigas intentando un número — llama directamente al 911 para que la ayuda de personas entrenadas esté en camino."
                 }
               ]
             },
@@ -1030,14 +1030,14 @@
                   "outcome": [
                     "Alex está de acuerdo en que esperar en silencio siempre es mejor que pedir ayuda.",
                     "La próxima vez que hay una emergencia real y no puede contactar a papá, Alex solo espera.",
-                    "Alex solo se queda sentado mientras el problema crece, y no viene ninguna ayuda porque nadie llamó al 911."
+                    "Alex se queda sin hacer nada mientras el problema crece, y no viene ninguna ayuda porque nadie llamó al 911."
                   ],
                   "feedback": "Esperar en silencio durante una emergencia real no es seguro — llamar directamente al 911 es lo correcto si no puedes contactar a un adulto de confianza."
                 },
                 {
                   "text": "Decir que llamar directamente al 911 es lo correcto si es una emergencia real.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese es exactamente el plan de respaldo correcto."
+                  "feedback": "Exactamente correcto — ese es el plan de respaldo correcto."
                 }
               ],
               "replySpeaker": "Papá"
@@ -1049,19 +1049,19 @@
               "stepsSoFar": [
                 "Se fue la luz durante una tormenta y Alex escuchó un golpe fuerte afuera.",
                 "Alex se quedó adentro y le envió un mensaje a un adulto de confianza en vez de salir a revisar.",
-                "El papá de Alex confirmó que solo fue una rama de árbol y le pidió que se quedara adentro."
+                "Alex se quedó adentro hasta que pasó la tormenta, y papá descubrió que solo fue una rama de árbol."
               ],
               "text": "Un amigo después dice que enviar el mensaje sobre la rama fue tonto ya que resultó no ser nada. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Solo deberías reportar algo si ya estás seguro de que es una emergencia real.",
+                  "text": "Solo deberías reportar algo si ya sabes con seguridad que es una emergencia real.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide reportar algo solo cuando esté completamente seguro de que es una emergencia real.",
-                    "La próxima vez que Alex huele algo raro, se queda callado porque no está seguro.",
+                    "Alex decide reportar algo solo cuando sepa con total seguridad que es una emergencia real.",
+                    "La próxima vez que Alex huele algo raro, no dice nada porque tiene dudas.",
                     "Un adulto de confianza podría haberlo revisado rápido, pero ahora nadie sabe que pasa algo inusual."
                   ],
-                  "feedback": "No necesitas estar 100% seguro antes de reportar algo inusual."
+                  "feedback": "No necesitas tener el 100% de seguridad antes de reportar algo inusual."
                 },
                 {
                   "text": "Siempre está bien reportar algo inusual, aunque resulte no ser grave.",
@@ -1095,15 +1095,15 @@
         "back": "Tu ubicación (dirección) y lo que está pasando."
       },
       {
-        "front": "Verdadero o falso: deberías intentar arreglar o silenciar una alarma tú mismo.",
+        "front": "Verdadero o falso: deberías intentar arreglar o silenciar una alarma por tu cuenta.",
         "back": "Falso — eso es trabajo de un adulto."
       },
       {
         "front": "Alguien se ve gravemente mal. ¿Qué debes hacer?",
-        "back": "Llamar al 911 o a un padre de inmediato, en lugar de esperar a ver si se siente mejor."
+        "back": "Llamar al 911 o a mamá o papá de inmediato, en lugar de esperar a ver si se siente mejor."
       },
       {
-        "front": "¿Está bien llamar al 911 aunque no estés totalmente seguro de que es una emergencia real?",
+        "front": "¿Está bien llamar al 911 aunque no sepas con seguridad si es una emergencia real?",
         "back": "Sí — siempre está bien pedir ayuda cuando tienes dudas."
       }
     ],
@@ -1134,7 +1134,7 @@
               "correct": true
             },
             {
-              "text": "Solo que está asustado.",
+              "text": "Solo que tiene miedo.",
               "correct": false
             }
           ]

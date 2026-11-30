@@ -70,7 +70,7 @@
                   "feedback": "Exactly — telling fast is the biggest help you can give."
                 },
                 {
-                  "text": "Say Alex should have tried to help more by himself.",
+                  "text": "Say Alex should have tried to help more on their own.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks, “I should have helped more by myself.”",
@@ -92,7 +92,7 @@
               "type": "decision",
               "illustration": "firstaid-safe",
               "kicker": "One more check",
-              "text": "If Sam had a small cut on his knee instead, what should Alex do?",
+              "text": "If Sam had a small cut on their knee instead, what should Alex do?",
               "choices": [
                 {
                   "text": "Tell a grown-up so they can clean and cover the cut.",
@@ -118,7 +118,7 @@
               "text": "Tap an idea on the left, then tap what it means on the right.",
               "pairs": [
                 {
-                  "left": "Someone coughing hard and can’t talk",
+                  "left": "Someone choking or coughing hard",
                   "right": "Get a grown-up right away"
                 },
                 {
@@ -146,7 +146,7 @@
               "type": "narrative",
               "illustration": "firstaid-alert",
               "kicker": "Step 1",
-              "text": "At recess, Alex’s friend Jordan trips and scrapes a knee badly — it’s bleeding a little.",
+              "text": "At recess, Alex’s friend Jordan trips and scrapes a knee — it’s bleeding a little.",
               "cta": "story_next"
             },
             {
@@ -217,7 +217,7 @@
               "type": "narrative",
               "illustration": "firstaid-safe",
               "kicker": "Step 2",
-              "text": "Later, at lunch, another classmate starts coughing hard and can’t seem to catch their breath or talk.",
+              "text": "Later, at lunch, another classmate starts choking. They grab their throat and can’t breathe, talk, or cough.",
               "cta": "story_next"
             },
             {
@@ -227,15 +227,15 @@
               "text": "This classmate can’t talk or cough at all, and no grown-up is right there yet. What’s the safest thing to do?",
               "choices": [
                 {
-                  "text": "Call or yell for help immediately, and ask someone to call 911 if it doesn’t stop right away.",
+                  "text": "Yell for help right away, and get someone to call 911 now — don’t wait.",
                   "correct": true,
-                  "feedback": "Yes — when someone can’t talk or cough at all, getting help immediately (including 911 if needed) matters."
+                  "feedback": "Yes — when someone can’t talk or cough at all, it’s an emergency: get help and call 911 right away."
                 },
                 {
                   "text": "Wait a minute to see if it passes.",
                   "correct": false,
                   "outcome": [
-                    "Alex waits a minute to see if the coughing stops.",
+                    "Alex waits a minute to see if it passes.",
                     "The classmate still can’t talk and looks more and more scared.",
                     "A whole minute goes by, and no grown-up has been called to help."
                   ],
@@ -266,7 +266,7 @@
                     "The grown-up looks up and asks, “Can someone call 911?”",
                     "Nobody nearby hears, so the grown-up has to stop helping to find a phone."
                   ],
-                  "feedback": "It’s okay to stay nearby in case you’re needed — don’t wander off either."
+                  "feedback": "Stay nearby in case you’re needed — don’t wander off."
                 }
               ]
             }
@@ -484,8 +484,8 @@
     }
   },
   "es": {
-    "title": "Primeros Auxilios y Asfixia",
-    "tagline": "Qué notar y hacer si alguien se está asfixiando, se corta o se lastima.",
+    "title": "Atragantamiento y primeros auxilios",
+    "tagline": "Qué notar y qué hacer si alguien se atraganta, se corta o se lastima.",
     "practicePrompt": "Esta semana, practica con un adulto: señala dónde se guarda el botiquín familiar, y practica decir “¡Necesito ayuda!” en voz alta.",
     "story": {
       "levels": [
@@ -505,7 +505,7 @@
               "text": "Sam está tosiendo fuerte. ¿Qué debería hacer Alex primero?",
               "choices": [
                 {
-                  "text": "Gritar por un adulto de inmediato.",
+                  "text": "Llamar a gritos a un adulto de inmediato.",
                   "correct": true,
                   "feedback": "¡Sí! Buscar a un adulto rápido es exactamente lo correcto."
                 },
@@ -513,7 +513,7 @@
                   "text": "Esperar en silencio para ver si Sam deja de toser solo.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado mirando a Sam.",
+                    "Alex se queda en silencio mirando a Sam.",
                     "Sam sigue tosiendo. Ningún adulto sabe.",
                     "Pasa el tiempo, y nadie busca ayuda."
                   ],
@@ -551,14 +551,14 @@
                   "feedback": "Exactamente — avisar rápido es la mayor ayuda que puedes dar."
                 },
                 {
-                  "text": "Decir que Alex debería haber intentado ayudar más por sí solo.",
+                  "text": "Decir que Alex debería haber intentado ayudar más por su cuenta.",
                   "correct": false,
                   "outcome": [
-                    "Alex piensa: “Debí ayudar más yo solo.”",
-                    "La próxima vez, Alex intenta arreglarlo solo y no llama a nadie.",
+                    "Alex piensa: “Debí ayudar más por mi cuenta”.",
+                    "La próxima vez, Alex intenta arreglarlo por su cuenta y no llama a nadie.",
                     "Ningún adulto sabe, así que la ayuda llega mucho después."
                   ],
-                  "feedback": "Buscar al adulto fue la cantidad correcta de ayuda — eso no es algo para hacer solo."
+                  "feedback": "Buscar al adulto fue la cantidad correcta de ayuda — eso no es algo para hacer por tu cuenta."
                 }
               ]
             },
@@ -573,7 +573,7 @@
               "type": "decision",
               "illustration": "firstaid-safe",
               "kicker": "Una pregunta más",
-              "text": "Si Sam tuviera una pequeña cortada en la rodilla en cambio, ¿qué debería hacer Alex?",
+              "text": "¿Y si Sam tuviera una pequeña cortada en la rodilla? ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Avisarle a un adulto para que pueda limpiar y cubrir la cortada.",
@@ -599,7 +599,7 @@
               "text": "Toca una idea a la izquierda, luego toca lo que significa a la derecha.",
               "pairs": [
                 {
-                  "left": "Alguien tosiendo fuerte y sin poder hablar",
+                  "left": "Alguien que se atraganta o tose fuerte",
                   "right": "Busca a un adulto de inmediato"
                 },
                 {
@@ -614,8 +614,8 @@
             }
           ],
           "recap": [
-            "Si alguien se está asfixiando, busca a un adulto de inmediato.",
-            "Avisar rápido es la mayor ayuda que puedes dar — no tienes que arreglarlo tú mismo.",
+            "Si alguien se está atragantando, busca a un adulto de inmediato.",
+            "Avisar rápido es la mayor ayuda que puedes dar — no tienes que arreglarlo por tu cuenta.",
             "Incluso una pequeña cortada o raspón necesita que un adulto la limpie y la cubra.",
             "Esperar en silencio y observar no es la opción segura.",
             "Un adulto se encargará una vez que le avises."
@@ -627,7 +627,7 @@
               "type": "narrative",
               "illustration": "firstaid-alert",
               "kicker": "Paso 1",
-              "text": "En el recreo, el amigo de Alex, Jordan, se tropieza y se raspa mal la rodilla — sangra un poco.",
+              "text": "En el recreo, el amigo de Alex, Jordan, se tropieza y se raspa la rodilla — sangra un poco.",
               "cta": "story_next"
             },
             {
@@ -637,19 +637,19 @@
               "text": "Jordan está lastimado y sangrando un poco. ¿Qué debería hacer Alex primero?",
               "choices": [
                 {
-                  "text": "Correr a buscar a un maestro o adulto de turno de inmediato, y decirle a Jordan que vuelve enseguida.",
+                  "text": "Correr a buscar a un maestro o a un adulto de turno de inmediato, y decirle a Jordan: “Ya vuelvo”.",
                   "correct": true,
                   "feedback": "Sí — buscar a un adulto rápido, mientras tranquilizas a Jordan, es exactamente correcto."
                 },
                 {
-                  "text": "Intentar limpiar el raspón él mismo con su camiseta.",
+                  "text": "Intentar limpiar el raspón por tu cuenta con tu camiseta.",
                   "correct": false,
                   "outcome": [
                     "Alex frota el raspón de Jordan con su camiseta sucia.",
                     "A Jordan le arde, y le entra tierra al raspón.",
                     "Ningún adulto sabe que Jordan está lastimado, y el raspón sigue sucio."
                   ],
-                  "feedback": "Limpiar una herida es trabajo de un adulto — ve a buscar uno en cambio."
+                  "feedback": "Limpiar una herida es trabajo de un adulto — mejor ve a buscar uno."
                 },
                 {
                   "text": "Ignorarlo porque es solo un poco de sangre.",
@@ -673,7 +673,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Debería haber intentado limpiarla yo mismo?"
+                  "text": "¿Debí intentar limpiarlo por mi cuenta?"
                 }
               ],
               "choices": [
@@ -683,14 +683,14 @@
                   "feedback": "Correcto — esa siempre es la opción más segura."
                 },
                 {
-                  "text": "Sí, Alex debería haberla limpiado solo.",
+                  "text": "Sí, Alex debería haberlo limpiado por su cuenta.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide que la próxima vez limpiará un raspón solo.",
+                    "Alex decide que la próxima vez limpiará un raspón por su cuenta.",
                     "La próxima vez, Alex usa un pañuelo usado de su bolsillo, y la herida se ensucia.",
                     "La herida empieza a doler, y un adulto se entera mucho después."
                   ],
-                  "feedback": "Limpiar una herida solo no es seguro — buscar a un adulto fue correcto."
+                  "feedback": "Limpiar una herida sin un adulto no es seguro — buscar a un adulto fue correcto."
                 }
               ],
               "replySpeaker": "Encargado del recreo"
@@ -699,7 +699,7 @@
               "type": "narrative",
               "illustration": "firstaid-safe",
               "kicker": "Paso 2",
-              "text": "Más tarde, en el almuerzo, otro compañero empieza a toser fuerte y parece no poder respirar ni hablar.",
+              "text": "Más tarde, en el almuerzo, otro compañero empieza a atragantarse. Se agarra la garganta y no puede respirar, hablar ni toser.",
               "cta": "story_next"
             },
             {
@@ -709,15 +709,15 @@
               "text": "Este compañero no puede hablar ni toser en absoluto, y todavía no hay un adulto cerca. ¿Qué es lo más seguro?",
               "choices": [
                 {
-                  "text": "Llamar o gritar por ayuda de inmediato, y pedirle a alguien que llame al 911 si no se detiene enseguida.",
+                  "text": "Pedir ayuda a gritos de inmediato, y hacer que alguien llame al 911 ya — sin esperar.",
                   "correct": true,
-                  "feedback": "Sí — cuando alguien no puede hablar ni toser en absoluto, conseguir ayuda de inmediato (incluyendo el 911 si es necesario) importa."
+                  "feedback": "Sí — cuando alguien no puede hablar ni toser en absoluto, es una emergencia: busca ayuda y llama al 911 de inmediato."
                 },
                 {
                   "text": "Esperar un minuto para ver si se pasa.",
                   "correct": false,
                   "outcome": [
-                    "Alex espera un minuto para ver si la tos se pasa.",
+                    "Alex espera un minuto para ver si se pasa.",
                     "El compañero todavía no puede hablar, y se ve cada vez más asustado.",
                     "Pasa un minuto entero, y nadie ha llamado a un adulto para ayudar."
                   ],
@@ -730,15 +730,15 @@
               "illustration": "firstaid-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Un compañero empezó a asfixiarse y no podía hablar ni toser.",
-                "Alex gritó por ayuda de inmediato."
+                "Un compañero empezó a atragantarse y no podía hablar ni toser.",
+                "Alex pidió ayuda a gritos de inmediato."
               ],
               "text": "Un adulto llega y está ayudando al compañero. ¿Qué debería hacer Alex después?",
               "choices": [
                 {
                   "text": "Quedarse cerca con calma en caso de que el adulto necesite algo, como llamar al 911.",
                   "correct": true,
-                  "feedback": "Sí — quedarse cerca y listo para ayudar si te lo pide es exactamente correcto."
+                  "feedback": "Sí — quedarte cerca por si el adulto te pide ayuda es exactamente lo correcto."
                 },
                 {
                   "text": "Alejarse ya que ahora hay un adulto presente.",
@@ -748,17 +748,17 @@
                     "El adulto levanta la vista y pregunta: “¿Alguien puede llamar al 911?”",
                     "Nadie cerca escucha, así que el adulto tiene que dejar de ayudar para buscar un teléfono."
                   ],
-                  "feedback": "Está bien quedarse cerca en caso de que te necesiten — tampoco te alejes por completo."
+                  "feedback": "Quédate cerca por si te necesitan — no te alejes."
                 }
               ]
             }
           ],
           "recap": [
-            "Si alguien está sangrando, aunque sea un poco, busca a un adulto — no intentes limpiarlo tú mismo.",
+            "Si alguien está sangrando, aunque sea un poco, busca a un adulto — no intentes limpiarlo por tu cuenta.",
             "Si alguien puede toser o hablar, está recibiendo algo de aire — mantén la calma y busca ayuda.",
             "Si alguien no puede hablar ni toser en absoluto, busca ayuda de inmediato, incluyendo llamar al 911 si no hay un adulto cerca.",
             "Tranquiliza a la persona lastimada mientras vas a buscar ayuda.",
-            "Quédate cerca y listo para ayudar cuando llegue un adulto, en caso de que necesite algo como llamar por más ayuda."
+            "Cuando llegue un adulto, quédate cerca por si necesita algo, como llamar para pedir más ayuda."
           ]
         },
         {
@@ -767,14 +767,14 @@
               "type": "narrative",
               "illustration": "firstaid-alert",
               "kicker": "Paso 1",
-              "text": "Alex está en casa de un amigo cuando el hermanito del amigo empieza a asfixiarse con un trozo de comida, tosiendo pero todavía pudiendo hacer algo de sonido.",
+              "text": "Alex está en casa de un amigo cuando la hermanita del amigo empieza a atragantarse con un trozo de comida. Tose, pero todavía puede hacer algunos sonidos.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "firstaid-alert",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "El hermanito está tosiendo y todavía puede hacer sonido. ¿Qué le dice eso a Alex, y qué debería hacer?",
+              "text": "La hermanita está tosiendo y todavía puede hacer sonidos. ¿Qué le dice eso a Alex, y qué debería hacer?",
               "choices": [
                 {
                   "text": "Todavía está pasando algo de aire, así que es buena señal — pero Alex debería igual buscar a un adulto de inmediato, sin intentar nada por su cuenta.",
@@ -786,20 +786,20 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que no es grave y vuelve a jugar con su amigo.",
-                    "El hermanito sigue tosiendo, y nadie le avisa a un adulto.",
+                    "La hermanita sigue tosiendo, y nadie le avisa a un adulto.",
                     "Si la comida bloquea más aire, ningún adulto estará cerca para ayudar rápido."
                   ],
-                  "feedback": "Cualquier situación de asfixia necesita la atención de un adulto de inmediato, aunque el niño todavía pueda toser."
+                  "feedback": "Cualquier atragantamiento necesita la atención de un adulto de inmediato, aunque la niña todavía pueda toser."
                 },
                 {
-                  "text": "Alex debería darle palmadas fuertes en la espalda al niño, ya que parece leve.",
+                  "text": "Alex debería darle palmadas fuertes en la espalda a la niña, ya que parece leve.",
                   "correct": false,
                   "outcome": [
-                    "Alex empieza a darle palmadas fuertes en la espalda al hermanito.",
-                    "El niño se asusta y empieza a llorar y toser más fuerte.",
-                    "Pasa tiempo valioso mientras Alex lo intenta solo, y la madre del amigo todavía no sabe."
+                    "Alex empieza a darle palmadas fuertes en la espalda a la hermanita.",
+                    "La niña se asusta y empieza a llorar y a toser más fuerte.",
+                    "Pasa tiempo valioso mientras Alex lo intenta por su cuenta, y la madre del amigo todavía no sabe."
                   ],
-                  "feedback": "Acciones de primeros auxilios como palmadas en la espalda son trabajo de un adulto entrenado, no algo para hacer tú mismo."
+                  "feedback": "Acciones de primeros auxilios como las palmadas en la espalda son trabajo de un adulto entrenado, no algo para hacer por tu cuenta."
                 }
               ]
             },
@@ -827,7 +827,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que si alguien todavía puede toser, no hay que hacer nada.",
-                    "La próxima vez que un niño tose con comida, Alex no le dice a nadie.",
+                    "La próxima vez que un niño se atraganta con comida y tose, Alex no le dice a nadie.",
                     "Si las cosas empeoran de repente, no hay ningún adulto cerca para ayudar."
                   ],
                   "feedback": "Sigue siendo una emergencia real que necesita un adulto, incluso con algo de tos."
@@ -846,7 +846,7 @@
               "type": "decision",
               "illustration": "firstaid-safe",
               "kicker": "Una pregunta más",
-              "text": "Si de verdad no hay ningún adulto disponible y alguien se está asfixiando y no puede respirar, hablar ni toser, ¿qué debería hacer Alex?",
+              "text": "Si de verdad no hay ningún adulto disponible y alguien se está atragantando y no puede respirar, hablar ni toser, ¿qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Llamar al 911 de inmediato, y quedarse en la línea describiendo lo que está pasando y la dirección.",
@@ -870,14 +870,14 @@
               "illustration": "firstaid-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Un niño se estaba asfixiando pero todavía podía toser algo.",
+                "Una niña se estaba atragantando, pero todavía podía toser un poco.",
                 "Un adulto llegó y se encargó.",
                 "El grupo habló sobre qué hacer si ningún adulto estuviera disponible."
               ],
-              "text": "¿Cuál es lo más importante que hay que recordar sobre los primeros auxilios como niño?",
+              "text": "¿Qué es lo más importante que debe recordar un niño o una niña sobre los primeros auxilios?",
               "choices": [
                 {
-                  "text": "Tu verdadero trabajo es notar, mantener la calma, buscar ayuda rápido (un adulto o el 911), y dar información clara — no realizar primeros auxilios solo.",
+                  "text": "Tu verdadero trabajo es notar, mantener la calma, buscar ayuda rápido (un adulto o el 911) y dar información clara — no dar primeros auxilios por tu cuenta.",
                   "correct": true,
                   "feedback": "Exactamente correcto — notar, mantener la calma y buscar ayuda rápido es la verdadera habilidad."
                 },
@@ -885,7 +885,7 @@
                   "text": "Tu trabajo es encargarte de todo por tu cuenta para que los adultos no tengan que hacerlo.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que su trabajo es encargarse de las emergencias solo, para que los adultos no tengan que hacerlo.",
+                    "Alex cree que su trabajo es encargarse de las emergencias por su cuenta, para que los adultos no tengan que hacerlo.",
                     "Cuando un amigo se lastima, Alex intenta arreglarlo todo y no llama a nadie.",
                     "Nadie llama a un adulto, así que la ayuda real llega mucho más tarde de lo que pudo llegar."
                   ],
@@ -895,9 +895,9 @@
             }
           ],
           "recap": [
-            "Toser o hacer sonido durante la asfixia significa que está pasando algo de aire — sigue siendo una emergencia, y hay que llamar a un adulto de inmediato.",
-            "Acciones de primeros auxilios como palmadas en la espalda son trabajo de un adulto entrenado, no algo para intentar tú mismo.",
-            "Si de verdad no hay ningún adulto disponible, llama al 911 tú mismo y quédate en la línea con información clara, incluyendo la dirección.",
+            "Toser o hacer sonidos al atragantarse significa que está pasando algo de aire — sigue siendo una emergencia, y hay que llamar a un adulto de inmediato.",
+            "Acciones de primeros auxilios como las palmadas en la espalda son trabajo de un adulto entrenado, no algo para intentar por tu cuenta.",
+            "Si de verdad no hay ningún adulto disponible, llama tú al 911 y quédate en la línea con información clara, incluyendo la dirección.",
             "Tu verdadero trabajo en una emergencia de primeros auxilios es notar, mantener la calma y buscar ayuda rápido.",
             "Dar información clara y calmada ayuda a que el 911 o un adulto ayuden más rápido."
           ]
@@ -906,7 +906,7 @@
     },
     "flashcards": [
       {
-        "front": "Alguien se está asfixiando y no puede hablar ni toser. ¿Qué deberías hacer?",
+        "front": "Alguien se está atragantando y no puede hablar ni toser. ¿Qué deberías hacer?",
         "back": "Buscar ayuda de inmediato — un adulto enseguida, o llamar al 911 si no hay ningún adulto disponible."
       },
       {
@@ -914,19 +914,19 @@
         "back": "Sí — está pasando algo de aire, pero de todas formas deberías buscar a un adulto de inmediato."
       },
       {
-        "front": "¿Deberías intentar acciones de primeros auxilios como palmadas en la espalda tú mismo?",
+        "front": "¿Deberías intentar por tu cuenta acciones de primeros auxilios como las palmadas en la espalda?",
         "back": "No — eso es trabajo de un adulto entrenado. Tu trabajo es buscar ayuda rápido."
       },
       {
         "front": "Alguien tiene una cortada y sangra un poco. ¿Qué deberías hacer?",
-        "back": "Avisarle a un adulto para que la limpie y la cubra — no la limpies tú mismo."
+        "back": "Avisarle a un adulto para que la limpie y la cubra — no la limpies por tu cuenta."
       },
       {
-        "front": "¿Cuál es lo más importante que hay que recordar en una emergencia de primeros auxilios?",
+        "front": "¿Qué es lo más importante que hay que recordar en una emergencia de primeros auxilios?",
         "back": "Notar, mantener la calma y buscar ayuda rápido — esa es la verdadera habilidad."
       },
       {
-        "front": "Si llamas al 911, ¿qué deberías estar listo para decir?",
+        "front": "Si llamas al 911, ¿qué deberías tener listo para decir?",
         "back": "Qué está pasando y tu dirección, y quedarte en la línea."
       }
     ],
@@ -936,7 +936,7 @@
       "checkpoints": [
         {
           "time": 20,
-          "question": "Un compañero empieza a asfixiarse y no puede hablar. ¿Qué debería hacer el personaje?",
+          "question": "Un compañero empieza a atragantarse y no puede hablar. ¿Qué debería hacer el personaje?",
           "choices": [
             {
               "text": "Buscar a un adulto o llamar al 911 de inmediato.",
@@ -957,7 +957,7 @@
               "correct": true
             },
             {
-              "text": "Limpiarla él mismo.",
+              "text": "Limpiarla por su cuenta.",
               "correct": false
             }
           ]

@@ -203,7 +203,7 @@
                   "text": "I can’t find my dad."
                 },
                 {
-                  "speaker": "Park visitor",
+                  "speaker": "Parent with kids",
                   "text": "Let’s ask that park ranger over there to help."
                 }
               ],
@@ -563,14 +563,14 @@
               "type": "narrative",
               "illustration": "store-lost",
               "kicker": "Paso 1",
-              "text": "Alex no puede encontrar a Mamá en la tienda y se siente un poco preocupado.",
+              "text": "Alex no puede encontrar a Mamá en la tienda y siente un poco de preocupación.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "store-lost",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex no puede ver a Mamá por ningún lado cerca. ¿Qué debería hacer Alex?",
+              "text": "Alex no puede ver a Mamá por ningún lado. ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Caminar por toda la tienda buscando.",
@@ -580,7 +580,7 @@
                     "Mamá busca, pero Alex ya se fue lejos.",
                     "Mamá llama a Alex, pero Alex está demasiado lejos para oír."
                   ],
-                  "feedback": "Caminar por todos lados puede hacer que sea más difícil que Mamá te encuentre — busca a un ayudante seguro en su lugar."
+                  "feedback": "Caminar por todos lados puede hacer que sea más difícil que Mamá te encuentre — mejor busca a un ayudante seguro."
                 },
                 {
                   "text": "Buscar a un trabajador con uniforme o gafete de la tienda.",
@@ -604,19 +604,19 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber seguido caminando solo.",
+                  "text": "Decir que Alex debería haber seguido caminando por su cuenta.",
                   "correct": false,
                   "outcome": [
-                    "Alex sigue caminando solo.",
+                    "Alex sigue caminando por su cuenta.",
                     "Alex se aleja más y más de Mamá.",
                     "Mamá busca en cada pasillo, pero no encuentra a Alex."
                   ],
-                  "feedback": "Caminar solo hace que sea más difícil ser encontrado — pedirle ayuda al trabajador fue mejor."
+                  "feedback": "Caminar sin compañía hace más difícil que te encuentren — pedirle ayuda al trabajador fue mejor."
                 },
                 {
                   "text": "Decir que pedirle ayuda al trabajador fue la decisión segura.",
                   "correct": true,
-                  "feedback": "¡Sí! Pedirle ayuda al trabajador fue exactamente correcto."
+                  "feedback": "¡Sí! Pedirle ayuda al trabajador fue justo lo correcto."
                 }
               ]
             },
@@ -634,19 +634,19 @@
               "text": "¿Qué hace que un trabajador de la tienda sea fácil de reconocer como ayudante seguro?",
               "choices": [
                 {
-                  "text": "Lleva puesto un uniforme, un delantal, o un gafete.",
+                  "text": "Lleva puesto un uniforme, un delantal o un gafete.",
                   "correct": true,
-                  "feedback": "¡Sí! Un uniforme, delantal, o gafete es una buena pista."
+                  "feedback": "¡Sí! Un uniforme, un delantal o un gafete es una buena pista."
                 },
                 {
                   "text": "Solo está parado cerca de los juguetes.",
                   "correct": false,
                   "outcome": [
-                    "Alex le pregunta a alguien junto a los juguetes.",
+                    "Alex le pide ayuda a alguien junto a los juguetes.",
                     "Esa persona no trabaja en la tienda.",
                     "No puede llamar a Mamá por el altavoz."
                   ],
-                  "feedback": "Estar cerca de algo divertido no hace que alguien sea un ayudante seguro — busca un uniforme o gafete en su lugar."
+                  "feedback": "Estar cerca de algo divertido no hace que alguien sea un ayudante seguro — mejor busca un uniforme o un gafete."
                 }
               ]
             },
@@ -656,7 +656,7 @@
               "lines": [
                 {
                   "speaker": "Mamá",
-                  "text": "¡Gracias por ayudar a mi hijo!"
+                  "text": "¡Muchas gracias por ayudarnos!"
                 },
                 {
                   "speaker": "Trabajador",
@@ -670,7 +670,7 @@
                   "outcome": [
                     "Alex cree que el trabajador no era seguro.",
                     "La próxima vez, Alex no le pide ayuda a un trabajador.",
-                    "Alex sigue perdido y solo por más tiempo."
+                    "Alex pasa más tiempo sin Mamá y sin nadie que le ayude."
                   ],
                   "feedback": "El trabajador era exactamente el tipo de ayudante seguro a quien pedir ayuda."
                 },
@@ -705,7 +705,7 @@
           ],
           "recap": [
             "El trabajo de un ayudante seguro es ayudar, como un trabajador de tienda o un oficial de policía.",
-            "Un uniforme, delantal, o gafete es una pista de que alguien podría ser un ayudante seguro.",
+            "Un uniforme, un delantal o un gafete es una pista de que alguien podría ser un ayudante seguro.",
             "Solo estar cerca de algo divertido no hace que alguien sea un ayudante seguro.",
             "Quédate con el ayudante seguro mientras te ayuda.",
             "Pedirle ayuda a un ayudante seguro siempre está bien cuando lo necesitas."
@@ -734,10 +734,10 @@
                     "La persona no sabe bien cómo ayudar y solo señala hacia un lugar lejano.",
                     "Alex camina hacia allá y termina todavía más lejos de Papá."
                   ],
-                  "feedback": "Verse “amable” no te dice quién es un ayudante seguro — busca un trabajo o rol específico en su lugar."
+                  "feedback": "Verse “amable” no te dice quién es un ayudante seguro — mejor busca a alguien con un trabajo o un rol específico."
                 },
                 {
-                  "text": "Un oficial de policía, un guardabosques, o un padre con sus propios hijos cerca.",
+                  "text": "Un oficial de policía, un guardabosques o una mamá o un papá con sus propios hijos cerca.",
                   "correct": true,
                   "feedback": "¡Sí! Todos esos son buenos ayudantes seguros para pedir ayuda en un parque."
                 }
@@ -752,7 +752,7 @@
                   "text": "No puedo encontrar a mi papá."
                 },
                 {
-                  "speaker": "Visitante del parque",
+                  "speaker": "Mamá o papá con hijos",
                   "text": "Vamos a pedirle ayuda a ese guardabosques de allá."
                 }
               ],
@@ -762,15 +762,15 @@
                   "correct": false,
                   "outcome": [
                     "Alex le pregunta a un desconocido cualquiera que va pasando.",
-                    "La persona dice: “Perdón, tengo prisa,” y sigue caminando.",
+                    "La persona dice: “Perdón, tengo prisa”, y sigue caminando.",
                     "Alex sigue perdido, y la familia con niños que podía ayudar ya se fue."
                   ],
-                  "feedback": "Cualquier desconocido no es una opción confiable — pedirle ayuda a un padre con hijos cerca fue mejor."
+                  "feedback": "Un desconocido cualquiera no es una opción confiable — pedirle ayuda a una mamá o un papá con hijos cerca fue mejor."
                 },
                 {
-                  "text": "Decir que pedirle ayuda a un padre con hijos, que luego encontró a un guardabosques, fue inteligente.",
+                  "text": "Decir que pedirle ayuda a una mamá o un papá con hijos, que luego encontró a un guardabosques, fue inteligente.",
                   "correct": true,
-                  "feedback": "¡Sí! Pedirle ayuda a un padre con hijos, que luego encontró a un guardabosques, fue inteligente."
+                  "feedback": "¡Sí! Pedirle ayuda a una mamá o un papá con hijos, que luego encontró a un guardabosques, fue inteligente."
                 }
               ]
             },
@@ -778,14 +778,14 @@
               "type": "narrative",
               "illustration": "park-ranger",
               "kicker": "Paso 2",
-              "text": "El guardabosques llama por radio a otro personal y ayuda a Alex a esperar en un lugar seguro y visible hasta que llega Papá.",
+              "text": "El guardabosques avisa por radio a otros trabajadores del parque y ayuda a Alex a esperar en un lugar seguro y visible hasta que llega Papá.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "park-ranger",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué un padre con sus propios hijos cerca suele ser un buen ayudante seguro para pedir ayuda?",
+              "text": "¿Por qué una mamá o un papá con sus propios hijos cerca suele ser un buen ayudante seguro para pedir ayuda?",
               "choices": [
                 {
                   "text": "Suelen estar enfocados en mantener seguros a los niños, así que es probable que ayuden con cuidado.",
@@ -798,7 +798,7 @@
                   "outcome": [
                     "Alex cree que los ayudantes seguros siempre llevan uniforme.",
                     "Alex solo busca uniformes y pasa de largo junto a padres con sus hijos.",
-                    "Como no hay ningún uniforme a la vista, Alex sigue perdido y solo mucho más tiempo."
+                    "Como no hay ningún uniforme a la vista, Alex pasa mucho más tiempo sin Papá y sin nadie que le ayude."
                   ],
                   "feedback": "Los padres con hijos usualmente no llevan uniforme — es su papel de cuidador lo que los hace una buena opción, no un uniforme."
                 }
@@ -814,7 +814,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No estaba seguro a quién preguntarle ya que nadie tenía uniforme."
+                  "text": "No sabía a quién preguntarle porque nadie tenía uniforme."
                 }
               ],
               "choices": [
@@ -824,12 +824,12 @@
                   "outcome": [
                     "Alex decide buscar solo a personas con uniforme.",
                     "Alex da vueltas por el parque grande buscando un uniforme.",
-                    "Alex se aleja más de Papá y sigue perdido mucho más tiempo."
+                    "Alex se aleja más de Papá y tarda mucho más en encontrarlo."
                   ],
                   "feedback": "Los ayudantes seguros también se pueden reconocer sin uniforme, por su trabajo o rol."
                 },
                 {
-                  "text": "Decir que los oficiales de policía, los guardabosques, y los padres con hijos también son ayudantes seguros, con o sin uniforme.",
+                  "text": "Decir que los oficiales de policía, los guardabosques y los padres con hijos también son ayudantes seguros, con o sin uniforme.",
                   "correct": true,
                   "feedback": "¡Sí! Los ayudantes seguros no siempre necesitan un uniforme para ser reconocidos."
                 }
@@ -847,8 +847,8 @@
                   "right": "Un ayudante seguro que puedes reconocer por su trabajo, incluso al aire libre"
                 },
                 {
-                  "left": "Padre con hijos cerca",
-                  "right": "A menudo un ayudante seguro porque están enfocados en mantener seguros a los niños"
+                  "left": "Mamá o papá con hijos cerca",
+                  "right": "A menudo es un ayudante seguro porque se preocupa por cuidar a los niños"
                 },
                 {
                   "left": "Alguien que solo “se ve amable”",
@@ -862,7 +862,7 @@
             "Un padre con sus propios hijos cerca suele ser un buen ayudante seguro para pedir ayuda.",
             "Verse “amable” no es una forma confiable de saber si alguien es un ayudante seguro.",
             "Puedes pedirle a un ayudante seguro que te ayude a encontrar a otro ayudante seguro también.",
-            "Esperar en un lugar seguro y visible con un ayudante hace que sea más fácil ser encontrado."
+            "Esperar en un lugar seguro y visible con un ayudante hace más fácil que te encuentren."
           ]
         },
         {
@@ -871,27 +871,27 @@
               "type": "narrative",
               "illustration": "fair-stranger",
               "kicker": "Paso 1",
-              "text": "En una feria concurrida, Alex se separa de la Abuela. Un desconocido sin uniforme dice, “vi a tu abuela, ven conmigo, te llevo con ella.”",
+              "text": "En una feria concurrida, Alex se separa de la Abuela. Un desconocido sin uniforme dice: “Vi a tu abuela. Ven conmigo, te llevo con ella.”",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "fair-stranger",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Un desconocido sin gafete ofrece llevar a Alex a algún lugar. ¿Qué debería hacer Alex?",
+              "text": "Un desconocido sin gafete se ofrece a llevar a Alex a algún lugar. ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Ir con el desconocido ya que dijo que vio a la Abuela.",
                   "correct": false,
                   "outcome": [
-                    "Alex se va con el desconocido, que lo aleja de la multitud.",
+                    "Alex se va con el desconocido, que se lleva a Alex lejos de la multitud.",
                     "Siguen caminando, y la Abuela no aparece por ningún lado.",
                     "Ahora Alex está en un lugar desconocido con alguien que no conoce, y la Abuela no tiene idea de dónde está."
                   ],
-                  "feedback": "Un ayudante seguro no te pide que vayas solo con él a algún lugar — eso es una señal de advertencia, aunque diga algo que suene útil."
+                  "feedback": "Un ayudante seguro no te pide que vayas a solas con él a algún lugar — eso es una señal de advertencia, aunque diga algo que suene útil."
                 },
                 {
-                  "text": "Decir que no, y en su lugar buscar a un ayudante oficial como un trabajador o un guardia de seguridad.",
+                  "text": "Decir que no, y mejor buscar a un ayudante oficial como un trabajador o un guardia de seguridad.",
                   "correct": true,
                   "feedback": "¡Sí! Un verdadero ayudante seguro no te pedirá que te vayas con él — buscar a un ayudante oficial es la decisión segura."
                 },
@@ -926,15 +926,15 @@
                   "correct": false,
                   "outcome": [
                     "Alex sigue al desconocido porque parecía saber algo.",
-                    "El desconocido repite: “Ya casi llegamos,” mientras dejan atrás a la multitud.",
-                    "La Abuela no está ahí, y ahora Alex está solo con un desconocido, lejos de cualquiera que pueda ayudar."
+                    "El desconocido repite: “Ya casi llegamos”, mientras dejan atrás a la multitud.",
+                    "La Abuela no está ahí, y ahora Alex está a solas con un desconocido, lejos de cualquiera que pueda ayudar."
                   ],
                   "feedback": "Seguir al desconocido no sería seguro, aunque pareciera saber algo."
                 },
                 {
-                  "text": "Decir que decir que no y buscar a un ayudante oficial fue exactamente correcto.",
+                  "text": "Decir que decir que no y buscar a un ayudante oficial fue justo lo correcto.",
                   "correct": true,
-                  "feedback": "¡Sí! Decir que no y buscar a un ayudante oficial fue exactamente correcto."
+                  "feedback": "¡Sí! Decir que no y buscar a un ayudante oficial fue justo lo correcto."
                 }
               ]
             },
@@ -957,12 +957,12 @@
                   "outcome": [
                     "Alex cree que cualquiera que ofrezca ayuda merece la misma confianza.",
                     "Alex se va con la primera persona que se ofrece, sin fijarse si tiene gafete o uniforme.",
-                    "Esa persona aleja a Alex del mostrador de ayuda, el lugar donde la Abuela iría a buscarlo."
+                    "Esa persona aleja a Alex del mostrador de ayuda, el lugar donde la Abuela iría a buscar a Alex."
                   ],
-                  "feedback": "Sí hay una diferencia real — un ayudante oficial tiene un rol (gafete, uniforme, trabajo) y no te pedirá que vayas solo con él."
+                  "feedback": "Sí hay una diferencia real — un ayudante oficial tiene un rol (gafete, uniforme, trabajo) y no te pedirá que vayas a solas con él."
                 },
                 {
-                  "text": "Un ayudante oficial tiene un rol real, como un gafete o uniforme, y ayuda abiertamente — no pidiéndote que te vayas solo con él.",
+                  "text": "Un ayudante oficial tiene un rol real, como un gafete o uniforme, y ayuda a la vista de todos — no te pide que te vayas a solas con él.",
                   "correct": true,
                   "feedback": "Exactamente. Esa es la diferencia clave a tener en cuenta."
                 }
@@ -978,7 +978,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No tenía gafete, así que busqué a alguien que sí tuviera."
+                  "text": "No tenía gafete, así que busqué a alguien que sí tuviera uno."
                 }
               ],
               "choices": [
@@ -1006,10 +1006,10 @@
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
                 "Un desconocido sin uniforme se ofreció a llevar a Alex con la Abuela.",
-                "Alex dijo que no y buscó a un guardia de seguridad en su lugar.",
+                "Alex dijo que no y, en cambio, buscó a un guardia de seguridad.",
                 "El guardia ayudó a Alex a esperar en el mostrador de ayuda."
               ],
-              "text": "Otro desconocido después se ofrece a ayudar a Alex a buscar un juguete perdido, pero tampoco tiene uniforme ni gafete. ¿Qué debería recordar Alex?",
+              "text": "Más tarde, otro desconocido se ofrece a ayudar a Alex a buscar un juguete perdido, pero tampoco tiene uniforme ni gafete. ¿Qué debería recordar Alex?",
               "choices": [
                 {
                   "text": "Como es un pedido más pequeño, está bien aceptar cualquier oferta de ayuda.",
@@ -1019,22 +1019,22 @@
                     "El desconocido dice que el juguete está “detrás de las carpas” y empieza a alejarse de la multitud.",
                     "Alex está saliendo del área segura y concurrida con alguien sin un rol real, y la Abuela no puede ver a dónde va."
                   ],
-                  "feedback": "La misma regla aplica incluso para cosas pequeñas — un verdadero ayudante no necesita que vayas solo con él a ningún lado."
+                  "feedback": "La misma regla vale incluso para cosas pequeñas — un verdadero ayudante no necesita que vayas a solas con él a ningún lado."
                 },
                 {
-                  "text": "La misma regla sigue aplicando: buscar a alguien con un rol real, y nunca ir solo con alguien que solo se ofrece.",
+                  "text": "La misma regla sigue valiendo: buscar a alguien con un rol real, y nunca ir a solas con alguien que solo se ofrece.",
                   "correct": true,
-                  "feedback": "¡Sí! La misma regla sigue aplicando, sea un pedido grande o pequeño."
+                  "feedback": "¡Sí! La misma regla sigue valiendo, sea un pedido grande o pequeño."
                 }
               ]
             }
           ],
           "recap": [
-            "Un verdadero ayudante seguro nunca te pide que vayas solo con él a algún lugar.",
-            "Si alguien sin gafete ni uniforme se ofrece a “llevarte” a algún lugar, dile que no y busca a un ayudante oficial en su lugar.",
-            "Un ayudante oficial tiene un rol real — un gafete, uniforme, o trabajo — y ayuda abiertamente.",
-            "Está bien decirle que no a la oferta de una persona y buscar a un ayudante diferente en su lugar.",
-            "Esta regla aplica incluso para cosas pequeñas, no solo grandes emergencias."
+            "Un verdadero ayudante seguro nunca te pide que vayas a solas con él a algún lugar.",
+            "Si alguien sin gafete ni uniforme se ofrece a “llevarte” a algún lugar, dile que no y mejor busca a un ayudante oficial.",
+            "Un ayudante oficial tiene un rol real — un gafete, un uniforme o un trabajo — y ayuda a la vista de todos.",
+            "Está bien decirle que no a la oferta de una persona e ir a buscar a otro ayudante.",
+            "Esta regla vale incluso para cosas pequeñas, no solo para grandes emergencias."
           ]
         }
       ]
@@ -1042,22 +1042,22 @@
     "flashcards": [
       {
         "front": "¿Cómo puedes reconocer a un ayudante seguro en una tienda?",
-        "back": "Busca un uniforme, delantal, o gafete."
+        "back": "Busca un uniforme, un delantal o un gafete."
       },
       {
         "front": "Además de los trabajadores de tienda, ¿quién más puede ser un ayudante seguro?",
-        "back": "Oficiales de policía, guardabosques, y padres con hijos cerca."
+        "back": "Oficiales de policía, guardabosques y padres con hijos cerca."
       },
       {
         "front": "Alguien sin uniforme dice “ven conmigo, te llevo con tu familia.” ¿Qué deberías hacer?",
-        "back": "Decir que no, y buscar a un ayudante oficial en su lugar."
+        "back": "Decir que no y buscar a un ayudante oficial."
       },
       {
         "front": "¿Cuál es la diferencia clave entre un verdadero ayudante seguro y alguien que solo se ofrece a ayudar?",
-        "back": "Un verdadero ayudante tiene un rol (gafete/uniforme) y no te pedirá que vayas solo con él."
+        "back": "Un verdadero ayudante tiene un rol (gafete/uniforme) y no te pedirá que vayas a solas con él a ningún lado."
       },
       {
-        "front": "¿Está bien pedirle ayuda a un ayudante diferente si el primero se siente incorrecto?",
+        "front": "¿Está bien pedirle ayuda a otro ayudante si algo del primero no te parece bien?",
         "back": "Sí — siempre puedes ir a buscar a otro ayudante seguro."
       },
       {

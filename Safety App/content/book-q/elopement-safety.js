@@ -15,19 +15,19 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'What did Mom say when Alex asked?', es: '¿Qué dijo Mamá cuando Alex le preguntó?' },
         choices: [
-          { ok: true, icon: '👣', en: '“Sure, let’s walk over together.”', es: '“Claro, vamos caminando juntos.”' },
+          { ok: true, icon: '👣', en: '“Sure, let’s walk over together.”', es: '“Claro, vamos caminando para allá, tú y yo.”' },
           { icon: '✋', en: '“No, not today.”', es: '“No, hoy no.”' },
         ],
         hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo Mamá.' },
-        why: { en: 'Yes! Mom said yes, and they walked over together.', es: '¡Sí! Mamá dijo que sí, y caminaron juntos.' } },
+        why: { en: 'Yes! Mom said yes, and they walked over together.', es: '¡Sí! Mamá dijo que sí, y Alex fue caminando con ella.' } },
       { kind: 'sequence', after: 3, look: 3,
         q: { en: 'After Mom said yes, what did they do next?', es: 'Después de que Mamá dijo que sí, ¿qué hicieron?' },
         choices: [
-          { ok: true, icon: '🎈', en: 'Walked to the balloons together', es: 'Caminaron juntos hacia los globos' },
+          { ok: true, icon: '🎈', en: 'Walked to the balloons together', es: 'Alex y Mamá caminaron hacia los globos' },
           { icon: '🏠', en: 'Went home', es: 'Se fueron a casa' },
         ],
         hint: { en: 'Good try! Look at where they walked.', es: '¡Buen intento! Mira adónde caminaron.' },
-        why: { en: 'Yes! They walked to the balloons together.', es: '¡Sí! Caminaron juntos hacia los globos.' } },
+        why: { en: 'Yes! They walked to the balloons together.', es: '¡Sí! Alex y Mamá caminaron hacia los globos.' } },
       { kind: 'cause', after: 5, look: 3,
         q: { en: 'Why did Alex tell Mom before going to the next aisle?', es: '¿Por qué Alex le avisó a Mamá antes de ir al siguiente pasillo?' },
         choices: [
@@ -41,11 +41,11 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
       { kind: 'feeling', look: 0,
         q: { en: 'How did Alex feel when Alex saw the balloons?', es: '¿Cómo se sintió Alex cuando vio los globos?' },
         choices: [
-          { ok: true, icon: '🤩', en: 'Excited', es: 'Emocionado' },
+          { ok: true, icon: '🤩', en: 'Excited', es: 'Con mucha emoción' },
           { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
         ],
         hint: { en: 'Good try! Look at what Alex wanted to do.', es: '¡Buen intento! Mira lo que Alex quería hacer.' },
-        why: { en: 'Yes! Alex wanted to run over and look right away. That is excited!', es: '¡Sí! Alex quería correr a verlos de inmediato. ¡Eso es estar emocionado!' } },
+        why: { en: 'Yes! Alex wanted to run over and look right away. That is excited!', es: '¡Sí! Alex quería correr a verlos de inmediato. ¡Eso es sentir mucha emoción!' } },
       { kind: 'theme', look: 4,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
@@ -110,7 +110,7 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
         choices: [
           { ok: true, icon: '🔎', en: 'So Dad could find Alex', es: 'Para que Papá pudiera encontrar a Alex' },
           { icon: '🐦', en: 'To look at a bird', es: 'Para mirar un pájaro' },
-          { icon: '🥱', en: 'Alex was too tired to walk', es: 'Alex estaba muy cansado para caminar' },
+          { icon: '🥱', en: 'Alex was too tired to walk', es: 'Alex se cansó de caminar' },
         ],
         hint: { en: 'Good try! Look at what Alex told Dad.', es: '¡Buen intento! Mira lo que Alex le dijo a Papá.' },
         why: { en: 'Yes! Alex said, “I stopped right where I was so you could find me.”', es: '¡Sí! Alex dijo: “Me detuve justo donde estaba para que pudieras encontrarme.”' } },
@@ -118,11 +118,11 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
           { ok: true, icon: '🧍', en: 'Stay with your grown-up, and if you can’t see them, stop and stay put', es: 'Quédate con tu adulto, y si no lo ves, detente y quédate ahí' },
-          { icon: '🗺️', en: 'Explore new places on your own', es: 'Explora lugares nuevos tú solo' },
+          { icon: '🗺️', en: 'Explore new places on your own', es: 'Explora lugares nuevos a solas' },
           { icon: '🚫', en: 'Trails are only for grown-ups', es: 'Los senderos son solo para adultos' },
         ],
         hint: { en: 'Good try! Think about what Alex did before and on the trail.', es: '¡Buen intento! Piensa en lo que hizo Alex antes y en el sendero.' },
-        why: { en: 'Yes! Alex found Dad first, and stopped in place to be easy to find.', es: '¡Sí! Alex buscó primero a Papá, y se quedó quieto para que fuera fácil encontrarlo.' } },
+        why: { en: 'Yes! Alex found Dad first, and stopped in place to be easy to find.', es: '¡Sí! Alex buscó primero a Papá, y se quedó en el mismo lugar para que fuera fácil encontrar a Alex.' } },
     ] },
 
   // ---------- Level 2 (grade 4+): the crowded fair with Grandma ----------
@@ -130,7 +130,7 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
       { kind: 'predict', after: 0, reveal: 1,
         q: { en: 'The urge to run to the music is strong, and the crowd is thick. What do you predict Alex will do?', es: 'El impulso de correr hacia la música es fuerte, y la multitud es densa. ¿Qué predices que hará Alex?' },
         choices: [
-          { clue: true, icon: '🤝', en: 'Pause and ask Grandma to go together', es: 'Detenerse y pedirle a la Abuela ir juntos' },
+          { clue: true, icon: '🤝', en: 'Pause and ask Grandma to go together', es: 'Detenerse y pedirle a la Abuela ir con ella' },
           { icon: '🎡', en: 'Ride the Ferris wheel instead', es: 'Subirse a la rueda de la fortuna' },
           { icon: '🌭', en: 'Buy a snack at the food stand', es: 'Comprar algo en el puesto de comida' },
         ],
@@ -157,7 +157,7 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '📋', en: 'The story calls it “the family’s plan”: stop, stay, and look for a safe helper.', es: 'El cuento lo llama “el plan de la familia”: detenerse, quedarse, y buscar un ayudante seguro.' },
+            { ok: true, icon: '📋', en: 'The story calls it “the family’s plan”: stop, stay, and look for a safe helper.', es: 'El cuento lo llama “el plan de la familia”: detenerse, quedarse y buscar un ayudante seguro.' },
             { icon: '🗺️', en: 'Alex read a map of the fair.', es: 'Alex leyó un mapa de la feria.' },
             { icon: '📣', en: 'A worker read the plan out loud.', es: 'Un trabajador leyó el plan en voz alta.' },
           ],
@@ -178,7 +178,7 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
         q: { en: 'What happened just before Alex and Grandma got separated?', es: '¿Qué pasó justo antes de que Alex y la Abuela se separaran?' },
         choices: [
           { ok: true, icon: '🤝', en: 'Alex paused and asked to walk to the music with Grandma', es: 'Alex se detuvo y pidió caminar hacia la música con la Abuela' },
-          { icon: '🎠', en: 'Alex went on a ride alone', es: 'Alex se subió solo a un juego' },
+          { icon: '🎠', en: 'Alex went on a ride alone', es: 'Alex se subió a solas a un juego' },
           { icon: '🚗', en: 'Grandma went to get the car', es: 'La Abuela fue a buscar el carro' },
         ],
         hint: { en: 'Good try! Think about the order of the story.', es: '¡Buen intento! Piensa en el orden del cuento.' },
@@ -186,7 +186,7 @@ BOOK_QUESTIONS['elopement-safety'] = { levels: [
       { kind: 'theme', look: 6,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
-          { ok: true, icon: '🛑', en: 'Pause when you feel an urge to run, and if you get separated, stop, stay, and find a safe helper', es: 'Detente cuando sientas el impulso de correr, y si te separas, quédate quieto y busca un ayudante seguro' },
+          { ok: true, icon: '🛑', en: 'Pause when you feel an urge to run, and if you get separated, stop, stay, and find a safe helper', es: 'Haz una pausa cuando sientas el impulso de correr, y si te separas, detente, quédate ahí y busca un ayudante seguro' },
           { icon: '🎪', en: 'Fairs are too crowded to have fun', es: 'Las ferias tienen demasiada gente para divertirse' },
           { icon: '⚡', en: 'A strong urge always has to be followed', es: 'Siempre hay que hacer caso a un impulso fuerte' },
         ],

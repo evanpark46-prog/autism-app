@@ -88,12 +88,12 @@ BOOK_QUESTIONS['money-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'Dad said, “Good call showing me this.”', es: 'Papá dijo: “Buena decisión mostrarme esto.”' },
+            { ok: true, icon: '💬', en: 'Dad said, “Good call showing me this.”', es: 'Papá dijo: “Hiciste bien en mostrarme esto.”' },
             { icon: '📵', en: 'Dad turned off the phone.', es: 'Papá apagó el teléfono.' },
             { icon: '🚪', en: 'Dad left the room.', es: 'Papá se fue del cuarto.' },
           ],
           hint: { en: 'Look at Dad’s words.', es: 'Mira las palabras de Papá.' },
-          why: { en: 'Right! “Good call” means Alex made a smart choice.', es: '¡Correcto! “Buena decisión” quiere decir que Alex eligió bien.' } } },
+          why: { en: 'Right! “Good call” means Alex made a smart choice.', es: '¡Correcto! “Hiciste bien” quiere decir que Alex eligió bien.' } } },
       { kind: 'infer', after: 4, look: 4,
         q: { en: 'The online message said, “Don’t tell your parents.” What does that tell Alex?', es: 'El mensaje en línea decía: “No le digas a tus padres.” ¿Qué le dice eso a Alex?' },
         choices: [
@@ -102,7 +102,7 @@ BOOK_QUESTIONS['money-safety'] = { levels: [
           { icon: '🤝', en: 'The sender must be a good friend', es: 'Quien lo envía debe ser un buen amigo' },
         ],
         hint: { en: 'Good try! Think about who could help Alex.', es: '¡Buen intento! Piensa en quién podría ayudar a Alex.' },
-        why: { en: 'Yes! Asking to keep money stuff secret from a grown-up is itself a big warning sign.', es: '¡Sí! Pedir que guardes en secreto algo de dinero es, en sí mismo, una gran señal de alerta.' } },
+        why: { en: 'Yes! Asking to keep money stuff secret from a grown-up is itself a big warning sign.', es: '¡Sí! Que te pidan ocultarle a un adulto algo de dinero ya es, por sí solo, una gran señal de alerta.' } },
     ],
     recap: [
       { kind: 'cause', look: 2,
@@ -130,14 +130,14 @@ BOOK_QUESTIONS['money-safety'] = { levels: [
       { kind: 'predict', after: 0, reveal: 1,
         q: { en: 'The caller says to send money fast and keep it secret. What do you predict Alex will do?', es: 'Quien llama dice que envíe dinero rápido y que lo guarde en secreto. ¿Qué predices que hará Alex?' },
         choices: [
-          { clue: true, icon: '📞', en: 'Check with the relative or a trusted grown-up first', es: 'Verificar primero con el familiar o con un adulto de confianza' },
+          { clue: true, icon: '📞', en: 'Check with the relative and a trusted grown-up first', es: 'Verificar primero con el familiar y con un adulto de confianza' },
           { icon: '🤐', en: 'Promise to keep the secret', es: 'Prometer guardar el secreto' },
           { icon: '⏳', en: 'Wait for the caller to call again', es: 'Esperar a que vuelvan a llamar' },
         ],
         clueWhy: { en: 'Good thinking! Secrecy and hurry are clues to slow down and check.', es: '¡Bien pensado! El secreto y la prisa son pistas para ir despacio y verificar.' },
         guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
       { kind: 'vocab', after: 2, look: 2,
-        q: { en: 'Alex asked, “How did they seem so convincing?” What does convincing mean?', es: 'Alex preguntó: “¿Cómo pareció tan convincente?” ¿Qué quiere decir convincente?' },
+        q: { en: 'Alex asked, “How did they seem so convincing?” What does convincing mean?', es: 'Alex preguntó: “¿Cómo pudo sonar tan convincente?” ¿Qué quiere decir convincente?' },
         choices: [
           { ok: true, icon: '🤔', en: 'Making you believe something is true', es: 'Que te hace creer que algo es verdad' },
           { icon: '📢', en: 'Very loud', es: 'Muy ruidoso' },
@@ -188,7 +188,7 @@ BOOK_QUESTIONS['money-safety'] = { levels: [
         choices: [
           { ok: true, icon: '🔍', en: 'Scams can sound real, so slow down and verify on your own', es: 'Los engaños pueden sonar reales, así que ve despacio y verifica por tu cuenta' },
           { icon: '✅', en: 'If a message looks official, it is real', es: 'Si un mensaje se ve oficial, es real' },
-          { icon: '🙊', en: 'Keep money problems secret from family', es: 'Guarda en secreto los problemas de dinero de tu familia' },
+          { icon: '🙊', en: 'Keep money problems secret from family', es: 'No le cuentes a tu familia los problemas de dinero' },
         ],
         hint: { en: 'Good try! Think about how convincing the caller seemed.', es: '¡Buen intento! Piensa en lo convincente que parecía quien llamó.' },
         why: { en: 'Yes! Urgency, secrecy, and “just trust me” are the signs. Check on your own or with a grown-up.', es: '¡Sí! La urgencia, el secreto y el “solo confía en mí” son las señales. Verifica por tu cuenta o con un adulto.' } },

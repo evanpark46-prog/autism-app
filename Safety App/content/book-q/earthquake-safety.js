@@ -75,7 +75,7 @@ BOOK_QUESTIONS['earthquake-safety'] = { levels: [
           { icon: '🥳', en: 'Excited to play', es: 'Con ganas de jugar' },
         ],
         hint: { en: 'Good try! Look at what Alex asked Mom.', es: '¡Buen intento! Mira lo que Alex le preguntó a mamá.' },
-        why: { en: 'Yes! Alex was not sure, so Alex asked a grown-up.', es: '¡Sí! Alex no estaba seguro, así que le preguntó a un adulto.' },
+        why: { en: 'Yes! Alex was not sure, so Alex asked a grown-up.', es: '¡Sí! Alex tenía dudas, así que le preguntó a un adulto.' },
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
@@ -84,7 +84,7 @@ BOOK_QUESTIONS['earthquake-safety'] = { levels: [
             { icon: '😂', en: 'Alex laughed.', es: 'Alex se rió.' },
           ],
           hint: { en: 'Look at Alex’s question.', es: 'Mira la pregunta de Alex.' },
-          why: { en: 'Right! Asking a question shows Alex was not sure.', es: '¡Correcto! Hacer una pregunta muestra que Alex no estaba seguro.' } } },
+          why: { en: 'Right! Asking a question shows Alex was not sure.', es: '¡Correcto! Hacer una pregunta muestra que Alex tenía dudas.' } } },
       { kind: 'cause', after: 3, look: 1,
         q: { en: 'Why did Alex move away from the tall cabinets?', es: '¿Por qué Alex se alejó de los gabinetes altos?' },
         choices: [
@@ -146,7 +146,7 @@ BOOK_QUESTIONS['earthquake-safety'] = { levels: [
         hint: { en: 'Good try! Think about walls, trees and power lines.', es: '¡Buen intento! Piensa en las paredes, los árboles y los cables eléctricos.' },
         why: { en: 'Yes! Away from walls, trees and power lines, nothing can fall on Alex.', es: '¡Sí! Lejos de paredes, árboles y cables eléctricos, nada le puede caer encima a Alex.' } },
       { kind: 'vocab', after: 4, look: 4,
-        q: { en: 'Alex said it “could be an aftershock.” What is an aftershock?', es: 'Alex dijo que “podría ser una réplica”. ¿Qué es una réplica?' },
+        q: { en: 'Alex remembered it “could be an aftershock.” What is an aftershock?', es: 'Alex recordó que “podría ser una réplica”. ¿Qué es una réplica?' },
         choices: [
           { ok: true, icon: '〰️', en: 'More shaking that comes after the first earthquake', es: 'Más temblor que llega después del primer terremoto' },
           { icon: '🔔', en: 'The bell after recess', es: 'El timbre después del recreo' },

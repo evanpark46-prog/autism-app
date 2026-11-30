@@ -234,7 +234,7 @@ const MOVIE_EPISODES = {
     ],
     signoff: [
       { who: 'hero', en: 'Remember: Say NO. GO to a grown-up. TELL them.', es: 'Recuerda: Di NO. VE con un adulto. CUÉNTALE.' },
-      { who: 'hero', en: 'Be safe, be super!', es: '¡Sé precavido, sé súper!' },
+      { who: 'hero', en: 'Be safe, be super!', es: '¡Cuídate, sé súper!' },
       { who: 'nutty', en: 'Nuts about safety!', es: '¡Locos por la seguridad!' },
     ],
     // a little family tag after the sign-off, before the sticker

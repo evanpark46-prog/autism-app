@@ -159,7 +159,7 @@
             "It’s okay to ask for a turn to finish sharing an idea.",
             "Your voice and ideas matter.",
             "You never have to just give up on being heard.",
-            "The right to be heard is true whether or not you keep trying — but trying still matters."
+            "You have the right to be heard whether or not you keep trying — but trying still matters."
           ]
         },
         {
@@ -322,7 +322,7 @@
               "type": "narrative",
               "illustration": "rights-voice",
               "kicker": "Step 1",
-              "text": "Alex learns about a “Kids’ Bill of Rights” at school, listing rights like safety, respect, being yourself, having a voice, and childhood, and starts noticing a situation at home where a family member dismisses Alex’s feelings as “not a big deal” fairly often.",
+              "text": "Alex learns about a “Kids’ Bill of Rights” at school. It lists rights like safety, respect, being yourself, having a voice, and childhood. Alex starts noticing that, at home, a family member fairly often dismisses Alex’s feelings as “not a big deal.”",
               "cta": "story_next"
             },
             {
@@ -553,7 +553,7 @@
   },
   "es": {
     "title": "Conocer mis derechos",
-    "tagline": "Todo niño tiene el derecho de estar seguro, ser respetado, y ser escuchado.",
+    "tagline": "Todos los niños tienen derecho a estar a salvo, a ser respetados y a ser escuchados.",
     "practicePrompt": "Esta semana, habla con un adulto sobre uno de tus derechos y qué significa para ti.",
     "story": {
       "levels": [
@@ -570,7 +570,7 @@
               "type": "decision",
               "illustration": "rights-voice",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex tiene algo que decir pero no lo están escuchando. ¿Qué está bien que Alex haga?",
+              "text": "Alex tiene algo que decir, pero nadie le hace caso. ¿Qué está bien que Alex haga?",
               "choices": [
                 {
                   "text": "Rendirse y nunca volver a intentar compartir ideas.",
@@ -580,12 +580,12 @@
                     "Alex nunca vuelve a compartir una idea.",
                     "Las buenas ideas de Alex se quedan guardadas. La clase nunca las escucha."
                   ],
-                  "feedback": "No tienes que rendirte — tienes el derecho de ser escuchado, y está bien intentar de nuevo o pedir un turno para hablar."
+                  "feedback": "No tienes que rendirte — tienes derecho a que te escuchen, y está bien intentar de nuevo o pedir un turno para hablar."
                 },
                 {
-                  "text": "Decir, “¿Puedo terminar mi idea, por favor?” e intentar de nuevo.",
+                  "text": "Decir: “¿Puedo terminar mi idea, por favor?” e intentar de nuevo.",
                   "correct": true,
-                  "feedback": "¡Sí! Tienes el derecho de ser escuchado, y está bien pedir un turno para terminar de compartir."
+                  "feedback": "¡Sí! Tienes derecho a que te escuchen, y está bien pedir un turno para terminar de compartir."
                 }
               ]
             },
@@ -604,17 +604,17 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse rendido respecto a compartir.",
+                  "text": "Decir que Alex debería haber dejado de intentar compartir su idea.",
                   "correct": false,
                   "outcome": [
-                    "Alex se rinde y se queda callado.",
+                    "Alex se rinde y se queda en silencio.",
                     "El grupo sigue hablando sin Alex.",
                     "Nadie escucha la idea de Alex. El grupo elige otro plan."
                   ],
                   "feedback": "Rendirse no habría ayudado — pedir terminar fue la decisión correcta."
                 },
                 {
-                  "text": "Decir que pedir terminar de compartir fue exactamente correcto.",
+                  "text": "Decir que pedir terminar de compartir fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — pedir un turno para terminar es exactamente lo correcto."
                 }
@@ -636,7 +636,7 @@
                 {
                   "text": "Sí — todo niño tiene el derecho de tener una voz y ser escuchado.",
                   "correct": true,
-                  "feedback": "¡Exactamente correcto! Todo niño tiene el derecho a una voz."
+                  "feedback": "¡Exacto! Todo niño tiene derecho a tener voz."
                 },
                 {
                   "text": "No — solo los adultos pueden compartir ideas que importan.",
@@ -669,7 +669,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que las ideas de los niños no importan.",
-                    "Alex se queda callado a la hora de compartir.",
+                    "Alex no dice nada a la hora de compartir.",
                     "La maestra llama a otros niños. Nadie escucha la idea de Alex."
                   ],
                   "feedback": "Eso no es cierto — la voz e ideas de todo niño también importan."
@@ -677,7 +677,7 @@
                 {
                   "text": "Decir que todo niño tiene el derecho de tener una voz y ser escuchado.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese derecho le pertenece a todo niño."
+                  "feedback": "Exacto — ese derecho le pertenece a todo niño."
                 }
               ],
               "replySpeaker": "Maestra"
@@ -693,8 +693,8 @@
                   "right": "Le pertenece a todo niño"
                 },
                 {
-                  "left": "Rendirse respecto a compartir",
-                  "right": "No cambia tu derecho a ser escuchado"
+                  "left": "Dejar de intentar compartir",
+                  "right": "No cambia tu derecho a que te escuchen"
                 },
                 {
                   "left": "Pedir terminar tu idea",
@@ -707,8 +707,8 @@
             "Todo niño tiene el derecho de ser escuchado.",
             "Está bien pedir un turno para terminar de compartir una idea.",
             "Tu voz e ideas importan.",
-            "Nunca tienes que simplemente rendirte respecto a ser escuchado.",
-            "El derecho a ser escuchado sigue siendo verdad, sigas intentando o no — pero intentar sigue importando."
+            "Nunca tienes que dejar de intentar que te escuchen.",
+            "Tienes derecho a que te escuchen, sigas intentando o no — pero intentar sigue importando."
           ]
         },
         {
@@ -717,29 +717,29 @@
               "type": "narrative",
               "illustration": "rights-voice",
               "kicker": "Paso 1",
-              "text": "Un entrenador sigue haciendo que Alex se quede sentado sin jugar sin nunca explicar por qué, mientras otros niños sí juegan.",
+              "text": "Un entrenador sigue dejando a Alex en la banca durante los partidos, sin explicar nunca por qué, mientras otros niños sí juegan.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "rights-voice",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex no entiende por qué sigue pasando esto y no se siente justo. ¿Cuál es una buena opción?",
+              "text": "Alex no entiende por qué sigue pasando esto y no le parece justo. ¿Cuál es una buena opción?",
               "choices": [
                 {
-                  "text": "Simplemente aceptarlo sin nunca preguntar por qué.",
+                  "text": "Simplemente aceptarlo sin preguntar nunca por qué.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda sentado otra vez y no pregunta por qué.",
+                    "Alex se queda otra vez en la banca y no pregunta por qué.",
                     "Semana tras semana, Alex sigue en la banca.",
                     "El entrenador nunca se entera de que Alex quiere jugar, así que nada cambia."
                   ],
                   "feedback": "Tienes el derecho de preguntar respetuosamente por qué está pasando algo, especialmente si se siente injusto o confuso."
                 },
                 {
-                  "text": "Preguntarle respetuosamente al entrenador por qué, y también contarle a un padre sobre el patrón.",
+                  "text": "Preguntarle respetuosamente al entrenador por qué, y también contarle a mamá o papá sobre el patrón.",
                   "correct": true,
-                  "feedback": "Sí — preguntar respetuosamente, y también contarle a un padre, son ambas buenas formas de usar tu derecho a ser tratado con justicia."
+                  "feedback": "Sí — preguntar respetuosamente, y también contarle a mamá o papá, son buenas formas de usar tu derecho a un trato justo."
                 }
               ]
             },
@@ -763,7 +763,7 @@
                   "outcome": [
                     "Alex decide no preguntarle nada al entrenador.",
                     "El entrenador sigue dejando a Alex en la banca sin dar ninguna razón.",
-                    "Alex nunca sabe por qué y empieza a temerle a ir a los entrenamientos."
+                    "Alex nunca sabe por qué y empieza a tenerle miedo a ir a los entrenamientos."
                   ],
                   "feedback": "Aceptarlo sin preguntar no le habría dado a Alex ninguna respuesta — preguntar fue lo correcto."
                 },
@@ -778,14 +778,14 @@
               "type": "narrative",
               "illustration": "rights-safe",
               "kicker": "Paso 2",
-              "text": "Alex le pregunta al entrenador y también le cuenta a un padre. El padre habla con el entrenador, y las cosas se vuelven más claras y justas.",
+              "text": "Alex le pregunta al entrenador y también se lo cuenta a mamá o papá, que habla con el entrenador, y las cosas se vuelven más claras y justas.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "rights-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Está bien preguntarle respetuosamente a un adulto que explique una regla o decisión que no se siente justa?",
+              "text": "¿Está bien pedirle respetuosamente a un adulto que explique una regla o decisión que no te parece justa?",
               "choices": [
                 {
                   "text": "Sí — preguntar respetuosamente es una forma razonable de entender o abordar algo que se siente injusto.",
@@ -797,7 +797,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que los niños nunca deberían cuestionar la decisión de un adulto.",
-                    "Cada vez que algo se siente injusto, Alex se queda callado.",
+                    "Cada vez que algo le parece injusto, Alex no dice nada.",
                     "Ningún adulto se entera, así que lo injusto sigue pasando."
                   ],
                   "feedback": "Eso no es exacto — preguntar respetuosamente sobre una decisión que se siente injusta es un derecho razonable de usar."
@@ -809,7 +809,7 @@
               "illustration": "rights-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Mamá o papá",
                   "text": "Me alegra que me contaras sobre este patrón también."
                 },
                 {
@@ -831,10 +831,10 @@
                 {
                   "text": "Decir que preguntar respetuosamente es una forma razonable de abordar algo que se siente injusto.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — eso es exactamente lo que hizo Alex."
+                  "feedback": "Exacto — eso es justo lo que hizo Alex."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá o papá"
             },
             {
               "type": "matching",
@@ -851,7 +851,7 @@
                   "right": "Solo intenta ganar"
                 },
                 {
-                  "left": "Contarle a un padre sobre un patrón",
+                  "left": "Contarle a mamá o papá sobre un patrón",
                   "right": "Una buena forma de usar tu derecho a un trato justo"
                 }
               ]
@@ -859,8 +859,8 @@
           ],
           "recap": [
             "Tienes el derecho de preguntar, respetuosamente, por qué una regla o decisión no se siente justa.",
-            "Contarle a un padre sobre un patrón que se siente injusto también es una buena idea.",
-            "Preguntar respetuosamente es diferente de discutir o ser irrespetuoso.",
+            "Contarle a mamá o papá sobre un patrón que te parece injusto también es una buena idea.",
+            "Preguntar respetuosamente es diferente de discutir o faltar al respeto.",
             "Todo niño merece un trato justo y claro de los adultos a cargo.",
             "Preguntar respetuosamente busca entender; discutir solo intenta ganar."
           ]
@@ -871,14 +871,14 @@
               "type": "narrative",
               "illustration": "rights-voice",
               "kicker": "Paso 1",
-              "text": "Alex aprende sobre una “Declaración de Derechos de los Niños” en la escuela, que menciona derechos como seguridad, respeto, ser tú mismo, tener voz, y la niñez, y empieza a notar una situación en casa donde un familiar descarta los sentimientos de Alex como “no es gran cosa” con bastante frecuencia.",
+              "text": "Alex aprende en la escuela sobre una “Declaración de Derechos de los Niños”. Menciona derechos como la seguridad, el respeto, ser como eres, tener voz y la niñez. Alex empieza a notar que, en casa, un familiar con bastante frecuencia le resta importancia a sus sentimientos y dice que “no es gran cosa”.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "rights-voice",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Este es un patrón, no algo de una sola vez, y es sobre la propia familia de Alex. ¿Cuál es una opción reflexiva?",
+              "text": "Este es un patrón, no algo de una sola vez, y pasa en la propia familia de Alex. ¿Cuál es una opción reflexiva?",
               "choices": [
                 {
                   "text": "Suponer que los sentimientos simplemente no importan y dejar de mencionarlos.",
@@ -888,10 +888,10 @@
                     "El familiar nunca se entera de cuánto duelen sus comentarios, así que siguen pasando.",
                     "Alex empieza a saltarse las cenas familiares para evitar los comentarios, y nadie en casa sabe por qué."
                   ],
-                  "feedback": "Tus sentimientos sí importan, y que los descarten repetidamente vale la pena abordarlo, aunque se sienta más difícil dentro de tu propia familia."
+                  "feedback": "Tus sentimientos sí importan, y vale la pena hacer algo si les restan importancia una y otra vez, aunque se sienta más difícil dentro de tu propia familia."
                 },
                 {
-                  "text": "Contarle con calma al familiar cómo se siente ese descarte, y si continúa, hablar con otro adulto de confianza, como un consejero escolar.",
+                  "text": "Decirle con calma al familiar cómo se siente Alex cuando le resta importancia a lo que siente, y si sigue pasando, hablar con otro adulto de confianza, como un consejero escolar.",
                   "correct": true,
                   "feedback": "Sí — nombrar con calma cómo se siente, e involucrar a otro adulto de confianza si continúa, es una forma reflexiva de defender tus propios derechos."
                 },
@@ -899,7 +899,7 @@
                   "text": "Meterse en una gran discusión al respecto cada vez que pasa.",
                   "correct": false,
                   "outcome": [
-                    "Cada vez que el familiar dice que “no es gran cosa,” Alex empieza una gran discusión.",
+                    "Cada vez que el familiar dice que “no es gran cosa”, Alex empieza una gran discusión.",
                     "La casa se siente tensa, y el familiar se pone a la defensiva en vez de escuchar.",
                     "El mensaje real — que los comentarios duelen — se pierde entre las discusiones, y nada cambia."
                   ],
@@ -926,13 +926,13 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que habría sido mejor dejar de mencionar sus sentimientos por completo.",
-                    "Alex se queda callado en casa, y el familiar supone que todo está bien.",
+                    "Alex casi no habla en casa, y el familiar supone que todo está bien.",
                     "Los comentarios hirientes siguen, porque nadie en casa sabe que duelen."
                   ],
-                  "feedback": "Quedarse callado no habría abordado el patrón — nombrarlo con calma fue mejor."
+                  "feedback": "Quedarse en silencio no habría abordado el patrón — nombrarlo con calma fue mejor."
                 },
                 {
-                  "text": "Decir que nombrar con calma cómo se sentía el descarte fue una decisión reflexiva.",
+                  "text": "Decir que explicar con calma cómo le hacían sentir esos comentarios fue una decisión reflexiva.",
                   "correct": true,
                   "feedback": "Sí — nombrarlo con calma es exactamente la forma reflexiva de defender tus derechos."
                 }
@@ -942,19 +942,19 @@
               "type": "narrative",
               "illustration": "rights-safe",
               "kicker": "Paso 2",
-              "text": "Alex explica con calma cómo se siente el descarte. No cambia completamente de inmediato, pero Alex también habla con un consejero escolar, quien ofrece apoyo continuo.",
+              "text": "Alex explica con calma cómo le hacen sentir esos comentarios. Las cosas no cambian del todo de inmediato, pero Alex también habla con un consejero escolar, que le ofrece apoyo continuo.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "rights-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué importa saber sobre derechos como “el derecho a una voz” y “el derecho al respeto,” incluso en relaciones tan cercanas como la familia?",
+              "text": "¿Por qué importa conocer derechos como “el derecho a tener voz” y “el derecho al respeto”, incluso en relaciones tan cercanas como la familia?",
               "choices": [
                 {
-                  "text": "Porque los derechos aplican en todos lados, incluyendo en casa, y saberlos te ayuda a reconocer cuando algo no está bien, aunque sea con personas que quieres.",
+                  "text": "Porque los derechos aplican en todos lados, incluso en casa, y conocerlos te ayuda a reconocer cuando algo no está bien, aunque sea con personas que quieres.",
                   "correct": true,
-                  "feedback": "Exactamente — los derechos no son solo sobre desconocidos o la escuela; también aplican dentro de las familias, y saberlos te ayuda a notar y abordar patrones que no se sienten bien."
+                  "feedback": "Exactamente — los derechos no son solo para desconocidos o la escuela; también aplican dentro de las familias, y conocerlos te ayuda a notar y abordar patrones que no se sienten bien."
                 },
                 {
                   "text": "Porque los derechos solo aplican a relaciones fuera de tu propia familia.",
@@ -995,7 +995,7 @@
                 {
                   "text": "Decir que los derechos aplican en todos lados, incluyendo en casa.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — eso es cierto sin importar qué tan cercana sea la relación."
+                  "feedback": "Exacto — eso es cierto sin importar qué tan cercana sea la relación."
                 }
               ],
               "replySpeaker": "Consejero"
@@ -1005,8 +1005,8 @@
               "illustration": "rights-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Alex notó que un familiar seguido descartaba sus sentimientos como \"no es gran cosa.\"",
-                "Alex le contó con calma al familiar cómo se sentía ese descarte.",
+                "Alex notó que un familiar seguido le restaba importancia a sus sentimientos y decía que “no es gran cosa”.",
+                "Alex le explicó con calma al familiar cómo le hacían sentir esos comentarios.",
                 "Alex también habló con un consejero escolar, quien ofreció apoyo continuo."
               ],
               "text": "Un amigo después dice que no tiene sentido hablar de esto con un consejero ya que es solo un asunto familiar. ¿Qué debería recordar Alex?",
@@ -1017,9 +1017,9 @@
                   "outcome": [
                     "Alex le da la razón al amigo: los derechos no aplican dentro de la familia.",
                     "Alex deja de reunirse con el consejero para hablar de esto.",
-                    "Alex se queda manejando solo el patrón hiriente, sin el apoyo que le estaba ayudando."
+                    "Alex tiene que lidiar sin ayuda con el patrón hiriente, y pierde el apoyo que le estaba sirviendo."
                   ],
-                  "feedback": "Eso no es exacto — los derechos también aplican dentro de las familias."
+                  "feedback": "Eso no es exacto — los derechos también aplican dentro de las familias, no solo fuera de ellas."
                 },
                 {
                   "text": "Los derechos aplican en todos lados, incluyendo en casa, así que está bien involucrar a otro adulto de confianza si un patrón continúa.",
@@ -1030,10 +1030,10 @@
             }
           ],
           "recap": [
-            "Derechos como ser escuchado, respetado, y estar seguro aplican en todos lados, incluyendo en casa.",
+            "Derechos como ser escuchado, ser respetado y estar a salvo aplican en todos lados, incluso en casa.",
             "Está bien nombrar con calma cómo te hace sentir un patrón repetido, incluso con familia.",
             "Si un patrón continúa, está bien involucrar a otro adulto de confianza, como un consejero.",
-            "Querer a alguien no significa que tengas que aceptar sentirte descartado o irrespetado por esa persona.",
+            "Querer a alguien no significa que tengas que aceptar que esa persona le reste importancia a lo que sientes o te falte el respeto.",
             "El amor y el respeto por tus sentimientos son ambos importantes — uno no sustituye al otro."
           ]
         }
@@ -1045,11 +1045,11 @@
         "back": "Sí — todo niño tiene el derecho a una voz."
       },
       {
-        "front": "Un entrenador sigue haciéndote sentar sin explicar por qué. ¿Qué puedes hacer?",
-        "back": "Preguntarle respetuosamente por qué, y contarle a un padre sobre el patrón."
+        "front": "Un entrenador sigue dejándote en la banca sin explicar por qué. ¿Qué puedes hacer?",
+        "back": "Preguntarle respetuosamente por qué, y contarle a mamá o papá sobre el patrón."
       },
       {
-        "front": "¿Está bien preguntarle respetuosamente a un adulto que explique una decisión que se siente injusta?",
+        "front": "¿Está bien pedirle respetuosamente a un adulto que explique una decisión que te parece injusta?",
         "back": "Sí — preguntar respetuosamente es razonable."
       },
       {
@@ -1057,11 +1057,11 @@
         "back": "Sí — los derechos aplican en todos lados, incluyendo en casa."
       },
       {
-        "front": "Un familiar a menudo descarta tus sentimientos. ¿Cuál es una respuesta reflexiva?",
+        "front": "Un familiar a menudo le resta importancia a tus sentimientos. ¿Cuál es una respuesta reflexiva?",
         "back": "Decir con calma cómo se siente, y hablar con otro adulto de confianza si continúa."
       },
       {
-        "front": "¿Significa querer a alguien que tienes que aceptar sentirte irrespetado por esa persona?",
+        "front": "¿Querer a alguien significa que tienes que aceptar que esa persona te falte el respeto?",
         "back": "No — puedes querer a alguien y aún abordar un patrón que no se siente bien."
       }
     ],
@@ -1078,17 +1078,17 @@
               "correct": true
             },
             {
-              "text": "Rendirse respecto a compartir ideas.",
+              "text": "Dejar de compartir ideas.",
               "correct": false
             }
           ]
         },
         {
           "time": 55,
-          "question": "Un entrenador sigue dejando al personaje en el banquillo sin explicación. ¿Cuál es una buena opción?",
+          "question": "Un entrenador sigue dejando al personaje en la banca sin explicación. ¿Cuál es una buena opción?",
           "choices": [
             {
-              "text": "Preguntar respetuosamente por qué, y contarle a un padre.",
+              "text": "Preguntar respetuosamente por qué, y contarle a mamá o papá.",
               "correct": true
             },
             {

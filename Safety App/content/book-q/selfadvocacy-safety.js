@@ -5,7 +5,7 @@ BOOK_QUESTIONS['selfadvocacy-safety'] = { levels: [
   // ---------- Level 0 (Pre-K–K): the loud, bright classroom ----------
   { questions: [
       { kind: 'vocab', after: 0, look: 0,
-        q: { en: 'The story says Alex felt “overwhelmed.” What does overwhelmed mean?', es: 'El cuento dice que Alex se sentía “abrumado”. ¿Qué quiere decir abrumado?' },
+        q: { en: 'The story says Alex felt “overwhelmed.” What does overwhelmed mean?', es: 'El cuento dice que todo empezaba a “abrumar” a Alex. ¿Qué quiere decir abrumar?' },
         choices: [
           { ok: true, icon: '😵', en: 'Too much is going on, and it feels hard', es: 'Pasan demasiadas cosas y se siente difícil' },
           { icon: '😴', en: 'Very sleepy', es: 'Con mucho sueño' },
@@ -118,7 +118,7 @@ BOOK_QUESTIONS['selfadvocacy-safety'] = { levels: [
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
           { ok: true, icon: '🗣️', en: 'Speak up clearly, and tell a trusted adult', es: 'Habla con claridad y cuéntale a un adulto de confianza' },
-          { icon: '🧍', en: 'Handle every problem all by yourself', es: 'Resuelve cada problema tú solo' },
+          { icon: '🧍', en: 'Handle every problem all by yourself', es: 'Resuelve cada problema sin ayuda' },
           { icon: '💥', en: 'Telling always makes things worse', es: 'Contar siempre empeora las cosas' },
         ],
         hint: { en: 'Good try! Think about how the teasing stopped.', es: '¡Buen intento! Piensa en cómo se detuvieron las burlas.' },
@@ -135,7 +135,7 @@ BOOK_QUESTIONS['selfadvocacy-safety'] = { levels: [
           { icon: '✂️', en: 'The group had no supplies', es: 'Al grupo le faltaban materiales' },
         ],
         hint: { en: 'Good try! Look at what the other student kept doing.', es: '¡Buen intento! Mira lo que el otro estudiante seguía haciendo.' },
-        why: { en: 'Yes! The student made choices for Alex’s part, so Alex’s ideas weren’t heard.', es: '¡Sí! El estudiante tomaba decisiones sobre la parte de Alex, y las ideas de Alex no eran escuchadas.' } },
+        why: { en: 'Yes! The student made choices for Alex’s part, so Alex’s ideas weren’t heard.', es: '¡Sí! El estudiante tomaba decisiones sobre la parte de Alex, y nadie escuchaba las ideas de Alex.' } },
       { kind: 'vocab', after: 1, look: 1,
         q: { en: 'The other student wasn’t mean, just “pushy.” What does pushy mean?', es: 'El otro estudiante no era malo, solo “insistente”. ¿Qué quiere decir insistente?' },
         choices: [
@@ -164,14 +164,14 @@ BOOK_QUESTIONS['selfadvocacy-safety'] = { levels: [
           hint: { en: 'Look at the classmate’s words.', es: 'Mira las palabras del compañero.' },
           why: { en: 'Right! “Sorry” and “together” show how the classmate felt.', es: '¡Correcto! “Perdón” y “juntos” muestran cómo se sentía el compañero.' } } },
       { kind: 'vocab', after: 4, look: 4,
-        q: { en: 'The story uses the word “self-advocacy.” What does it mean?', es: 'El cuento usa la palabra “autodefensa”. ¿Qué quiere decir?' },
+        q: { en: 'The story uses the word “self-advocacy.” What does it mean?', es: 'El cuento usa la expresión “abogar por ti”. ¿Qué quiere decir?' },
         choices: [
-          { ok: true, icon: '🗣️', en: 'Speaking up for your own needs', es: 'Hablar por tus propias necesidades' },
-          { icon: '🧍', en: 'Doing everything by yourself', es: 'Hacer todo tú solo' },
+          { ok: true, icon: '🗣️', en: 'Speaking up for your own needs', es: 'Decir lo que necesitas' },
+          { icon: '🧍', en: 'Doing everything by yourself', es: 'Hacer todo sin ayuda' },
           { icon: '🥋', en: 'Fighting back when someone pushes you', es: 'Pelear cuando alguien te empuja' },
         ],
         hint: { en: 'Good try! The page tells you what it means.', es: '¡Buen intento! La página te dice lo que significa.' },
-        why: { en: 'Yes! Self-advocacy means speaking up for your own needs, like being heard.', es: '¡Sí! La autodefensa significa hablar por tus propias necesidades, como ser escuchado.' } },
+        why: { en: 'Yes! Self-advocacy means speaking up for your own needs, like being heard.', es: '¡Sí! Abogar por ti significa decir lo que necesitas, como que te escuchen.' } },
     ],
     recap: [
       { kind: 'cause', look: 3,
@@ -186,11 +186,11 @@ BOOK_QUESTIONS['selfadvocacy-safety'] = { levels: [
       { kind: 'theme', look: 6,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
-          { ok: true, icon: '👂', en: 'Being heard matters, even when nothing seems “wrong”', es: 'Ser escuchado importa, aunque nada parezca estar “mal”' },
+          { ok: true, icon: '👂', en: 'Being heard matters, even when nothing seems “wrong”', es: 'Que te escuchen importa, aunque nada parezca estar “mal”' },
           { icon: '📢', en: 'The loudest person should make the choices', es: 'La persona que habla más fuerte debe decidir' },
           { icon: '🤐', en: 'Being nice means keeping your ideas to yourself', es: 'Ser amable es guardarte tus ideas' },
         ],
         hint: { en: 'Good try! Look at what Alex should remember on the last page.', es: '¡Buen intento! Mira lo que Alex debería recordar en la última página.' },
-        why: { en: 'Yes! Feeling unheard is reason enough to speak up, mean or not.', es: '¡Sí! Sentirse ignorado ya es razón suficiente para hablar, haya crueldad o no.' } },
+        why: { en: 'Yes! Feeling unheard is reason enough to speak up, mean or not.', es: '¡Sí! Sentir que no te escuchan ya es razón suficiente para hablar, haya crueldad o no.' } },
     ] },
 ] };

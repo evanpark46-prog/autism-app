@@ -44,7 +44,7 @@
                   "outcome": [
                     "Alex stands in the doorway to watch.",
                     "Things fall off the shelves nearby.",
-                    "Alex has nothing over Alex’s head."
+                    "Alex has nothing over their head."
                   ],
                   "feedback": "Standing and watching means you’re not protected from falling objects — getting under something sturdy is safer."
                 }
@@ -208,7 +208,7 @@
                   "outcome": [
                     "Alex pushes on the cabinets to hold them still.",
                     "The cabinets are too heavy, and they keep shaking anyway.",
-                    "Dishes fall around Alex, and Alex isn’t covering Alex’s head."
+                    "Dishes fall around Alex, and Alex isn’t covering their head."
                   ],
                   "feedback": "Trying to hold heavy furniture still during shaking isn’t safe — protecting yourself matters more than protecting objects."
                 }
@@ -431,9 +431,9 @@
                   "text": "Since the big one already happened, there’s no need to react again.",
                   "correct": false,
                   "outcome": [
-                    "Alex decides the big one already happened and keeps standing up.",
+                    "Alex decides the big one already happened and stays standing.",
                     "The aftershock is strong, and Alex loses balance and falls on the grass.",
-                    "Alex wasn’t ready to protect Alex’s head, and there’s nothing to hold onto while the ground keeps moving."
+                    "Alex wasn’t ready to protect their head, and there’s nothing to hold onto while the ground keeps moving."
                   ],
                   "feedback": "Aftershocks can still be strong enough to matter — always drop and cover again."
                 },
@@ -608,11 +608,11 @@
                   "feedback": "¡Sí! Agacharse, cubrirse y sujetarse es la respuesta más segura en el momento en que empieza a temblar."
                 },
                 {
-                  "text": "Pararse en una puerta y observar lo que pasa.",
+                  "text": "Pararse en el marco de una puerta y observar lo que pasa.",
                   "correct": false,
                   "outcome": [
-                    "Alex se para en la puerta a mirar.",
-                    "Las cosas se caen de los estantes cerca.",
+                    "Alex se para en el marco de la puerta a mirar.",
+                    "Se caen cosas de los estantes cercanos.",
                     "Alex no tiene nada que le cubra la cabeza."
                   ],
                   "feedback": "Pararte a observar significa que no estás protegido de cosas que puedan caer — meterte debajo de algo resistente es más seguro."
@@ -625,7 +625,7 @@
               "lines": [
                 {
                   "speaker": "Compañero",
-                  "text": "¡Los estantes están sonando, qué hacemos!"
+                  "text": "¡Los estantes están sonando! ¿Qué hacemos?"
                 },
                 {
                   "speaker": "Alex",
@@ -639,7 +639,7 @@
                   "outcome": [
                     "Alex se levanta para mirar.",
                     "El piso tiembla y un libro cae muy cerca.",
-                    "Alex queda al descubierto, sin nada que lo cubra."
+                    "Alex queda al descubierto, sin nada encima para protegerse."
                   ],
                   "feedback": "Levantarte te deja expuesto a objetos que caen — mejor métete debajo del escritorio."
                 },
@@ -698,7 +698,7 @@
                   "text": "Simplemente quedarse parado en un espacio abierto.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda parado en el espacio abierto.",
+                    "Alex se queda de pie en el espacio abierto.",
                     "Caen cosas de un estante cercano.",
                     "Nada protege la cabeza de Alex."
                   ],
@@ -707,7 +707,7 @@
                 {
                   "text": "Meterse debajo de cualquier mueble resistente cercano, o agacharse cerca de una pared interior lejos de ventanas.",
                   "correct": true,
-                  "feedback": "Exactamente — cualquier cobertura resistente o una pared interior lejos de ventanas funciona si no hay un escritorio cerca."
+                  "feedback": "Exactamente — cualquier mueble resistente o una pared interior lejos de ventanas funciona si no hay un escritorio cerca."
                 }
               ],
               "replySpeaker": "Maestro"
@@ -761,10 +761,10 @@
                   "correct": false,
                   "outcome": [
                     "Alex se queda justo al lado de los gabinetes altos.",
-                    "Las puertas de los gabinetes se abren y los platos empiezan a resbalar.",
+                    "Las puertas de los gabinetes se abren y los platos empiezan a salirse.",
                     "Un plato se estrella en el piso justo al lado de los pies de Alex."
                   ],
-                  "feedback": "Los gabinetes altos pueden volcarse o derramar su contenido durante un temblor — es más seguro alejarte de ellos si puedes hacerlo rápido y con seguridad."
+                  "feedback": "Los gabinetes altos pueden volcarse o dejar caer lo que tienen adentro durante un temblor — es más seguro alejarte de ellos si puedes hacerlo rápido y con seguridad."
                 },
                 {
                   "text": "Alejarse unos pasos de los gabinetes altos, luego agacharse, cubrirse la cabeza y el cuello con los brazos, y sujetarse.",
@@ -793,19 +793,19 @@
                 },
                 {
                   "speaker": "Mamá",
-                  "text": "¡No, alejémonos de ellos rápido, conmigo!"
+                  "text": "¡No, aléjate de ellos conmigo, rápido!"
                 }
               ],
               "choices": [
                 {
-                  "text": "Quedarse cerca de los gabinetes porque están cerca.",
+                  "text": "Quedarse junto a los gabinetes porque están cerca.",
                   "correct": false,
                   "outcome": [
                     "Alex se queda cerca de los gabinetes en vez de irse con Mamá.",
                     "La puerta de un gabinete se abre de golpe y caen latas cerca de Alex.",
                     "Mamá tiene que regresar por Alex mientras sigue temblando."
                   ],
-                  "feedback": "Quedarte cerca de gabinetes altos es arriesgado — podrían volcarse o derramarse."
+                  "feedback": "Quedarte cerca de gabinetes altos es arriesgado — podrían volcarse o dejar caer cosas."
                 },
                 {
                   "text": "Alejarse de los gabinetes, luego agacharse y cubrirse.",
@@ -825,7 +825,7 @@
               "type": "decision",
               "illustration": "earthquake-safe",
               "kicker": "Una pregunta más",
-              "text": "Después de que el temblor se detiene, Alex huele a gas en la cocina. ¿Qué debería hacer Alex?",
+              "text": "Después de que el temblor se detiene, Alex siente olor a gas en la cocina. ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Avisarle a un adulto de inmediato y salir del área — no encender luces ni usar nada eléctrico.",
@@ -836,11 +836,11 @@
                   "text": "Abrir el horno para ver si de ahí viene el olor.",
                   "correct": false,
                   "outcome": [
-                    "Alex abre el horno para buscar el olor.",
-                    "El olor a gas se hace más fuerte, y Alex empieza a sentirse mareado.",
+                    "Alex abre el horno para ver de dónde viene el olor.",
+                    "El olor a gas se hace más fuerte, y Alex empieza a marearse.",
                     "Alex sigue en la cocina, y ningún adulto sabe del gas todavía."
                   ],
-                  "feedback": "Investigar la fuente tú mismo no es seguro — avísale a un adulto y sal del área en su lugar."
+                  "feedback": "Buscar tú solo de dónde viene el olor no es seguro — mejor avísale a un adulto y sal del área."
                 }
               ]
             },
@@ -859,7 +859,7 @@
               ],
               "choices": [
                 {
-                  "text": "Sí, encender el interruptor de luz.",
+                  "text": "Sí, encender la luz con el interruptor.",
                   "correct": false,
                   "outcome": [
                     "Alex estira la mano hacia el interruptor de luz.",
@@ -884,14 +884,14 @@
               "pairs": [
                 {
                   "left": "Gabinetes altos",
-                  "right": "Pueden volcarse o derramar su contenido durante un temblor"
+                  "right": "Pueden volcarse o dejar caer lo que tienen adentro durante un temblor"
                 },
                 {
                   "left": "Sujetar los muebles",
                   "right": "No es seguro — protegerte a ti mismo importa más"
                 },
                 {
-                  "left": "Olor a gas después de temblar",
+                  "left": "Olor a gas después del temblor",
                   "right": "Avísale a un adulto de inmediato y evita los interruptores"
                 }
               ]
@@ -918,15 +918,15 @@
               "type": "decision",
               "illustration": "earthquake-shake",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "No hay un escritorio para meterse debajo afuera. ¿Cuál es la opción más segura?",
+              "text": "Afuera no hay ningún escritorio para meterse debajo. ¿Cuál es la opción más segura?",
               "choices": [
                 {
-                  "text": "Correr dentro de un edificio para buscar un escritorio.",
+                  "text": "Entrar corriendo a un edificio para buscar un escritorio.",
                   "correct": false,
                   "outcome": [
                     "Alex corre hacia el edificio para buscar un escritorio adentro.",
                     "La tierra tiembla fuerte, y Alex se tropieza en los escalones.",
-                    "Alex queda atrapado cerca de las paredes y ventanas del edificio mientras todavía pueden caer cosas."
+                    "Alex se queda cerca de las paredes y ventanas del edificio mientras todavía pueden caer cosas."
                   ],
                   "feedback": "Correr hacia dentro o fuera de edificios durante un temblor es arriesgado — afuera, lo más seguro es ir a un área abierta, lejos de cosas que puedan caer."
                 },
@@ -941,7 +941,7 @@
                   "outcome": [
                     "Alex se queda justo al lado de la pared de ladrillos porque parece fuerte.",
                     "Durante el temblor fuerte, los ladrillos de arriba empiezan a agrietarse y aflojarse.",
-                    "Alex está parado justo donde podrían caer pedazos, y tiene que alejarse a toda prisa en medio del temblor."
+                    "Alex está de pie justo donde podrían caer pedazos, y tiene que alejarse a toda prisa en medio del temblor."
                   ],
                   "feedback": "Las paredes de ladrillos pueden agrietarse o caerse durante un temblor fuerte — es más seguro alejarte de ellas hacia un área abierta."
                 }
@@ -966,15 +966,15 @@
                   "correct": false,
                   "outcome": [
                     "Alex corre hacia el edificio en vez del campo abierto.",
-                    "El temblor hace que Alex se tropiece, y caen pedazos sueltos del borde del techo cerca.",
+                    "El temblor hace que Alex se tropiece, y cerca caen pedazos sueltos del borde del techo.",
                     "Alex termina más cerca de cosas que caen y más lejos del amigo que fue al campo."
                   ],
-                  "feedback": "Correr hacia o dentro de un edificio durante un temblor es arriesgado — un área abierta es más segura afuera."
+                  "feedback": "Correr hacia un edificio o entrar en él durante un temblor es arriesgado — afuera, un área abierta es más segura."
                 },
                 {
                   "text": "Moverse a un área abierta lejos de paredes, árboles y cables eléctricos.",
                   "correct": true,
-                  "feedback": "Sí — exactamente el movimiento más seguro afuera durante un temblor."
+                  "feedback": "Sí — eso es lo más seguro afuera durante un temblor."
                 }
               ]
             },
@@ -1002,9 +1002,9 @@
                   "outcome": [
                     "Alex decide que el temblor grande ya pasó y se queda de pie.",
                     "La réplica es fuerte, y Alex pierde el equilibrio y cae en el pasto.",
-                    "Alex no estaba listo para protegerse la cabeza, y no hay nada de qué agarrarse mientras la tierra sigue moviéndose."
+                    "Alex no se preparó para protegerse la cabeza, y no hay nada de qué agarrarse mientras la tierra sigue moviéndose."
                   ],
-                  "feedback": "Las réplicas pueden ser lo bastante fuertes para importar — siempre agáchate y cúbrete de nuevo."
+                  "feedback": "Las réplicas también pueden ser fuertes — siempre agáchate y cúbrete de nuevo."
                 },
                 {
                   "text": "Podría ser una réplica, así que hay que estar alerta y agacharse y cubrirse de inmediato.",
@@ -1040,7 +1040,7 @@
                 {
                   "text": "Decir que hay que estar alerta porque las réplicas pueden ocurrir con poco aviso.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — estar alerta te mantiene listo si la tierra tiembla otra vez."
+                  "feedback": "Exacto — estar alerta te ayuda a reaccionar rápido si la tierra tiembla otra vez."
                 }
               ],
               "replySpeaker": "Amigo"
@@ -1102,7 +1102,7 @@
       },
       {
         "front": "¿Qué es una réplica?",
-        "back": "Un temblor más pequeño que puede ocurrir después del primer terremoto, más grande."
+        "back": "Un temblor más pequeño que puede venir después del primer terremoto, que es más grande."
       }
     ],
     "video": {
@@ -1125,7 +1125,7 @@
         },
         {
           "time": 60,
-          "question": "El personaje está afuera sin un escritorio cerca. ¿Cuál es el movimiento más seguro?",
+          "question": "El personaje está afuera sin un escritorio cerca. ¿Qué es lo más seguro?",
           "choices": [
             {
               "text": "Moverse a un área abierta lejos de paredes y árboles.",

@@ -53,7 +53,7 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
           { icon: '😠', en: 'Angry', es: 'Enojada' },
         ],
         hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo mamá.' },
-        why: { en: 'Yes! Mom said, “Good call coming inside as soon as you heard thunder.”', es: '¡Sí! Mamá dijo: “Buena decisión al entrar en cuanto escuchaste el trueno.”' } },
+        why: { en: 'Yes! Mom said, “Good call coming inside as soon as you heard thunder.”', es: '¡Sí! Mamá dijo: “Hiciste bien en entrar en cuanto escuchaste el trueno.”' } },
     ] },
 
   // ---------- Level 1 (grades 1–3): walking home in the rain ----------
@@ -102,7 +102,7 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
           { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
         ],
         hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo mamá.' },
-        why: { en: 'Yes! Mom said, “You got a little wet but made it home safe.”', es: '¡Sí! Mamá dijo: “Te mojaste un poco pero llegaste a casa seguro.”' } },
+        why: { en: 'Yes! Mom said, “You got a little wet but made it home safe.”', es: '¡Sí! Mamá dijo: “Te mojaste un poco, pero llegaste a casa a salvo.”' } },
     ],
     recap: [
       { kind: 'sequence', look: 3,
@@ -166,7 +166,7 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'Dad said, “Good thing you told us about the water pooling.”', es: 'Papá dijo: “Qué bueno que nos avisaste sobre el agua acumulándose.”' },
+            { ok: true, icon: '💬', en: 'Dad said, “Good thing you told us about the water pooling.”', es: 'Papá dijo: “Qué bueno que nos avisaste del agua que se estaba acumulando.”' },
             { icon: '📺', en: 'Dad turned off the TV.', es: 'Papá apagó la televisión.' },
             { icon: '🚪', en: 'Dad went outside to look.', es: 'Papá salió a mirar.' },
           ],

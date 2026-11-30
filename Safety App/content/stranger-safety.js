@@ -46,7 +46,7 @@
                     "Alex’s grown-up calls Alex’s name and runs all over the park looking.",
                     "Nobody knows about the person, so nobody can help."
                   ],
-                  "feedback": "You don’t have to hide. Just stay back, and tell a grown-up soon."
+                  "feedback": "You don’t have to hide. Just stay back, and tell a grown-up right away."
                 }
               ]
             },
@@ -475,7 +475,7 @@
               "text": "Why is it safer to use a phone number you already know, instead of one the stranger gives you?",
               "choices": [
                 {
-                  "text": "Because a number the stranger gives could just call the stranger back, not your real parent.",
+                  "text": "Because a number from the stranger could belong to the stranger or a friend, not your real parent.",
                   "correct": true,
                   "feedback": "Exactly — a number the stranger provides doesn’t actually verify anything."
                 },
@@ -1105,7 +1105,7 @@
           "question": "The stranger asks the character to keep a secret from their parents. Is that a safe sign?",
           "choices": [
             {
-              "text": "No — trusted adults don’t need to be kept secret from parents.",
+              "text": "No — trusted adults don’t ask kids to keep secrets from their parents.",
               "correct": true
             },
             {
@@ -1146,22 +1146,22 @@
                     "La persona estira la mano y toma la mano de Alex.",
                     "Ahora Alex está demasiado cerca para alejarse, y ningún adulto está mirando."
                   ],
-                  "feedback": "Acercarse de inmediato no es seguro. Primero hay que mantenerse alejado."
+                  "feedback": "Acercarse de inmediato no es seguro. Primero hay que mantener la distancia."
                 },
                 {
-                  "text": "Mantenerse un poco alejado y observar.",
+                  "text": "Quedarse un poco lejos y observar.",
                   "correct": true,
-                  "feedback": "¡Sí! Mantenerse alejado es inteligente."
+                  "feedback": "¡Sí! Mantener la distancia es inteligente."
                 },
                 {
                   "text": "Correr y esconderse, sin contarle a nadie.",
                   "correct": false,
                   "outcome": [
                     "Alex corre y se esconde detrás del tobogán.",
-                    "El adulto de Alex llama a Alex y corre por todo el parque buscándolo.",
+                    "El adulto de Alex dice su nombre en voz alta y corre por todo el parque buscando a Alex.",
                     "Nadie sabe de la persona, así que nadie puede ayudar."
                   ],
-                  "feedback": "No tienes que esconderte. Solo mantente alejado, y cuéntale a un adulto pronto."
+                  "feedback": "No tienes que esconderte. Solo mantén la distancia, y cuéntale a un adulto de inmediato."
                 }
               ]
             },
@@ -1208,7 +1208,7 @@
                   "feedback": "¡Sí! Caminar hacia un adulto de confianza es seguro."
                 },
                 {
-                  "text": "Quedarse y seguir hablando solo.",
+                  "text": "Quedarse y seguir hablando con la persona, sin un adulto.",
                   "correct": false,
                   "outcome": [
                     "Alex se queda y sigue hablando.",
@@ -1313,7 +1313,7 @@
                   "outcome": [
                     "Alex camina al carro para ver el cachorro.",
                     "La persona abre la puerta del carro, pero no hay ningún cachorro. Era un truco.",
-                    "Ahora Alex está lejos del parque, y ningún adulto que Alex conoce puede verlo."
+                    "Ahora Alex está lejos del parque, y ningún adulto que Alex conoce puede ver a Alex."
                   ],
                   "feedback": "Nunca vayas a ningún lugar con alguien que no conoces, ni siquiera por un cachorro."
                 },
@@ -1338,10 +1338,10 @@
                     "La persona le pone una mano en el hombro a Alex.",
                     "Ahora Alex no puede alejarse ni irse rápido."
                   ],
-                  "feedback": "Eso es demasiado cerca. Mantente al menos la distancia de un brazo."
+                  "feedback": "Eso es demasiado cerca. Quédate al menos a un brazo de distancia."
                 },
                 {
-                  "text": "Al menos la distancia de un brazo.",
+                  "text": "Al menos a un brazo de distancia.",
                   "correct": true,
                   "feedback": "¡Sí! Esa es una distancia segura."
                 }
@@ -1362,14 +1362,14 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse ido solo en su lugar.",
+                  "text": "Decir que, en vez de eso, Alex debería haberse ido por su cuenta.",
                   "correct": false,
                   "outcome": [
                     "Alex se aleja del salvavidas.",
-                    "Ahora Alex está solo otra vez.",
+                    "Ahora Alex está sin ningún adulto otra vez.",
                     "Si la persona regresa, no hay ningún ayudante cerca."
                   ],
-                  "feedback": "Quedarse cerca de un adulto de confianza es más seguro que irse solo."
+                  "feedback": "Quedarse cerca de un adulto de confianza es más seguro que irse sin compañía."
                 },
                 {
                   "text": "Decir que quedarse cerca del salvavidas fue una buena decisión.",
@@ -1383,7 +1383,7 @@
               "type": "decision",
               "illustration": "park-safe",
               "kicker": "Última pregunta",
-              "text": "Si un desconocido alguna vez hace que Alex se sienta inseguro, ¿qué es lo primero que debe hacer?",
+              "text": "Si un desconocido alguna vez hace que Alex no se sienta a salvo, ¿qué es lo primero que debe hacer?",
               "choices": [
                 {
                   "text": "Esperar a ver qué pasa.",
@@ -1408,10 +1408,10 @@
             "Nunca tomes cosas de un desconocido.",
             "Siempre está bien decir que no.",
             "Camina hacia un adulto de confianza si un desconocido te habla.",
-            "Un adulto de confianza es un padre, un maestro, o un ayudante como un salvavidas.",
+            "Un adulto de confianza es mamá o papá, un maestro, o un ayudante como un salvavidas.",
             "Contar cómo se veía la persona puede ayudar.",
             "Nunca vayas a ningún lugar con alguien que no conoces.",
-            "Mantente al menos la distancia de un brazo de los desconocidos.",
+            "Quédate al menos a un brazo de distancia de los desconocidos.",
             "Quédate cerca de un adulto de confianza después de contarle.",
             "Aléjate y cuéntale a un adulto de inmediato si te sientes inseguro."
           ],
@@ -1446,11 +1446,11 @@
             },
             {
               "front": "Adulto de confianza",
-              "back": "Un padre, un maestro, o un ayudante como un salvavidas."
+              "back": "Mamá o papá, un maestro, o un ayudante como un salvavidas."
             },
             {
               "front": "Distancia de un brazo",
-              "back": "Una distancia segura para mantenerte de alguien que no conoces."
+              "back": "Una distancia segura entre tú y alguien que no conoces."
             },
             {
               "front": "Ayudante",
@@ -1489,7 +1489,7 @@
                     "Unos minutos después, llega mamá — y Alex no está.",
                     "Nadie sabe adónde fue Alex, y mamá tiene mucho miedo."
                   ],
-                  "feedback": "Saber un detalle como el nombre de un padre no prueba que alguien sea quien dice ser — siempre confirma primero."
+                  "feedback": "Saber un detalle como el nombre de tu mamá o tu papá no prueba que alguien sea quien dice ser — siempre confirma primero."
                 },
                 {
                   "text": "Decir “Necesito confirmarlo con mi mamá primero” y llamarla o enviarle un mensaje a un número que Alex ya conoce.",
@@ -1515,7 +1515,7 @@
                   "feedback": "Un lugar tranquilo y privado, lejos de otras personas, no es la opción más segura — quedarse visible en un área pública es mejor."
                 },
                 {
-                  "text": "Quedarse donde otras personas (como el personal de la escuela) puedan verlo, y llamar ahí.",
+                  "text": "Quedarse justo donde otras personas (como el personal de la escuela) puedan ver a Alex, y llamar ahí.",
                   "correct": true,
                   "feedback": "Correcto — quedarte visible cerca de otras personas mientras confirmas es lo más seguro."
                 }
@@ -1534,7 +1534,7 @@
               "lines": [
                 {
                   "speaker": "Miembro del personal",
-                  "text": "Me alegra que me lo contaras. Quedémonos juntos hasta que llegue tu mamá."
+                  "text": "Me alegra que me lo contaras. Me quedo contigo hasta que llegue tu mamá."
                 },
                 {
                   "speaker": "Alex",
@@ -1550,7 +1550,7 @@
                     "Alex no sabe qué hacer, porque no hay un plan.",
                     "El personal no sabía que debía estar atento a esta persona."
                   ],
-                  "feedback": "Esperar a ver no es el plan más seguro — siempre confirma primero, cada vez, sin importar qué."
+                  "feedback": "Esperar a ver no es el plan más seguro — siempre confirma primero, cada vez, pase lo que pase."
                 },
                 {
                   "text": "Siempre confirmar con un adulto de confianza primero, sin importar lo que diga la persona.",
@@ -1564,7 +1564,7 @@
               "type": "decision",
               "illustration": "park-safe",
               "kicker": "Una pregunta más",
-              "text": "Si alguien dice que un adulto de confianza lo envió, ¿cuál es la mejor manera de estar seguro?",
+              "text": "Si alguien dice que un adulto de confianza lo envió, ¿cuál es la mejor manera de comprobarlo?",
               "choices": [
                 {
                   "text": "Llamar o enviarle un mensaje a ese adulto de confianza usando un número que ya conoces.",
@@ -1590,7 +1590,7 @@
               "text": "¿Por qué es más seguro usar un número de teléfono que ya conoces, en lugar de uno que te dé el desconocido?",
               "choices": [
                 {
-                  "text": "Porque un número que da el desconocido podría simplemente devolver la llamada al desconocido, no a tu verdadero padre.",
+                  "text": "Porque el número que da el desconocido podría ser del mismo desconocido o de un amigo suyo, no de tu mamá o tu papá.",
                   "correct": true,
                   "feedback": "Exactamente — un número que da el desconocido realmente no comprueba nada."
                 },
@@ -1620,12 +1620,12 @@
                     "Alex se va con la persona.",
                     "Después, mamá dice que no mandó a nadie. La palabra clave equivocada era la pista."
                   ],
-                  "feedback": "Decir mal la palabra secreta es una señal de advertencia — siempre confirma dos veces."
+                  "feedback": "Decir mal la palabra secreta es una señal de advertencia — siempre verifica con tu adulto de confianza."
                 },
                 {
                   "text": "No confiar en eso, y confirmar con tu propio adulto de confianza.",
                   "correct": true,
-                  "feedback": "¡Sí! Una palabra secreta incorrecta significa que siempre debes confirmar dos veces."
+                  "feedback": "¡Sí! Una palabra secreta incorrecta significa que siempre debes verificar con tu adulto de confianza."
                 }
               ]
             },
@@ -1644,7 +1644,7 @@
               ],
               "choices": [
                 {
-                  "text": "Ir con ellos porque parecen agradables.",
+                  "text": "Ir con esa persona porque parece agradable.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a caminar con la persona.",
@@ -1672,10 +1672,10 @@
               "text": "¿Qué debería pasar ahora?",
               "choices": [
                 {
-                  "text": "Ir a casa por otro camino solo, sin contarle a nadie.",
+                  "text": "Irse a casa por otro camino, sin compañía y sin contarle a nadie.",
                   "correct": false,
                   "outcome": [
-                    "Alex se va a casa por otra calle, solo.",
+                    "Alex se va a casa por otra calle, sin nadie.",
                     "La persona ve por dónde se fue Alex.",
                     "Ningún adulto sabe que pasó algo, así que nadie puede ayudar ni estar atento."
                   ],
@@ -1692,7 +1692,7 @@
               "type": "decision",
               "illustration": "park-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué alguien podría aprender un pequeño detalle verdadero sobre tu familia, como el nombre de un padre, para intentar engañarte?",
+              "text": "¿Por qué alguien podría averiguar un pequeño detalle verdadero sobre tu familia, como el nombre de tu mamá o tu papá, para intentar engañarte?",
               "choices": [
                 {
                   "text": "Porque saber pequeños detalles prueba que es de confianza.",
@@ -1702,12 +1702,12 @@
                     "Alex se va con la persona.",
                     "Pero la persona solo oyó el nombre de papá a la salida. Sigue siendo un desconocido."
                   ],
-                  "feedback": "Saber un detalle no prueba confianza — siempre confirma tú mismo."
+                  "feedback": "Saber un detalle no prueba que sea de confianza — siempre confírmalo por tu cuenta."
                 },
                 {
-                  "text": "Porque saber un detalle puede engañarte para que pienses que es seguro, aunque no lo sea.",
+                  "text": "Porque saber un detalle puede engañarte para que pienses que es de confianza, aunque no lo sea.",
                   "correct": true,
-                  "feedback": "Exactamente — por eso siempre importa confirmar tú mismo."
+                  "feedback": "Exactamente — por eso siempre importa que lo confirmes por tu cuenta."
                 }
               ]
             },
@@ -1715,7 +1715,7 @@
               "type": "decision",
               "illustration": "park-safe",
               "kicker": "Última pregunta",
-              "text": "¿Cuál es la única regla que siempre mantiene a Alex seguro en estas situaciones?",
+              "text": "¿Cuál es la única regla que siempre mantiene a Alex a salvo en estas situaciones?",
               "choices": [
                 {
                   "text": "Confiar en cualquiera que parezca agradable o que sepa un detalle sobre tu familia.",
@@ -1725,10 +1725,10 @@
                     "Esa persona lo aprendió al oír a los amigos de Alex decirlo.",
                     "Alex termina en un lugar que ningún adulto de confianza conoce."
                   ],
-                  "feedback": "Ser agradable o saber un detalle no prueba que alguien sea seguro."
+                  "feedback": "Ser agradable o saber un detalle no prueba que alguien sea de confianza."
                 },
                 {
-                  "text": "Siempre confirmar con un adulto de confianza tú mismo antes de ir a algún lugar nuevo.",
+                  "text": "Siempre confirmar por tu cuenta con un adulto de confianza antes de ir a algún lugar nuevo.",
                   "correct": true,
                   "feedback": "Sí — esa es la regla que siempre aplica."
                 }
@@ -1736,7 +1736,7 @@
             }
           ],
           "recap": [
-            "Saber el nombre de un padre no prueba que alguien realmente haya sido enviado por él.",
+            "Saber el nombre de tu mamá o tu papá no prueba que de verdad hayan enviado a esa persona.",
             "Siempre confirma con un adulto de confianza antes de ir a algún lugar con alguien nuevo.",
             "Usa un número de teléfono que ya conoces, no uno que te dé un desconocido.",
             "Quedarte en un lugar público con personal o adultos de confianza es lo más seguro mientras confirmas.",
@@ -1744,12 +1744,12 @@
             "Decir mal una palabra secreta de la familia es una señal de advertencia.",
             "Ser agradable no prueba que alguien esté diciendo la verdad.",
             "Si un adulto de confianza dice que no envió a nadie, cuéntale a otro adulto de confianza de inmediato.",
-            "Saber un pequeño detalle verdadero sobre tu familia no prueba que alguien sea seguro.",
-            "La regla que siempre funciona: confirma con un adulto de confianza tú mismo, cada vez."
+            "Saber un pequeño detalle verdadero sobre tu familia no prueba que alguien sea de confianza.",
+            "La regla que siempre funciona: confirma por tu cuenta con un adulto de confianza, cada vez."
           ],
           "flashcards": [
             {
-              "front": "Si alguien dice que tu papá lo envió, di:",
+              "front": "Si alguien dice que tu mamá o tu papá lo envió, di:",
               "back": "“Necesito confirmar con mi mamá o papá primero.”"
             },
             {
@@ -1777,7 +1777,7 @@
               "back": "“Necesito contarle a otro adulto de confianza ahora mismo.”"
             },
             {
-              "front": "Si no estás seguro de confiar en alguien, di:",
+              "front": "Si no sabes si confiar en alguien, di:",
               "back": "“Necesito confirmar primero.”"
             },
             {
@@ -1809,7 +1809,7 @@
                 },
                 {
                   "speaker": "Alex (pensando)",
-                  "text": "No estoy totalmente seguro de quién es esta persona…"
+                  "text": "No sé bien quién es esta persona…"
                 }
               ],
               "choices": [
@@ -1819,12 +1819,12 @@
                   "outcome": [
                     "Alex sigue al primo hasta el estacionamiento.",
                     "Adentro, mamá y papá miran por todos lados y no encuentran a Alex.",
-                    "Aunque el primo tuviera buenas intenciones, los papás de Alex pasan veinte minutos de miedo buscándolo — y si esta persona no fuera quien Alex creía, nadie sabría dónde buscar."
+                    "Aunque el primo tuviera buenas intenciones, los papás de Alex pasan veinte minutos de miedo buscando a Alex — y si esta persona no fuera quien Alex creía, nadie sabría dónde buscar."
                   ],
-                  "feedback": "Incluso alguien que podría ser familia no es automáticamente seguro para ir solo con él."
+                  "feedback": "Aunque alguien pueda ser de la familia, no es automáticamente seguro irse a solas con esa persona."
                 },
                 {
-                  "text": "Decir “Primero voy a buscar a mi mamá o papá” e ir a encontrar a un padre antes de decidir.",
+                  "text": "Decir “Primero voy a buscar a mi mamá o papá” e ir a encontrar a uno de ellos antes de decidir.",
                   "correct": true,
                   "feedback": "¡Correcto! Confirmar primero con tu propio padre o madre siempre es lo más seguro, incluso en un evento familiar."
                 }
@@ -1834,20 +1834,20 @@
               "type": "decision",
               "illustration": "park-approach",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Podría sentirse incómodo decir “déjame confirmar primero” frente a la familia. ¿Qué importa más aquí?",
+              "text": "Puede ser incómodo decir “déjame confirmar primero” frente a la familia. ¿Qué importa más aquí?",
               "choices": [
                 {
                   "text": "Evitar el momento incómodo, aunque signifique saltarse la comprobación.",
                   "correct": false,
                   "outcome": [
                     "Alex se salta la comprobación para que no sea incómodo.",
-                    "Alex se va con alguien de quien no está seguro.",
-                    "Unos segundos incómodos habrían sido mucho más fáciles que lo que pasan los papás de Alex buscándolo."
+                    "Alex se va con alguien de quien tiene dudas.",
+                    "Unos segundos incómodos habrían sido mucho más fáciles que lo que pasan los papás de Alex buscando a Alex."
                   ],
                   "feedback": "Evitar la incomodidad no vale la pena si significa saltarse una comprobación de seguridad — siempre está bien pausar."
                 },
                 {
-                  "text": "Confirmar primero con un padre, aunque se sienta un poco incómodo.",
+                  "text": "Confirmar primero con mamá o papá, aunque sea un poco incómodo.",
                   "correct": true,
                   "feedback": "Sí — la comprobación de seguridad importa más que el sentimiento incómodo."
                 }
@@ -1879,13 +1879,13 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que la regla de “preguntarle a papá” solo contaba hoy.",
-                    "En la siguiente fiesta, otro familiar le ofrece llevarlo a la tienda.",
+                    "En la siguiente fiesta, otro familiar le ofrece a Alex ir con él en carro a la tienda.",
                     "Alex se va sin preguntar — y nadie sabe dónde está."
                   ],
-                  "feedback": "Esta no es una regla de una sola vez — confirmar primero aplica siempre, con cualquiera, incluso familia."
+                  "feedback": "Esta no es una regla de una sola vez — confirmar primero aplica siempre, con cualquiera, incluso con la familia."
                 },
                 {
-                  "text": "Confirmar primero aplica siempre, con cualquiera, incluso familia que conozco un poco.",
+                  "text": "Confirmar primero aplica siempre, con cualquiera, incluso con familiares que conozco un poco.",
                   "correct": true,
                   "feedback": "Exactamente — esa regla aplica siempre, no solo en ocasiones especiales."
                 }
@@ -1896,12 +1896,12 @@
               "type": "decision",
               "illustration": "park-safe",
               "kicker": "Una pregunta más",
-              "text": "Algunas familias usan una “palabra secreta” que solo las personas de confianza conocerían, para comprobar que un adulto realmente los envió. ¿Por qué puede ayudar eso?",
+              "text": "Algunas familias usan una “palabra secreta” que solo las personas de confianza conocerían, para comprobar que un adulto realmente envió a esa persona. ¿Por qué puede ayudar eso?",
               "choices": [
                 {
                   "text": "Porque un desconocido normalmente no conocería la palabra secreta privada de la familia.",
                   "correct": true,
-                  "feedback": "Exactamente — una palabra secreta que solo tu familia conoce es una buena forma de respaldo para comprobar, especialmente si no puedes contactar a un padre de inmediato."
+                  "feedback": "Exactamente — una palabra secreta que solo tu familia conoce es una buena forma de respaldo para comprobar, sobre todo si no puedes comunicarte con mamá o papá de inmediato."
                 },
                 {
                   "text": "Porque cualquier persona amable y simpática puede saberla.",
@@ -1919,22 +1919,22 @@
               "type": "decision",
               "illustration": "park-safe",
               "kicker": "Una pregunta más",
-              "text": "Si Alex alguna vez no está seguro sobre alguien, incluso una cara conocida, ¿cuál es el movimiento más seguro?",
+              "text": "Si Alex alguna vez tiene dudas sobre alguien, incluso una cara conocida, ¿qué es lo más seguro que puede hacer?",
               "choices": [
                 {
-                  "text": "Quedarse donde otras personas puedan verlo, y buscar a un adulto de confianza.",
+                  "text": "Quedarse donde otras personas puedan ver a Alex, y buscar a un adulto de confianza.",
                   "correct": true,
                   "feedback": "Exactamente — quedarte visible y buscar a un adulto de confianza siempre es lo más seguro."
                 },
                 {
-                  "text": "Ir en silencio para no parecer grosero.",
+                  "text": "Irse sin decir nada para no ser descortés.",
                   "correct": false,
                   "outcome": [
                     "Alex se va en silencio, aunque tiene un mal presentimiento.",
                     "El mal presentimiento crece, pero ahora Alex está lejos de la gente.",
                     "Hablar ahora es mucho más difícil de lo que habría sido al principio."
                   ],
-                  "feedback": "Evitar parecer grosero no vale el riesgo — quedarte visible y buscar a un adulto de confianza es más seguro."
+                  "feedback": "Evitar ser descortés no vale el riesgo — quedarte visible y buscar a un adulto de confianza es más seguro."
                 }
               ]
             },
@@ -1944,11 +1944,11 @@
               "lines": [
                 {
                   "speaker": "Primo",
-                  "text": "No le digas a tus papás sobre el paseo por helado — ¡será un secreto divertido!"
+                  "text": "No les digas a tus papás sobre el paseo por helado — ¡será un secreto divertido!"
                 },
                 {
                   "speaker": "Alex (pensando)",
-                  "text": "Eso se siente como algo extraño de pedir…"
+                  "text": "Qué cosa tan rara de pedir…"
                 }
               ],
               "choices": [
@@ -1963,7 +1963,7 @@
                   "feedback": "Que te pidan guardar un secreto de tus papás sobre a dónde vas es una señal de advertencia, incluso viniendo de familia."
                 },
                 {
-                  "text": "Contarle a un padre sobre la petición de todos modos.",
+                  "text": "Contarle a mamá o papá sobre la petición de todos modos.",
                   "correct": true,
                   "feedback": "Sí — ese tipo específico de secreto vale la pena mencionarlo."
                 }
@@ -1985,7 +1985,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex empieza a preocuparse por todos los secretos — hasta por una fiesta sorpresa para mamá.",
-                    "Alex se siente estresado y no sabe qué secretos importan.",
+                    "Alex siente mucho estrés y no sabe qué secretos importan.",
                     "La verdadera señal de alerta — un secreto para ocultarles algo a los papás — se pierde entre sorpresas inofensivas."
                   ],
                   "feedback": "No es cierto — las fiestas sorpresa están bien. Lo que importa es el secreto sobre a dónde vas o con quién estás."
@@ -2012,7 +2012,7 @@
                   "outcome": [
                     "Alex decide no contarle más cosas así a papá.",
                     "Después, alguien le pide a Alex guardar un secreto más serio.",
-                    "Alex se queda callado, y los adultos que podrían ayudar nunca se enteran."
+                    "Alex no dice nada, y los adultos que podrían ayudar nunca se enteran."
                   ],
                   "feedback": "Mencionarlo fue exactamente lo correcto."
                 },
@@ -2028,22 +2028,22 @@
               "type": "decision",
               "illustration": "park-safe",
               "kicker": "Una pregunta más",
-              "text": "En un evento con mucha gente, Alex pierde de vista a sus dos papás por un momento. ¿Cuál es el movimiento más inteligente?",
+              "text": "En un evento con mucha gente, Alex pierde de vista a sus dos papás por un momento. ¿Qué es lo más inteligente que puede hacer primero?",
               "choices": [
                 {
-                  "text": "Caminar por ahí buscando solo.",
+                  "text": "Caminar por ahí buscando por tu cuenta.",
                   "correct": false,
                   "outcome": [
                     "Alex camina entre la gente para buscar.",
                     "Mamá y papá regresan a donde vieron a Alex por última vez — pero Alex ya no está.",
                     "Ahora todos buscan en direcciones distintas, y tardan mucho más en encontrarse."
                   ],
-                  "feedback": "Alejarte solo entre la multitud puede hacer más difícil que tus papás te encuentren."
+                  "feedback": "Alejarte sin compañía entre la multitud puede hacer más difícil que tus papás te encuentren."
                 },
                 {
                   "text": "Quedarse en un lugar visible y pedirle ayuda a un miembro del personal o a un adulto que parezca de confianza.",
                   "correct": true,
-                  "feedback": "Sí — quedarte quieto y pedir ayuda es el movimiento más seguro."
+                  "feedback": "Sí — no moverte de ahí y pedir ayuda es lo más seguro."
                 }
               ]
             },
@@ -2059,12 +2059,12 @@
                   "outcome": [
                     "Alex camina al estacionamiento con la persona.",
                     "En realidad, mamá y papá siguen adentro buscando a Alex.",
-                    "Ahora Alex está solo en un estacionamiento con alguien que apenas conoce."
+                    "Ahora Alex está en un estacionamiento, a solas con alguien que apenas conoce."
                   ],
                   "feedback": "Mencionar a tus papás no prueba que sea cierto — siempre confirma directamente con ellos primero."
                 },
                 {
-                  "text": "Quedarse quieto y buscar a un adulto de confianza para ayudar a confirmar antes de ir a algún lugar.",
+                  "text": "No moverse de ahí y buscar a un adulto de confianza que ayude a confirmar antes de ir a algún lugar.",
                   "correct": true,
                   "feedback": "Sí — confirmar primero siempre es la opción más segura."
                 }
@@ -2080,7 +2080,7 @@
                   "text": "Porque los familiares nunca intentan engañarte, así que confirmar realmente no es necesario.",
                   "correct": false,
                   "outcome": [
-                    "Alex deja de preguntar primero con los familiares.",
+                    "Alex deja de preguntar primero cuando se trata de familiares.",
                     "Casi siempre no pasa nada, así que el hábito desaparece.",
                     "Entonces, la única vez que de verdad importa, Alex no pregunta — y ningún adulto de confianza sabe dónde está."
                   ],
@@ -2105,10 +2105,10 @@
                 },
                 {
                   "left": "Una señal de advertencia",
-                  "right": "Que te pidan ocultar a dónde vas de tus papás"
+                  "right": "Que te pidan ocultarles a tus papás a dónde vas"
                 },
                 {
-                  "left": "El movimiento más seguro cuando no estás seguro",
+                  "left": "Lo más seguro cuando tienes dudas",
                   "right": "Quedarte visible, y buscar a un adulto de confianza"
                 }
               ]
@@ -2128,7 +2128,7 @@
                   "text": "Porque los familiares son secretamente poco confiables.",
                   "correct": false,
                   "outcome": [
-                    "Alex empieza a sentirse nervioso con todos sus familiares.",
+                    "A Alex le empiezan a dar nervios con todos sus familiares.",
                     "Las reuniones familiares empiezan a dar miedo en vez de ser divertidas.",
                     "Esa nunca fue la idea — la regla es avisar siempre a un adulto de confianza, no tenerle miedo a la familia."
                   ],
@@ -2138,13 +2138,13 @@
             }
           ],
           "recap": [
-            "Incluso alguien que parece familiar, como un pariente lejano, no es automáticamente seguro para ir solo con él.",
+            "Aunque alguien parezca conocido, como un pariente lejano, no es automáticamente seguro irse a solas con esa persona.",
             "Siempre está bien pausar y buscar primero a tu propio padre o madre, aunque se sienta incómodo.",
             "Una palabra secreta familiar puede ayudar a confirmar que un adulto de confianza realmente envió a alguien.",
             "Esta regla aplica siempre, no solo en ocasiones especiales.",
             "Si tienes dudas, quédate donde otras personas puedan verte hasta que un adulto de confianza esté contigo.",
             "Que te pidan guardar un secreto de tus papás sobre a dónde vas es una señal de advertencia, incluso viniendo de familia.",
-            "Las sorpresas divertidas está bien guardarlas en secreto — lo que importa es el secreto sobre a dónde vas o con quién estás.",
+            "Las sorpresas divertidas se pueden guardar en secreto — lo que es una señal de advertencia es el secreto sobre a dónde vas o con quién estás.",
             "Contarle a un adulto de confianza sobre una petición de guardar un secreto siempre es lo correcto.",
             "Si pierdes de vista a tus papás entre la multitud, quédate en un lugar visible y pide ayuda en vez de deambular.",
             "Mencionar a tus papás no prueba que alguien esté diciendo la verdad — siempre confirma directamente.",
@@ -2158,7 +2158,7 @@
               "back": "Comprobar que algo es realmente cierto, en lugar de suponerlo."
             },
             {
-              "front": "Si se siente incómodo confirmar con la familia, di:",
+              "front": "Si es incómodo confirmar con la familia, di:",
               "back": "“Primero voy a buscar a mi mamá o papá.”"
             },
             {
@@ -2179,7 +2179,7 @@
             },
             {
               "front": "Secreto que es señal de advertencia",
-              "back": "Que te digan que ocultes a dónde vas, o con quién estás, de tus papás."
+              "back": "Que te digan que les ocultes a tus papás a dónde vas o con quién estás."
             },
             {
               "front": "Si pierdes de vista a tus papás entre la multitud, pídele a un miembro del personal:",
@@ -2220,7 +2220,7 @@
           "question": "El desconocido le pide al personaje que guarde un secreto de sus padres. ¿Es eso una señal segura?",
           "choices": [
             {
-              "text": "No — los adultos de confianza no necesitan que se les oculten secretos a los padres.",
+              "text": "No — los adultos de confianza no les piden a los niños que les guarden secretos a sus padres.",
               "correct": true
             },
             {

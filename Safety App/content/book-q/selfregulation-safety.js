@@ -15,7 +15,7 @@ BOOK_QUESTIONS['selfregulation-safety'] = { levels: [
       { kind: 'predict', after: 2, reveal: 3,
         q: { en: 'Alex will try slow breaths. How do you think Alex will feel?', es: 'Alex va a respirar despacio. ¿Cómo crees que se sentirá Alex?' },
         choices: [
-          { clue: true, icon: '😌', en: 'A little calmer', es: 'Un poco más tranquilo' },
+          { clue: true, icon: '😌', en: 'A little calmer', es: 'Con un poco más de calma' },
           { icon: '😴', en: 'Very sleepy', es: 'Con mucho sueño' },
         ],
         clueWhy: { en: 'Good thinking! Slow breaths can help our bodies calm down.', es: '¡Bien pensado! Respirar despacio puede ayudar al cuerpo a calmarse.' },
@@ -66,9 +66,9 @@ BOOK_QUESTIONS['selfregulation-safety'] = { levels: [
           { icon: '🐶', en: 'Dogs barking', es: 'Perros ladrando' },
         ],
         hint: { en: 'Good try! Look at the first page of the party.', es: '¡Buen intento! Mira la primera página de la fiesta.' },
-        why: { en: 'Yes! The room was bright and loud with balloons popping.', es: '¡Sí! El cuarto estaba brillante y ruidoso con globos reventando.' } },
+        why: { en: 'Yes! The room was bright and loud with balloons popping.', es: '¡Sí! Había mucha luz y mucho ruido, con globos que reventaban.' } },
       { kind: 'infer', after: 1, look: 0,
-        q: { en: 'Alex felt “the same tight, hot feeling as before.” What does that tell you?', es: 'Alex sintió “la misma sensación apretada y caliente de antes”. ¿Qué te dice eso?' },
+        q: { en: 'Alex felt “the same tight, hot feeling as before.” What does that tell you?', es: 'Alex sintió “la misma sensación de tensión y calor de antes”. ¿Qué te dice eso?' },
         choices: [
           { ok: true, icon: '🔁', en: 'Alex has had this feeling before', es: 'Que Alex ya ha tenido esta sensación antes' },
           { icon: '🤒', en: 'Alex had a fever', es: 'Que Alex tenía fiebre' },
@@ -88,16 +88,16 @@ BOOK_QUESTIONS['selfregulation-safety'] = { levels: [
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How did Alex seem to Mom at the end?', es: '¿Cómo le pareció Alex a mamá al final?' },
         choices: [
-          { ok: true, icon: '😌', en: 'Calmer', es: 'Más tranquilo' },
-          { icon: '😡', en: 'Upset', es: 'Enojado' },
+          { ok: true, icon: '😌', en: 'Calmer', es: 'Con más calma' },
+          { icon: '😡', en: 'Upset', es: 'Con enojo' },
           { icon: '😴', en: 'Sleepy', es: 'Con sueño' },
         ],
         hint: { en: 'Good try! Look at Mom’s words.', es: '¡Buen intento! Mira las palabras de mamá.' },
-        why: { en: 'Yes! Mom could tell Alex was calmer after using the calm-down tools.', es: '¡Sí! Mamá notó que Alex estaba más tranquilo después de usar sus herramientas calmantes.' },
+        why: { en: 'Yes! Mom could tell Alex was calmer after using the calm-down tools.', es: '¡Sí! Mamá notó que Alex tenía más calma después de usar sus herramientas calmantes.' },
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'Mom said, “You seem calmer now.”', es: 'Mamá dijo: “Te ves más tranquilo ahora.”' },
+            { ok: true, icon: '💬', en: 'Mom said, “You seem calmer now.”', es: 'Mamá dijo: “Ahora te ves con más calma.”' },
             { icon: '🎂', en: 'Mom brought a piece of cake.', es: 'Mamá trajo un pedazo de pastel.' },
             { icon: '🚗', en: 'Mom took Alex home.', es: 'Mamá llevó a Alex a casa.' },
           ],
@@ -148,7 +148,7 @@ BOOK_QUESTIONS['selfregulation-safety'] = { levels: [
       { kind: 'vocab', after: 2, look: 1,
         q: { en: 'Alex went to a “pre-agreed” calm spot. What does pre-agreed mean?', es: 'Alex fue a un lugar tranquilo “acordado de antemano”. ¿Qué quiere decir eso?' },
         choices: [
-          { ok: true, icon: '🤝', en: 'Decided together ahead of time', es: 'Decidido juntos con tiempo, antes' },
+          { ok: true, icon: '🤝', en: 'Decided together ahead of time', es: 'Decidido juntos de antemano' },
           { icon: '🎲', en: 'Picked by surprise', es: 'Elegido por sorpresa' },
           { icon: '🔒', en: 'Locked so no one can go in', es: 'Cerrado con llave para que nadie entre' },
         ],
@@ -178,7 +178,7 @@ BOOK_QUESTIONS['selfregulation-safety'] = { levels: [
         q: { en: 'Alex said, “Better. I still felt bad it got that big.” What does that show?', es: 'Alex dijo: “Mejor. Todavía me sentí mal de que creciera tanto.” ¿Qué muestra eso?' },
         choices: [
           { ok: true, icon: '🌗', en: 'Alex felt two things at once: better, and a little bad', es: 'Que Alex sintió dos cosas a la vez: mejor, y un poco mal' },
-          { icon: '😠', en: 'Alex was angry at the teacher', es: 'Que Alex estaba enojado con el maestro' },
+          { icon: '😠', en: 'Alex was angry at the teacher', es: 'Que Alex sentía enojo con el maestro' },
           { icon: '😀', en: 'Alex felt happy the whole time', es: 'Que Alex estuvo feliz todo el tiempo' },
         ],
         hint: { en: 'Good try! Alex used two different words about feelings.', es: '¡Buen intento! Alex usó dos palabras distintas sobre sus sentimientos.' },

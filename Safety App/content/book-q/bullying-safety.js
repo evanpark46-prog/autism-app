@@ -15,7 +15,7 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
       { kind: 'feeling', after: 1, look: 1,
         q: { en: 'How did the mean name make Alex feel?', es: '¿Cómo se sintió Alex con el apodo feo?' },
         choices: [
-          { ok: true, icon: '😢', en: 'Hurt', es: 'Lastimado' },
+          { ok: true, icon: '😢', en: 'Hurt', es: 'Le dolió' },
           { icon: '😄', en: 'Happy', es: 'Feliz' },
         ],
         hint: { en: 'Good try! Look at what the mean name did to Alex’s feelings.', es: '¡Buen intento! Mira lo que el apodo feo les hizo a los sentimientos de Alex.' },
@@ -108,7 +108,7 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
       { kind: 'infer', look: 5,
         q: { en: 'Alex asked, “Does it count as bullying if nobody hit me or called me names?” Why do you think Alex asked?', es: 'Alex preguntó: “¿Cuenta como acoso si nadie me golpeó ni me dijo apodos?” ¿Por qué crees que Alex preguntó?' },
         choices: [
-          { ok: true, icon: '🤔', en: 'Alex wasn’t sure if being left out counted', es: 'Alex no estaba seguro de si ser excluido contaba' },
+          { ok: true, icon: '🤔', en: 'Alex wasn’t sure if being left out counted', es: 'Alex tenía dudas de si quedar fuera contaba' },
           { icon: '🎲', en: 'Alex wanted to start a game', es: 'Alex quería empezar un juego' },
           { icon: '😴', en: 'Alex was too tired to talk', es: 'Alex estaba muy cansado para hablar' },
         ],
@@ -177,12 +177,12 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
       { kind: 'sequence', look: 6,
         q: { en: 'What did the counselor do after Alex told what was witnessed?', es: '¿Qué hizo el consejero después de que Alex le contó lo que había visto?' },
         choices: [
-          { ok: true, icon: '🗂️', en: 'Addressed it with the group, then checked in with the classmate', es: 'Lo abordó con el grupo, y después revisó con el compañero' },
+          { ok: true, icon: '🗂️', en: 'Addressed it with the group, then checked in with the classmate', es: 'Lo abordó con el grupo, y después habló con el compañero' },
           { icon: '🙉', en: 'Told Alex to stay out of it', es: 'Le dijo a Alex que no se metiera' },
           { icon: '📞', en: 'Called every family at school', es: 'Llamó a todas las familias de la escuela' },
         ],
         hint: { en: 'Good try! Think about the order of the story.', es: '¡Buen intento! Piensa en el orden del cuento.' },
-        why: { en: 'Yes! First the counselor talked with the group, and later checked in with the classmate.', es: '¡Sí! Primero el consejero habló con el grupo, y después revisó con el compañero.' } },
+        why: { en: 'Yes! First the counselor talked with the group, and later checked in with the classmate.', es: '¡Sí! Primero el consejero habló con el grupo, y más tarde le preguntó al compañero cómo estaba.' } },
       { kind: 'theme', look: 5,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
@@ -191,6 +191,6 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
           { icon: '⏳', en: 'Bullying always stops on its own', es: 'El acoso siempre se detiene solo' },
         ],
         hint: { en: 'Good try! Think about what Alex said to the counselor.', es: '¡Buen intento! Piensa en lo que Alex le dijo al consejero.' },
-        why: { en: 'Yes! Alex wasn’t the target, but speaking up as a bystander made a real difference.', es: '¡Sí! A Alex no lo acosaban, pero hablar como testigo hizo una diferencia real.' } },
+        why: { en: 'Yes! Alex wasn’t the target, but speaking up as a bystander made a real difference.', es: '¡Sí! El acoso no era contra Alex, pero hablar como testigo hizo una diferencia real.' } },
     ] },
 ] };

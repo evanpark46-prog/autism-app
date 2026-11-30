@@ -5,12 +5,12 @@ BOOK_QUESTIONS['dating-safety'] = { levels: [
   // ---------- Level 0 (Pre-K–K): Jamie asks to hold hands ----------
   { questions: [
       { kind: 'predict', after: 0, reveal: 1,
-        q: { en: 'Jamie wants to hold hands, but Alex is not sure yet. What do you think Alex will do?', es: 'Jamie quiere tomarse de las manos, pero Alex todavía no está seguro. ¿Qué crees que hará Alex?' },
+        q: { en: 'Jamie wants to hold hands, but Alex is not sure yet. What do you think Alex will do?', es: 'Jamie quiere tomarse de las manos, pero Alex todavía tiene dudas. ¿Qué crees que hará Alex?' },
         choices: [
           { clue: true, icon: '✋', en: 'Say “not yet”', es: 'Decir “todavía no”' },
           { icon: '🤐', en: 'Say nothing at all', es: 'No decir nada' },
         ],
-        clueWhy: { en: 'Good thinking! Alex is not sure, and that is a clue.', es: '¡Bien pensado! Alex no está seguro, y eso es una pista.' },
+        clueWhy: { en: 'Good thinking! Alex is not sure, and that is a clue.', es: '¡Bien pensado! Alex tiene dudas, y eso es una pista.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
       { kind: 'vocab', after: 1, look: 1,
         q: { en: 'Alex said “not yet.” What does “not yet” mean?', es: 'Alex dijo “todavía no”. ¿Qué quiere decir “todavía no”?' },
@@ -18,8 +18,8 @@ BOOK_QUESTIONS['dating-safety'] = { levels: [
           { ok: true, icon: '⏳', en: 'Not now, maybe later', es: 'Ahora no, quizás más tarde' },
           { icon: '✅', en: 'Yes, right now', es: 'Sí, ahora mismo' },
         ],
-        hint: { en: 'Good try! Alex was not sure yet.', es: '¡Buen intento! Alex todavía no estaba seguro.' },
-        why: { en: 'Yes! “Not yet” means not now. Alex was not ready yet.', es: '¡Sí! “Todavía no” quiere decir ahora no. Alex todavía no estaba listo.' } },
+        hint: { en: 'Good try! Alex was not sure yet.', es: '¡Buen intento! Alex todavía tenía dudas.' },
+        why: { en: 'Yes! “Not yet” means not now. Alex was not ready yet.', es: '¡Sí! “Todavía no” quiere decir ahora no. Alex todavía no quería hacerlo.' } },
       { kind: 'feeling', after: 2, look: 2,
         q: { en: 'How did Jamie feel when Alex said “not yet”?', es: '¿Cómo se sintió Jamie cuando Alex dijo “todavía no”?' },
         choices: [
@@ -41,11 +41,11 @@ BOOK_QUESTIONS['dating-safety'] = { levels: [
       { kind: 'cause', look: 0,
         q: { en: 'Why did Alex say “not yet” at first?', es: '¿Por qué Alex dijo “todavía no” al principio?' },
         choices: [
-          { ok: true, icon: '🤔', en: 'Alex was not sure yet', es: 'Alex todavía no estaba seguro' },
+          { ok: true, icon: '🤔', en: 'Alex was not sure yet', es: 'Alex todavía tenía dudas' },
           { icon: '🍎', en: 'Alex was hungry', es: 'Alex tenía hambre' },
         ],
         hint: { en: 'Good try! Look at how the story started.', es: '¡Buen intento! Mira cómo empezó el cuento.' },
-        why: { en: 'Yes! Alex likes Jamie, but was not sure about holding hands yet.', es: '¡Sí! A Alex le gusta Jamie, pero todavía no estaba seguro de tomarse de las manos.' } },
+        why: { en: 'Yes! Alex likes Jamie, but was not sure about holding hands yet.', es: '¡Sí! A Alex le gusta Jamie, pero todavía tenía dudas sobre tomarse de las manos.' } },
       { kind: 'theme', look: 1,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
@@ -79,7 +79,7 @@ BOOK_QUESTIONS['dating-safety'] = { levels: [
       { kind: 'infer', after: 2, look: 2,
         q: { en: 'Why did Alex talk to a trusted friend?', es: '¿Por qué Alex habló con un amigo de confianza?' },
         choices: [
-          { ok: true, icon: '🤔', en: 'Alex was unsure and wanted help to understand', es: 'Alex no estaba seguro y quería ayuda para entender' },
+          { ok: true, icon: '🤔', en: 'Alex was unsure and wanted help to understand', es: 'Alex tenía dudas y quería ayuda para entender' },
           { icon: '🎬', en: 'Alex wanted to plan a movie night', es: 'Alex quería planear una noche de películas' },
           { icon: '📣', en: 'Alex wanted the friend to tell Riley off', es: 'Alex quería que el amigo regañara a Riley' },
         ],
@@ -102,7 +102,7 @@ BOOK_QUESTIONS['dating-safety'] = { levels: [
           { icon: '🤫', en: 'Never talked to Riley about it', es: 'Nunca habló con Riley sobre eso' },
         ],
         hint: { en: 'Good try! Look at what Alex decided.', es: '¡Buen intento! Mira lo que decidió Alex.' },
-        why: { en: 'Yes! Alex kept other friends too, and was honest with Riley about it.', es: '¡Sí! Alex siguió con otros amigos también, y fue honesto con Riley sobre eso.' } },
+        why: { en: 'Yes! Alex kept other friends too, and was honest with Riley about it.', es: '¡Sí! Alex siguió con otros amigos también, y habló con honestidad con Riley sobre eso.' } },
     ],
     recap: [
       { kind: 'cause', look: 5,
@@ -171,7 +171,7 @@ BOOK_QUESTIONS['dating-safety'] = { levels: [
           { icon: '📍', en: 'Sharing a location with the partner every hour', es: 'Compartir la ubicación con la pareja cada hora' },
         ],
         hint: { en: 'Good try! Look at the plan Alex made with a trusted adult.', es: '¡Buen intento! Mira el plan que hizo Alex con un adulto de confianza.' },
-        why: { en: 'Yes! With the code word, Alex can get picked up without explaining why.', es: '¡Sí! Con la palabra clave, Alex puede pedir que lo recojan sin explicar por qué.' } },
+        why: { en: 'Yes! With the code word, Alex can get picked up without explaining why.', es: '¡Sí! Con la palabra clave, alguien puede pasar a recoger a Alex sin que tenga que explicar por qué.' } },
     ],
     recap: [
       { kind: 'sequence', look: 5,
@@ -187,10 +187,10 @@ BOOK_QUESTIONS['dating-safety'] = { levels: [
         q: { en: 'If a relationship ever feels unsafe, what is the most important thing to remember?', es: 'Si una relación alguna vez se siente insegura, ¿qué es lo más importante que hay que recordar?' },
         choices: [
           { ok: true, icon: '🛟', en: 'You can always ask for help or leave, without a “good enough” reason', es: 'Siempre puedes pedir ayuda o irte, sin una razón “suficientemente buena”' },
-          { icon: '🧍', en: 'Handle it all alone', es: 'Resolverlo todo solo' },
+          { icon: '🧍', en: 'Handle it all alone', es: 'Resolverlo todo sin ayuda' },
           { icon: '⏳', en: 'Wait and see if it gets worse', es: 'Esperar a ver si empeora' },
         ],
         hint: { en: 'Good try! Think about who Alex turned to for help.', es: '¡Buen intento! Piensa en a quién le pidió ayuda Alex.' },
-        why: { en: 'Yes! You never need to justify wanting to feel safe, and trusted adults are there to help.', es: '¡Sí! Nunca necesitas justificar querer sentirte seguro, y los adultos de confianza están ahí para ayudar.' } },
+        why: { en: 'Yes! You never need to justify wanting to feel safe, and trusted adults are there to help.', es: '¡Sí! Nunca necesitas justificar querer sentirte a salvo, y los adultos de confianza están ahí para ayudar.' } },
     ] },
 ] };

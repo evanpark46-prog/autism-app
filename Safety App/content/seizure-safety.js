@@ -14,7 +14,7 @@
               "type": "narrative",
               "illustration": "seizure-alert",
               "kicker": "Step 1",
-              "text": "Alex is in class when a classmate, Riley, suddenly starts shaking and doesn’t respond when the teacher calls their name.",
+              "text": "Alex is in class when a classmate, Riley, suddenly starts shaking and doesn’t respond when Alex says their name.",
               "cta": "story_next"
             },
             {
@@ -192,7 +192,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Some kids said to put something in her mouth."
+                  "text": "Some kids said to put something in Casey’s mouth."
                 }
               ],
               "choices": [
@@ -253,7 +253,7 @@
                 "The shaking stopped after about a minute.",
                 "Casey feels tired and confused."
               ],
-              "text": "The next day, should Alex or others bring it up to tease Casey about it?",
+              "text": "The next day, should Alex or others bring it up to tease Casey?",
               "choices": [
                 {
                   "text": "No — it’s kind to treat Casey normally and not bring it up to embarrass them.",
@@ -287,7 +287,7 @@
               "type": "narrative",
               "illustration": "seizure-alert",
               "kicker": "Step 1",
-              "text": "At a sports practice, a teammate named Morgan suddenly falls, starts shaking, and Alex remembers hearing about the “Stay, Safe, Side” steps.",
+              "text": "At a sports practice, a teammate named Morgan suddenly falls and starts shaking, and Alex remembers hearing about the “Stay, Safe, Side” steps.",
               "cta": "story_next"
             },
             {
@@ -393,12 +393,12 @@
                 "Alex and the coach kept the area safe and cushioned Morgan’s head.",
                 "The shaking stopped and Morgan was turned onto their side."
               ],
-              "text": "The seizure lasted close to two minutes and it’s Morgan’s first one ever. Should someone call 911?",
+              "text": "The seizure lasted about two minutes, and it’s Morgan’s first one ever. Should someone call 911?",
               "choices": [
                 {
-                  "text": "Yes — a first-ever seizure, or one that lasts a long time, are good reasons to call 911 even after the shaking stops.",
+                  "text": "Yes — a first-ever seizure is a reason to call 911, even after the shaking stops.",
                   "correct": true,
-                  "feedback": "Exactly right — those are two of the key reasons to call for medical help."
+                  "feedback": "Exactly right — a first-ever seizure is one of the key reasons to call 911. A seizure that lasts more than 5 minutes is another."
                 },
                 {
                   "text": "No, since the shaking already stopped, there’s nothing more to do.",
@@ -408,15 +408,15 @@
                     "Nobody calls 911, and Morgan goes home without seeing a doctor.",
                     "No one finds out why Morgan had a first-ever seizure, or whether it might happen again."
                   ],
-                  "feedback": "A first-ever seizure or a long one are still reasons to get medical help, even after it stops."
+                  "feedback": "A first-ever seizure is still a reason to call 911, even after the shaking stops."
                 }
               ]
             }
           ],
           "recap": [
-            "The safe-side steps are: Stay with the person, keep the area Safe, and turn them onto their Side once shaking stops.",
+            "The safe-side steps are: Stay with the person and time the seizure, keep the area Safe, and turn them onto their Side once shaking stops.",
             "Cushion the head with something soft — but never put anything in the mouth or hold the person down.",
-            "Call 911 if it’s a first-ever seizure, lasts more than about 5 minutes, or the person is hurt or doesn’t wake up.",
+            "Call 911 if it’s a first-ever seizure, lasts more than 5 minutes, or the person has trouble breathing, is hurt, is in water, has another seizure, or doesn’t wake up.",
             "Stay with the person until they’re fully alert, and be kind and calm as they recover.",
             "Timing the seizure helps grown-ups and doctors know what happened."
           ]
@@ -426,7 +426,7 @@
     "flashcards": [
       {
         "front": "What are the three “safe-side” steps for a seizure?",
-        "back": "Stay with the person, keep the area Safe, and turn them onto their Side once shaking stops."
+        "back": "Stay with the person and time the seizure, keep the area Safe, and turn them onto their Side once shaking stops."
       },
       {
         "front": "Should you put anything in someone’s mouth during a seizure?",
@@ -438,10 +438,10 @@
       },
       {
         "front": "When should you call 911 for a seizure?",
-        "back": "If it’s their first seizure, lasts more than about 5 minutes, or they’re hurt or don’t wake up."
+        "back": "If it’s their first seizure, it lasts more than 5 minutes, or they have trouble breathing, are hurt, are in water, have another seizure, or don’t wake up."
       },
       {
-        "front": "What can you cushion under someone’s head during a seizure?",
+        "front": "What can you put under someone’s head during a seizure?",
         "back": "Something soft, like a folded jacket — never anything in the mouth."
       },
       {
@@ -485,7 +485,7 @@
     }
   },
   "es": {
-    "title": "Convulsiones: Reconocerlas y Ayudar",
+    "title": "Convulsiones: reconocerlas y ayudar",
     "tagline": "Qué notar y hacer si alguien cerca de ti tiene una convulsión.",
     "practicePrompt": "Esta semana, habla con un adulto sobre cómo puede verse una convulsión, y practiquen juntos los tres pasos del “lado seguro”.",
     "story": {
@@ -496,7 +496,7 @@
               "type": "narrative",
               "illustration": "seizure-alert",
               "kicker": "Paso 1",
-              "text": "Alex está en clase cuando un compañero, Riley, de repente empieza a temblar y no responde cuando el maestro dice su nombre.",
+              "text": "Alex está en clase cuando un compañero, Riley, de repente empieza a temblar y no responde cuando Alex dice su nombre.",
               "cta": "story_next"
             },
             {
@@ -528,7 +528,7 @@
                     "Otros niños también se ríen.",
                     "Riley sigue necesitando ayuda. Nadie busca al maestro."
                   ],
-                  "feedback": "Esto no es algo de qué bromear — Riley necesita ayuda calmada, no bromas."
+                  "feedback": "Esto no es para bromear — Riley necesita ayuda con calma, no bromas."
                 }
               ]
             },
@@ -552,7 +552,7 @@
                   "feedback": "Exactamente correcto."
                 },
                 {
-                  "text": "Decir que Alex debería intentar arreglarlo solo.",
+                  "text": "Decir que Alex debería intentar arreglarlo por su cuenta.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa que arreglarlo es su trabajo.",
@@ -618,7 +618,7 @@
             "Si alguien está temblando y no responde, mantén la calma y avísale a un adulto de inmediato.",
             "Nunca intentes sujetar a alguien durante una convulsión.",
             "Apartar los objetos cercanos ayuda a mantener segura a la persona.",
-            "Esto no es algo de qué bromear — la persona necesita ayuda calmada.",
+            "Esto no es para bromear — la persona necesita ayuda con calma.",
             "Mantener la calma y buscar ayuda es lo más útil que puedes hacer."
           ]
         },
@@ -628,7 +628,7 @@
               "type": "narrative",
               "illustration": "seizure-alert",
               "kicker": "Paso 1",
-              "text": "En el club después de clases, Alex nota a una amiga, Casey, mirando fijamente sin responder, y luego empieza a temblar.",
+              "text": "En el club después de clases, Alex nota que una amiga, Casey, mira fijamente sin responder y luego empieza a temblar.",
               "cta": "story_next"
             },
             {
@@ -640,7 +640,7 @@
                 {
                   "text": "Nunca poner nada en la boca de Casey — solo buscar a un adulto y despejar el espacio.",
                   "correct": true,
-                  "feedback": "Exactamente — poner algo en la boca de alguien durante una convulsión puede lastimarla. Nunca lo hagas."
+                  "feedback": "Exactamente — poner algo en la boca de alguien durante una convulsión puede lastimar a la persona. Nunca lo hagas."
                 },
                 {
                   "text": "Intentar poner un lápiz en la boca de Casey como sugieren los otros niños.",
@@ -674,7 +674,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Unos niños dijeron que había que poner algo en su boca."
+                  "text": "Unos niños dijeron que había que poner algo en la boca de Casey."
                 }
               ],
               "choices": [
@@ -688,7 +688,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex le dice al líder del club que tal vez el lápiz habría ayudado.",
-                    "Otros niños lo escuchan y empiezan a creer que el mito es verdad.",
+                    "Otros niños oyen a Alex y empiezan a creer que el mito es verdad.",
                     "La próxima vez que alguien tenga una convulsión, un niño podría intentarlo y lastimarlo."
                   ],
                   "feedback": "Eso es un mito — nunca es seguro poner algo en la boca de alguien durante una convulsión."
@@ -710,9 +710,9 @@
               "text": "Casey parece cansada y confundida después. ¿Cuál es lo más útil y amable que puede hacer Alex?",
               "choices": [
                 {
-                  "text": "Quedarse cerca, hablar con calma, y dejar que Casey descanse hasta sentirse como siempre.",
+                  "text": "Quedarse cerca, hablar con suavidad y dejar que Casey descanse hasta sentirse como siempre.",
                   "correct": true,
-                  "feedback": "Sí — mantenerte calmado y amable mientras se recupera es exactamente correcto."
+                  "feedback": "Sí — mantener la calma y ser amable mientras se recupera es exactamente correcto."
                 },
                 {
                   "text": "Hacer muchas preguntas de inmediato sobre lo que pasó.",
@@ -740,7 +740,7 @@
                 {
                   "text": "No — es amable tratar a Casey con normalidad y no mencionarlo para avergonzarla.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ser amable significa no hacerlo un gran problema ni burlarse."
+                  "feedback": "Exactamente correcto — ser amable significa no darle demasiada importancia ni burlarse."
                 },
                 {
                   "text": "Sí, es gracioso y vale la pena hablar de ello.",
@@ -750,13 +750,13 @@
                     "Otros niños se ríen, y Casey los escucha.",
                     "La semana siguiente, Casey no vuelve al club."
                   ],
-                  "feedback": "Eso no es amable — las convulsiones no son algo de qué burlarse."
+                  "feedback": "Eso no es amable — las convulsiones no son motivo de burla."
                 }
               ]
             }
           ],
           "recap": [
-            "Nunca pongas nada en la boca de alguien durante una convulsión — eso es un mito y puede lastimarla.",
+            "Nunca pongas nada en la boca de alguien durante una convulsión — eso es un mito y puede lastimar a la persona.",
             "Despeja el espacio de objetos cercanos y busca a un adulto de inmediato.",
             "La mayoría de las convulsiones se detienen solas en un par de minutos.",
             "Después, la persona puede sentirse cansada o confundida — déjala descansar y sé amable.",
@@ -769,7 +769,7 @@
               "type": "narrative",
               "illustration": "seizure-alert",
               "kicker": "Paso 1",
-              "text": "En una práctica deportiva, un compañero de equipo llamado Morgan de repente se cae, empieza a temblar, y Alex recuerda haber escuchado sobre los pasos “Quédate, Seguro, de Lado”.",
+              "text": "En una práctica deportiva, un compañero de equipo llamado Morgan de repente se cae y empieza a temblar, y Alex recuerda haber escuchado sobre los pasos “Quédate, Seguro, de Lado”.",
               "cta": "story_next"
             },
             {
@@ -781,7 +781,7 @@
                 {
                   "text": "Quedarse con Morgan y hacer que el área sea segura — apartar cualquier cosa dura o filosa cercana.",
                   "correct": true,
-                  "feedback": "Sí — Quedarse y Seguro son exactamente los primeros dos pasos."
+                  "feedback": "Sí — “Quédate” y “Seguro” son exactamente los primeros dos pasos."
                 },
                 {
                   "text": "Irse a buscar a un entrenador sin quedarse con Morgan en absoluto.",
@@ -875,12 +875,12 @@
                 "Alex y el entrenador mantuvieron el área segura y le pusieron un cojín en la cabeza a Morgan.",
                 "El temblor se detuvo y giraron a Morgan hacia un lado."
               ],
-              "text": "La convulsión duró casi dos minutos y es la primera que tiene Morgan. ¿Debería alguien llamar al 911?",
+              "text": "La convulsión duró unos dos minutos y es la primera que tiene Morgan. ¿Debería alguien llamar al 911?",
               "choices": [
                 {
-                  "text": "Sí — una primera convulsión, o una que dura mucho tiempo, son buenas razones para llamar al 911 incluso después de que el temblor se detiene.",
+                  "text": "Sí — una primera convulsión es una razón para llamar al 911, incluso después de que el temblor se detiene.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esas son dos de las razones clave para pedir ayuda médica."
+                  "feedback": "Exactamente correcto — una primera convulsión es una de las razones clave para llamar al 911. Otra es una convulsión que dura más de 5 minutos."
                 },
                 {
                   "text": "No, ya que el temblor se detuvo, no hay nada más que hacer.",
@@ -890,16 +890,16 @@
                     "Nadie llama al 911, y Morgan se va a casa sin ver a un médico.",
                     "Nadie averigua por qué Morgan tuvo su primera convulsión, ni si podría volver a pasar."
                   ],
-                  "feedback": "Una primera convulsión o una larga siguen siendo razones para buscar ayuda médica, incluso después de que se detenga."
+                  "feedback": "Una primera convulsión sigue siendo una razón para llamar al 911, incluso después de que el temblor se detiene."
                 }
               ]
             }
           ],
           "recap": [
-            "Los pasos del lado seguro son: Quédate con la persona, mantén el área Segura, y gírala de Lado una vez que el temblor se detiene.",
-            "Pon algo suave bajo la cabeza — pero nunca nada en la boca ni sujetes a la persona.",
-            "Llama al 911 si es su primera convulsión, dura más de unos 5 minutos, o la persona está lastimada o no despierta.",
-            "Quédate con la persona hasta que esté completamente alerta, y sé amable y calmado mientras se recupera.",
+            "Los pasos del lado seguro son: Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala de Lado una vez que el temblor se detiene.",
+            "Pon algo suave bajo la cabeza — pero nunca pongas nada en la boca ni sujetes a la persona.",
+            "Llama al 911 si es su primera convulsión, si dura más de 5 minutos, o si la persona tiene problemas para respirar, está lastimada, está en el agua, tiene otra convulsión o no despierta.",
+            "Quédate con la persona hasta que esté completamente alerta, y mantén la calma y sé amable mientras se recupera.",
             "Cronometrar la convulsión ayuda a los adultos y médicos a saber qué pasó."
           ]
         }
@@ -908,11 +908,11 @@
     "flashcards": [
       {
         "front": "¿Cuáles son los tres pasos del “lado seguro” para una convulsión?",
-        "back": "Quédate con la persona, mantén el área Segura, y gírala de Lado una vez que el temblor se detiene."
+        "back": "Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala de Lado una vez que el temblor se detiene."
       },
       {
         "front": "¿Deberías poner algo en la boca de alguien durante una convulsión?",
-        "back": "No — nunca. Eso es un mito y puede lastimarla."
+        "back": "No — nunca. Eso es un mito y puede lastimar a la persona."
       },
       {
         "front": "¿Deberías sujetar a alguien durante una convulsión?",
@@ -920,7 +920,7 @@
       },
       {
         "front": "¿Cuándo deberías llamar al 911 por una convulsión?",
-        "back": "Si es su primera convulsión, dura más de unos 5 minutos, o está lastimada o no despierta."
+        "back": "Si es su primera convulsión, si dura más de 5 minutos, o si tiene problemas para respirar, está lastimada, está en el agua, tiene otra convulsión o no despierta."
       },
       {
         "front": "¿Qué puedes poner bajo la cabeza de alguien durante una convulsión?",
@@ -928,19 +928,19 @@
       },
       {
         "front": "¿Cómo deberías tratar a alguien después de tener una convulsión?",
-        "back": "Con amabilidad y calma — deja que descanse, y no te burles ni lo hagas un gran problema."
+        "back": "Con amabilidad y calma — deja que descanse, y no te burles ni le des demasiada importancia."
       }
     ],
     "video": {
       "youtubeId": "lcKiFyMAgEA",
-      "title": "Mantenerse seguro durante una convulsión",
+      "title": "Seguridad durante una convulsión",
       "checkpoints": [
         {
           "time": 20,
           "question": "Un compañero empieza a temblar y no responde. ¿Qué debería hacer el personaje primero?",
           "choices": [
             {
-              "text": "Mantener la calma, avisar a un adulto, y despejar el área.",
+              "text": "Mantener la calma, avisar a un adulto y despejar el área.",
               "correct": true
             },
             {

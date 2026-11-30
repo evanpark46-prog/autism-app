@@ -200,7 +200,7 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "That sound is really loud, can you tell me what you’re going to do before you do it?"
+                  "text": "That sound is really loud. Can you tell me what you’re going to do before you do it?"
                 },
                 {
                   "speaker": "Dentist",
@@ -329,7 +329,7 @@
               "type": "decision",
               "illustration": "doctor-rash",
               "kicker": "What should Alex do?",
-              "text": "The doctor needs to check somewhere private for a health reason. What should Alex do?",
+              "text": "The doctor needs to check under Alex’s shirt for a health reason. What should Alex do?",
               "choices": [
                 {
                   "text": "Refuse completely and not let the doctor look, even with Mom there.",
@@ -553,14 +553,14 @@
               "type": "narrative",
               "illustration": "doctor-waiting",
               "kicker": "Paso 1",
-              "text": "Alex tiene un chequeo en el consultorio del médico hoy. La sala de espera tiene un juguete nuevo que Alex no había visto antes, pero la visita en sí se siente un poco desconocida.",
+              "text": "Alex tiene un chequeo en el consultorio del médico hoy. La sala de espera tiene un juguete nuevo que Alex no había visto antes, pero Alex no sabe bien cómo será la visita.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "doctor-waiting",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "La visita se siente un poco aterradora porque Alex no está seguro de qué pasará. ¿Qué debería hacer Alex?",
+              "text": "La visita le da un poco de miedo porque Alex no sabe bien qué pasará. ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Negarse por completo a entrar al consultorio.",
@@ -570,12 +570,12 @@
                     "El médico tiene que esperar. Mamá también.",
                     "El médico atiende a otros niños. Alex tiene que volver otro día."
                   ],
-                  "feedback": "Está bien sentirse nervioso, pero hay formas de sentirse más tranquilo en vez de negarse a entrar."
+                  "feedback": "Está bien sentir nervios, pero hay formas de sentir más calma en vez de negarse a entrar."
                 },
                 {
                   "text": "Preguntarle a un adulto qué va a pasar, y traer algo que dé consuelo, como un juguete favorito.",
                   "correct": true,
-                  "feedback": "¡Sí! Preguntar qué esperar y traer algo que dé consuelo puede ayudar a que una visita se sienta menos aterradora."
+                  "feedback": "¡Sí! Preguntar qué esperar y traer algo que dé consuelo puede ayudar a que una visita dé menos miedo."
                 }
               ]
             },
@@ -601,7 +601,7 @@
                     "En la próxima visita, el médico hace algo nuevo.",
                     "Alex no sabía que venía, brinca, y el médico tiene que parar y empezar otra vez."
                   ],
-                  "feedback": "Preguntar de antemano ayuda a que una visita se sienta menos aterradora que ser sorprendido."
+                  "feedback": "Preguntar de antemano ayuda a que una visita dé menos miedo que llevarse una sorpresa."
                 },
                 {
                   "text": "Decir que preguntar qué pasaría de antemano fue una buena idea.",
@@ -621,13 +621,13 @@
               "type": "decision",
               "illustration": "doctor-checkup",
               "kicker": "Una pregunta más",
-              "text": "Si algo se siente incómodo durante el chequeo, ¿qué puede hacer Alex?",
+              "text": "Si algo le incomoda durante el chequeo, ¿qué puede hacer Alex?",
               "choices": [
                 {
-                  "text": "Quedarse callado y esperar que termine pronto.",
+                  "text": "Quedarse en silencio y esperar que termine pronto.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado y muy quieto.",
+                    "Alex se queda en silencio y sin moverse.",
                     "La parte que se siente mal sigue.",
                     "Nadie lo sabe, así que el médico no para ni va más despacio."
                   ],
@@ -646,7 +646,7 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "¿Puedo tener un segundo antes de la siguiente parte?"
+                  "text": "¿Me da un momento antes de la siguiente parte?"
                 },
                 {
                   "speaker": "Médico",
@@ -680,11 +680,11 @@
               "pairs": [
                 {
                   "left": "Adulto de confianza en la sala",
-                  "right": "Hace que el contacto de un chequeo sea diferente a una señal de advertencia"
+                  "right": "Hace que el contacto de un chequeo sea diferente de un contacto de señal de advertencia"
                 },
                 {
                   "left": "Preguntar qué pasará",
-                  "right": "Ayuda a que una visita se sienta menos aterradora"
+                  "right": "Ayuda a que una visita dé menos miedo"
                 },
                 {
                   "left": "Pedir un descanso corto",
@@ -694,10 +694,10 @@
             }
           ],
           "recap": [
-            "Es normal sentirse nervioso por un chequeo, y hay formas de sentirse más tranquilo.",
+            "Es normal sentir nervios por un chequeo, y hay formas de sentir más calma.",
             "Preguntar qué pasará de antemano puede ayudar.",
             "Que un adulto de confianza esté en la sala es parte de lo que hace diferente el contacto de un chequeo de una señal de advertencia.",
-            "Siempre puedes hablar o pedir un descanso corto si algo se siente incómodo.",
+            "Siempre puedes hablar o pedir un descanso corto si algo te incomoda.",
             "Traer algo que dé consuelo, como un juguete favorito, también está bien."
           ]
         },
@@ -707,14 +707,14 @@
               "type": "narrative",
               "illustration": "dentist-sounds",
               "kicker": "Paso 1",
-              "text": "En el dentista, Alex escucha el sonido de una herramienta zumbando en otro cuarto y se siente abrumado por la luz brillante y los sonidos nuevos.",
+              "text": "En el dentista, Alex escucha el zumbido de una herramienta en otro cuarto, y la luz brillante y los sonidos nuevos le resultan abrumadores.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "dentist-sounds",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Los sonidos y la luz se sienten demasiado. ¿Qué debería hacer Alex?",
+              "text": "Los sonidos y la luz son demasiado para Alex. ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Cubrirse los oídos y negarse a sentarse en la silla.",
@@ -724,12 +724,12 @@
                     "El dentista no puede revisar los dientes de Alex, y la visita se detiene.",
                     "Mamá tiene que hacer otra cita, y se van a casa sin que revisen los dientes de Alex."
                   ],
-                  "feedback": "Está bien sentirse abrumado, pero hay una manera de ajustar las cosas en vez de negarse por completo."
+                  "feedback": "Está bien sentir que todo es demasiado, pero hay una manera de ajustar las cosas en vez de negarse por completo."
                 },
                 {
-                  "text": "Decirle al dentista que los sonidos o la luz se sienten demasiado, y preguntar si algo se puede ajustar o explicar primero.",
+                  "text": "Decirle al dentista que los sonidos o la luz son demasiado, y preguntar si algo se puede ajustar o explicar primero.",
                   "correct": true,
-                  "feedback": "¡Sí! Decirle al dentista lo que se siente demasiado, y hacer preguntas, puede ayudar mucho."
+                  "feedback": "¡Sí! Decirle al dentista lo que es demasiado, y hacer preguntas, puede ayudar mucho."
                 }
               ]
             },
@@ -739,7 +739,7 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "Ese sonido es muy fuerte, ¿me puede decir qué va a hacer antes de hacerlo?"
+                  "text": "Ese sonido es muy fuerte. ¿Me puede decir qué va a hacer antes de hacerlo?"
                 },
                 {
                   "speaker": "Dentista",
@@ -751,11 +751,11 @@
                   "text": "Decir que Alex debería haberlo soportado sin decir nada.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide quedarse callado la próxima vez, aunque los sonidos sean muy fuertes.",
+                    "Alex decide no decir nada la próxima vez, aunque los sonidos sean muy fuertes.",
                     "El zumbido y la luz brillante siguen, y Alex empieza a moverse en la silla.",
                     "El dentista no sabe por qué, así que la limpieza se detiene una y otra vez y tarda mucho más."
                   ],
-                  "feedback": "Hablar sobre lo que se sentía demasiado ayudó mucho."
+                  "feedback": "Hablar sobre lo que era demasiado ayudó mucho."
                 },
                 {
                   "text": "Decir que pedirle al dentista que explicara cada paso fue una gran idea.",
@@ -768,7 +768,7 @@
               "type": "narrative",
               "illustration": "dentist-explain",
               "kicker": "Paso 2",
-              "text": "El dentista explica cada herramienta antes de usarla — “esta cuenta tus dientes”, “esta rocía un poco de agua” — y Alex se siente mucho más tranquilo al saber qué viene.",
+              "text": "El dentista explica cada herramienta antes de usarla — “esta cuenta tus dientes”, “esta rocía un poco de agua” — y Alex siente mucha más calma al saber qué viene.",
               "cta": "story_next"
             },
             {
@@ -778,14 +778,14 @@
               "text": "¿Está bien pedirle al dentista que vaya más despacio o que se detenga?",
               "choices": [
                 {
-                  "text": "No, una vez que empieza tienes que seguir sin importar qué.",
+                  "text": "No, una vez que empieza tienes que seguir pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que no hay forma de pausar una vez que el dentista empieza.",
-                    "Cuando algo se siente demasiado, Alex se aguanta en vez de levantar la mano.",
+                    "Cuando algo es demasiado, Alex se aguanta en vez de levantar la mano.",
                     "Alex aprieta la silla y se echa para atrás, así que el dentista tiene que parar sin saber por qué."
                   ],
-                  "feedback": "Eso no es cierto — puedes pedir una pausa o ir más despacio casi en cualquier momento."
+                  "feedback": "Eso no es cierto — puedes pedir una pausa o que vaya más despacio casi en cualquier momento."
                 },
                 {
                   "text": "Sí, puedes levantar la mano o decir “espera” para pausar casi en cualquier momento.",
@@ -813,7 +813,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide no usar la señal de pausa.",
-                    "Cuando el rocío de agua se siente raro, Alex se queda callado y se pone tenso.",
+                    "Cuando el rocío de agua se siente raro, Alex no dice nada y se le tensa el cuerpo.",
                     "Alex se mueve de golpe, el agua salpica por todos lados, y el dentista tiene que parar sin saber que Alex necesitaba un momento."
                   ],
                   "feedback": "Una señal de pausa es una herramienta útil que Alex puede usar en cualquier momento."
@@ -841,7 +841,7 @@
                   "right": "Una forma de pedir un descanso durante un procedimiento"
                 },
                 {
-                  "left": "Decir que un sonido o luz se siente demasiado",
+                  "left": "Decir que un sonido o luz es demasiado",
                   "right": "Algo útil de decirle al dentista, no algo para esconder"
                 }
               ]
@@ -850,9 +850,9 @@
           "recap": [
             "Puedes decirle al dentista o al médico si un sonido, una luz, o una sensación parece demasiado.",
             "Pedirles que expliquen cada paso antes de que ocurra puede ayudar mucho.",
-            "Usualmente puedes pedir pausar o ir más despacio, como levantando la mano.",
-            "Tener una señal de pausa de antemano puede hacer que una visita se sienta menos aterradora.",
-            "Sentirse abrumado vale la pena decirlo en voz alta, no solo aguantarlo en silencio."
+            "Casi siempre puedes pedir una pausa o que vayan más despacio, por ejemplo levantando la mano.",
+            "Tener una señal de pausa de antemano puede hacer que una visita dé menos miedo.",
+            "Vale la pena decir en voz alta cuando algo te abruma, no solo aguantarlo en silencio."
           ]
         },
         {
@@ -861,14 +861,14 @@
               "type": "narrative",
               "illustration": "doctor-rash",
               "kicker": "Paso 1",
-              "text": "En un chequeo, el médico dice que necesita revisar un sarpullido en la espalda de Alex, que está debajo de la camisa de Alex. Alex se siente inseguro porque esto se relaciona con lo que Alex aprendió sobre los límites corporales.",
+              "text": "En un chequeo, el médico dice que necesita revisar un sarpullido en la espalda de Alex, que está debajo de la camisa de Alex. Alex tiene dudas porque esto se relaciona con lo que Alex aprendió sobre los límites corporales.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "doctor-rash",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "El médico necesita revisar algo privado por una razón de salud. ¿Qué debería hacer Alex?",
+              "text": "El médico necesita revisar debajo de la camisa de Alex por una razón de salud. ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Negarse por completo y no dejar que el médico mire, incluso con Mamá ahí.",
@@ -883,7 +883,7 @@
                 {
                   "text": "Preguntar por qué el médico necesita revisar ahí, y asegurarse de que Mamá se quede en la sala.",
                   "correct": true,
-                  "feedback": "¡Sí! Preguntar por qué, y pedir que tu adulto de confianza se quede en la sala, es exactamente cómo manejar este tipo de momento."
+                  "feedback": "¡Sí! Preguntar por qué, y pedir que tu adulto de confianza se quede en la sala, es justo la manera de manejar este tipo de momento."
                 }
               ]
             },
@@ -909,12 +909,12 @@
                     "En la próxima cita, Alex acepta las cosas sin entenderlas.",
                     "Cuando una enfermera hace algo que Alex no entiende, Alex no pregunta, así que no puede saber si está bien o no."
                   ],
-                  "feedback": "Preguntar por qué siempre es una pregunta justa de hacer."
+                  "feedback": "Siempre es justo preguntar por qué."
                 },
                 {
-                  "text": "Decir que preguntar por qué y pedir que Mamá se quedara fue exactamente correcto.",
+                  "text": "Decir que preguntar por qué y pedir que Mamá se quedara fue lo correcto.",
                   "correct": true,
-                  "feedback": "¡Sí! Preguntar por qué y pedir que Mamá se quedara fue exactamente correcto."
+                  "feedback": "¡Sí! Preguntar por qué y pedir que Mamá se quedara fue lo correcto."
                 }
               ]
             },
@@ -970,7 +970,7 @@
                     "Alex empieza a negarse a entrar al consultorio en cada visita, aunque todo se explique.",
                     "Mamá tiene que cambiar las citas una y otra vez, y Alex trata cada revisión normal como una señal de advertencia."
                   ],
-                  "feedback": "Este momento fue explicado y tuvo presente a un adulto de confianza, lo cual lo hace diferente."
+                  "feedback": "En este momento se explicó todo y había un adulto de confianza presente, y eso lo hace diferente."
                 },
                 {
                   "text": "Decir que fue diferente porque se explicó y Mamá se quedó.",
@@ -992,12 +992,12 @@
               "text": "Más tarde, Alex siente un pinchazo agudo de una vacuna de rutina que la enfermera no explicó del todo primero. ¿Qué debería hacer Alex?",
               "choices": [
                 {
-                  "text": "Quedarse callado ya que es el consultorio del médico, así que todo se permite.",
+                  "text": "Quedarse en silencio ya que es el consultorio del médico, así que todo se permite.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado sobre el pinchazo, pensando que en el consultorio todo se permite.",
+                    "Alex no dice nada sobre el pinchazo, pensando que en el consultorio todo se permite.",
                     "Alex se va sin saber para qué era la vacuna, y nadie le explica por qué le duele el brazo.",
-                    "La próxima vez que algo duele en un chequeo, Alex se vuelve a quedar callado, y el médico nunca se entera."
+                    "La próxima vez que algo duele en un chequeo, Alex otra vez no dice nada, y el médico nunca se entera."
                   ],
                   "feedback": "Incluso en un chequeo, siempre está bien decir si algo duele o se siente mal — eso es cierto sin importar dónde estés."
                 },
@@ -1012,7 +1012,7 @@
           "recap": [
             "El contacto médico usualmente está bien cuando se explica, tiene una razón de salud real, y un adulto de confianza está presente o se le avisó.",
             "Siempre es justo preguntar “por qué” antes de que un médico o dentista revise algo.",
-            "Pedir que tu adulto de confianza se quede en la sala es algo que puedes solicitar.",
+            "Puedes pedir que tu adulto de confianza se quede en la sala.",
             "Incluso durante un chequeo, siempre está bien decir si algo duele o se siente mal.",
             "El contacto médico y un contacto de señal de advertencia se sienten diferentes por razones reales, no por casualidad."
           ]
@@ -1021,11 +1021,11 @@
     },
     "flashcards": [
       {
-        "front": "¿Qué puede ayudar a que un chequeo se sienta menos aterrador?",
+        "front": "¿Qué puede ayudar a que un chequeo dé menos miedo?",
         "back": "Preguntar qué va a pasar de antemano y traer algo que dé consuelo."
       },
       {
-        "front": "Un sonido o luz en el dentista se siente demasiado. ¿Qué deberías hacer?",
+        "front": "Un sonido o luz en el dentista es demasiado. ¿Qué deberías hacer?",
         "back": "Decírselo al dentista — puede ajustar o explicar lo que está pasando."
       },
       {
@@ -1072,7 +1072,7 @@
               "correct": true
             },
             {
-              "text": "Simplemente negarse sin importar qué.",
+              "text": "Simplemente negarse pase lo que pase.",
               "correct": false
             }
           ]

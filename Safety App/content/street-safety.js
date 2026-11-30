@@ -170,7 +170,7 @@
             "Look left, right, then left again before stepping off the curb.",
             "Wait for the walk signal — and keep checking for cars even when it’s on.",
             "Walk, don’t run, so you can keep watching and listening for traffic.",
-            "If you’re ever unsure, a crossing guard or trusted adult can help."
+            "Young kids should always cross with a grown-up or where a crossing guard can help."
           ]
         },
         {
@@ -225,7 +225,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Almost! There’s a truck blocking my view here, so I’m looking for a clearer spot."
+                  "text": "Almost! There’s a truck blocking my view here, so I’m putting my phone away and looking for a clearer spot."
                 }
               ],
               "choices": [
@@ -574,7 +574,7 @@
   "es": {
     "title": "Cruzar la calle de forma segura",
     "tagline": "Pasos simples para cruzar en un cruce peatonal, siempre.",
-    "practicePrompt": "Esta semana, practica cruzar una calle real con un adulto — deténte, mira a la izquierda, a la derecha, y a la izquierda otra vez.",
+    "practicePrompt": "Esta semana, practica cruzar una calle real con un adulto — detente, mira a la izquierda, a la derecha y a la izquierda otra vez.",
     "story": {
       "levels": [
         {
@@ -593,7 +593,7 @@
               "text": "¿Cuál es la forma más segura para que Alex empiece a cruzar?",
               "choices": [
                 {
-                  "text": "Caminar hacia la calle justo donde está parado.",
+                  "text": "Caminar hacia la calle justo donde está.",
                   "correct": false,
                   "outcome": [
                     "Alex baja a la calle justo ahí.",
@@ -605,7 +605,7 @@
                 {
                   "text": "Ir al cruce peatonal y mirar en ambas direcciones antes de bajar de la acera.",
                   "correct": true,
-                  "feedback": "¡Correcto! Los cruces peatonales son donde los conductores esperan que cruce la gente, y mirar en ambas direcciones revisa si hay tráfico."
+                  "feedback": "¡Correcto! Los cruces peatonales son donde los conductores esperan que cruce la gente, y mirar a ambos lados te ayuda a ver si hay tráfico."
                 },
                 {
                   "text": "Cruzar entre dos carros estacionados porque es un camino más corto.",
@@ -613,7 +613,7 @@
                   "outcome": [
                     "Alex sale entre dos carros estacionados.",
                     "Un conductor no puede ver a Alex.",
-                    "Un carro pasa muy cerca y pita. Alex salta de vuelta a la acera."
+                    "Un carro pasa muy cerca y pita. Alex vuelve de un salto a la acera."
                   ],
                   "feedback": "Los carros estacionados pueden ocultarte de los conductores — es mucho más seguro cruzar donde todos puedan verte."
                 }
@@ -691,7 +691,7 @@
                 },
                 {
                   "speaker": "Guardia de cruce",
-                  "text": "¡Muy bien! ¿Qué deberías hacer si no estás seguro de que un conductor te vio?"
+                  "text": "¡Muy bien! ¿Qué deberías hacer si no sabes con certeza si un conductor te vio?"
                 }
               ],
               "choices": [
@@ -699,16 +699,16 @@
                   "text": "Simplemente seguir caminando y esperar que te vean.",
                   "correct": false,
                   "outcome": [
-                    "Alex sigue caminando y espera.",
+                    "Alex sigue caminando y solo espera lo mejor.",
                     "El conductor no vio a Alex.",
                     "El carro pita y frena rápido, muy cerca de Alex."
                   ],
-                  "feedback": "Esperar no es un plan seguro — siempre asegúrate de que el conductor realmente se haya detenido."
+                  "feedback": "Confiar en la suerte no es un plan seguro — siempre asegúrate de que el conductor realmente se haya detenido."
                 },
                 {
-                  "text": "Esperar hasta estar seguro de que el conductor se ha detenido.",
+                  "text": "Esperar hasta tener claro que el conductor se detuvo.",
                   "correct": true,
-                  "feedback": "Exactamente — esperar hasta estar seguro siempre es la opción segura."
+                  "feedback": "Exacto — esperar hasta tenerlo claro siempre es la opción segura."
                 }
               ],
               "replySpeaker": "Guardia de cruce"
@@ -736,10 +736,10 @@
           ],
           "recap": [
             "Siempre cruza en un cruce peatonal o esquina, no entre carros estacionados.",
-            "Mira a la izquierda, a la derecha, y a la izquierda otra vez antes de bajar de la acera.",
+            "Mira a la izquierda, a la derecha y a la izquierda otra vez antes de bajar de la acera.",
             "Espera la señal de cruzar, y sigue revisando si hay carros aunque esté encendida.",
             "Camina, no corras, para poder seguir viendo y escuchando el tráfico.",
-            "Si alguna vez tienes dudas, un guardia de cruce o adulto de confianza puede ayudar."
+            "Los niños pequeños siempre deben cruzar con un adulto o donde un guardia de cruce pueda ayudar."
           ]
         },
         {
@@ -763,7 +763,7 @@
                   "outcome": [
                     "Alex sale rápido justo al lado del camión grande.",
                     "Un carro que viene por la calle no puede ver a Alex detrás del camión.",
-                    "El conductor frena de golpe, y Alex se queda congelado en la calle, con el corazón acelerado."
+                    "El conductor frena de golpe, y Alex se paraliza en la calle, con el corazón acelerado."
                   ],
                   "feedback": "El camión bloquea tanto la vista de Alex hacia el tráfico como la vista de los conductores hacia Alex — es exactamente el tipo de lugar que se debe evitar para cruzar."
                 },
@@ -776,7 +776,7 @@
                   "text": "Pedirle a un desconocido que pase caminando que cruce junto con Alex.",
                   "correct": false,
                   "outcome": [
-                    "Alex le pide a un desconocido que pasa que cruce con él.",
+                    "Alex le pide a un desconocido que pasa que cruce con Alex.",
                     "Salen junto al camión, y ninguno de los dos puede ver los carros.",
                     "Ahora Alex está en la calle con alguien que no conoce, y los conductores no pueden ver a ninguno de los dos."
                   ],
@@ -794,7 +794,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Casi. Hay un camión bloqueando mi vista aquí, así que busco un lugar más despejado."
+                  "text": "Casi. Hay un camión que no me deja ver, así que voy a guardar el teléfono y buscar un lugar más despejado."
                 }
               ],
               "choices": [
@@ -834,14 +834,14 @@
                   "outcome": [
                     "Alex sigue cruzando al mismo ritmo lento.",
                     "La ambulancia da la vuelta en la esquina rápido mientras Alex todavía está en la calle.",
-                    "La ambulancia tiene que esquivarlo y frenar, y pierde tiempo en camino a alguien que necesita ayuda."
+                    "La ambulancia tiene que esquivar a Alex y frenar, y pierde tiempo en camino a alguien que necesita ayuda."
                   ],
                   "feedback": "Un vehículo de emergencia puede necesitar moverse rápido e inesperadamente — es más seguro terminar de cruzar o volver a la acera primero, y luego observar."
                 },
                 {
-                  "text": "Terminar de cruzar hacia la acera más cercana rápida y seguramente, y luego observar hacia dónde va el vehículo de emergencia.",
+                  "text": "Terminar de cruzar hacia la acera más cercana de forma rápida y segura, y luego observar hacia dónde va el vehículo de emergencia.",
                   "correct": true,
-                  "feedback": "Exactamente — salir completamente de la calle primero, y luego prestar atención, para no quedar atrapado en medio de la calle."
+                  "feedback": "Exacto — sal por completo de la calle primero y luego presta atención, así no te quedas en medio de la calle."
                 }
               ]
             },
@@ -864,7 +864,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que no importa si sale de la calle cuando suena una sirena.",
-                    "Otro día, Alex se queda parado en la calle mientras un camión de bomberos se acerca.",
+                    "Otro día, Alex se queda de pie en la calle mientras un camión de bomberos se acerca.",
                     "El camión de bomberos tiene que frenar, así que tarda más en llegar a donde lo necesitan."
                   ],
                   "feedback": "Sí importa mucho — los vehículos de emergencia necesitan espacio despejado para moverse rápido e inesperadamente."
@@ -872,7 +872,7 @@
                 {
                   "text": "Porque los vehículos de emergencia necesitan espacio para moverse rápido e inesperadamente.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — salir del camino primero te mantiene seguro de un vehículo que se mueve rápido."
+                  "feedback": "¡Exacto! Salir del camino primero te protege de un vehículo que se mueve rápido."
                 }
               ],
               "replySpeaker": "Amigo"
@@ -934,7 +934,7 @@
                 {
                   "text": "Esperar, intentar hacer contacto visual o saludar con la mano, y cruzar solo cuando quede claro que el conductor se dio cuenta.",
                   "correct": true,
-                  "feedback": "Correcto — la señal de cruzar es una guía, pero asegurarte de que un conductor realmente te vea es lo que realmente te mantiene seguro."
+                  "feedback": "Correcto — la señal de cruzar es una guía, pero asegurarte de que un conductor realmente te vea es lo que de verdad te protege."
                 },
                 {
                   "text": "Cruzar por el borde más alejado del cruce peatonal, lejos de ese carro.",
@@ -973,7 +973,7 @@
                   "feedback": "Aunque hagan una seña, es más seguro seguir observando hasta haber cruzado por completo."
                 },
                 {
-                  "text": "Cruzar mientras sigues observando el carro.",
+                  "text": "Cruzar sin dejar de observar el carro.",
                   "correct": true,
                   "feedback": "Sí — seguir observando mientras cruzas siempre es el hábito más seguro."
                 }
@@ -983,7 +983,7 @@
               "type": "narrative",
               "illustration": "street-crossing",
               "kicker": "Paso 2",
-              "text": "Alex saluda con la mano, el conductor levanta la vista, saluda de vuelta y se queda detenido. Alex cruza mientras sigue observando el carro.",
+              "text": "Alex saluda con la mano, el conductor levanta la vista, le devuelve el saludo y se queda detenido. Alex cruza mientras sigue observando el carro.",
               "cta": "story_next"
             },
             {
@@ -1000,7 +1000,7 @@
                     "Un carro sale de una entrada justo cuando el hermano llega a la calle.",
                     "El conductor frena fuerte y pita, y Alex está demasiado lejos para tomarle la mano a su hermano."
                   ],
-                  "feedback": "Una situación puede cambiar rápido — que alguien corra solo hacia adelante pierde el beneficio de revisar juntos y ser vistos juntos."
+                  "feedback": "Una situación puede cambiar rápido — si alguien se adelanta corriendo, se pierde la ventaja de revisar juntos y de que los vean juntos."
                 },
                 {
                   "text": "Tomar la mano del hermano o pedirle que espere, y cruzar juntos después de revisar de nuevo.",
@@ -1031,7 +1031,7 @@
                     "El hermano sale corriendo sin mirar, con los ojos en el otro lado de la calle.",
                     "Una bicicleta que viene tiene que esquivarlo y derrapa, y el hermano se queda parado solo en medio de la calle."
                   ],
-                  "feedback": "Dejar que alguien corra solo hacia adelante pierde la seguridad de revisar y cruzar juntos."
+                  "feedback": "Si dejas que alguien se adelante corriendo, se pierde la seguridad de revisar y cruzar juntos."
                 },
                 {
                   "text": "Tomarse de la mano y revisar la calle juntos antes de cruzar.",
@@ -1059,10 +1059,10 @@
                     "Alex revisa una vez, espera un rato antes de cruzar, y en ese tiempo un carro entra a la calle.",
                     "Alex sale sin verlo, y el conductor tiene que frenar de repente, a pocos pasos de Alex y su hermano."
                   ],
-                  "feedback": "Una situación, como un carro apareciendo, puede cambiar en solo unos segundos — una revisión más siempre vale la pena."
+                  "feedback": "Una situación puede cambiar en solo unos segundos, por ejemplo si aparece un carro — una revisión más siempre vale la pena."
                 },
                 {
-                  "text": "Una situación, como un carro apareciendo, puede cambiar en solo unos segundos, así que revisar de nuevo siempre vale la pena.",
+                  "text": "Una situación puede cambiar en solo unos segundos, por ejemplo si aparece un carro, así que revisar de nuevo siempre vale la pena.",
                   "correct": true,
                   "feedback": "Exactamente — las cosas pueden cambiar rápido, así que una revisión más siempre vale la pena."
                 }
@@ -1072,7 +1072,7 @@
           "recap": [
             "Una señal de cruzar es una guía, no una garantía — siempre asegúrate de que los conductores realmente te vean.",
             "Si un conductor parece distraído, espera una señal clara de que te vio antes de cruzar.",
-            "Cuando camines con un hermano menor o un amigo, cruza juntos, no uno corriendo antes que el otro.",
+            "Cuando camines con un hermano menor o un amigo, crucen juntos, no uno corriendo antes que el otro.",
             "Revisar de nuevo justo antes de bajar de la acera siempre vale la pena, aunque ya hayas revisado una vez.",
             "Una situación puede cambiar en solo unos segundos — mantente alerta todo el camino."
           ]
@@ -1086,7 +1086,7 @@
       },
       {
         "front": "¿Qué debes hacer antes de bajar de la acera?",
-        "back": "Mirar a la izquierda, a la derecha, y a la izquierda otra vez."
+        "back": "Mirar a la izquierda, a la derecha y a la izquierda otra vez."
       },
       {
         "front": "Verdadero o falso: si la señal de cruzar está encendida, nunca necesitas mirar si hay carros.",
@@ -1128,7 +1128,7 @@
           "question": "La señal de cruzar se encendió. ¿Es seguro cruzar sin mirar?",
           "choices": [
             {
-              "text": "No — igual hay que mirar a la izquierda, derecha, e izquierda otra vez.",
+              "text": "No — igual hay que mirar a la izquierda, a la derecha y a la izquierda otra vez.",
               "correct": true
             },
             {

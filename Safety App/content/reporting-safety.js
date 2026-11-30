@@ -5,7 +5,7 @@
   "en": {
     "title": "Tattling vs. Telling",
     "tagline": "Knowing when to get a grown-up’s help versus handling something small yourself.",
-    "practicePrompt": "This week, talk with a grown-up about the difference between tattling and telling someone is unsafe.",
+    "practicePrompt": "This week, talk with a grown-up about the difference between tattling and telling when something is unsafe.",
     "story": {
       "levels": [
         {
@@ -14,7 +14,7 @@
               "type": "narrative",
               "illustration": "report-unsure",
               "kicker": "Step 1",
-              "text": "At recess, a classmate takes a slightly bigger turn on the swing than Alex expected.",
+              "text": "At recess, a classmate takes a slightly longer turn on the swing than Alex expected.",
               "cta": "story_next"
             },
             {
@@ -290,7 +290,7 @@
                   "feedback": "They’re not the same — the purpose behind speaking up makes the difference."
                 },
                 {
-                  "text": "Say telling is about keeping someone safe or helping, tattling is about getting someone in trouble.",
+                  "text": "Say telling is about keeping someone safe or helping; tattling is about getting someone in trouble.",
                   "correct": true,
                   "feedback": "Exactly right — that distinction is the key to understanding it."
                 }
@@ -332,7 +332,7 @@
               "type": "narrative",
               "illustration": "report-unsure",
               "kicker": "Step 1",
-              "text": "Alex notices a classmate has new bruises fairly often and seems more withdrawn than usual lately, and quietly mentions being afraid to go home some days.",
+              "text": "Alex notices that a classmate often has new bruises and seems more withdrawn than usual lately. The classmate also quietly mentions being afraid to go home some days.",
               "cta": "story_next"
             },
             {
@@ -454,7 +454,7 @@
                   "feedback": "You don’t need to be 100% sure — that’s exactly what trusted adults are there to check into."
                 },
                 {
-                  "text": "Say you don’t need to be sure, trusted adults look into concerns carefully.",
+                  "text": "Say you don’t need to be sure, because trusted adults look into concerns carefully.",
                   "correct": true,
                   "feedback": "Exactly right — raising a genuine concern is enough, even without certainty."
                 }
@@ -577,7 +577,7 @@
   },
   "es": {
     "title": "Acusar vs. Contar",
-    "tagline": "Saber cuándo pedir ayuda a un adulto y cuándo manejar algo pequeño tú mismo.",
+    "tagline": "Saber cuándo pedir ayuda a un adulto y cuándo resolver algo pequeño por tu cuenta.",
     "practicePrompt": "Esta semana, habla con un adulto sobre la diferencia entre acusar y avisar que algo no es seguro.",
     "story": {
       "levels": [
@@ -597,7 +597,7 @@
               "text": "El turno del columpio es algo pequeño y cotidiano que molesta un poco. ¿Cuál es un buen primer paso?",
               "choices": [
                 {
-                  "text": "Intentar decir, “¿Puedo tener mi turno ahora?” al compañero primero.",
+                  "text": "Intentar decirle primero al compañero: “¿Ya me toca a mí?”",
                   "correct": true,
                   "feedback": "Sí — para cosas pequeñas y cotidianas, es genial intentar usar tus palabras con la otra persona primero."
                 },
@@ -619,7 +619,7 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "¿Puedo tener mi turno ahora?"
+                  "text": "¿Ya me toca a mí?"
                 },
                 {
                   "speaker": "Compañero",
@@ -640,7 +640,7 @@
                 {
                   "text": "Decir que intentar con palabras primero fue el enfoque correcto.",
                   "correct": true,
-                  "feedback": "Sí — para cosas pequeñas y cotidianas, usar tus palabras primero es exactamente correcto."
+                  "feedback": "Sí — para cosas pequeñas y cotidianas, usar tus palabras primero es justo lo correcto."
                 }
               ]
             },
@@ -660,7 +660,7 @@
                 {
                   "text": "Contarle a un adulto de inmediato — eso no es acusar, es contar para mantener a alguien seguro.",
                   "correct": true,
-                  "feedback": "¡Exactamente! Contarle a un adulto sobre seguridad o alguien lastimado siempre es lo correcto."
+                  "feedback": "¡Exacto! Contarle a un adulto cuando alguien corre peligro o se lastimó siempre es lo correcto."
                 },
                 {
                   "text": "Guardárselo porque contar podría molestar a alguien.",
@@ -701,7 +701,7 @@
                 {
                   "text": "Decir que no, eso es contar, y siempre es lo correcto.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — contar para mantener a alguien seguro siempre es lo correcto."
+                  "feedback": "¡Exacto! Contar para mantener a alguien seguro siempre es lo correcto."
                 }
               ],
               "replySpeaker": "Maestra"
@@ -729,7 +729,7 @@
           ],
           "recap": [
             "Para cosas pequeñas y cotidianas, intenta usar tus palabras con la persona primero.",
-            "Contarle a un adulto sobre seguridad, o alguien lastimado, nunca es acusar — es lo correcto.",
+            "Contarle a un adulto cuando alguien corre peligro o se lastimó nunca es acusar — es lo correcto.",
             "Acusar usualmente significa intentar meter a alguien en problemas por algo pequeño.",
             "Contar (o “reportar”) significa mantener a alguien seguro.",
             "El propósito detrás de hablar — problemas vs. seguridad — es lo que separa acusar de contar."
@@ -761,7 +761,7 @@
                   "feedback": "Contarle a un adulto de confianza cuando ves a alguien lastimado o molesto no es acusar — es algo amable y útil."
                 },
                 {
-                  "text": "Ver cómo está el compañero, y contarle a un adulto de confianza lo que pasó.",
+                  "text": "Ver cómo está el compañero y contarle a un adulto de confianza lo que pasó.",
                   "correct": true,
                   "feedback": "Sí — ver cómo está alguien y contarle a un adulto de confianza es una manera amable y responsable de ayudar."
                 },
@@ -773,7 +773,7 @@
                     "La historia se difunde, y los niños empiezan a cuchichear sobre el compañero.",
                     "El compañero se sienta solo en el almuerzo, y aún ningún adulto lo sabe."
                   ],
-                  "feedback": "Difundir la historia no ayuda al compañero — contarle a un adulto de confianza, en silencio y directamente, es más útil."
+                  "feedback": "Difundir la historia no ayuda al compañero — contarle a un adulto de confianza, en privado y directamente, es más útil."
                 }
               ]
             },
@@ -787,7 +787,7 @@
                 },
                 {
                   "speaker": "Compañero",
-                  "text": "No mucho, eso realmente me lastimó los sentimientos."
+                  "text": "La verdad, no. Eso me lastimó mucho los sentimientos."
                 }
               ],
               "choices": [
@@ -822,7 +822,7 @@
               "text": "¿Cuál es una forma simple de distinguir entre acusar y contar?",
               "choices": [
                 {
-                  "text": "Acusar usualmente es sobre meter a alguien en problemas por algo pequeño; contar es sobre mantener a alguien seguro o ayudarlo.",
+                  "text": "Acusar casi siempre se trata de meter a alguien en problemas por algo pequeño; contar se trata de mantener a alguien seguro o ayudarlo.",
                   "correct": true,
                   "feedback": "Exactamente — esa es una gran forma de pensarlo."
                 },
@@ -831,7 +831,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que acusar y contar son exactamente lo mismo.",
-                    "Cuando molestan a un niño, Alex se calla para no ser acusón.",
+                    "Cuando molestan a un niño, Alex se calla para no quedar como alguien que acusa.",
                     "Siguen molestando al niño, y ningún adulto sabe que debe ayudar."
                   ],
                   "feedback": "En realidad son diferentes — el propósito detrás de decir algo (meter a alguien en problemas vs. mantener a alguien seguro) es lo que importa."
@@ -848,7 +848,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No estaba segura si contarte era lo mismo que acusar."
+                  "text": "No sabía si contarte era lo mismo que acusar."
                 }
               ],
               "choices": [
@@ -863,9 +863,9 @@
                   "feedback": "No son lo mismo — el propósito detrás de hablar es lo que hace la diferencia."
                 },
                 {
-                  "text": "Decir que contar es sobre mantener a alguien seguro o ayudar, acusar es sobre meter a alguien en problemas.",
+                  "text": "Decir que contar se trata de mantener a alguien seguro o ayudar; acusar se trata de meter a alguien en problemas.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esa distinción es la clave para entenderlo."
+                  "feedback": "¡Exacto! Esa diferencia es la clave para entenderlo."
                 }
               ],
               "replySpeaker": "Maestra"
@@ -877,7 +877,7 @@
               "text": "Toca una idea a la izquierda, luego toca lo que significa a la derecha.",
               "pairs": [
                 {
-                  "left": "Difundir la historia a otros niños",
+                  "left": "Contarles la historia a otros niños",
                   "right": "No resuelve el problema y puede empeorar las cosas"
                 },
                 {
@@ -894,8 +894,8 @@
           "recap": [
             "Ver cómo está alguien que parece lastimado o molesto, y contarle a un adulto de confianza, es algo amable.",
             "Esto es contar, no acusar, porque se trata de la seguridad o los sentimientos de alguien, no de meterlo en problemas.",
-            "Difundir noticias a otros niños no ayuda realmente a la persona.",
-            "Pregúntate: ¿esto es sobre seguridad/ayudar, o sobre meter a alguien en problemas por algo pequeño?",
+            "Contarles lo que pasó a otros niños no ayuda realmente a la persona.",
+            "Pregúntate: ¿esto se trata de seguridad o de ayudar, o de meter a alguien en problemas por algo pequeño?",
             "Difundir una historia no resuelve nada — contarle a un adulto de confianza en privado sí."
           ]
         },
@@ -905,7 +905,7 @@
               "type": "narrative",
               "illustration": "report-unsure",
               "kicker": "Paso 1",
-              "text": "Alex nota que un compañero tiene moretones nuevos con bastante frecuencia y parece más retraído de lo usual últimamente, y en voz baja menciona tener miedo de ir a casa algunos días.",
+              "text": "Alex nota que, últimamente, un compañero tiene moretones nuevos con frecuencia y parece más retraído de lo usual. El compañero también menciona en voz baja que algunos días tiene miedo de ir a casa.",
               "cta": "story_next"
             },
             {
@@ -922,7 +922,7 @@
                     "Pasan las semanas, y el compañero sigue pareciendo asustado y callado.",
                     "Ningún adulto de confianza lo sabe, así que nadie puede ver cómo está el compañero ni ofrecerle ayuda."
                   ],
-                  "feedback": "Un patrón como este —moretones frecuentes, retraimiento, y miedo de ir a casa— es exactamente el tipo de preocupación seria que es importante contarle a un adulto de confianza, aunque no estés completamente seguro de qué está pasando."
+                  "feedback": "Un patrón como este —moretones frecuentes, retraimiento y miedo de ir a casa— es exactamente el tipo de preocupación seria que es importante contarle a un adulto de confianza, aunque no sepas con certeza qué está pasando."
                 },
                 {
                   "text": "Contarle a un adulto de confianza, como un consejero escolar o maestro, con calma y en privado sobre lo que Alex ha notado.",
@@ -930,14 +930,14 @@
                   "feedback": "Sí — contarle a un adulto de confianza en privado sobre un patrón como este es exactamente lo correcto y responsable."
                 },
                 {
-                  "text": "Preguntarle al compañero directamente, frente a otros estudiantes, que explique todo de inmediato.",
+                  "text": "Pedirle al compañero directamente, frente a otros estudiantes, que explique todo de inmediato.",
                   "correct": false,
                   "outcome": [
                     "En plena clase, Alex le pide en voz alta al compañero que explique todo.",
                     "Los demás estudiantes voltean a mirar, y el compañero se pone rojo.",
-                    "El compañero dice: “No es nada,” y se va, así que ningún adulto se entera de lo que pasa."
+                    "El compañero dice: “No es nada”, y se va, así que ningún adulto se entera de lo que pasa."
                   ],
-                  "feedback": "Preguntar frente a otros podría sentirse vergonzoso o inseguro para el compañero — es mejor contarle en silencio a un adulto de confianza, quien puede manejarlo con cuidado."
+                  "feedback": "Preguntar frente a otros podría avergonzar al compañero o hacerlo sentir en peligro — es mejor contarle en privado a un adulto de confianza, que puede manejarlo con cuidado."
                 }
               ]
             },
@@ -963,7 +963,7 @@
                     "La mesa se queda en silencio, y el compañero se ve avergonzado y se levanta para irse.",
                     "El compañero empieza a evitar a Alex, y la preocupación todavía no ha llegado a un adulto de confianza."
                   ],
-                  "feedback": "Preguntar frente a todos podría sentirse vergonzoso o inseguro — contarle a un adulto en privado fue mejor."
+                  "feedback": "Preguntar frente a todos podría avergonzar al compañero o hacerlo sentir en peligro — contarle a un adulto en privado fue mejor."
                 },
                 {
                   "text": "Decir que contarle a un adulto de confianza en privado fue la decisión correcta.",
@@ -983,22 +983,22 @@
               "type": "decision",
               "illustration": "report-help",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué vale la pena contarle a un adulto de confianza aunque Alex no esté seguro de que algo serio esté pasando en realidad?",
+              "text": "¿Por qué vale la pena contarle a un adulto de confianza aunque Alex no tenga la certeza de que algo serio esté pasando en realidad?",
               "choices": [
                 {
-                  "text": "Porque los adultos de confianza están entrenados para investigar preocupaciones con cuidado, y es mejor mencionarlo que quedarse callado sobre una preocupación real.",
+                  "text": "Porque los adultos de confianza están entrenados para investigar preocupaciones con cuidado, y es mejor mencionarlo que guardar silencio sobre una preocupación real.",
                   "correct": true,
-                  "feedback": "Exactamente — no tienes que estar seguro, ni tener pruebas, para contarle a un adulto de confianza sobre una preocupación genuina. Ese es su trabajo, investigarlo."
+                  "feedback": "Exacto — no necesitas tener certeza ni pruebas para contarle a un adulto de confianza sobre una preocupación genuina. Investigarlo es su trabajo."
                 },
                 {
-                  "text": "Porque solo deberías contarle a un adulto si estás 100% seguro de que algo malo pasó.",
+                  "text": "Porque solo deberías contarle a un adulto si no tienes ninguna duda de que algo malo pasó.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que solo debe contarle a un adulto si está 100% seguro.",
-                    "Como Alex no está completamente seguro, sigue esperando una prueba.",
+                    "Alex cree que solo debe contarle a un adulto si no tiene ninguna duda.",
+                    "Como Alex todavía tiene dudas, sigue esperando una prueba.",
                     "Esa prueba clara nunca llega, y el compañero sigue sin que nadie vea cómo está."
                   ],
-                  "feedback": "No necesitas estar 100% seguro — los adultos de confianza están ahí para investigar preocupaciones con cuidado, incluso las incertidumbres."
+                  "feedback": "No necesitas tener total certeza — los adultos de confianza están ahí para investigar las preocupaciones con cuidado, incluso cuando hay dudas."
                 }
               ]
             },
@@ -1012,24 +1012,24 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No estaba totalmente segura de que algo estuviera mal, aunque."
+                  "text": "Pero no tenía la certeza de que algo estuviera mal."
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que solo deberías contarle a un adulto si estás 100% seguro.",
+                  "text": "Decir que solo deberías contarle a un adulto si tienes total certeza.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide que hay que estar 100% seguro antes de contarle a un adulto.",
-                    "La próxima vez que Alex tiene una preocupación real, se calla porque no está seguro.",
+                    "Alex decide que hay que tener total certeza antes de contarle a un adulto.",
+                    "La próxima vez que Alex tiene una preocupación real, se calla porque tiene dudas.",
                     "Esa preocupación nunca llega a alguien que podría investigarla y ayudar."
                   ],
-                  "feedback": "No necesitas estar 100% seguro — eso es exactamente lo que los adultos de confianza están ahí para investigar."
+                  "feedback": "No necesitas tener total certeza — para investigar eso están los adultos de confianza."
                 },
                 {
-                  "text": "Decir que no necesitas estar segura, los adultos de confianza investigan las preocupaciones con cuidado.",
+                  "text": "Decir que no necesitas tener certeza, porque los adultos de confianza investigan las preocupaciones con cuidado.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — mencionar una preocupación genuina es suficiente, incluso sin certeza."
+                  "feedback": "¡Exacto! Mencionar una preocupación genuina es suficiente, incluso sin certeza."
                 }
               ],
               "replySpeaker": "Consejero"
@@ -1039,35 +1039,35 @@
               "illustration": "report-help",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Alex notó que un compañero tenía moretones frecuentes, parecía retraído, y mencionó tener miedo de ir a casa.",
+                "Alex notó que un compañero tenía moretones frecuentes, parecía retraído y había mencionado que tenía miedo de ir a casa.",
                 "Alex se lo contó al consejero escolar con calma y en privado.",
                 "El consejero le agradeció a Alex e investigó la situación con cuidado y confidencialidad."
               ],
-              "text": "Un amigo después dice que Alex probablemente no debió haber dicho nada sin estar seguro de que algo estaba realmente mal. ¿Qué debería recordar Alex?",
+              "text": "Después, un amigo dice que Alex probablemente no debió haber dicho nada sin tener la certeza de que algo estaba realmente mal. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Solo deberías contarle a un adulto de confianza si estás completamente seguro de que algo malo está pasando.",
+                  "text": "Solo deberías contarle a un adulto de confianza si no tienes ninguna duda de que algo malo está pasando.",
                   "correct": false,
                   "outcome": [
-                    "Alex empieza a creerle al amigo: solo hay que contar si estás completamente seguro.",
+                    "Alex empieza a creerle al amigo: solo hay que contar si no tienes ninguna duda.",
                     "Alex se siente culpable por haber hablado y decide guardarse sus preocupaciones en el futuro.",
                     "La próxima vez que algo parece estar mal, Alex no dice nada, y nadie que podría ayudar se entera."
                   ],
-                  "feedback": "No necesitas estar completamente seguro — eso es exactamente lo que los adultos de confianza están ahí para investigar."
+                  "feedback": "No necesitas tener total certeza — para investigar eso están los adultos de confianza."
                 },
                 {
                   "text": "Un adulto de confianza no puede investigar una preocupación que no conoce, así que vale la pena contarla incluso sin certeza.",
                   "correct": true,
-                  "feedback": "Exactamente — contar es lo que le da a un adulto de confianza la oportunidad de ayudar, incluso sin estar totalmente seguro."
+                  "feedback": "Exacto — contar es lo que le da a un adulto de confianza la oportunidad de ayudar, incluso cuando no tienes total certeza."
                 }
               ]
             }
           ],
           "recap": [
-            "Notar un patrón de preocupación (lesiones frecuentes, retraimiento, miedo) vale la pena contárselo a un adulto de confianza, incluso sin certeza.",
+            "Si notas un patrón preocupante (lesiones frecuentes, retraimiento, miedo), vale la pena contárselo a un adulto de confianza, incluso sin certeza.",
             "Cuéntalo en privado y con calma, no frente a otros estudiantes.",
             "No necesitas pruebas — los adultos de confianza están entrenados para investigar preocupaciones con cuidado.",
-            "Quedarte callado sobre una preocupación real no ayuda a nadie; contarle a un adulto de confianza sí.",
+            "Guardar silencio sobre una preocupación real no ayuda a nadie; contarle a un adulto de confianza sí.",
             "Un adulto de confianza solo puede ayudar con una preocupación que realmente conoce."
           ]
         }
@@ -1087,12 +1087,12 @@
         "back": "Ver cómo está y contarle a un adulto de confianza."
       },
       {
-        "front": "¿Es contarle a un adulto sobre alguien lastimado alguna vez acusar?",
+        "front": "Contarle a un adulto que alguien se lastimó, ¿alguna vez es acusar?",
         "back": "No — eso siempre es contar, y es lo correcto."
       },
       {
         "front": "Notas que un compañero parece tener miedo de ir a casa y tiene moretones frecuentes. ¿Qué debes hacer?",
-        "back": "Contarle a un adulto de confianza en privado, aunque no estés completamente seguro."
+        "back": "Contarle a un adulto de confianza en privado, aunque no tengas total certeza."
       },
       {
         "front": "¿Necesitas pruebas antes de contarle a un adulto de confianza sobre una preocupación?",
@@ -1126,14 +1126,14 @@
               "correct": true
             },
             {
-              "text": "No meterse en sus propios asuntos.",
+              "text": "No meterse, porque no es asunto suyo.",
               "correct": false
             }
           ]
         },
         {
           "time": 140,
-          "question": "El personaje no está totalmente seguro si algo es un problema grande. ¿Cuál es la opción más segura?",
+          "question": "El personaje no está totalmente seguro de si algo es un problema grande. ¿Cuál es la opción más segura?",
           "choices": [
             {
               "text": "Contarle a un adulto de confianza de todos modos — siempre está bien verificar.",

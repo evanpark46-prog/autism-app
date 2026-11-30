@@ -261,7 +261,7 @@
               "lines": [
                 {
                   "speaker": "Mom",
-                  "text": "You seem calmer now, what did you do?"
+                  "text": "You seem calmer now. What did you do?"
                 },
                 {
                   "speaker": "Alex",
@@ -322,7 +322,7 @@
               "type": "narrative",
               "illustration": "alarm-surprise",
               "kicker": "Step 1",
-              "text": "Despite trying breathing and finding a quiet corner, a fire alarm test at school catches Alex by surprise, and the big feeling becomes too much to manage with just those tools this time.",
+              "text": "During a surprise fire alarm test at school, Alex lines up and walks outside with the class, but the loud alarm is a shock. Back inside, Alex tries breathing and a quiet corner, but this time the big feeling is too much for just those tools.",
               "cta": "story_next"
             },
             {
@@ -367,7 +367,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex starts to feel bad that the usual strategies weren’t enough.",
-                    "Instead of going to the calm room, Alex stays at the desk with head down.",
+                    "Instead of going to the calm room, Alex stays at the desk with their head down.",
                     "Alex misses the rest of the lesson and isn’t ready to join in again until lunch."
                   ],
                   "feedback": "Feeling bad about it isn’t needed — using the backup plan was exactly right."
@@ -400,7 +400,7 @@
                     "Days later, a small feeling starts in class, and Alex doesn’t breathe slowly or ask for a break.",
                     "Feelings that could have stayed small start growing big more often."
                   ],
-                  "feedback": "That’s not true — sometimes a feeling is just bigger than the moment allows for, and that’s still okay."
+                  "feedback": "That’s not true — sometimes a feeling is just bigger than usual, and that’s still okay."
                 },
                 {
                   "text": "Yes, sometimes a feeling is bigger than expected, and having a backup plan for those times helps.",
@@ -542,7 +542,7 @@
     }
   },
   "es": {
-    "title": "Encontrar Mi Calma",
+    "title": "Encontrar mi calma",
     "tagline": "Notar sentimientos grandes y usar estrategias calmantes antes de que sean demasiado.",
     "practicePrompt": "Esta semana, practica con un adulto: elijan una estrategia calmante para probar juntos, como respirar despacio o tomar un descanso tranquilo.",
     "story": {
@@ -614,7 +614,7 @@
               "type": "narrative",
               "illustration": "classroom-breathing",
               "kicker": "Paso 2",
-              "text": "Alex respira despacio cinco veces — inhalando por la nariz, exhalando por la boca — y empieza a sentirse un poco más tranquilo.",
+              "text": "Alex respira despacio cinco veces — inhalando por la nariz, exhalando por la boca — y empieza a sentir un poco más de calma.",
               "cta": "story_next"
             },
             {
@@ -688,7 +688,7 @@
                 },
                 {
                   "left": "Pedir un descanso",
-                  "right": "Siempre está bien hacerlo cuando te sientes abrumado"
+                  "right": "Siempre está bien hacerlo cuando todo se siente demasiado"
                 }
               ]
             }
@@ -707,21 +707,21 @@
               "type": "narrative",
               "illustration": "party-overwhelm",
               "kicker": "Paso 1",
-              "text": "En una fiesta de cumpleaños, el cuarto está brillante y ruidoso con globos reventando, y Alex empieza a sentir la misma sensación apretada y caliente de antes.",
+              "text": "En una fiesta de cumpleaños hay mucha luz y mucho ruido, con globos que revientan, y Alex empieza a sentir la misma sensación de tensión y calor de antes.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "party-overwhelm",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "La sensación apretada y caliente está empezando otra vez. ¿Qué debería hacer Alex?",
+              "text": "La sensación de tensión y calor está empezando otra vez. ¿Qué debería hacer Alex?",
               "choices": [
                 {
                   "text": "Esperar hasta que el sentimiento sea realmente grande antes de hacer algo.",
                   "correct": false,
                   "outcome": [
                     "Alex espera y sigue jugando en la fiesta ruidosa.",
-                    "Revientan más globos, y la sensación apretada y caliente crece mucho.",
+                    "Revientan más globos, y la sensación de tensión y calor crece mucho.",
                     "Alex no puede calmarse, se tapa los oídos y tiene que irse temprano de la fiesta."
                   ],
                   "feedback": "Esperar hasta que un sentimiento sea realmente grande hace que sea mucho más difícil calmarse — usar una estrategia temprano funciona mejor."
@@ -739,7 +739,7 @@
               "lines": [
                 {
                   "speaker": "Alex (pensando)",
-                  "text": "Siento que esa sensación apretada y caliente está empezando otra vez."
+                  "text": "Siento que esa sensación de tensión y calor está empezando otra vez."
                 },
                 {
                   "speaker": "Alex",
@@ -782,7 +782,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que una sola estrategia funciona para cualquier sentimiento y cualquier lugar.",
-                    "En un autobús ruidoso, Alex se dio cuenta de que dejó la pelota antiestrés en casa.",
+                    "En un autobús ruidoso, Alex se da cuenta de que dejó la pelota antiestrés en casa.",
                     "Sin otra estrategia lista, Alex llora y patea el asiento todo el camino."
                   ],
                   "feedback": "Diferentes situaciones pueden necesitar diferentes estrategias — por eso es útil tener más de una."
@@ -800,7 +800,7 @@
               "lines": [
                 {
                   "speaker": "Mamá",
-                  "text": "Te ves más tranquilo ahora, ¿qué hiciste?"
+                  "text": "Ahora te ves con más calma. ¿Qué hiciste?"
                 },
                 {
                   "speaker": "Alex",
@@ -813,7 +813,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex le dice a Mamá que una sola estrategia es suficiente para todo.",
-                    "Alex deja de practicar respirar despacio y buscar rincones tranquilos.",
+                    "Alex deja de practicar la respiración lenta y de buscar rincones tranquilos.",
                     "Un día la pelota antiestrés no ayuda, y Alex no sabe qué más intentar."
                   ],
                   "feedback": "Tener algunas estrategias diferentes listas es más útil que solo una."
@@ -851,8 +851,8 @@
             "Usar una estrategia calmante temprano funciona mucho mejor que esperar hasta que un sentimiento sea realmente grande.",
             "Una caja de herramientas para calmarse tiene más de una estrategia, como respirar, apretar algo, o un espacio tranquilo.",
             "Diferentes situaciones podrían necesitar diferentes estrategias de tu caja de herramientas.",
-            "Notar tus propias señales tempranas, como una sensación apretada o caliente, te ayuda a actuar temprano.",
-            "Sentirte más tranquilo a menudo te permite regresar y disfrutar lo que estabas haciendo."
+            "Notar tus propias señales tempranas, como una sensación de tensión o calor, te ayuda a actuar temprano.",
+            "Sentir más calma a menudo te permite regresar y disfrutar lo que estabas haciendo."
           ]
         },
         {
@@ -861,7 +861,7 @@
               "type": "narrative",
               "illustration": "alarm-surprise",
               "kicker": "Paso 1",
-              "text": "Aunque intenta respirar y buscar un rincón tranquilo, una prueba de alarma de incendios en la escuela toma a Alex por sorpresa, y el sentimiento grande se vuelve demasiado para manejar solo con esas herramientas esta vez.",
+              "text": "Durante una prueba de alarma de incendios en la escuela, Alex se forma y sale con su clase, pero el ruido de la alarma le da un gran susto. De vuelta adentro, Alex intenta respirar y buscar un rincón tranquilo, pero esta vez el sentimiento grande es demasiado para esas herramientas solas.",
               "cta": "story_next"
             },
             {
@@ -871,10 +871,10 @@
               "text": "Este sentimiento es más grande de lo que las herramientas usuales pueden manejar. ¿Qué debería hacer Alex?",
               "choices": [
                 {
-                  "text": "Sentirse avergonzado y nunca usar ninguna estrategia otra vez ya que “no funcionó.”",
+                  "text": "Sentir vergüenza y nunca volver a usar ninguna estrategia porque “no funcionó”.",
                   "correct": false,
                   "outcome": [
-                    "Alex se siente avergonzado y decide que las estrategias no sirven porque “no funcionaron.”",
+                    "Alex siente vergüenza y decide que las estrategias no sirven porque “no funcionaron”.",
                     "La próxima vez que empieza un sentimiento grande, Alex no intenta respirar ni buscar un rincón tranquilo.",
                     "Sin nada que lo frene, Alex termina gritando en clase y tiene que salir del salón."
                   ],
@@ -939,7 +939,7 @@
                     "Días después, empieza un sentimiento pequeño en clase, y Alex no respira despacio ni pide un descanso.",
                     "Sentimientos que podrían haberse quedado pequeños empiezan a crecer más seguido."
                   ],
-                  "feedback": "Eso no es cierto — a veces un sentimiento simplemente es más grande de lo que el momento permite, y eso todavía está bien."
+                  "feedback": "Eso no es cierto — a veces un sentimiento simplemente es más grande de lo usual, y eso todavía está bien."
                 },
                 {
                   "text": "Sí, a veces un sentimiento es más grande de lo esperado, y tener un plan de respaldo para esos momentos ayuda.",
@@ -999,12 +999,12 @@
                     "Alex no habla con nadie sobre eso, y el plan sigue igual.",
                     "Cuando llega el próximo simulacro de incendio, el plan sigue igual, y el momento difícil vuelve a pasar."
                   ],
-                  "feedback": "Puedes hacer más que solo esperar — hablar de ello con un adulto de confianza y quizás actualizar el plan puede ayudarte a sentirte más preparado."
+                  "feedback": "Puedes hacer más que solo esperar — hablar de ello con un adulto de confianza y quizás actualizar el plan puede ayudarte a sentir más confianza."
                 },
                 {
-                  "text": "Hablar con un adulto de confianza sobre lo que pasó, y actualizar el plan de sentimientos grandes si ayudaría.",
+                  "text": "Hablar con un adulto de confianza sobre lo que pasó, y actualizar el plan de sentimientos grandes si eso ayuda.",
                   "correct": true,
-                  "feedback": "¡Sí! Hablar de ello y actualizar el plan puede ayudarte a sentirte más preparado."
+                  "feedback": "¡Sí! Hablar de ello y actualizar el plan puede ayudarte a sentir más confianza."
                 }
               ]
             }
@@ -1014,7 +1014,7 @@
             "Tener un plan de sentimientos grandes, como un lugar tranquilo con un adulto de confianza, ayuda en momentos como este.",
             "Un momento difícil no significa que tus estrategias calmantes dejaron de funcionar.",
             "Tomarte tiempo para recuperarte después, con un adulto de confianza cerca, es parte del plan.",
-            "Hablar sobre lo que pasó después puede ayudarte a sentirte más preparado la próxima vez."
+            "Hablar después sobre lo que pasó puede ayudarte a sentir más confianza la próxima vez."
           ]
         }
       ]
@@ -1041,7 +1041,7 @@
         "back": "No — a veces un sentimiento simplemente es más grande de lo usual, y eso está bien."
       },
       {
-        "front": "¿Qué puede ayudarte a sentirte más preparado la próxima vez después de un momento difícil?",
+        "front": "¿Qué puede ayudarte a sentir más confianza la próxima vez, después de un momento difícil?",
         "back": "Hablarlo con un adulto de confianza, y actualizar tu plan si ayuda."
       }
     ],
@@ -1051,7 +1051,7 @@
       "checkpoints": [
         {
           "time": 20,
-          "question": "El personaje nota que empieza una sensación apretada y caliente. ¿Qué debería hacer?",
+          "question": "El personaje nota que empieza una sensación de tensión y calor. ¿Qué debería hacer?",
           "choices": [
             {
               "text": "Usar una estrategia calmante de inmediato.",

@@ -15,11 +15,11 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'Who did Alex say they would show the message to?', es: '¿A quién dijo Alex que le iba a mostrar el mensaje?' },
         choices: [
-          { ok: true, icon: '👨', en: 'A parent', es: 'A su papá' },
+          { ok: true, icon: '👨', en: 'A parent', es: 'A su mamá o a su papá' },
           { icon: '🧒', en: 'A friend', es: 'A un amigo' },
         ],
         hint: { en: 'Good try! Look at what Alex said.', es: '¡Buen intento! Mira lo que dijo Alex.' },
-        why: { en: 'Yes! Alex said, “I’m going to show this to my parent first.”', es: '¡Sí! Alex dijo: “Le voy a mostrar esto a mi papá primero.”' } },
+        why: { en: 'Yes! Alex said, “I’m going to show this to my parent first.”', es: '¡Sí! Alex dijo: “Le voy a mostrar esto primero a mi mamá o a mi papá.”' } },
       { kind: 'vocab', after: 3, look: 3,
         q: { en: 'The grown-up helped “block” the message. What does block mean?', es: 'El adulto ayudó a “bloquear” el mensaje. ¿Qué quiere decir bloquear?' },
         choices: [
@@ -59,7 +59,7 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
   // ---------- Level 1 (grades 1–3): a secret app ----------
   { questions: [
       { kind: 'recall', after: 1, look: 0,
-        q: { en: 'Where did the online friend want to move the chat?', es: '¿Adónde quería mudar la conversación el amigo en línea?' },
+        q: { en: 'Where did the online friend want to move the chat?', es: '¿A dónde quería pasar la conversación el amigo en línea?' },
         choices: [
           { ok: true, icon: '📱', en: 'To a different app Alex’s parents don’t know about', es: 'A otra app que los papás de Alex no conocen' },
           { icon: '☎️', en: 'To a phone call with Alex’s parent', es: 'A una llamada con el papá de Alex' },
@@ -79,7 +79,7 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '📖', en: 'The story says the parent is glad Alex said something.', es: 'El cuento dice que el papá se alegra de que Alex dijera algo.' },
+            { ok: true, icon: '📖', en: 'The story says the parent is glad Alex said something.', es: 'El cuento dice que el papá se alegra de que Alex haya dicho algo.' },
             { icon: '🚪', en: 'The parent walked away.', es: 'El papá se fue.' },
             { icon: '📵', en: 'The parent took the game away.', es: 'El papá le quitó el juego.' },
           ],
@@ -139,16 +139,16 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
       { kind: 'feeling', after: 1, look: 0,
         q: { en: 'How did the photo request make Alex feel?', es: '¿Cómo se sintió Alex con la petición de la foto?' },
         choices: [
-          { ok: true, icon: '😣', en: 'Uncomfortable', es: 'Incómodo' },
-          { icon: '😎', en: 'Proud', es: 'Orgulloso' },
-          { icon: '🤩', en: 'Excited', es: 'Emocionado' },
+          { ok: true, icon: '😣', en: 'Uncomfortable', es: 'Con incomodidad' },
+          { icon: '😎', en: 'Proud', es: 'Con orgullo' },
+          { icon: '🤩', en: 'Excited', es: 'Con mucha emoción' },
         ],
         hint: { en: 'Good try! Look at how the story describes the photo.', es: '¡Buen intento! Mira cómo describe el cuento la foto.' },
-        why: { en: 'Yes! The request felt uncomfortable, and that feeling was a signal.', es: '¡Sí! La petición se sentía incómoda, y ese sentimiento era una señal.' },
+        why: { en: 'Yes! The request felt uncomfortable, and that feeling was a signal.', es: '¡Sí! La petición le incomodaba, y esa sensación era una señal.' },
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '📖', en: 'The story says the photo “feels uncomfortable.”', es: 'El cuento dice que la foto “se siente incómoda”.' },
+            { ok: true, icon: '📖', en: 'The story says the photo “feels uncomfortable.”', es: 'El cuento dice que la foto “le incomoda”.' },
             { icon: '😂', en: 'Alex laughed at the message.', es: 'Alex se rió del mensaje.' },
             { icon: '📸', en: 'Alex took a picture right away.', es: 'Alex tomó una foto enseguida.' },
           ],
@@ -164,9 +164,9 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
         hint: { en: 'Good try! The parent took it seriously. Look at what happened.', es: '¡Buen intento! El papá se lo tomó en serio. Mira lo que pasó.' },
         why: { en: 'Yes! The parent took it seriously, blocked the contact, and reported the account.', es: '¡Sí! El papá se lo tomó en serio, bloqueó el contacto y reportó la cuenta.' } },
       { kind: 'infer', after: 5, look: 5,
-        q: { en: 'Alex said, “I almost believed them that it was normal.” What does that show?', es: 'Alex dijo: “Casi les creí que era normal.” ¿Qué muestra eso?' },
+        q: { en: 'Alex said, “I almost believed them when they said it was normal.” What does that show?', es: 'Alex dijo: “Casi le creí cuando dijo que era normal.” ¿Qué muestra eso?' },
         choices: [
-          { ok: true, icon: '🧠', en: 'The pressure words almost worked, but Alex trusted the uncomfortable feeling', es: 'Que las palabras de presión casi funcionaron, pero Alex confió en su sentimiento incómodo' },
+          { ok: true, icon: '🧠', en: 'The pressure words almost worked, but Alex trusted the uncomfortable feeling', es: 'Que las palabras de presión casi funcionaron, pero Alex confió en su sensación de incomodidad' },
           { icon: '😜', en: 'Alex thought it was a joke', es: 'Que Alex pensó que era una broma' },
           { icon: '💤', en: 'Alex was not paying attention', es: 'Que Alex no estaba prestando atención' },
         ],
@@ -186,11 +186,11 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
       { kind: 'theme', look: 6,
         q: { en: 'What does this story teach?', es: '¿Qué enseña este cuento?' },
         choices: [
-          { ok: true, icon: '🗣️', en: 'If something online feels uncomfortable, trust that feeling and tell a trusted adult', es: 'Si algo en línea se siente incómodo, confía en ese sentimiento y cuéntale a un adulto de confianza' },
+          { ok: true, icon: '🗣️', en: 'If something online feels uncomfortable, trust that feeling and tell a trusted adult', es: 'Si algo en línea te incomoda, confía en esa sensación y cuéntale a un adulto de confianza' },
           { icon: '⏳', en: 'Keep chatting to see what happens', es: 'Sigue chateando para ver qué pasa' },
           { icon: '👥', en: 'Do whatever people say is normal', es: 'Haz lo que la gente diga que es normal' },
         ],
         hint: { en: 'Good try! Think about what Alex did right away.', es: '¡Buen intento! Piensa en lo que hizo Alex enseguida.' },
-        why: { en: 'Yes! Alex trusted the feeling, said no, and told a parent who could act.', es: '¡Sí! Alex confió en su sentimiento, dijo que no y le contó a un papá que podía actuar.' } },
+        why: { en: 'Yes! Alex trusted the feeling, said no, and told a parent who could act.', es: '¡Sí! Alex confió en esa sensación, dijo que no y le contó a su papá, que podía actuar.' } },
     ] },
 ] };

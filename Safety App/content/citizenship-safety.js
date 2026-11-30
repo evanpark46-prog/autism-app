@@ -82,7 +82,7 @@
               "type": "decision",
               "illustration": "citizenship-help",
               "kicker": "One more check",
-              "text": "Is it kind or unkind to just watch when someone needs help?",
+              "text": "Does it matter what you do when someone needs help?",
               "choices": [
                 {
                   "text": "It’s more helpful to do something, even something small, like getting a grown-up.",
@@ -141,7 +141,7 @@
               "pairs": [
                 {
                   "left": "Getting a grown-up",
-                  "right": "Itself a real form of helping"
+                  "right": "A real way to help"
                 },
                 {
                   "left": "Just watching",
@@ -554,7 +554,7 @@
   "es": {
     "title": "Ser un buen testigo",
     "tagline": "Ayudar en lugar de mirar cuando algo no está bien.",
-    "practicePrompt": "Esta semana, nota una vez en que podrías ayudar a alguien en lugar de solo observar, y cuéntaselo a un adulto.",
+    "practicePrompt": "Esta semana, fíjate en una vez en que podrías ayudar a alguien en lugar de solo mirar, y cuéntaselo a un adulto.",
     "story": {
       "levels": [
         {
@@ -570,7 +570,7 @@
               "type": "decision",
               "illustration": "citizenship-bystander",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Otros niños solo están mirando. ¿Cuál es la cosa amable y útil que Alex puede hacer?",
+              "text": "Otros niños solo están mirando. ¿Qué es lo amable y útil que Alex puede hacer?",
               "choices": [
                 {
                   "text": "Mirar junto con todos los demás.",
@@ -580,12 +580,12 @@
                     "El niño sigue llorando en el suelo.",
                     "Ningún adulto viene, así que nadie limpia el raspón."
                   ],
-                  "feedback": "Solo mirar no ayuda al niño que se cayó — revisar cómo está o buscar a un adulto sí ayuda."
+                  "feedback": "Solo mirar no ayuda al niño que se cayó — ver cómo está o buscar a un adulto sí ayuda."
                 },
                 {
-                  "text": "Revisar si está bien, y buscar a un adulto para que ayude.",
+                  "text": "Ver si está bien y buscar a un adulto para que ayude.",
                   "correct": true,
-                  "feedback": "¡Sí! Revisar cómo está alguien y buscar a un adulto es exactamente la cosa amable y útil de hacer."
+                  "feedback": "¡Sí! Ver cómo está alguien y buscar a un adulto es justo lo amable y útil que hay que hacer."
                 }
               ]
             },
@@ -604,7 +604,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber solo mirado con todos los demás.",
+                  "text": "Decir que Alex solo debería haberse quedado mirando con todos los demás.",
                   "correct": false,
                   "outcome": [
                     "Alex mira como todos los demás.",
@@ -614,7 +614,7 @@
                   "feedback": "Solo mirar no habría ayudado al niño que se cayó."
                 },
                 {
-                  "text": "Decir que revisar cómo estaba y buscar a un adulto fue lo amable de hacer.",
+                  "text": "Decir que ver cómo estaba y buscar a un adulto fue lo más amable.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta amable y útil."
                 }
@@ -624,14 +624,14 @@
               "type": "narrative",
               "illustration": "citizenship-help",
               "kicker": "Paso 2",
-              "text": "Alex revisa al niño y llama a un adulto, quien ayuda con un pequeño raspón. El niño se siente cuidado.",
+              "text": "Alex ve cómo está el niño y llama a un adulto, que le ayuda con un pequeño raspón. El niño se siente cuidado.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "citizenship-help",
               "kicker": "Una pregunta más",
-              "text": "¿Es amable o poco amable solo mirar cuando alguien necesita ayuda?",
+              "text": "¿Importa lo que hagas cuando alguien necesita ayuda?",
               "choices": [
                 {
                   "text": "Es más útil hacer algo, aunque sea algo pequeño, como buscar a un adulto.",
@@ -639,14 +639,14 @@
                   "feedback": "¡Exactamente correcto! Hacer algo pequeño, como buscar ayuda, hace una diferencia real."
                 },
                 {
-                  "text": "No importa de ninguna manera lo que hagas.",
+                  "text": "Da igual lo que hagas.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que no hacer nada está bien.",
                     "Alex sigue jugando y no voltea a ver.",
-                    "El niño que llora espera mucho tiempo por ayuda."
+                    "El niño que llora espera ayuda mucho tiempo."
                   ],
-                  "feedback": "En realidad sí importa — hacer algo pequeño, como revisar a alguien o buscar ayuda, hace una diferencia real para esa persona."
+                  "feedback": "En realidad sí importa — hacer algo pequeño, como ver cómo está alguien o buscar ayuda, hace una diferencia real para esa persona."
                 }
               ]
             },
@@ -665,7 +665,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que no importa de ninguna manera lo que hagas.",
+                  "text": "Decir que da igual lo que hagas.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que ayudar un poco no importa.",
@@ -690,7 +690,7 @@
               "pairs": [
                 {
                   "left": "Buscar a un adulto",
-                  "right": "En sí mismo una forma real de ayudar"
+                  "right": "Una forma real de ayudar"
                 },
                 {
                   "left": "Solo mirar",
@@ -704,7 +704,7 @@
             }
           ],
           "recap": [
-            "Si ves que alguien se lastima, revisa cómo está o busca a un adulto.",
+            "Si ves que alguien se lastima, ve cómo está o busca a un adulto.",
             "Solo mirar no ayuda a la persona que necesita ayuda.",
             "Hacer algo pequeño, como buscar ayuda, hace una diferencia real.",
             "Ser un ayudante, no solo un espectador, es amable.",
@@ -727,14 +727,14 @@
               "text": "Nadie está siendo cruel, pero tampoco nadie incluye al estudiante nuevo. ¿Cuál es una buena opción?",
               "choices": [
                 {
-                  "text": "Suponer que alguien más lo invitará eventualmente.",
+                  "text": "Suponer que alguien más lo invitará tarde o temprano.",
                   "correct": false,
                   "outcome": [
                     "Alex supone que alguien más invitará al estudiante nuevo.",
                     "Día tras día, nadie lo hace, y el estudiante nuevo sigue almorzando solo.",
                     "Para el viernes, el estudiante nuevo deja de ir al comedor y almuerza solo en la biblioteca."
                   ],
-                  "feedback": "Suponer que alguien más lo hará a menudo significa que nadie realmente lo hace — una pequeña acción tuya podría hacer una diferencia real."
+                  "feedback": "Cuando todos suponen que alguien más lo hará, muchas veces nadie lo hace — una pequeña acción tuya podría hacer una diferencia real."
                 },
                 {
                   "text": "Invitar al estudiante nuevo a sentarse con el grupo de Alex.",
@@ -778,7 +778,7 @@
               "type": "narrative",
               "illustration": "citizenship-help",
               "kicker": "Paso 2",
-              "text": "El estudiante nuevo felizmente se une al grupo de Alex y empieza a hacer amigos. El almuerzo se siente menos solitario para ellos.",
+              "text": "El estudiante nuevo se une feliz al grupo de Alex y empieza a hacer amigos. El almuerzo ya no se siente tan solitario para él.",
               "cta": "story_next"
             },
             {
@@ -858,7 +858,7 @@
             }
           ],
           "recap": [
-            "Notar a alguien excluido o solo, aunque no haya crueldad de por medio, vale la pena actuar sobre ello.",
+            "Si notas que alguien está excluido o solo, vale la pena actuar, aunque nadie esté siendo cruel.",
             "Una pequeña acción, como una invitación, puede hacer una gran diferencia.",
             "No supongas que alguien más ayudará — tu propia acción importa.",
             "La buena ciudadanía significa notar y ayudar, no solo evitar ser cruel tú mismo.",
@@ -888,22 +888,22 @@
                     "La presión se hace más fuerte, y el compañero sigue la corriente aunque no quiere.",
                     "El compañero termina en problemas con un maestro, y después ya no quiere sentarse con Alex ni con el grupo."
                   ],
-                  "feedback": "Unirse aumenta la presión que el compañero ya está sintiendo — retirarse u ofrecer apoyo ayuda más."
+                  "feedback": "Unirse aumenta la presión que el compañero ya siente — alejarse u ofrecer apoyo ayuda más."
                 },
                 {
-                  "text": "Encontrar una manera de apoyar silenciosamente al compañero, como sugerir una actividad diferente, o contarle a un adulto de confianza si se siente serio.",
+                  "text": "Buscar una manera discreta de apoyar al compañero, como sugerir otra actividad, o contarle a un adulto de confianza si parece grave.",
                   "correct": true,
-                  "feedback": "Sí — ofrecer silenciosamente una alternativa, o involucrar a un adulto de confianza si es necesario, son ambas formas fuertes de ayudar a alguien bajo presión de grupo."
+                  "feedback": "Sí — ofrecer con discreción otra opción, o pedir ayuda a un adulto de confianza si hace falta, son dos buenas maneras de ayudar a alguien que está bajo presión del grupo."
                 },
                 {
                   "text": "No decir nada y solo mirar para ver qué pasa.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado y mira, como todos los demás.",
+                    "Alex no dice nada y mira, como todos los demás.",
                     "Como nadie le ofrece otra opción, el compañero cede ante el grupo.",
                     "El compañero se mete en problemas con un maestro, y después le dice a Alex: “Nadie intentó ayudarme.”"
                   ],
-                  "feedback": "Mirar sin actuar es exactamente el “efecto espectador” — una pequeña acción, incluso una silenciosa, puede cambiar genuinamente lo que pasa después."
+                  "feedback": "Mirar sin actuar es justo el “efecto espectador” — una pequeña acción, incluso una discreta, de verdad puede cambiar lo que pasa después."
                 }
               ]
             },
@@ -913,28 +913,28 @@
               "lines": [
                 {
                   "speaker": "Compañero presionado",
-                  "text": "No quiero hacer esto realmente…"
+                  "text": "La verdad, no quiero hacer esto…"
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Oye, vamos a hacer otra cosa en su lugar."
+                  "text": "Oye, mejor vamos a hacer otra cosa."
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse unido al grupo en su lugar.",
+                  "text": "Decir que, en vez de eso, Alex debería haberse unido al grupo.",
                   "correct": false,
                   "outcome": [
-                    "Alex no ofrece una alternativa y se une al grupo en su lugar.",
+                    "Alex no ofrece otra opción y, en cambio, se une al grupo.",
                     "El compañero mira a Alex, ve a una persona más presionándolo, y cede.",
                     "El compañero termina en problemas, deja de confiar en Alex, y empieza a sentarse en otra mesa a la hora del almuerzo."
                   ],
                   "feedback": "Unirse habría aumentado la presión — ofrecer una alternativa fue mejor."
                 },
                 {
-                  "text": "Decir que ofrecer silenciosamente una actividad alternativa fue una forma fuerte de ayudar.",
+                  "text": "Decir que ofrecer con discreción otra actividad fue una buena manera de ayudar.",
                   "correct": true,
-                  "feedback": "Sí — esa es exactamente una forma fuerte y silenciosa de ayudar."
+                  "feedback": "Sí — esa es justo una manera discreta y eficaz de ayudar."
                 }
               ]
             },
@@ -993,7 +993,7 @@
                   "feedback": "Eso no es lo que significa — cualquiera puede elegir actuar, sin importar los demás."
                 },
                 {
-                  "text": "Decir que el efecto espectador explica por qué la gente se paraliza cuando otros solo miran, y que puedes elegir actuar en su lugar.",
+                  "text": "Decir que el efecto espectador explica por qué la gente se paraliza cuando otros solo miran, y que tú puedes elegir actuar.",
                   "correct": true,
                   "feedback": "Exactamente correcto — saber sobre el patrón te ayuda a romperlo."
                 }
@@ -1005,21 +1005,21 @@
               "illustration": "citizenship-help",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Alex vio a un compañero siendo presionado por un grupo hacia algo incómodo.",
-                "Alex sugirió silenciosamente hacer una actividad diferente.",
+                "Alex vio que un grupo presionaba a un compañero para hacer algo incómodo.",
+                "Alex sugirió con discreción hacer otra actividad.",
                 "Alex después le contó a un adulto de confianza lo que pasó."
               ],
               "text": "Un amigo después dice que no valía la pena decir nada ya que todos los demás también solo estaban mirando. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Si todos los demás solo están mirando, eso significa que no es tu lugar actuar.",
+                  "text": "Si todos los demás solo están mirando, eso significa que no te toca actuar.",
                   "correct": false,
                   "outcome": [
-                    "Alex está de acuerdo en que si todos solo están mirando, no es su lugar actuar.",
-                    "La próxima vez que presionan a un compañero, Alex se queda paralizado con los demás.",
+                    "Alex está de acuerdo en que, si todos solo están mirando, no le toca actuar.",
+                    "La próxima vez que presionan a un compañero, Alex no reacciona, igual que los demás.",
                     "Nadie interviene, el compañero termina en problemas, y a la semana siguiente el mismo grupo presiona a otra persona."
                   ],
-                  "feedback": "Ese es exactamente el efecto espectador — que todos supongan que no es su lugar es por qué nadie actúa."
+                  "feedback": "Eso es justo el efecto espectador — nadie actúa porque todos suponen que no les toca."
                 },
                 {
                   "text": "Reconocer el efecto espectador en ti mismo hace más fácil elegir actuar de todos modos.",
@@ -1032,8 +1032,8 @@
           "recap": [
             "El “efecto espectador” es cuando la gente es menos propensa a ayudar porque otros también solo están mirando.",
             "Saber sobre este patrón puede ayudarte a elegir actuar en lugar de quedarte paralizado.",
-            "Ofrecer silenciosamente una alternativa, o apoyo, puede ayudar a alguien bajo presión de grupo.",
-            "Contarle a un adulto de confianza después también importa, especialmente si la situación se sintió seria.",
+            "Ofrecer con discreción otra opción, o apoyo, puede ayudar a alguien que está bajo presión del grupo.",
+            "Contarle a un adulto de confianza después también importa, sobre todo si la situación parecía grave.",
             "Reconocer el efecto espectador en ti mismo hace más fácil elegir actuar de todos modos."
           ]
         }
@@ -1042,7 +1042,7 @@
     "flashcards": [
       {
         "front": "Ves a un niño caerse y lastimarse en el patio. ¿Qué debes hacer?",
-        "back": "Revisar cómo está y buscar a un adulto para que ayude."
+        "back": "Ver cómo está y buscar a un adulto para que ayude."
       },
       {
         "front": "Un estudiante nuevo se sienta solo en el almuerzo todos los días. ¿Cuál es una buena opción?",
@@ -1058,7 +1058,7 @@
       },
       {
         "front": "Un compañero está siendo presionado por un grupo. ¿Qué puedes hacer?",
-        "back": "Ofrecer silenciosamente una alternativa, o contarle a un adulto de confianza si se siente serio."
+        "back": "Ofrecer con discreción otra opción, o contarle a un adulto de confianza si parece grave."
       },
       {
         "front": "¿Realmente hace una diferencia una pequeña acción, como una invitación?",
@@ -1074,7 +1074,7 @@
           "question": "Un niño se cae en el patio y otros niños solo miran. ¿Qué debería hacer el personaje?",
           "choices": [
             {
-              "text": "Revisar cómo está y buscar a un adulto.",
+              "text": "Ver cómo está y buscar a un adulto.",
               "correct": true
             },
             {

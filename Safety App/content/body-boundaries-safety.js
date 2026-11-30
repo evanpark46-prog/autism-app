@@ -234,7 +234,7 @@
                   "outcome": [
                     "Alex decides to let it go, since it’s just messing around.",
                     "The classmate keeps tickling Alex at recess and in line.",
-                    "Alex starts eating lunch alone to get away from the whole group."
+                    "Alex starts eating lunch alone to get away from the classmate."
                   ],
                   "feedback": "If it doesn’t feel okay, it doesn’t matter that it’s meant as a joke — saying stop is right."
                 },
@@ -413,7 +413,7 @@
               "type": "narrative",
               "illustration": "boundaries-safe",
               "kicker": "Step 2",
-              "text": "Alex tells a parent right away. The parent thanks Alex for telling them and talks with Alex about what happened next.",
+              "text": "Alex tells a parent right away. The parent thanks Alex for telling them and talks with Alex about what will happen next.",
               "cta": "story_next"
             },
             {
@@ -423,7 +423,7 @@
               "text": "Why is “this is our secret, don’t tell your parents” often a warning sign, even from someone who seems nice?",
               "choices": [
                 {
-                  "text": "Because trusted adults in a kid’s life generally don’t need things kept secret from parents or caregivers.",
+                  "text": "Because safe people don’t ask kids to keep secrets from their parents or caregivers.",
                   "correct": true,
                   "feedback": "Exactly — that specific kind of secret-keeping request is a common warning sign, no matter how nice or familiar the person seems."
                 },
@@ -457,7 +457,7 @@
                   "text": "Say yes, every single secret is dangerous, even surprise parties.",
                   "correct": false,
                   "outcome": [
-                    "Alex tells the parent that every secret must be dangerous, even surprise parties.",
+                    "Alex decides every secret must be dangerous, even surprise parties.",
                     "When the family plans a surprise party for Grandma, Alex refuses to help and stays in Alex’s room.",
                     "The party happens without Alex, and Alex is no safer for skipping it."
                   ],
@@ -480,7 +480,7 @@
                 "Alex left the situation right away.",
                 "Alex told a parent immediately, including the request to keep it secret."
               ],
-              "text": "A cousin later asks Alex to do something similar and says it’s fine since it worked out okay last time. What should Alex remember?",
+              "text": "Later, a cousin asks Alex to keep a similar secret from parents and says it’s fine, since it worked out okay last time. What should Alex remember?",
               "choices": [
                 {
                   "text": "Since it worked out fine before, it’s okay to just go along with it this time.",
@@ -588,7 +588,7 @@
   "es": {
     "title": "Mi cuerpo me pertenece",
     "tagline": "Entender los toques seguros y no seguros, y los límites corporales.",
-    "practicePrompt": "Esta semana, practica decir “No, gracias” a un abrazo o toque que no quieres, incluso de alguien que conoces.",
+    "practicePrompt": "Esta semana, practica decir “No, gracias” a un abrazo o toque que no quieras, incluso de alguien que conoces.",
     "story": {
       "levels": [
         {
@@ -611,10 +611,10 @@
                   "correct": false,
                   "outcome": [
                     "Alex abraza y besa a la tía de todos modos.",
-                    "A Alex le duele un poco la pancita.",
+                    "Alex siente la pancita apretada y rara.",
                     "La tía no lo sabe, y pide más besos."
                   ],
-                  "feedback": "El cuerpo de Alex le pertenece a Alex — nunca tienes que abrazar o besar a alguien solo para que se sienta bien, ni siquiera un familiar."
+                  "feedback": "El cuerpo de Alex le pertenece a Alex — nunca tienes que abrazar o besar a alguien solo para que se sienta bien, ni siquiera a un familiar."
                 },
                 {
                   "text": "Decir: “No tengo ganas de abrazar ahora, ¡pero puedo saludar con la mano o chocar los cinco!”",
@@ -668,7 +668,7 @@
               "type": "narrative",
               "illustration": "boundaries-safe",
               "kicker": "Paso 2",
-              "text": "La tía sonríe y le da a Alex un choque de manos en su lugar. Alex se siente cómodo y feliz.",
+              "text": "La tía sonríe y le da a Alex un choque de manos en su lugar. Alex se siente a gusto y feliz.",
               "cta": "story_next"
             },
             {
@@ -687,8 +687,8 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que quien pide el abrazo decide.",
-                    "Alex deja que todos en la fiesta lo abracen.",
-                    "A Alex lo aprietan una y otra vez, y no dice que no."
+                    "Alex deja que todos en la fiesta abracen a Alex.",
+                    "Abrazan y aprietan a Alex una y otra vez, y Alex nunca dice que no."
                   ],
                   "feedback": "No exactamente — la persona que pide no decide por ti. Siempre es tu propia decisión."
                 }
@@ -700,16 +700,16 @@
               "lines": [
                 {
                   "speaker": "Tía",
-                  "text": "¡Un choque de manos me encanta también!"
+                  "text": "¡Un choque de manos me parece genial!"
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Eso significa que nunca tengo que abrazar a nadie que no quiera?"
+                  "text": "¿Eso significa que nunca tengo que abrazar a nadie si no quiero?"
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que siempre tienes que abrazar a la familia sin importar qué.",
+                  "text": "Decir que siempre tienes que abrazar a la familia, pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que siempre debe abrazar a la familia.",
@@ -721,7 +721,7 @@
                 {
                   "text": "Decir que sí, siempre es tu decisión, incluso con la familia.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — tu cuerpo te pertenece, siempre."
+                  "feedback": "¡Así es! Tu cuerpo te pertenece, siempre."
                 }
               ],
               "replySpeaker": "Tía"
@@ -774,7 +774,7 @@
                   "text": "Simplemente aguantarlo porque se supone que es gracioso.",
                   "correct": false,
                   "outcome": [
-                    "Alex deja de decir algo y deja que las cosquillas sigan.",
+                    "Alex ya no dice nada y deja que las cosquillas sigan.",
                     "El compañero cree que está bien y le hace cosquillas a Alex todos los días.",
                     "Alex pide quedarse en casa en vez de ir a la escuela, y ningún adulto sabe por qué."
                   ],
@@ -817,12 +817,12 @@
                   "outcome": [
                     "Alex decide dejarlo pasar, porque solo es un juego.",
                     "El compañero sigue haciéndole cosquillas a Alex en el recreo y en la fila.",
-                    "Alex empieza a almorzar solo para alejarse de todo el grupo."
+                    "Alex empieza a almorzar a solas para alejarse del compañero."
                   ],
                   "feedback": "Si no se siente bien, no importa que sea en broma — decir basta es lo correcto."
                 },
                 {
-                  "text": "Decir que decirle firmemente basta al compañero fue lo correcto.",
+                  "text": "Decir que fue correcto decirle “basta” al compañero con firmeza.",
                   "correct": true,
                   "feedback": "Sí — decir basta con firmeza y claridad es exactamente lo correcto."
                 }
@@ -832,7 +832,7 @@
               "type": "narrative",
               "illustration": "boundaries-safe",
               "kicker": "Paso 2",
-              "text": "Alex le cuenta a la maestra, quien habla con el compañero. El compañero se detiene, y Alex se siente cómodo otra vez.",
+              "text": "Alex le cuenta a la maestra, quien habla con el compañero. El compañero se detiene, y Alex se siente a gusto otra vez.",
               "cta": "story_next"
             },
             {
@@ -868,7 +868,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No estaba segura de si era suficientemente importante para mencionarlo."
+                  "text": "No sabía si era algo tan importante como para contarlo."
                 }
               ],
               "choices": [
@@ -876,8 +876,8 @@
                   "text": "Decir que solo los toques grandes y dolorosos merecen mencionarse.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide que los toques pequeños no cuentan y deja de contarle a los adultos.",
-                    "La próxima vez que alguien toca a Alex de una forma que no le gusta, Alex se queda callado.",
+                    "Alex decide que los toques pequeños no cuentan y deja de contarles a los adultos.",
+                    "La próxima vez que alguien toca a Alex de una forma que no le gusta, Alex no dice nada.",
                     "Los toques siguen pasando, y ningún adulto sabe que tiene que ayudar."
                   ],
                   "feedback": "Cualquier toque que no se sienta bien merece mencionarse, sea grande o pequeño."
@@ -885,7 +885,7 @@
                 {
                   "text": "Decir que cualquier toque que no se sienta bien merece mencionarse.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — lo que importa es cómo se siente para ti, no su tamaño."
+                  "feedback": "¡Así es! Lo que importa es cómo se siente para ti, no su tamaño."
                 }
               ],
               "replySpeaker": "Maestra"
@@ -925,7 +925,7 @@
               "type": "narrative",
               "illustration": "boundaries-uncomfortable",
               "kicker": "Paso 1",
-              "text": "Un chico mayor que Alex conoce un poco del vecindario le ofrece mostrarle algo en su teléfono, luego le pide a Alex que lo mantenga en secreto de sus papás y empieza a comportarse diferente de lo usual, sentándose muy cerca.",
+              "text": "Un chico mayor que Alex conoce un poco del vecindario le ofrece mostrarle algo en su teléfono. Luego le pide a Alex que no les cuente nada a sus papás y empieza a actuar diferente de lo normal, sentándose muy cerca.",
               "cta": "story_next"
             },
             {
@@ -942,7 +942,7 @@
                     "El chico mayor se acerca todavía más y dice: “Bien — recuerda, esto queda entre nosotros.”",
                     "Alex se va a casa sin decir nada, y el chico mayor le pide volver a verse la próxima semana."
                   ],
-                  "feedback": "Que te pidan guardar un secreto de tus papás, especialmente sobre cómo alguien te está tratando, es exactamente el tipo de cosa que debes contarle a un adulto de confianza en su lugar."
+                  "feedback": "Que te pidan ocultarles algo a tus papás, especialmente sobre cómo alguien te está tratando, es justo el tipo de cosa que debes contarle a un adulto de confianza."
                 },
                 {
                   "text": "Decir que Alex necesita irse, y contarle a un adulto de confianza lo que pasó, incluyendo la petición de guardar el secreto.",
@@ -957,7 +957,7 @@
                     "El chico mayor empieza a pedirle a Alex que se vean a solas otra vez.",
                     "Pasan las semanas, el chico mayor sigue insistiendo, y nadie que podría ayudar lo sabe."
                   ],
-                  "feedback": "Esperar mucho tiempo para contarle a alguien significa que cargas un sentimiento incómodo solo sin necesidad — contarle a un adulto de confianza lo antes posible es más seguro."
+                  "feedback": "Esperar mucho tiempo para contarle a alguien significa que cargas a solas un sentimiento incómodo sin necesidad — contarle a un adulto de confianza lo antes posible es más seguro."
                 }
               ]
             },
@@ -983,7 +983,7 @@
                     "El chico mayor sonríe, dice: “Sabía que podía confiar en ti,” y le pide volver a verse.",
                     "Alex acepta volver a verse, y todavía ningún adulto de confianza sabe nada."
                   ],
-                  "feedback": "Parecer agradable no hace que esa petición sea segura — sigue siendo una señal de advertencia."
+                  "feedback": "Parecer agradable no hace que esa petición sea segura — sigue siendo una señal de advertencia que vale la pena contarle a un adulto de confianza."
                 },
                 {
                   "text": "Irse y contarle a un adulto de confianza sobre la petición del secreto.",
@@ -996,7 +996,7 @@
               "type": "narrative",
               "illustration": "boundaries-safe",
               "kicker": "Paso 2",
-              "text": "Alex le cuenta a un padre de inmediato. El padre le agradece a Alex por contarle y habla con Alex sobre lo que pasa después.",
+              "text": "Alex le cuenta enseguida a su mamá o papá, que le agradece a Alex por contarle y habla con Alex sobre lo que va a pasar ahora.",
               "cta": "story_next"
             },
             {
@@ -1006,7 +1006,7 @@
               "text": "¿Por qué “este es nuestro secreto, no le digas a tus papás” es a menudo una señal de advertencia, aunque la persona parezca agradable?",
               "choices": [
                 {
-                  "text": "Porque los adultos de confianza en la vida de un niño generalmente no necesitan que se les oculten cosas a los papás o cuidadores.",
+                  "text": "Porque las personas seguras no les piden a los niños que les oculten secretos a sus papás o cuidadores.",
                   "correct": true,
                   "feedback": "Exactamente — ese tipo específico de pedido de guardar secretos es una señal de advertencia común, sin importar qué tan agradable o conocida parezca la persona."
                 },
@@ -1027,7 +1027,7 @@
               "illustration": "boundaries-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Mamá o papá",
                   "text": "Gracias por contarme de inmediato."
                 },
                 {
@@ -1040,43 +1040,43 @@
                   "text": "Decir que sí, todos los secretos son peligrosos, incluso las fiestas sorpresa.",
                   "correct": false,
                   "outcome": [
-                    "Alex le dice a su papá que todo secreto debe ser peligroso, incluso las fiestas sorpresa.",
+                    "Alex decide que todo secreto debe ser peligroso, incluso las fiestas sorpresa.",
                     "Cuando la familia planea una fiesta sorpresa para la abuela, Alex se niega a ayudar y se queda en su cuarto.",
-                    "La fiesta se hace sin Alex, y Alex no está más seguro por perdérsela."
+                    "La fiesta se hace sin Alex, y perdérsela no le da a Alex más seguridad."
                   ],
                   "feedback": "Eso no es cierto — las fiestas sorpresa son un tipo de secreto divertido y seguro."
                 },
                 {
-                  "text": "Decir que no, pero los secretos sobre tu cuerpo o seguridad que ocultan cosas de tus papás son una señal de advertencia.",
+                  "text": "Decir que no, pero que los secretos sobre tu cuerpo o tu seguridad que te piden ocultarles a tus papás son una señal de advertencia.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese tipo específico de secreto es lo que importa aquí."
+                  "feedback": "¡Así es! Ese tipo específico de secreto es lo que importa aquí."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá o papá"
             },
             {
               "type": "sequence",
               "illustration": "boundaries-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Un chico mayor le pidió a Alex guardar un secreto de sus papás y empezó a sentarse muy cerca.",
+                "Un chico mayor le pidió a Alex que no les contara nada a sus papás y empezó a sentarse muy cerca.",
                 "Alex se fue de la situación de inmediato.",
-                "Alex le contó a un padre enseguida, incluyendo la petición de guardar el secreto."
+                "Alex le contó enseguida a su mamá o papá, incluyendo la petición de guardar el secreto."
               ],
-              "text": "Un primo después le pide a Alex algo parecido y dice que está bien porque la última vez todo salió bien. ¿Qué debería recordar Alex?",
+              "text": "Después, un primo le pide a Alex que les oculte a sus papás algo parecido, y dice que no pasa nada porque la última vez todo salió bien. ¿Qué debería recordar Alex?",
               "choices": [
                 {
                   "text": "Ya que salió bien la última vez, está bien seguir la corriente esta vez.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que está bien seguirle la corriente al primo, porque salió bien la última vez.",
-                    "El primo dice: “¿Ves? No hace falta contarle a tus papás,” y le pide a Alex guardar otro secreto.",
+                    "El primo dice: “¿Ves? No hace falta contarles a tus papás,” y le pide a Alex guardar otro secreto.",
                     "Alex guarda también el nuevo secreto, y ningún adulto de confianza sabe lo que está pasando."
                   ],
                   "feedback": "Que haya \"salido bien\" antes no cambia la regla — ese tipo de petición de secreto sigue siendo una señal de advertencia."
                 },
                 {
-                  "text": "Que te pidan ocultar de tus papás cómo alguien te está tratando siempre vale la pena contárselo a un adulto de confianza, sin importar quién lo pida.",
+                  "text": "Si te piden ocultarles a tus papás cómo alguien te está tratando, siempre vale la pena contárselo a un adulto de confianza, sin importar quién lo pida.",
                   "correct": true,
                   "feedback": "Exactamente — esa petición en sí misma es la señal de advertencia, sin importar quién la haga o cómo haya salido antes."
                 }
@@ -1084,7 +1084,7 @@
             }
           ],
           "recap": [
-            "Que te digan que guardes un secreto de tus papás sobre cómo alguien está tocando tu cuerpo es una señal de advertencia.",
+            "Que te digan que les ocultes a tus papás cómo alguien trata tu cuerpo es una señal de advertencia.",
             "No importa qué tan agradable, conocida, o mayor sea la persona — esa regla sigue aplicando.",
             "Sal de la situación y cuéntale a un adulto de confianza lo antes posible, aunque se sienta incómodo.",
             "No todos los secretos son peligrosos (como las fiestas sorpresa) — la diferencia son los secretos sobre tu cuerpo o seguridad que alguien insiste en que ocultes de tus papás.",
@@ -1111,7 +1111,7 @@
         "back": "Sí — lo que importa es cómo se siente el toque para ti."
       },
       {
-        "front": "Alguien te pide guardar un secreto sobre cómo te está tocando, lejos de tus papás. ¿Qué debes hacer?",
+        "front": "Alguien te pide que no les cuentes a tus papás cómo te está tocando. ¿Qué debes hacer?",
         "back": "Avisarle a un adulto de confianza de inmediato — ese tipo de secreto es una señal de advertencia."
       },
       {

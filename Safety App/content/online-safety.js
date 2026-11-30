@@ -93,8 +93,8 @@
                   "text": "Yes, if they ask nicely.",
                   "correct": false,
                   "outcome": [
-                    "Alex tells them a name and school.",
-                    "The person says, “I know where you go now.”",
+                    "Alex tells them Alex’s real name and school.",
+                    "The person says, “Now I know where you go to school.”",
                     "Now a stranger knows Alex’s school. That was private."
                   ],
                   "feedback": "Being asked nicely doesn’t make it safe — that information should still stay private."
@@ -119,9 +119,9 @@
                   "text": "Say yes, if they ask nicely it’s fine.",
                   "correct": false,
                   "outcome": [
-                    "Alex thinks nice asking makes it okay.",
+                    "Alex thinks asking nicely makes it okay.",
                     "Alex tells the person the school name.",
-                    "Now a stranger knows where Alex goes."
+                    "Now a stranger knows where Alex goes to school."
                   ],
                   "feedback": "Asking nicely doesn’t make it safe — that information should stay private."
                 },
@@ -282,7 +282,7 @@
                 {
                   "text": "Say trusted adults knowing about your online activity is part of what keeps you safe.",
                   "correct": true,
-                  "feedback": "Exactly right — that’s the whole point, not about distrust."
+                  "feedback": "Exactly right — it’s about keeping you safe, not about distrust."
                 }
               ],
               "replySpeaker": "Parent"
@@ -329,7 +329,7 @@
               "type": "decision",
               "illustration": "online-screen",
               "kicker": "What should Alex do?",
-              "text": "The request feels uncomfortable, and there’s pressure using “everyone does this.” What’s the safest choice?",
+              "text": "The request feels uncomfortable, and the person is using “everyone does this” to pressure Alex. What’s the safest choice?",
               "choices": [
                 {
                   "text": "Send the photo since the person said it’s normal and everyone does it.",
@@ -429,7 +429,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "I almost believed them that it was normal."
+                  "text": "I almost believed them when they said it was normal."
                 }
               ],
               "choices": [
@@ -553,8 +553,8 @@
   },
   "es": {
     "title": "Estar seguro en línea",
-    "tagline": "Hábitos inteligentes para usar internet, apps, y videojuegos.",
-    "practicePrompt": "Esta semana, revisa la configuración de privacidad con un adulto en una app o juego que usas.",
+    "tagline": "Hábitos inteligentes para usar internet, apps y videojuegos.",
+    "practicePrompt": "Esta semana, revisa con un adulto la configuración de privacidad de una app o un juego que uses.",
     "story": {
       "levels": [
         {
@@ -599,7 +599,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Le voy a mostrar esto a mi papá primero."
+                  "text": "Le voy a mostrar esto primero a mi mamá o a mi papá."
                 }
               ],
               "choices": [
@@ -609,7 +609,7 @@
                   "outcome": [
                     "Alex piensa que aceptar es divertido.",
                     "La próxima vez, Alex acepta sin preguntar.",
-                    "Un desconocido empieza a mandarle mensajes a Alex, y ningún adulto sabe."
+                    "Un desconocido empieza a mandarle mensajes a Alex, y ningún adulto lo sabe."
                   ],
                   "feedback": "Aceptar de inmediato no es seguro — consultar con un adulto primero fue lo correcto."
                 },
@@ -631,19 +631,19 @@
               "type": "decision",
               "illustration": "online-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Deberías darle alguna vez tu nombre real, escuela, o dirección a alguien que solo conoces de un juego en línea?",
+              "text": "¿Deberías darle alguna vez tu nombre real, tu escuela o tu dirección a alguien que solo conoces de un juego en línea?",
               "choices": [
                 {
-                  "text": "No — ese tipo de información debe mantenerse privada de los contactos que solo conoces en línea.",
+                  "text": "No — ese tipo de información no se comparte con nadie que solo conoces en línea.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — mantén esa información privada lejos de las personas que solo conoces en línea."
+                  "feedback": "Exacto — no compartas esa información privada con personas que solo conoces en línea."
                 },
                 {
                   "text": "Sí, si preguntan amablemente.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice su nombre y su escuela.",
-                    "La persona dice: “Ya sé a dónde vas.”",
+                    "La persona dice: “Ya sé a qué escuela vas”.",
                     "Ahora un desconocido sabe cuál es la escuela de Alex. Eso era privado."
                   ],
                   "feedback": "Que pregunten amablemente no lo hace seguro — esa información debe seguir siendo privada."
@@ -668,16 +668,16 @@
                   "text": "Decir que sí, si preguntan amablemente está bien.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que preguntar amablemente está bien.",
+                    "Alex cree que, si lo piden amablemente, está bien decirlo.",
                     "Alex le dice a la persona su escuela.",
-                    "Ahora un desconocido sabe a dónde va Alex."
+                    "Ahora un desconocido sabe a qué escuela va Alex."
                   ],
                   "feedback": "Preguntar amablemente no lo hace seguro — esa información debe seguir siendo privada."
                 },
                 {
                   "text": "Decir que no, esa información debe seguir siendo privada sin importar qué tan amablemente pregunten.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — la amabilidad no cambia lo que debe permanecer privado."
+                  "feedback": "Exacto — pedirlo con amabilidad no cambia lo que debe ser privado."
                 }
               ],
               "replySpeaker": "Adulto"
@@ -693,8 +693,8 @@
                   "right": "Algo para mostrarle a un adulto, no para aceptar"
                 },
                 {
-                  "left": "Tu nombre real, escuela, o dirección",
-                  "right": "Debe mantenerse privado de los contactos solo en línea"
+                  "left": "Tu nombre real, tu escuela o tu dirección",
+                  "right": "No se comparte con quien solo conoces en línea"
                 },
                 {
                   "left": "Los adultos",
@@ -706,7 +706,7 @@
           "recap": [
             "Muéstrale a un adulto cualquier mensaje de alguien que no conozcas.",
             "Nunca aceptes solicitudes de amistad de desconocidos sin consultar primero con un adulto.",
-            "Mantén tu nombre real, escuela, y dirección privados de los contactos solo en línea.",
+            "No compartas tu nombre real, tu escuela ni tu dirección con quien solo conoces en línea.",
             "Los adultos pueden ayudarte a tomar decisiones seguras en línea.",
             "Los adultos pueden reconocer señales de advertencia en línea que un niño podría no notar todavía."
           ]
@@ -717,24 +717,24 @@
               "type": "narrative",
               "illustration": "online-screen",
               "kicker": "Paso 1",
-              "text": "Mientras chatea en un juego con un amigo en línea que Alex nunca ha conocido en persona, el amigo sugiere mudar la conversación a otra app que los papás de Alex no conocen.",
+              "text": "Mientras chatea en un juego con un amigo en línea al que Alex nunca ha visto en persona, el amigo sugiere pasar la conversación a otra app que los papás de Alex no conocen.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "online-screen",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "El amigo en línea quiere mudarse a una app privada que los papás no conocerían. ¿Cuál es la opción más segura?",
+              "text": "El amigo en línea quiere pasar el chat a una app privada que los papás no conocen. ¿Cuál es la opción más segura?",
               "choices": [
                 {
                   "text": "Aceptar, ya que es solo otra forma de chatear.",
                   "correct": false,
                   "outcome": [
-                    "Alex se muda a la app secreta para chatear.",
+                    "Alex pasa el chat a la app secreta.",
                     "Allí, el amigo en línea empieza a hacerle preguntas más personales.",
                     "Ningún adulto de confianza puede ver los chats, así que nadie puede notar si algo anda mal."
                   ],
-                  "feedback": "Querer mudarse a algún lugar que los papás no conocerían, o no pueden ver, es una señal de advertencia común — es más seguro mantener los chats donde un adulto de confianza pueda verlos."
+                  "feedback": "Querer pasar el chat a un lugar que los papás no conocen o no pueden ver es una señal de advertencia común — es más seguro mantener los chats donde un adulto de confianza pueda verlos."
                 },
                 {
                   "text": "Decir que no, y contarle a un adulto de confianza sobre la petición.",
@@ -753,7 +753,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No gracias, le voy a contar esto a mi papá."
+                  "text": "No, gracias. Le voy a contar esto a mi papá."
                 }
               ],
               "choices": [
@@ -762,13 +762,13 @@
                   "correct": false,
                   "outcome": [
                     "Alex empieza a pensar que cambiar de app no es gran cosa.",
-                    "La próxima vez que alguien le pide, Alex se muda a una app secreta sin decirle a nadie.",
+                    "La próxima vez que alguien se lo pida, Alex se pasa a una app secreta sin decirle a nadie.",
                     "Ahora Alex chatea en un lugar donde ningún adulto puede ver ni ayudar."
                   ],
                   "feedback": "Esa petición es una señal de advertencia — aceptar no habría sido seguro."
                 },
                 {
-                  "text": "Decir que decir que no y contarle a un adulto de confianza fue exactamente correcto.",
+                  "text": "Decir que negarse y contarle a un adulto de confianza fue justo lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta a una petición así."
                 }
@@ -778,7 +778,7 @@
               "type": "narrative",
               "illustration": "online-safe",
               "kicker": "Paso 2",
-              "text": "Alex le cuenta a un padre, quien se alegra de que Alex dijera algo y ayuda a ajustar la configuración de privacidad en el juego.",
+              "text": "Alex le cuenta a su papá, quien se alegra de que Alex haya dicho algo y ayuda a ajustar la configuración de privacidad del juego.",
               "cta": "story_next"
             },
             {
@@ -797,10 +797,10 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que los papás nunca deberían saber de sus amigos en línea.",
-                    "Alex esconde todos sus chats y amigos del juego de mamá y papá.",
+                    "Alex les esconde a mamá y papá todos sus chats y amigos del juego.",
                     "Cuando un jugador empieza a pedirle cosas privadas a Alex, ningún adulto lo sabe, y nadie interviene para bloquearlo."
                   ],
-                  "feedback": "Es realmente lo opuesto — que los adultos de confianza sepan sobre tus amistades y chats en línea es parte de lo que te mantiene seguro."
+                  "feedback": "En realidad es al revés — que los adultos de confianza sepan sobre tus amistades y chats en línea es parte de lo que te mantiene seguro."
                 }
               ]
             },
@@ -809,7 +809,7 @@
               "illustration": "online-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Papá",
                   "text": "Me alegra que me contaras sobre esa petición."
                 },
                 {
@@ -829,12 +829,12 @@
                   "feedback": "Es al revés — que los adultos de confianza sepan sobre tus amistades en línea es parte de lo que te mantiene seguro."
                 },
                 {
-                  "text": "Decir que los adultos de confianza sabiendo sobre tu actividad en línea es parte de lo que te mantiene seguro.",
+                  "text": "Decir que es parte de tu seguridad que los adultos de confianza sepan de tu actividad en línea.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese es el punto, no se trata de desconfianza."
+                  "feedback": "Exacto — se trata de mantenerte seguro, no de desconfianza."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Papá"
             },
             {
               "type": "matching",
@@ -843,7 +843,7 @@
               "text": "Toca una idea a la izquierda, luego toca lo que significa a la derecha.",
               "pairs": [
                 {
-                  "left": "\"Chateemos en algún lugar que tus papás no conozcan\"",
+                  "left": "“Chateemos en algún lugar que tus papás no conozcan”",
                   "right": "Una señal de advertencia en línea"
                 },
                 {
@@ -858,7 +858,7 @@
             }
           ],
           "recap": [
-            "Una petición de mudar los chats a algún lugar que tus papás no puedan ver es una señal de advertencia.",
+            "Que te pidan pasar el chat a un lugar que tus papás no pueden ver es una señal de advertencia.",
             "Es parecido a que te pidan guardar un secreto no seguro en persona.",
             "Que los adultos de confianza sepan sobre tu actividad en línea es parte de mantenerte seguro, no algo que evitar.",
             "Cuéntale a un adulto de confianza si un contacto en línea sugiere ocultar una conversación.",
@@ -871,29 +871,29 @@
               "type": "narrative",
               "illustration": "online-screen",
               "kicker": "Paso 1",
-              "text": "Un contacto en línea con quien Alex ha chateado por un tiempo empieza a hacer preguntas cada vez más personales, y eventualmente le pide a Alex que envíe una foto que se siente incómoda, diciendo “todos hacen esto, es normal.”",
+              "text": "Un contacto en línea con quien Alex ha chateado por un tiempo empieza a hacer preguntas cada vez más personales, y al final le pide a Alex que envíe una foto que le incomoda, diciendo: “Todos hacen esto, es normal”.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "online-screen",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "La petición se siente incómoda, y hay presión usando “todos hacen esto.” ¿Cuál es la opción más segura?",
+              "text": "La petición incomoda a Alex, y la persona usa “todos hacen esto” para presionar. ¿Cuál es la opción más segura?",
               "choices": [
                 {
                   "text": "Enviar la foto ya que la persona dijo que es normal y todos lo hacen.",
                   "correct": false,
                   "outcome": [
                     "Alex envía la foto porque la persona dijo que todos lo hacen.",
-                    "La persona pide más fotos y dice: “Si dejas de enviar, le mostraré esta a otras personas.”",
+                    "La persona pide más fotos y dice: “Si dejas de mandarme fotos, voy a enseñarle esta a otras personas”.",
                     "Cuando Alex dice que no, la persona publica la foto en un chat grupal, y Alex no puede recuperarla."
                   ],
-                  "feedback": "“Todos hacen esto” es una táctica de presión, no prueba de que algo sea realmente seguro o normal — confía en el sentimiento incómodo en su lugar."
+                  "feedback": "“Todos hacen esto” es una táctica de presión, no prueba de que algo sea realmente seguro o normal — mejor confía en esa sensación de incomodidad."
                 },
                 {
-                  "text": "Decir que no, dejar de responder, y contarle a un adulto de confianza sobre toda la conversación, incluyendo capturas de pantalla si es posible.",
+                  "text": "Decir que no, dejar de responder y contarle a un adulto de confianza sobre toda la conversación, incluyendo capturas de pantalla si es posible.",
                   "correct": true,
-                  "feedback": "Sí — decir que no, dejar de tener contacto, y contarle a un adulto de confianza con cualquier evidencia (como capturas de pantalla) es exactamente la respuesta correcta."
+                  "feedback": "Sí — decir que no, dejar de tener contacto y contarle a un adulto de confianza con cualquier evidencia (como capturas de pantalla) es exactamente la respuesta correcta."
                 },
                 {
                   "text": "Preguntarle a algunos amigos qué piensan antes de decidir.",
@@ -901,9 +901,9 @@
                   "outcome": [
                     "Alex les pregunta a algunos amigos qué hacer en vez de a un adulto de confianza.",
                     "Los amigos no están seguros — uno dice que probablemente está bien, otro dice que lo ignore, y los mensajes siguen llegando.",
-                    "Pasa el tiempo, la presión crece, y ningún adulto que realmente pueda detenerlo sabe lo que está pasando."
+                    "Pasa el tiempo, la presión crece y ningún adulto que realmente pueda detenerlo sabe lo que está pasando."
                   ],
-                  "feedback": "Los amigos podrían no tener el panorama completo ni la guía correcta — un adulto de confianza es la persona correcta para involucrar en una situación como esta."
+                  "feedback": "Los amigos podrían no tener el panorama completo ni la guía correcta — un adulto de confianza es la persona indicada para pedir ayuda en una situación como esta."
                 }
               ]
             },
@@ -942,7 +942,7 @@
               "type": "narrative",
               "illustration": "online-safe",
               "kicker": "Paso 2",
-              "text": "Alex le cuenta a un padre de inmediato y le muestra los mensajes. El padre se lo toma en serio, bloquea el contacto, y reporta la cuenta.",
+              "text": "Alex le cuenta a su papá de inmediato y le muestra los mensajes. Su papá se lo toma en serio, bloquea el contacto y reporta la cuenta.",
               "cta": "story_next"
             },
             {
@@ -952,19 +952,19 @@
               "text": "¿Por qué se usa a menudo “todos hacen esto, es normal” como táctica de presión en línea, y por qué eso no hace que una petición sea realmente segura?",
               "choices": [
                 {
-                  "text": "Porque intenta hacer que una petición incómoda o insegura parezca ordinaria, aunque tu propio sentimiento incómodo sea una señal más confiable.",
+                  "text": "Porque intenta hacer que una petición incómoda o insegura parezca normal, aunque tu propia sensación de incomodidad sea una señal más confiable.",
                   "correct": true,
-                  "feedback": "Exactamente — esa frase está diseñada para anular tu juicio, pero tu propio sentimiento incómodo es la señal más confiable aquí."
+                  "feedback": "Exactamente — esa frase está diseñada para anular tu juicio, pero tu propia sensación de incomodidad es la señal más confiable aquí."
                 },
                 {
                   "text": "Porque siempre es literalmente cierto que todos hacen lo que se está pidiendo.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que la frase significa literalmente que todos los chicos lo hacen.",
-                    "Alex decide que el sentimiento incómodo debe estar equivocado, porque todos los demás lo hacen.",
-                    "La próxima vez que alguien en línea insiste, Alex le hace caso en vez de parar y contarle a un adulto."
+                    "Alex decide que esa sensación de incomodidad debe estar equivocada, porque todos los demás lo hacen.",
+                    "La próxima vez que alguien en línea insista, Alex le hace caso en vez de parar y contarle a un adulto."
                   ],
-                  "feedback": "No es realmente cierto solo porque alguien lo diga — esa frase es una táctica de presión, no evidencia."
+                  "feedback": "Que alguien lo diga no lo hace cierto — esa frase es una táctica de presión, no evidencia."
                 }
               ]
             },
@@ -973,12 +973,12 @@
               "illustration": "online-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Papá",
                   "text": "Gracias por mostrarme esto y no responder."
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Casi les creí que era normal."
+                  "text": "Casi le creí cuando dijo que era normal."
                 }
               ],
               "choices": [
@@ -987,7 +987,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que “todos hacen esto” sí es prueba de que algo es seguro.",
-                    "La próxima vez que alguien en línea usa esa frase, Alex le hace caso.",
+                    "La próxima vez que alguien en línea use esa frase, Alex le hace caso.",
                     "Alex comparte información privada, y la persona la usa para presionar a Alex a dar todavía más."
                   ],
                   "feedback": "No es prueba de nada — es una táctica de presión."
@@ -995,45 +995,45 @@
                 {
                   "text": "Decir que “todos hacen esto” es una táctica de presión, no prueba real.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — confiar en tu propio sentimiento incómodo fue la mejor señal."
+                  "feedback": "Exacto — confiar en tu propia sensación de incomodidad fue la mejor señal."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Papá"
             },
             {
               "type": "sequence",
               "illustration": "online-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Un contacto en línea presionó a Alex para enviar una foto incómoda, diciendo \"todos hacen esto.\"",
+                "Un contacto en línea presionó a Alex para que enviara una foto que le incomodaba, diciendo “todos hacen esto”.",
                 "Alex dijo que no y dejó de responder.",
-                "Alex le contó a un padre de inmediato y le mostró los mensajes."
+                "Alex le contó a su papá de inmediato y le mostró los mensajes."
               ],
-              "text": "Un amigo después dice que Alex podría haberles preguntado a otros niños qué hacer en vez de contarle a un padre. ¿Qué debería recordar Alex?",
+              "text": "Después, un amigo dice que Alex podría haberles preguntado a otros niños qué hacer en vez de contarle a su papá. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Otros niños usualmente tienen la misma guía y capacidad de ayudar que un adulto de confianza.",
+                  "text": "Por lo general, otros niños tienen la misma guía y capacidad de ayudar que un adulto de confianza.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide que la próxima vez solo les preguntará a otros niños en vez de a un padre.",
+                    "Alex decide que la próxima vez solo les preguntará a otros niños en vez de a su papá.",
                     "Cuando llega otro mensaje incómodo, los niños dan consejos distintos y nadie reporta ni bloquea la cuenta.",
-                    "El contacto sigue escribiéndole a Alex, y ningún adulto que podría intervenir se entera."
+                    "El contacto sigue escribiéndole a Alex, y ningún adulto que pueda intervenir se entera."
                   ],
-                  "feedback": "Eso no es cierto — los niños usualmente no tienen la misma experiencia ni capacidad de actuar."
+                  "feedback": "Eso no es cierto — por lo general, los niños no tienen la misma experiencia ni la capacidad de actuar."
                 },
                 {
                   "text": "Los adultos de confianza tienen la experiencia y la capacidad de actuar ante una situación incómoda en línea.",
                   "correct": true,
-                  "feedback": "Exactamente — por eso son las personas correctas para involucrar."
+                  "feedback": "Exactamente — por eso son las personas indicadas para pedirles ayuda."
                 }
               ]
             }
           ],
           "recap": [
             "“Todos hacen esto” es una táctica de presión, no prueba de que algo sea seguro.",
-            "Confía en tu propio sentimiento incómodo más que en lo que un contacto en línea dice que es “normal.”",
+            "Confía en tu propia sensación de incomodidad más que en lo que un contacto en línea dice que es “normal”.",
             "Deja de responder y cuéntale a un adulto de confianza, con capturas de pantalla si puedes, sobre peticiones incómodas en línea.",
-            "Los adultos de confianza, no otros niños, son las personas correctas para involucrar en una situación como esta.",
+            "Los adultos de confianza, no otros niños, son las personas indicadas para pedir ayuda en una situación como esta.",
             "Los adultos de confianza tienen la experiencia y la capacidad de actuar ante una situación incómoda en línea."
           ]
         }
@@ -1045,7 +1045,7 @@
         "back": "No responder, y mostrarle el mensaje a un adulto."
       },
       {
-        "front": "¿Deberías compartir tu nombre real, escuela, o dirección con amigos solo en línea?",
+        "front": "¿Deberías compartir tu nombre real, tu escuela o tu dirección con amigos que solo conoces en línea?",
         "back": "No — mantén esa información privada."
       },
       {
@@ -1057,7 +1057,7 @@
         "back": "No — es parte de lo que te mantiene seguro."
       },
       {
-        "front": "Alguien en línea te presiona diciendo “todos hacen esto.” ¿Qué debes recordar?",
+        "front": "Alguien en línea te presiona diciendo “todos hacen esto”. ¿Qué debes recordar?",
         "back": "Eso es una táctica de presión, no prueba de que sea realmente seguro."
       },
       {

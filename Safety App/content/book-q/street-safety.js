@@ -79,7 +79,7 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'Alex said, “I’m looking for a clearer spot.”', es: 'Alex dijo: “busco un lugar más despejado.”' },
+            { ok: true, icon: '💬', en: 'Alex said, “I’m putting my phone away and looking for a clearer spot.”', es: 'Alex dijo: “voy a guardar el teléfono y buscar un lugar más despejado.”' },
             { icon: '📱', en: 'The friend said to walk faster.', es: 'El amigo dijo que caminara más rápido.' },
             { icon: '📯', en: 'The truck honked its horn.', es: 'El camión tocó la bocina.' },
           ],
@@ -177,18 +177,18 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
       { kind: 'sequence', look: 3,
         q: { en: 'What happened right after Alex waved?', es: '¿Qué pasó justo después de que Alex saludó con la mano?' },
         choices: [
-          { ok: true, icon: '👋', en: 'The driver looked up and waved back', es: 'El conductor levantó la vista y saludó de vuelta' },
+          { ok: true, icon: '👋', en: 'The driver looked up and waved back', es: 'El conductor levantó la vista y le devolvió el saludo' },
           { icon: '🔴', en: 'The light turned red', es: 'La luz se puso roja' },
           { icon: '🚗', en: 'The driver turned the corner', es: 'El conductor dio la vuelta en la esquina' },
         ],
         hint: { en: 'Good try! The driver stayed stopped.', es: '¡Buen intento! El conductor se quedó detenido.' },
-        why: { en: 'Yes! The driver looked up, waved back, and stayed stopped. Then Alex crossed.', es: '¡Sí! El conductor levantó la vista, saludó de vuelta y se quedó detenido. Luego Alex cruzó.' } },
+        why: { en: 'Yes! The driver looked up, waved back, and stayed stopped. Then Alex crossed.', es: '¡Sí! El conductor levantó la vista, le devolvió el saludo y se quedó detenido. Luego Alex cruzó.' } },
       { kind: 'theme', look: 6,
         q: { en: 'What big idea does this story teach?', es: '¿Qué idea principal enseña este cuento?' },
         choices: [
           { ok: true, icon: '👀', en: 'Things can change fast, so check again and keep watching', es: 'Las cosas pueden cambiar rápido, así que revisa otra vez y sigue observando' },
           { icon: '🚗', en: 'Drivers always see people in crosswalks', es: 'Los conductores siempre ven a la gente en el cruce' },
-          { icon: '🏃', en: 'Crossing alone is faster and better', es: 'Cruzar solo es más rápido y mejor' },
+          { icon: '🏃', en: 'Crossing alone is faster and better', es: 'Cruzar por tu cuenta es más rápido y mejor' },
         ],
         hint: { en: 'Good try! Think about what Alex told the younger sibling to remember.', es: '¡Buen intento! Piensa en lo que Alex debía recordarle al hermano menor.' },
         why: { en: 'Yes! A car can appear in a few seconds, so one more check is always worth it.', es: '¡Sí! Un carro puede aparecer en unos segundos, así que una revisión más siempre vale la pena.' } },

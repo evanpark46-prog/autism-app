@@ -111,7 +111,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "I want to go to that aisle, is that okay?"
+                  "text": "I want to go to that aisle. Is that okay?"
                 }
               ],
               "choices": [
@@ -335,7 +335,7 @@
                   "text": "Run ahead through the crowd toward the music.",
                   "correct": false,
                   "outcome": [
-                    "Alex lets go and runs ahead into the crowd toward the music.",
+                    "Alex runs ahead into the crowd toward the music, without Grandma.",
                     "Within seconds, Alex looks back and Grandma is nowhere in sight.",
                     "Alex can’t see over the people, and Grandma has to ask a security guard to help search."
                   ],
@@ -364,7 +364,7 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "I really want to run to the music, can we walk there together?"
+                  "text": "I really want to run to the music. Can we walk there together?"
                 },
                 {
                   "speaker": "Grandma",
@@ -552,7 +552,7 @@
     }
   },
   "es": {
-    "title": "Quedarme con mi Adulto de Confianza",
+    "title": "Quedarme con mi adulto de confianza",
     "tagline": "Qué hacer para estar seguro y ser fácil de encontrar, dondequiera que vayas.",
     "practicePrompt": "Esta semana, practica con un adulto: elijan un punto de encuentro para el próximo lugar que visiten juntos, como la entrada de la tienda o el bebedero.",
     "story": {
@@ -563,27 +563,27 @@
               "type": "narrative",
               "illustration": "store-balloons",
               "kicker": "Paso 1",
-              "text": "Alex está en el supermercado con Mamá. Alex ve un enorme despliegue de globos al otro lado de la tienda y quiere correr a verlos de inmediato.",
+              "text": "Alex está en el supermercado con Mamá. Alex ve muchos globos gigantes al otro lado de la tienda y quiere correr a verlos de inmediato.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "store-balloons",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex realmente quiere ver los globos. ¿Qué debería hacer Alex primero?",
+              "text": "Alex tiene muchas ganas de ver los globos. ¿Qué debería hacer Alex primero?",
               "choices": [
                 {
                   "text": "Correr allá de inmediato sin decir nada.",
                   "correct": false,
                   "outcome": [
-                    "Alex corre solo a los globos.",
+                    "Alex corre a solas a los globos.",
                     "Mamá se voltea. Alex no está.",
                     "Mamá llama: “¡Alex!” y busca por todos lados."
                   ],
                   "feedback": "Salir corriendo sin avisarle a un adulto significa que no sabrán dónde estás."
                 },
                 {
-                  "text": "Preguntarle primero a Mamá, “¿Podemos ir a ver los globos?”",
+                  "text": "Preguntarle primero a Mamá: “¿Podemos ir a ver los globos?”",
                   "correct": true,
                   "feedback": "¡Sí! Consultar primero con tu adulto de confianza los mantiene juntos y seguros."
                 }
@@ -599,24 +599,24 @@
                 },
                 {
                   "speaker": "Mamá",
-                  "text": "Claro, vamos caminando juntos."
+                  "text": "Claro, vamos caminando para allá, tú y yo."
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber corrido solo.",
+                  "text": "Decir que Alex debería haber corrido allá a solas.",
                   "correct": false,
                   "outcome": [
-                    "Alex corre solo la próxima vez.",
+                    "La próxima vez, Alex sale corriendo a solas.",
                     "Alex ya no puede ver a Mamá.",
-                    "Mamá llama a Alex y lo busca por todos lados."
+                    "Mamá llama a Alex y busca por todos lados."
                   ],
-                  "feedback": "Correr solo podría significar separarse de Mamá."
+                  "feedback": "Correr allá a solas podría hacer que Alex se separe de Mamá."
                 },
                 {
-                  "text": "Decir que preguntar primero y caminar juntos fue la decisión segura.",
+                  "text": "Decir que preguntar primero y caminar con Mamá fue la decisión segura.",
                   "correct": true,
-                  "feedback": "¡Sí! Preguntar primero y quedarse juntos es exactamente correcto."
+                  "feedback": "¡Sí! Preguntar primero y quedarse con Mamá es justo lo correcto."
                 }
               ]
             },
@@ -624,17 +624,17 @@
               "type": "narrative",
               "illustration": "store-together",
               "kicker": "Paso 2",
-              "text": "Caminan juntos hacia los globos. Alex recuerda la regla de Mamá: siempre quedarse donde Mamá pueda ver a Alex.",
+              "text": "Alex y Mamá caminan hacia los globos. Alex recuerda la regla de Mamá: siempre quedarse donde Mamá pueda ver a Alex.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "store-together",
               "kicker": "Una pregunta más",
-              "text": "Alex quiere caminar solo al siguiente pasillo por un segundo. ¿Qué es más seguro?",
+              "text": "Alex quiere ir a solas al siguiente pasillo por un segundo. ¿Qué es más seguro?",
               "choices": [
                 {
-                  "text": "Avisarle primero a Mamá, “voy a ese pasillo”, y esperar un sí.",
+                  "text": "Avisarle primero a Mamá: “Voy a ese pasillo”, y esperar a que diga que sí.",
                   "correct": true,
                   "feedback": "¡Sí! Avisar primero, aunque sea rápido, siempre es la opción segura."
                 },
@@ -643,10 +643,10 @@
                   "correct": false,
                   "outcome": [
                     "Alex camina al siguiente pasillo.",
-                    "Mamá mira y no ve a Alex.",
+                    "Mamá levanta la vista y no ve a Alex.",
                     "Mamá llama a Alex y revisa todos los pasillos."
                   ],
-                  "feedback": "Incluso un viaje rápido debe avisarse primero — un segundo es suficiente para separarse."
+                  "feedback": "Aunque sea por un momentito, hay que avisar primero — un segundo basta para separarse."
                 }
               ]
             },
@@ -677,7 +677,7 @@
                 {
                   "text": "Decir que avisarle primero a Mamá fue la decisión segura.",
                   "correct": true,
-                  "feedback": "¡Sí! Avisarle primero a Mamá fue exactamente correcto."
+                  "feedback": "¡Sí! Avisarle primero a Mamá fue justo lo correcto."
                 }
               ],
               "replySpeaker": "Mamá"
@@ -706,7 +706,7 @@
           "recap": [
             "Siempre avisa a tu adulto de confianza antes de ir a algún lugar, aunque esté cerca.",
             "Quedarte donde tu adulto de confianza pueda verte los mantiene seguros a ambos.",
-            "Incluso un viaje “rápido” solo puede llevar a separarse.",
+            "Incluso alejarte “un momentito” a solas puede hacer que te separes.",
             "Decirle a tu adulto de confianza adónde vas siempre es la decisión correcta.",
             "Un adulto de confianza es alguien a cargo de mantenerte seguro."
           ]
@@ -734,7 +734,7 @@
                     "Los árboles se hacen más tupidos, y Alex ya no puede ver el parque.",
                     "Papá no sabe adónde fue Alex, así que busca por todo el parque."
                   ],
-                  "feedback": "Explorar solo, aunque sea algo emocionante, puede alejarte de la vista de tu adulto de confianza."
+                  "feedback": "Explorar a solas, aunque sea un lugar emocionante, puede alejarte de la vista de tu adulto de confianza."
                 },
                 {
                   "text": "Detenerse, mirar alrededor y encontrar a Papá antes de ir a cualquier lado.",
@@ -758,19 +758,19 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber ido solo por el sendero.",
+                  "text": "Decir que Alex debería haber ido a solas por el sendero.",
                   "correct": false,
                   "outcome": [
-                    "Alex va solo por el sendero la próxima vez.",
+                    "La próxima vez, Alex va a solas por el sendero.",
                     "Papá mira por todo el parque y no ve a Alex por ningún lado.",
-                    "Papá llama a Alex una y otra vez, pero Alex está muy lejos para oírlo."
+                    "Papá llama a Alex una y otra vez, pero Alex está demasiado lejos y no lo oye."
                   ],
-                  "feedback": "Ir solo podría significar separarse de Papá."
+                  "feedback": "Ir a solas podría hacer que Alex se separe de Papá."
                 },
                 {
                   "text": "Decir que detenerse y preguntarle primero a Papá fue la decisión segura.",
                   "correct": true,
-                  "feedback": "¡Sí! Detenerse y preguntar primero fue exactamente correcto."
+                  "feedback": "¡Sí! Detenerse y preguntar primero fue justo lo correcto."
                 }
               ]
             },
@@ -785,7 +785,7 @@
               "type": "decision",
               "illustration": "park-together",
               "kicker": "Una pregunta más",
-              "text": "Si Alex mira hacia arriba y no puede encontrar a Papá, ¿qué es lo más seguro?",
+              "text": "Si Alex levanta la vista y no encuentra a Papá, ¿qué es lo más seguro?",
               "choices": [
                 {
                   "text": "Seguir caminando para intentar encontrar a Papá.",
@@ -826,12 +826,12 @@
                     "Alex va por un lado mientras Papá va por el otro.",
                     "Siguen sin encontrarse hasta que un trabajador del parque los ayuda a reunirse."
                   ],
-                  "feedback": "Moverse para buscar hace que sea más difícil ser encontrado."
+                  "feedback": "Moverse para buscar hace más difícil que te encuentren."
                 },
                 {
-                  "text": "Decir que quedarse quieto fue exactamente la decisión correcta.",
+                  "text": "Decir que quedarse en el mismo lugar fue justo la decisión correcta.",
                   "correct": true,
-                  "feedback": "¡Sí! Quedarse quieto fue exactamente la decisión correcta."
+                  "feedback": "¡Sí! Quedarse en el mismo lugar fue justo lo correcto."
                 }
               ],
               "replySpeaker": "Papá"
@@ -847,7 +847,7 @@
                   "right": "Lo más seguro si no encuentras a tu adulto de confianza"
                 },
                 {
-                  "left": "Explorar solo",
+                  "left": "Explorar a solas",
                   "right": "Algo para consultar con tu adulto de confianza antes de hacerlo"
                 },
                 {
@@ -860,9 +860,9 @@
           "recap": [
             "Si no puedes ver a tu adulto de confianza, detente y quédate justo donde estás.",
             "Caminar para buscar puede alejarte todavía más.",
-            "Quedarte en un solo lugar hace que sea mucho más fácil ser encontrado.",
+            "Quedarte en un solo lugar hace mucho más fácil que te encuentren.",
             "Siempre consulta con tu adulto de confianza antes de explorar algo nuevo.",
-            "Las cosas emocionantes también vale la pena consultarlas primero."
+            "Aunque algo sea emocionante, vale la pena consultarlo primero."
           ]
         },
         {
@@ -884,16 +884,16 @@
                   "text": "Correr entre la multitud hacia la música.",
                   "correct": false,
                   "outcome": [
-                    "Alex se suelta y corre entre la multitud hacia la música.",
+                    "Alex corre entre la multitud hacia la música, sin la Abuela.",
                     "En segundos, Alex mira hacia atrás y no ve a la Abuela por ningún lado.",
                     "Alex no puede ver por encima de la gente, y la Abuela tiene que pedirle a un guardia que la ayude a buscar."
                   ],
                   "feedback": "En un lugar lleno de gente, correr puede hacer que te pierdas en segundos — el impulso de ir es fuerte, pero detenerte te mantiene seguro."
                 },
                 {
-                  "text": "Respirar, sujetar la mano de la Abuela, y pedir ir caminando juntos.",
+                  "text": "Respirar, tomar la mano de la Abuela y pedirle ir caminando con ella.",
                   "correct": true,
-                  "feedback": "¡Sí! Reconocer el impulso, respirar, y pedir ir juntos es exactamente cómo manejar un impulso fuerte de salir corriendo."
+                  "feedback": "¡Sí! Reconocer el impulso, respirar y pedirle a la Abuela ir con ella es justo la forma de manejar un impulso fuerte de salir corriendo."
                 },
                 {
                   "text": "Gritarle a todos que se muevan.",
@@ -903,7 +903,7 @@
                     "La gente se queda mirando y algunos se molestan, pero la multitud casi no se mueve.",
                     "Alex todavía no le ha dicho a la Abuela qué pasa, así que siguen atorados en el mismo lugar."
                   ],
-                  "feedback": "Eso no resuelve el problema real — detenerse y pedir ir juntos sí lo hace."
+                  "feedback": "Eso no resuelve el problema real — detenerse y pedirle a la Abuela ir con ella sí lo resuelve."
                 }
               ]
             },
@@ -913,11 +913,11 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "Realmente quiero correr hacia la música, ¿podemos ir caminando juntos?"
+                  "text": "Tengo muchas ganas de correr hacia la música. ¿Podemos ir caminando tú y yo?"
                 },
                 {
                   "speaker": "Abuela",
-                  "text": "Sí, tomémonos de las manos y vayamos juntos."
+                  "text": "Sí, vamos de la mano, tú y yo."
                 }
               ],
               "choices": [
@@ -927,14 +927,14 @@
                   "outcome": [
                     "Alex decide que cuando el impulso es fuerte, está bien correr.",
                     "En el siguiente lugar lleno de gente, Alex sale corriendo antes de que la Abuela pueda decir algo.",
-                    "La Abuela pierde de vista a Alex y tiene que pedirle a la gente cerca que la ayude a buscar."
+                    "La Abuela pierde de vista a Alex y tiene que pedirle a la gente que está cerca que la ayude a buscar."
                   ],
                   "feedback": "Correr, incluso con un impulso fuerte, puede llevar a perderse en una multitud."
                 },
                 {
-                  "text": "Decir que detenerse y pedir ir juntos fue la decisión segura.",
+                  "text": "Decir que detenerse y pedirle a la Abuela ir con ella fue la decisión segura.",
                   "correct": true,
-                  "feedback": "¡Sí! Detenerse y pedir ir juntos fue exactamente correcto."
+                  "feedback": "¡Sí! Detenerse y pedirle a la Abuela ir con ella fue justo lo correcto."
                 }
               ]
             },
@@ -942,7 +942,7 @@
               "type": "narrative",
               "illustration": "fair-separated",
               "kicker": "Paso 2",
-              "text": "Se separan por un momento cerca de un puesto de comida. Alex recuerda el plan de la familia: detenerse, quedarse, y buscar un ayudante seguro.",
+              "text": "Se separan por un momento cerca de un puesto de comida. Alex recuerda el plan de la familia: detenerse, quedarse y buscar un ayudante seguro.",
               "cta": "story_next"
             },
             {
@@ -959,12 +959,12 @@
                     "La persona no sabe qué hacer y le dice a Alex que vaya a buscar por los juegos mecánicos.",
                     "Alex camina más lejos del puesto de comida, lejos de donde la Abuela está buscando."
                   ],
-                  "feedback": "No todos los que están cerca son ayudantes seguros — busca un uniforme, un gafete, o alguien con sus propios hijos."
+                  "feedback": "No todos los que están cerca son ayudantes seguros — busca un uniforme, un gafete o a alguien con sus propios hijos."
                 },
                 {
-                  "text": "Un trabajador con uniforme o gafete, o un padre con sus propios hijos cerca.",
+                  "text": "Un trabajador con uniforme o gafete, o una mamá o un papá con sus hijos cerca.",
                   "correct": true,
-                  "feedback": "¡Sí! Los trabajadores y los padres con hijos son buenos ayudantes seguros para pedir ayuda a encontrar a tu familia."
+                  "feedback": "¡Sí! Los trabajadores y los padres con hijos son buenos ayudantes seguros para pedirles que te ayuden a encontrar a tu familia."
                 }
               ]
             },
@@ -990,12 +990,12 @@
                     "Alex camina entre los puestos, pero todas las caras en la multitud son desconocidas.",
                     "La Abuela busca cerca del puesto de comida, y Alex se aleja cada vez más."
                   ],
-                  "feedback": "Vagar solo hace que sea más difícil ser encontrado — pedir ayuda a un ayudante seguro es mucho mejor."
+                  "feedback": "Vagar a solas hace más difícil que te encuentren — pedirle ayuda a un ayudante seguro es mucho mejor."
                 },
                 {
                   "text": "Decir que avisarle a un ayudante seguro de inmediato fue la decisión correcta.",
                   "correct": true,
-                  "feedback": "¡Sí! Avisarle a un ayudante seguro de inmediato fue exactamente correcto."
+                  "feedback": "¡Sí! Avisarle a un ayudante seguro de inmediato fue justo lo correcto."
                 }
               ],
               "replySpeaker": "Ayudante"
@@ -1006,25 +1006,25 @@
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
                 "Alex sintió un fuerte impulso de correr hacia la música.",
-                "Alex se detuvo y pidió caminar allá con la Abuela en su lugar.",
+                "Alex se detuvo y, en vez de correr, pidió ir caminando con la Abuela.",
                 "Se separaron por un momento cerca del puesto de comida."
               ],
               "text": "Un trabajador está ayudando a Alex a buscar a la Abuela. ¿Qué debería recordar hacer Alex todo el tiempo?",
               "choices": [
                 {
-                  "text": "Alejarse del trabajador para seguir buscando solo.",
+                  "text": "Alejarse del trabajador para seguir buscando a solas.",
                   "correct": false,
                   "outcome": [
-                    "Alex se aleja del trabajador para seguir buscando solo.",
+                    "Alex se aleja del trabajador para seguir buscando a solas.",
                     "La Abuela llega donde está el trabajador justo después de que Alex se fue.",
                     "Ahora el trabajador, la Abuela y Alex están separados otra vez, y encontrarse toma mucho más tiempo."
                   ],
                   "feedback": "Alejarse del ayudante hace que sea mucho más difícil que todos se encuentren."
                 },
                 {
-                  "text": "Quedarse justo con el trabajador y responder sus preguntas hasta encontrar a la Abuela.",
+                  "text": "Quedarse con el trabajador y responder sus preguntas hasta que encuentren a la Abuela.",
                   "correct": true,
-                  "feedback": "¡Sí! Quedarse con el ayudante seguro hasta encontrar a tu familia es exactamente correcto."
+                  "feedback": "¡Sí! Quedarse con el ayudante seguro hasta encontrar a tu familia es justo lo correcto."
                 }
               ]
             }
@@ -1032,7 +1032,7 @@
           "recap": [
             "Un impulso fuerte de correr hacia algo emocionante se puede pausar con una respiración y un plan.",
             "Pedir ir a algún lugar juntos siempre es más seguro que correr adelante.",
-            "Si te separas en una multitud, detente, quédate, y busca un ayudante seguro.",
+            "Si te separas en una multitud, detente, quédate y busca un ayudante seguro.",
             "Los trabajadores con uniforme o los padres con hijos cerca son buenos ayudantes seguros para pedir ayuda.",
             "Quedarte con un ayudante seguro hasta encontrar a tu familia es la decisión más segura."
           ]
@@ -1042,15 +1042,15 @@
     "flashcards": [
       {
         "front": "Quieres correr hacia algo emocionante que está lejos. ¿Qué debes hacer primero?",
-        "back": "Detenerte, respirar, y pedirle a tu adulto de confianza ir juntos."
+        "back": "Detenerte, respirar y pedirle a tu adulto de confianza ir juntos."
       },
       {
-        "front": "Miras hacia arriba y no puedes ver a tu adulto de confianza. ¿Qué es lo más seguro?",
+        "front": "Levantas la vista y no puedes ver a tu adulto de confianza. ¿Qué es lo más seguro?",
         "back": "Detenerte justo donde estás y quedarte ahí."
       },
       {
         "front": "¿Quién es un buen ayudante seguro para pedir ayuda si te pierdes en una multitud?",
-        "back": "Un trabajador con uniforme o gafete, o un padre con hijos cerca."
+        "back": "Un trabajador con uniforme o gafete, o una mamá o un papá con sus hijos cerca."
       },
       {
         "front": "¿Está bien explorar un lugar nuevo sin avisar primero?",

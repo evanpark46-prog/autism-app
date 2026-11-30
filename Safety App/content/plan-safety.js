@@ -157,7 +157,7 @@
           "recap": [
             "Always ask permission before going somewhere, even a quick change of plans.",
             "Tell your grown-up where you’ll be (the Location).",
-            "Share who else will be there and a phone number, if there’s an adult at that location.",
+            "Share who else will be there and the phone number of a grown-up at that place.",
             "This helps your grown-up know how to find or reach you.",
             "Asking permission first means your grown-up knows before you go, not after."
           ]
@@ -577,8 +577,8 @@
                   "correct": false,
                   "outcome": [
                     "Alex va a la casa del amigo.",
-                    "El adulto de Alex viene a buscarlo.",
-                    "Alex no está. El adulto lo busca por todos lados."
+                    "El adulto de Alex viene a buscar a Alex.",
+                    "Alex no está. El adulto busca a Alex por todos lados."
                   ],
                   "feedback": "Ir a algún lugar sin preguntar primero significa que tu adulto no sabe dónde estás — siempre pide permiso antes de cambiar de planes."
                 },
@@ -608,8 +608,8 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que puede ir sin avisar.",
-                    "La próxima vez, Alex se va sin decir.",
-                    "El adulto de Alex no puede encontrarlo."
+                    "La próxima vez, Alex se va sin decir nada.",
+                    "El adulto de Alex no puede encontrar a Alex."
                   ],
                   "feedback": "Ir sin decirle al adulto significa que no sabría dónde encontrar a Alex."
                 },
@@ -634,9 +634,9 @@
               "text": "¿Por qué un adulto quiere saber dónde estarás y quién más estará ahí?",
               "choices": [
                 {
-                  "text": "Para saber cómo encontrarte o contactarte si lo necesitan.",
+                  "text": "Para saber cómo encontrarte o contactarte si lo necesita.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esa información ayuda a tu adulto a mantenerte seguro y contactarte si es necesario."
+                  "feedback": "¡Así es! Esa información ayuda a tu adulto a cuidarte y a contactarte si es necesario."
                 },
                 {
                   "text": "Solo porque le gusta hacer muchas preguntas.",
@@ -677,7 +677,7 @@
                 {
                   "text": "Decir que les ayuda a encontrarte o contactarte si lo necesitan.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esa es la razón real por la que esos detalles importan."
+                  "feedback": "¡Así es! Esa es la razón real por la que esos detalles importan."
                 }
               ],
               "replySpeaker": "Adulto"
@@ -706,7 +706,7 @@
           "recap": [
             "Siempre pide permiso antes de ir a algún lugar, incluso un cambio rápido de planes.",
             "Dile a tu adulto dónde estarás (el Lugar).",
-            "Comparte quién más estará ahí y un número de teléfono, si hay un adulto en ese lugar.",
+            "Comparte quién más estará ahí y el número de teléfono de un adulto en ese lugar.",
             "Esto ayuda a tu adulto a saber cómo encontrarte o contactarte.",
             "Pedir permiso primero significa que tu adulto lo sabe antes de que vayas, no después."
           ]
@@ -717,7 +717,7 @@
               "type": "narrative",
               "illustration": "plan-before",
               "kicker": "Paso 1",
-              "text": "Invitan a Alex a ir directo de la escuela a la casa de un nuevo amigo donde Alex nunca ha estado, y el padre del amigo manejará.",
+              "text": "Invitan a Alex a ir directo de la escuela a la casa de un nuevo amigo donde Alex nunca ha estado, y la mamá del amigo va a manejar.",
               "cta": "story_next"
             },
             {
@@ -731,15 +731,15 @@
                   "correct": false,
                   "outcome": [
                     "Alex sube al carro con el amigo y se va.",
-                    "En casa, el padre de Alex espera y se pregunta por qué Alex no ha vuelto de la escuela.",
-                    "Nadie sabe dónde está Alex, así que su padre empieza a llamar a la escuela y a otras familias."
+                    "En casa, la mamá o el papá de Alex espera y se pregunta por qué Alex no ha vuelto de la escuela.",
+                    "Nadie sabe dónde está Alex, así que su mamá o papá empieza a llamar a la escuela y a otras familias."
                   ],
                   "feedback": "Aunque el amigo sea agradable, ir a un lugar completamente nuevo con un conductor nuevo necesita el permiso de un adulto y algunos detalles primero."
                 },
                 {
-                  "text": "Llamar a un padre para pedir permiso, y compartir la dirección, el nombre del conductor, y cuándo Alex será recogido o volverá a casa.",
+                  "text": "Llamar a mamá o papá para pedir permiso, y compartir la dirección, el nombre de quien maneja, y cuándo van a recoger a Alex o a qué hora volverá a casa.",
                   "correct": true,
-                  "feedback": "Sí — el permiso, el lugar (dirección), quién está involucrado (el nombre del conductor), y un plan para volver a casa son exactamente los detalles correctos para compartir."
+                  "feedback": "Sí — el permiso, el lugar (dirección), quién está involucrado (el nombre de quien maneja), y un plan para volver a casa son exactamente los detalles correctos para compartir."
                 }
               ]
             },
@@ -748,7 +748,7 @@
               "illustration": "plan-before",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Mamá o papá",
                   "text": "¿Cuál es la dirección, y quién maneja?"
                 },
                 {
@@ -762,15 +762,15 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que compartir los detalles no hace falta.",
-                    "La próxima vez, Alex va a un lugar nuevo sin dar la dirección ni el nombre del conductor.",
-                    "Cuando los planes cambian, el padre de Alex no tiene forma de encontrarlo o contactarlo."
+                    "La próxima vez, Alex va a un lugar nuevo sin dar la dirección ni el nombre de quien maneja.",
+                    "Cuando los planes cambian, la mamá o el papá de Alex no tiene forma de encontrar o contactar a Alex."
                   ],
                   "feedback": "Compartir esos detalles es exactamente lo que hace este plan seguro."
                 },
                 {
-                  "text": "Decir que compartir la dirección y el nombre del conductor fue exactamente correcto.",
+                  "text": "Decir que compartir la dirección y el nombre de quien maneja fue lo correcto.",
                   "correct": true,
-                  "feedback": "Sí — esa es exactamente la información que un padre necesita antes de decir que sí."
+                  "feedback": "Sí — esa es exactamente la información que mamá o papá necesita antes de decir que sí."
                 }
               ]
             },
@@ -778,7 +778,7 @@
               "type": "narrative",
               "illustration": "plan-safe",
               "kicker": "Paso 2",
-              "text": "El padre de Alex dice que sí después de obtener esos detalles, y todos tienen un plan claro para la hora de recogida.",
+              "text": "La mamá o el papá de Alex dice que sí después de tener esos detalles, y todos tienen un plan claro para la hora de recogida.",
               "cta": "story_next"
             },
             {
@@ -788,7 +788,7 @@
               "text": "P.L.A.N. significa Permiso, Lugar, Actividad, y Nombres/Números. ¿Por qué es útil revisar los cuatro antes de ir a un lugar nuevo?",
               "choices": [
                 {
-                  "text": "Porque cada parte cubre algo diferente que tu adulto necesita saber para mantenerte seguro.",
+                  "text": "Porque cada parte cubre algo diferente que tu adulto necesita saber para cuidarte.",
                   "correct": true,
                   "feedback": "Exactamente — Permiso, Lugar, Actividad, y Nombres/Números juntos le dan a tu adulto el panorama completo."
                 },
@@ -798,9 +798,9 @@
                   "outcome": [
                     "Alex cree que P.L.A.N. es solo una palabra divertida sin uso real.",
                     "Alex solo pide permiso y olvida el lugar, la actividad y los números de teléfono.",
-                    "Después, el padre de Alex necesita contactarlo pero no sabe dónde está ni a quién llamar."
+                    "Después, la mamá o el papá de Alex necesita contactar a Alex pero no sabe dónde está ni a quién llamar."
                   ],
-                  "feedback": "Es más que solo una palabra fácil de recordar — cada letra representa una pieza real e importante de información de seguridad."
+                  "feedback": "Es más que solo una palabra fácil de recordar — cada letra representa un dato real e importante para tu seguridad."
                 }
               ]
             },
@@ -809,7 +809,7 @@
               "illustration": "plan-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Mamá o papá",
                   "text": "Qué bueno que también acordamos la hora de recogida."
                 },
                 {
@@ -826,15 +826,15 @@
                     "Alex revisa una parte y se salta las demás, como la hora de recogida.",
                     "Nadie llega a la hora correcta, y Alex espera sin saber qué va a pasar."
                   ],
-                  "feedback": "Cada letra en realidad representa una pieza real e importante de información."
+                  "feedback": "Cada letra en realidad representa un dato real e importante."
                 },
                 {
                   "text": "Decir que cada parte cubre algo diferente que tu adulto necesita saber.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — juntas, las cuatro partes dan el panorama completo."
+                  "feedback": "¡Así es! Juntas, las cuatro partes dan el panorama completo."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá o papá"
             },
             {
               "type": "matching",
@@ -871,7 +871,7 @@
               "type": "narrative",
               "illustration": "plan-before",
               "kicker": "Paso 1",
-              "text": "Un chat de grupo está haciendo planes de último momento para reunirse en un lugar nuevo después de un partido, y todos los demás en el grupo parecen ir a ir sin consultar primero con sus papás.",
+              "text": "Un chat de grupo está haciendo planes de último momento para reunirse en un lugar nuevo después de un partido, y todos los demás en el grupo parecen ir sin consultar primero con sus papás.",
               "cta": "story_next"
             },
             {
@@ -891,19 +891,19 @@
                   "feedback": "Aunque se sienta incómodo comparado con el grupo, avisarle a un adulto de confianza sobre un plan nuevo de último momento sigue siendo la opción más segura."
                 },
                 {
-                  "text": "Enviarle rápidamente un mensaje a un padre con el Lugar, quién va, y el plan para volver a casa, y esperar un sí antes de ir.",
+                  "text": "Enviarle rápidamente un mensaje a su mamá o papá con el Lugar, quién va, y el plan para volver a casa, y esperar un sí antes de ir.",
                   "correct": true,
-                  "feedback": "Sí — incluso un mensaje rápido cubriendo los detalles clave del P.L.A.N., y esperar un sí, es exactamente la acción responsable."
+                  "feedback": "Sí — enviar un mensaje rápido con los detalles clave del P.L.A.N. y esperar un sí es exactamente lo responsable."
                 },
                 {
-                  "text": "Ir, y solo mencionarlo a un padre la próxima vez que Alex lo vea.",
+                  "text": "Ir, y contárselo a mamá o papá la próxima vez que Alex los vea.",
                   "correct": false,
                   "outcome": [
-                    "Alex va, pensando mencionárselo a un padre en algún momento después.",
-                    "Mientras tanto, el padre de Alex le escribe y lo llama para preguntar dónde está después del partido, pero Alex no lo nota por el ruido.",
-                    "El padre de Alex pasa la noche llamando y buscándolo, y la próxima salida va a ser mucho más difícil de conseguir permiso."
+                    "Alex va, pensando contárselo a mamá o papá más tarde.",
+                    "Mientras tanto, la mamá o el papá de Alex le escribe y le llama para preguntar dónde está después del partido, pero Alex no se da cuenta por el ruido.",
+                    "La mamá o el papá de Alex pasa la noche llamando a otras familias y buscando a Alex, y la próxima vez va a ser mucho más difícil conseguir permiso para salir."
                   ],
-                  "feedback": "Mencionarlo después significa que tu padre no sabe realmente dónde estás durante el tiempo que estás ahí — preguntar primero, aunque sea rápido, importa."
+                  "feedback": "Contarlo después significa que tu mamá o papá no sabe realmente dónde estás mientras estás ahí — preguntar primero, aunque sea rápido, importa."
                 }
               ]
             },
@@ -929,7 +929,7 @@
                     "La próxima vez que el grupo sale, Alex no avisa para encajar.",
                     "Alex termina en un lugar que ningún adulto de confianza conoce, sin plan de respaldo si algo sale mal."
                   ],
-                  "feedback": "Sentirse poco cool no supera el valor de avisar rápido — enviar el mensaje primero fue correcto."
+                  "feedback": "Sentirse poco cool importa menos que avisar rápido — enviar el mensaje primero fue lo correcto."
                 },
                 {
                   "text": "Decir que avisar rápido primero fue la decisión responsable.",
@@ -949,10 +949,10 @@
               "type": "decision",
               "illustration": "plan-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué puede ser más difícil mantener un buen hábito de P.L.A.N. a medida que creces, aunque sigue importando?",
+              "text": "¿Por qué puede ser más difícil mantener un buen hábito de P.L.A.N. a medida que creces, aunque siga importando?",
               "choices": [
                 {
-                  "text": "Porque los planes se vuelven más espontáneos y la presión social para “simplemente ir” se hace más fuerte, aunque el valor de seguridad no cambie.",
+                  "text": "Porque los planes se vuelven más espontáneos y la presión social para “simplemente ir” se hace más fuerte, aunque avisar siga siendo igual de importante para tu seguridad.",
                   "correct": true,
                   "feedback": "Exactamente — las situaciones se vuelven más espontáneas y la presión social aumenta, pero las razones para avisar son igual de reales."
                 },
@@ -961,7 +961,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que P.L.A.N. dejó de importar después de la primaria.",
-                    "Alex empieza a hacer planes con amigos sin avisarle nunca a un padre.",
+                    "Alex empieza a hacer planes con amigos sin avisarles nunca a sus papás.",
                     "Cuando pasa algo inesperado, nadie en casa sabe dónde está Alex, y la confianza en casa se debilita."
                   ],
                   "feedback": "P.L.A.N. importa a cualquier edad — los detalles pueden verse un poco diferentes (un mensaje rápido en lugar de una conversación larga), pero avisar sigue valiendo la pena."
@@ -973,8 +973,8 @@
               "illustration": "plan-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
-                  "text": "Gracias por el mensaje rápido — diviértete, y estás en casa a las 8."
+                  "speaker": "Mamá o papá",
+                  "text": "Gracias por el mensaje rápido — diviértete, y llega a casa antes de las 8."
                 },
                 {
                   "speaker": "Alex",
@@ -995,10 +995,10 @@
                 {
                   "text": "Decir que P.L.A.N. sigue importando, solo que ahora puede verse como un mensaje rápido.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — el formato cambia, pero avisar sigue importando."
+                  "feedback": "¡Así es! El formato cambia, pero avisar sigue importando."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá o papá"
             },
             {
               "type": "sequence",
@@ -1006,35 +1006,35 @@
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
                 "Un chat de grupo hacía planes de último momento para reunirse en un lugar nuevo después de un partido.",
-                "Alex le envió rápido un mensaje a un padre con el Lugar, quién iba, y el plan para volver a casa.",
+                "Alex le envió rápido un mensaje a su mamá con el Lugar, quién iba, y el plan para volver a casa.",
                 "Alex recibió un sí y fue con un plan claro."
               ],
               "text": "Un amigo después dice que avisar primero no sirve de nada porque los papás siempre dicen que sí de todos modos. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Si un padre normalmente dice que sí, avisar primero en realidad no importa.",
+                  "text": "Si mamá o papá normalmente dice que sí, avisar primero en realidad no importa.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que avisar no importa porque la respuesta casi siempre es sí.",
                     "Una noche, Alex no envía el mensaje y va con amigos a un lugar nuevo.",
-                    "Aunque la respuesta habría sido sí, el padre de Alex no tiene idea de dónde está Alex si algo pasa."
+                    "Aunque la respuesta habría sido sí, la mamá o el papá de Alex no tiene idea de dónde está Alex si algo pasa."
                   ],
-                  "feedback": "La respuesta no es el punto — avisar es lo que le permite a tu adulto saber dónde estás."
+                  "feedback": "Lo importante no es la respuesta — avisar es lo que le permite a tu adulto saber dónde estás."
                 },
                 {
                   "text": "Avisar importa sin importar la respuesta, porque es lo que le permite a tu adulto saber dónde estás.",
                   "correct": true,
-                  "feedback": "Exactamente — el valor de seguridad de avisar no cambia solo porque la respuesta suele ser sí."
+                  "feedback": "Exactamente — avisar es igual de importante para tu seguridad, aunque la respuesta suela ser sí."
                 }
               ]
             }
           ],
           "recap": [
-            "Incluso los planes rápidos y de último momento merecen avisarle rápido a un adulto de confianza.",
+            "Incluso con planes rápidos y de último momento, vale la pena avisarle rápido a un adulto de confianza.",
             "Un mensaje que cubra el Lugar, quién va, y una hora de regreso cuenta como un P.L.A.N. real.",
             "La presión social para “simplemente ir” no hace que avisar sea menos importante.",
             "P.L.A.N. sigue importando a medida que creces — solo puede verse como un mensaje rápido en lugar de una conversación larga.",
-            "El valor de seguridad de avisar se mantiene igual, sin importar la presión social."
+            "Avisar es igual de importante para tu seguridad, sin importar la presión social."
           ]
         }
       ]
@@ -1054,11 +1054,11 @@
       },
       {
         "front": "¿Está bien saltarte pedir permiso si un plan se siente de último momento?",
-        "back": "No — incluso los planes rápidos merecen avisarle pronto a un adulto de confianza."
+        "back": "No — incluso con planes rápidos, vale la pena avisarle pronto a un adulto de confianza."
       },
       {
         "front": "¿Qué cuenta como un buen aviso de P.L.A.N. cuando eres mayor?",
-        "back": "Un mensaje rápido cubriendo el lugar, quién va, y una hora de regreso."
+        "back": "Un mensaje rápido con el lugar, quién va, y una hora de regreso."
       },
       {
         "front": "¿Deja de importar P.L.A.N. cuando eres mayor?",
@@ -1085,7 +1085,7 @@
         },
         {
           "time": 55,
-          "question": "Todos en un chat de grupo van a un lugar nuevo sin preguntarle a sus papás. ¿Qué debería hacer el personaje?",
+          "question": "Todos en un chat de grupo van a un lugar nuevo sin preguntarles a sus papás. ¿Qué debería hacer el personaje?",
           "choices": [
             {
               "text": "Avisarle rápidamente a un adulto de confianza primero.",

@@ -323,7 +323,7 @@
             "All forms of bullying are worth telling a trusted adult about.",
             "Finding kind friends who include you matters, alongside telling an adult.",
             "Excluding someone back doesn’t solve the problem — it just continues an unkind cycle.",
-            "Excluding someone back continues the cycle instead of ending it."
+            "A school counselor can step in and help when kids leave you out on purpose."
           ]
         },
         {
@@ -593,7 +593,7 @@
                   "feedback": "Esperar que se detenga usualmente no funciona — contarle a un adulto de confianza le da a la situación una oportunidad real de cambiar."
                 },
                 {
-                  "text": "Decir, “Basta, eso no es amable,” y contarle a un adulto de confianza, como un maestro o padre.",
+                  "text": "Decir: “Basta, eso no es amable”, y contarle a un adulto de confianza, como tu maestra, tu mamá o tu papá.",
                   "correct": true,
                   "feedback": "¡Sí! Decir que no está bien, y contarle a un adulto de confianza, es exactamente la respuesta correcta al acoso."
                 }
@@ -605,7 +605,7 @@
               "lines": [
                 {
                   "speaker": "Niño más grande",
-                  "text": "Eres tan tonto, ja ja."
+                  "text": "No sabes nada, ja ja."
                 },
                 {
                   "speaker": "Alex",
@@ -617,14 +617,14 @@
                   "text": "Decir que Alex debería haberlo ignorado y no decir nada.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado y lo ignora.",
+                    "Alex no dice nada y lo ignora.",
                     "El niño más grande se ríe y lo dice más fuerte.",
                     "La maestra no se entera, así que pasa otra vez al día siguiente."
                   ],
                   "feedback": "Ignorarlo usualmente no hace que el acoso se detenga — hablar y contarle a la maestra fue lo correcto."
                 },
                 {
-                  "text": "Decir que decirle al acosador que se detenga y contarle a la maestra fue lo correcto.",
+                  "text": "Decir que pedirle al acosador que pare y contarle a la maestra fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta al acoso."
                 }
@@ -641,7 +641,7 @@
               "type": "decision",
               "illustration": "bully-help",
               "kicker": "Una pregunta más",
-              "text": "¿Es culpa de Alex si otra persona decide acosarlo?",
+              "text": "¿Es culpa de Alex si otra persona decide acosar a Alex?",
               "choices": [
                 {
                   "text": "No — el acoso nunca es culpa de la persona que lo sufre.",
@@ -680,7 +680,7 @@
                   "outcome": [
                     "Alex cree que se merecía los apodos.",
                     "Alex no le cuenta nada a la maestra.",
-                    "Alex deja de jugar y se queda solo en el recreo."
+                    "Alex deja de jugar y pasa el recreo a solas."
                   ],
                   "feedback": "Eso no es cierto — el acoso nunca es culpa de la persona que lo sufre."
                 },
@@ -716,8 +716,8 @@
           "recap": [
             "El acoso escolar es cuando alguien es cruel a propósito, una y otra vez.",
             "Nunca es tu culpa si alguien te acosa.",
-            "Cuéntale a un adulto de confianza, como un maestro o padre.",
-            "Mereces sentirte seguro en la escuela y en todos lados.",
+            "Cuéntale a un adulto de confianza, como tu maestra, tu mamá o tu papá.",
+            "Mereces sentirte a salvo en la escuela y en todos lados.",
             "Los adultos de confianza pueden intervenir de verdad y cambiar una situación de acoso."
           ]
         },
@@ -749,7 +749,7 @@
                 {
                   "text": "Contarle a un adulto de confianza sobre el patrón, y pasar tiempo con otros amigos que sí incluyan a Alex.",
                   "correct": true,
-                  "feedback": "Sí — contarle a un adulto de confianza, y encontrar otros amigos que te trata bien, son ambas respuestas fuertes a la exclusión social."
+                  "feedback": "Sí — contarle a un adulto de confianza, y encontrar otros amigos que te traten bien, son ambas respuestas fuertes a la exclusión social."
                 },
                 {
                   "text": "Empezar a excluirlos también para desquitarse.",
@@ -778,11 +778,11 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería intentar forzar su entrada al grupo en su lugar.",
+                  "text": "Decir que Alex debería intentar forzar su entrada al grupo en vez de eso.",
                   "correct": false,
                   "outcome": [
                     "Alex no le cuenta al consejero y trata de forzar su entrada al grupo.",
-                    "El grupo le dice: “Vete,” frente a todos.",
+                    "El grupo le dice “Vete” frente a todos.",
                     "El consejero nunca se entera, así que los susurros siguen todos los días."
                   ],
                   "feedback": "Forzar su entrada usualmente no resuelve nada — contarle al consejero fue la mejor decisión."
@@ -808,7 +808,7 @@
               "text": "¿Es dejar a alguien fuera a propósito, una y otra vez, una forma de acoso, aunque no haya apodos ni golpes?",
               "choices": [
                 {
-                  "text": "Sí — el acoso puede ser físico, verbal, o social (como la exclusión), y todas las formas valen la pena contárselas a un adulto.",
+                  "text": "Sí — el acoso puede ser físico, verbal o social (como la exclusión), y vale la pena contarle a un adulto sobre cualquiera de esas formas.",
                   "correct": true,
                   "feedback": "Exactamente — la exclusión social es una forma real de acoso, tan importante de abordar como los apodos o los golpes."
                 },
@@ -816,8 +816,8 @@
                   "text": "No — solo golpear o decir apodos cuenta como acoso real.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que ser excluido no cuenta como acoso real.",
-                    "Alex no le cuenta a nadie, porque nadie lo golpeó ni le dijo apodos.",
+                    "Alex cree que quedar fuera no cuenta como acoso real.",
+                    "Alex no le cuenta a nadie, porque nadie le pegó ni le dijo apodos.",
                     "El grupo sigue dejando a Alex fuera todos los días, y ningún adulto interviene para ayudar."
                   ],
                   "feedback": "Eso no es exacto — excluir a alguien deliberadamente, una y otra vez, también es una forma de acoso."
@@ -830,7 +830,7 @@
               "lines": [
                 {
                   "speaker": "Consejero",
-                  "text": "Me alegra que me contaras sobre ser excluido."
+                  "text": "Me alegra que me contaras que te dejan fuera."
                 },
                 {
                   "speaker": "Alex",
@@ -842,9 +842,9 @@
                   "text": "Decir que solo golpear o decir apodos cuenta como acoso real.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide que ser excluido no es acoso real.",
-                    "La próxima vez que lo dejan fuera a propósito, Alex no le cuenta al consejero.",
-                    "El consejero nunca se entera, así que Alex sigue almorzando solo todo el mes."
+                    "Alex decide que quedar fuera no es acoso real.",
+                    "La próxima vez que dejan a Alex fuera a propósito, Alex no le cuenta al consejero.",
+                    "El consejero nunca se entera, así que Alex sigue almorzando a solas todo el mes."
                   ],
                   "feedback": "Eso no es exacto — la exclusión también es una forma real de acoso."
                 },
@@ -863,7 +863,7 @@
               "text": "Toca una idea a la izquierda, luego toca lo que significa a la derecha.",
               "pairs": [
                 {
-                  "left": "Excluir a alguien de vuelta",
+                  "left": "Excluir a alguien para desquitarse",
                   "right": "Solo continúa el ciclo poco amable"
                 },
                 {
@@ -878,11 +878,11 @@
             }
           ],
           "recap": [
-            "El acoso puede ser físico, verbal, o social (como ser excluido a propósito).",
-            "Todas las formas de acoso valen la pena contárselas a un adulto de confianza.",
+            "El acoso puede ser físico, verbal o social (como dejar a alguien fuera a propósito).",
+            "Vale la pena contarle a un adulto de confianza sobre cualquier forma de acoso.",
             "Encontrar amigos amables que te incluyan importa, junto con contarle a un adulto.",
-            "Excluir a alguien también no resuelve el problema — solo continúa un ciclo poco amable.",
-            "Excluir a alguien de vuelta mantiene el ciclo en marcha en lugar de terminarlo."
+            "Excluir a alguien para desquitarse no resuelve el problema — solo continúa un ciclo poco amable.",
+            "Un consejero escolar puede intervenir y ayudar cuando te dejan fuera a propósito."
           ]
         },
         {
@@ -891,7 +891,7 @@
               "type": "narrative",
               "illustration": "bully-uncomfortable",
               "kicker": "Paso 1",
-              "text": "Alex nota que un compañero está siendo acosado por un grupo, y aunque no le está pasando a Alex directamente, Alex es uno de los que ve esto regularmente.",
+              "text": "Alex nota que un grupo acosa a un compañero, y aunque no le está pasando a Alex directamente, Alex es una de las personas que lo ven seguido.",
               "cta": "story_next"
             },
             {
@@ -911,7 +911,7 @@
                   "feedback": "Los testigos tienen un papel real — quedarse en silencio puede hacer que el acoso se sienta más aceptado, aunque no seas quien lo hace."
                 },
                 {
-                  "text": "Contarle a un adulto de confianza lo que ha visto, y si se siente seguro, ofrecer apoyo al compañero que está siendo acosado.",
+                  "text": "Contarle a un adulto de confianza lo que ha visto, y si no hay peligro, ofrecer apoyo al compañero que está siendo acosado.",
                   "correct": true,
                   "feedback": "Sí — contarle a un adulto de confianza, y ofrecer apoyo silencioso a la persona acosada, son ambas formas significativas de ayudar como testigo."
                 },
@@ -923,7 +923,7 @@
                     "El compañero ve a Alex riéndose y se ve todavía más herido y solo.",
                     "Al día siguiente, el grupo llama a Alex para que se una otra vez, y el compañero deja de sentarse cerca de Alex."
                   ],
-                  "feedback": "Unirse empeora la situación y lastima más al compañero — es mejor contarle a un adulto de confianza en su lugar, aunque se sienta arriesgado."
+                  "feedback": "Unirse empeora la situación y lastima más al compañero — es mejor contarle a un adulto de confianza, aunque se sienta arriesgado."
                 }
               ]
             },
@@ -942,7 +942,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería simplemente unirse al grupo en su lugar.",
+                  "text": "Decir que Alex debería simplemente unirse al grupo en vez de eso.",
                   "correct": false,
                   "outcome": [
                     "Alex decide simplemente unirse al grupo en lugar de contarle al consejero.",
@@ -962,7 +962,7 @@
               "type": "narrative",
               "illustration": "bully-help",
               "kicker": "Paso 2",
-              "text": "Alex le cuenta al consejero lo que ha visto. El consejero lo aborda con el grupo, y después revisa con el compañero, quien aprecia el apoyo de Alex.",
+              "text": "Alex le cuenta al consejero lo que ha visto. El consejero lo aborda con el grupo, y después habla con el compañero, quien aprecia el apoyo de Alex.",
               "cta": "story_next"
             },
             {
@@ -972,7 +972,7 @@
               "text": "¿Por qué dicen los investigadores que los testigos tienen poder real para reducir el acoso, incluso sin confrontar directamente a quien acosa?",
               "choices": [
                 {
-                  "text": "Porque el acoso a menudo continúa en parte porque los testigos no dicen nada, así que contarle a un adulto o apoyar al objetivo puede cambiar eso.",
+                  "text": "Porque el acoso a menudo continúa en parte porque los testigos no dicen nada, así que contarle a un adulto o apoyar a la persona acosada puede cambiar eso.",
                   "correct": true,
                   "feedback": "Exactamente — que los testigos hablen (con un adulto, u ofreciendo apoyo) elimina parte del efecto de “audiencia” que puede hacer que el acoso continúe."
                 },
@@ -981,7 +981,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que los testigos no pueden cambiar nada sobre el acoso.",
-                    "Alex se queda callado la próxima vez que el grupo molesta a alguien.",
+                    "Alex no dice nada la próxima vez que el grupo molesta a alguien.",
                     "El acoso sigue porque todos los que miran piensan lo mismo, y la persona acosada empieza a saltarse el almuerzo para alejarse del grupo."
                   ],
                   "feedback": "Eso no es exacto — los testigos a menudo tienen más influencia de la que creen, especialmente al contarle a un adulto de confianza."
@@ -998,7 +998,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Pero ni siquiera era yo quien estaba siendo acosado."
+                  "text": "Pero el acoso ni siquiera era contra mí."
                 }
               ],
               "choices": [
@@ -1027,12 +1027,12 @@
               "stepsSoFar": [
                 "Alex notó que un compañero estaba siendo acosado por un grupo, aunque no le pasaba a Alex directamente.",
                 "Alex le contó al consejero escolar lo que había visto.",
-                "El consejero lo abordó con el grupo y revisó con el compañero."
+                "El consejero lo abordó con el grupo y habló con el compañero."
               ],
               "text": "Otro testigo después dice que no es asunto suyo decir algo ya que no le está pasando a él. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Si el acoso no te está pasando a ti directamente, no es tu lugar decir algo.",
+                  "text": "Si el acoso no te está pasando a ti directamente, no te toca decir nada.",
                   "correct": false,
                   "outcome": [
                     "Alex está de acuerdo con el otro testigo en que no es asunto suyo.",
@@ -1082,7 +1082,7 @@
       },
       {
         "front": "¿Tienen los testigos poder real para ayudar a reducir el acoso?",
-        "back": "Sí — hablar o apoyar al objetivo puede hacer una diferencia real."
+        "back": "Sí — hablar o apoyar a la persona acosada puede hacer una diferencia real."
       }
     ],
     "video": {

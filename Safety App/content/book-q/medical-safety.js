@@ -10,7 +10,7 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
           { clue: true, icon: '🗣️', en: 'Ask a grown-up what will happen', es: 'Preguntarle a un adulto qué va a pasar' },
           { icon: '🧸', en: 'Just play with the new toy', es: 'Solo jugar con el juguete nuevo' },
         ],
-        clueWhy: { en: 'Good thinking! Asking is a great way to feel less unsure.', es: '¡Bien pensado! Preguntar es una gran manera de sentirse más seguro.' },
+        clueWhy: { en: 'Good thinking! Asking is a great way to feel less unsure.', es: '¡Bien pensado! Preguntar es una gran manera de tener menos dudas.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'Mom said what the doctor will check. What will the doctor check?', es: 'Mamá dijo lo que el médico va a revisar. ¿Qué va a revisar?' },
@@ -31,21 +31,21 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
       { kind: 'cause', after: 5, look: 4,
         q: { en: 'Why might Alex ask for a short break?', es: '¿Por qué Alex podría pedir un descanso corto?' },
         choices: [
-          { ok: true, icon: '😣', en: 'Something feels uncomfortable', es: 'Algo se siente incómodo' },
+          { ok: true, icon: '😣', en: 'Something feels uncomfortable', es: 'Algo le incomoda' },
           { icon: '🍎', en: 'Alex wants a snack', es: 'Alex quiere una merienda' },
         ],
         hint: { en: 'Good try! Look at what Alex was thinking about.', es: '¡Buen intento! Mira en qué estaba pensando Alex.' },
-        why: { en: 'Yes! If something feels uncomfortable, it is okay to ask for a break.', es: '¡Sí! Si algo se siente incómodo, está bien pedir un descanso.' } },
+        why: { en: 'Yes! If something feels uncomfortable, it is okay to ask for a break.', es: '¡Sí! Si algo te incomoda, está bien pedir un descanso.' } },
     ],
     recap: [
       { kind: 'feeling', look: 1,
         q: { en: 'At the start, how did Alex feel about the visit?', es: 'Al principio, ¿cómo se sentía Alex con la visita?' },
         choices: [
-          { ok: true, icon: '😟', en: 'A little scared', es: 'Un poco asustado' },
-          { icon: '😠', en: 'Angry', es: 'Enojado' },
+          { ok: true, icon: '😟', en: 'A little scared', es: 'Con un poco de miedo' },
+          { icon: '😠', en: 'Angry', es: 'Con enojo' },
         ],
         hint: { en: 'Good try! Alex was not sure what would happen.', es: '¡Buen intento! Alex no sabía qué iba a pasar.' },
-        why: { en: 'Yes! The visit felt a little scary because Alex did not know what would happen.', es: '¡Sí! La visita se sentía un poco aterradora porque Alex no sabía qué iba a pasar.' } },
+        why: { en: 'Yes! The visit felt a little scary because Alex did not know what would happen.', es: '¡Sí! La visita le daba un poco de miedo porque Alex no sabía qué iba a pasar.' } },
       { kind: 'theme', look: 5,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
@@ -59,14 +59,14 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
   // ---------- Level 1 (grades 1–3): loud sounds at the dentist ----------
   { questions: [
       { kind: 'vocab', after: 0, look: 0,
-        q: { en: 'Alex felt “overwhelmed” at the dentist. What does overwhelmed mean?', es: 'Alex se sintió “abrumado” en el dentista. ¿Qué quiere decir abrumado?' },
+        q: { en: 'Alex felt “overwhelmed” at the dentist. What does overwhelmed mean?', es: 'En el dentista, todo le resultó “abrumador” a Alex. ¿Qué quiere decir abrumador?' },
         choices: [
           { ok: true, icon: '🌊', en: 'Feeling like everything is too much', es: 'Sentir que todo es demasiado' },
           { icon: '😴', en: 'Feeling very sleepy', es: 'Tener mucho sueño' },
-          { icon: '🎉', en: 'Feeling very excited', es: 'Estar muy emocionado' },
+          { icon: '🎉', en: 'Feeling very excited', es: 'Sentir mucha emoción' },
         ],
         hint: { en: 'Good try! Think about the bright light and the buzzing sound.', es: '¡Buen intento! Piensa en la luz brillante y el sonido que zumbaba.' },
-        why: { en: 'Yes! The light and new sounds felt like too much for Alex.', es: '¡Sí! La luz y los sonidos nuevos se sentían demasiado para Alex.' } },
+        why: { en: 'Yes! The light and new sounds felt like too much for Alex.', es: '¡Sí! La luz y los sonidos nuevos eran demasiado para Alex.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'What did Alex ask the dentist to do?', es: '¿Qué le pidió Alex al dentista?' },
         choices: [
@@ -77,14 +77,14 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         hint: { en: 'Good try! Look at Alex’s question to the dentist.', es: '¡Buen intento! Mira la pregunta que Alex le hizo al dentista.' },
         why: { en: 'Yes! Alex asked, and the dentist said, “I’ll always tell you the next step before I start.”', es: '¡Sí! Alex preguntó, y el dentista dijo: “Claro, siempre te diré el siguiente paso antes de empezar.”' } },
       { kind: 'cause', after: 3, look: 3,
-        q: { en: 'Why did Alex start to feel much calmer?', es: '¿Por qué Alex empezó a sentirse mucho más tranquilo?' },
+        q: { en: 'Why did Alex start to feel much calmer?', es: '¿Por qué Alex empezó a sentir mucha más calma?' },
         choices: [
           { ok: true, icon: '🧠', en: 'Alex knew what was coming next', es: 'Alex sabía qué venía después' },
           { icon: '🏠', en: 'The visit was already over', es: 'La visita ya había terminado' },
           { icon: '🔕', en: 'The buzzing tool was broken', es: 'La herramienta que zumbaba estaba rota' },
         ],
         hint: { en: 'Good try! Look at what the dentist did before using each tool.', es: '¡Buen intento! Mira lo que hizo el dentista antes de usar cada herramienta.' },
-        why: { en: 'Yes! Knowing what was coming helped Alex feel calm.', es: '¡Sí! Saber qué venía ayudó a Alex a sentirse tranquilo.' },
+        why: { en: 'Yes! Knowing what was coming helped Alex feel calm.', es: '¡Sí! Saber qué venía ayudó a Alex a sentir calma.' },
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
@@ -99,7 +99,7 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         choices: [
           { ok: true, icon: '😌', en: 'A lot better', es: 'Mucho mejor' },
           { icon: '😢', en: 'Sad', es: 'Triste' },
-          { icon: '😡', en: 'Mad', es: 'Enojado' },
+          { icon: '😡', en: 'Mad', es: 'Con enojo' },
         ],
         hint: { en: 'Good try! Look at what Alex said back.', es: '¡Buen intento! Mira lo que contestó Alex.' },
         why: { en: 'Yes! Alex said, “Okay, that makes me feel a lot better.”', es: '¡Sí! Alex dijo: “Está bien, eso me hace sentir mucho mejor.”' } },
@@ -117,7 +117,7 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
       { kind: 'theme', look: 1,
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
-          { ok: true, icon: '💬', en: 'If something feels like too much, say so and ask questions', es: 'Si algo se siente demasiado, dilo y haz preguntas' },
+          { ok: true, icon: '💬', en: 'If something feels like too much, say so and ask questions', es: 'Si algo es demasiado, dilo y haz preguntas' },
           { icon: '🦷', en: 'Dentists can never change anything', es: 'Los dentistas nunca pueden cambiar nada' },
           { icon: '🔊', en: 'Loud sounds always mean danger', es: 'Los sonidos fuertes siempre son peligrosos' },
         ],
@@ -128,7 +128,7 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
   // ---------- Level 2 (grade 4+): the rash check ----------
   { questions: [
       { kind: 'predict', after: 0, reveal: 1,
-        q: { en: 'The doctor needs to check under Alex’s shirt, and Alex feels unsure. What do you predict Alex will do?', es: 'El médico necesita revisar debajo de la camisa de Alex, y Alex se siente inseguro. ¿Qué predices que hará Alex?' },
+        q: { en: 'The doctor needs to check under Alex’s shirt, and Alex feels unsure. What do you predict Alex will do?', es: 'El médico necesita revisar debajo de la camisa de Alex, y Alex tiene dudas. ¿Qué predices que hará Alex?' },
         choices: [
           { clue: true, icon: '❓', en: 'Ask why, and ask Mom to stay', es: 'Preguntar por qué, y pedir que Mamá se quede' },
           { icon: '🙂', en: 'Pretend everything feels fine', es: 'Hacer como si todo estuviera bien' },
@@ -146,14 +146,14 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         hint: { en: 'Good try! Look at the doctor’s answer.', es: '¡Buen intento! Mira la respuesta del médico.' },
         why: { en: 'Yes! The doctor gave a real health reason: “to help it get better.”', es: '¡Sí! El médico dio una razón de salud real: “para ayudar a que mejore”.' } },
       { kind: 'feeling', after: 5, look: 5,
-        q: { en: 'How did the rash check feel to Alex?', es: '¿Cómo se sintió Alex con la revisión del sarpullido?' },
+        q: { en: 'How did the rash check feel to Alex?', es: 'Para Alex, ¿cómo fue la revisión del sarpullido?' },
         choices: [
-          { ok: true, icon: '😐', en: 'A little strange, but okay', es: 'Un poco extraño, pero bien' },
-          { icon: '😱', en: 'Terrible and scary the whole time', es: 'Horrible y aterrador todo el tiempo' },
-          { icon: '🤩', en: 'Super fun', es: 'Súper divertido' },
+          { ok: true, icon: '😐', en: 'A little strange, but okay', es: 'Un poco extraña, pero bien' },
+          { icon: '😱', en: 'Terrible and scary the whole time', es: 'Horrible y aterradora todo el tiempo' },
+          { icon: '🤩', en: 'Super fun', es: 'Súper divertida' },
         ],
         hint: { en: 'Good try! Look at how Alex answered Mom.', es: '¡Buen intento! Mira cómo le contestó Alex a Mamá.' },
-        why: { en: 'Yes! It felt a little strange, but it was okay.', es: '¡Sí! Se sintió un poco extraño, pero estuvo bien.' },
+        why: { en: 'Yes! It felt a little strange, but it was okay.', es: '¡Sí! Fue un poco extraña, pero estuvo bien.' },
         then: {
           q: { en: 'How do you know? What made it feel okay?', es: '¿Cómo lo sabes? ¿Qué hizo que se sintiera bien?' },
           choices: [
@@ -191,6 +191,6 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
           { icon: '🤐', en: 'A checkup is not a time for questions', es: 'Un chequeo no es momento para preguntas' },
         ],
         hint: { en: 'Good try! Think about everything Alex said during the visit.', es: '¡Buen intento! Piensa en todo lo que dijo Alex durante la visita.' },
-        why: { en: 'Yes! Asking, having Mom there, and saying “ouch, that hurt” all kept Alex safe and in charge.', es: '¡Sí! Preguntar, tener a Mamá ahí y decir “ay, eso dolió” ayudaron a Alex a estar seguro y con control.' } },
+        why: { en: 'Yes! Asking, having Mom there, and saying “ouch, that hurt” all kept Alex safe and in charge.', es: '¡Sí! Preguntar, tener a Mamá ahí y decir “ay, eso dolió” ayudaron a Alex a estar a salvo y con control.' } },
     ] },
 ] };

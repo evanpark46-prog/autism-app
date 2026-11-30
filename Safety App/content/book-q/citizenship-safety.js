@@ -109,7 +109,7 @@ BOOK_QUESTIONS['citizenship-safety'] = { levels: [
         q: { en: 'Why did Alex almost not say anything?', es: '¿Por qué Alex casi no dijo nada?' },
         choices: [
           { ok: true, icon: '🤷', en: 'Nobody was being mean to the new student', es: 'Nadie estaba siendo cruel con el estudiante nuevo' },
-          { icon: '🍕', en: 'Alex was too busy eating', es: 'Alex estaba muy ocupado comiendo' },
+          { icon: '🍕', en: 'Alex was too busy eating', es: 'Alex solo pensaba en comer' },
           { icon: '🙈', en: 'Alex did not see the new student', es: 'Alex no vio al estudiante nuevo' },
         ],
         hint: { en: 'Good try! Look at what Alex told the new student.', es: '¡Buen intento! Mira lo que Alex le dijo al estudiante nuevo.' },
@@ -148,12 +148,12 @@ BOOK_QUESTIONS['citizenship-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'The classmate said, “I don’t really want to do this…”', es: 'El compañero dijo: “No quiero hacer esto realmente…”' },
+            { ok: true, icon: '💬', en: 'The classmate said, “I don’t really want to do this…”', es: 'El compañero dijo: “La verdad, no quiero hacer esto…”' },
             { icon: '😂', en: 'The classmate laughed with the group.', es: 'El compañero se rió con el grupo.' },
             { icon: '🙋', en: 'The classmate asked to go first.', es: 'El compañero pidió ir primero.' },
           ],
           hint: { en: 'Look at the classmate’s words.', es: 'Mira las palabras del compañero.' },
-          why: { en: 'Right! “I don’t really want to do this” shows the feeling.', es: '¡Correcto! “No quiero hacer esto realmente” muestra lo que sentía.' } } },
+          why: { en: 'Right! “I don’t really want to do this” shows the feeling.', es: '¡Correcto! “La verdad, no quiero hacer esto” muestra lo que sentía.' } } },
       { kind: 'vocab', after: 3, look: 3,
         q: { en: 'Alex’s idea gave the classmate “a way out.” What does that mean here?', es: 'La idea de Alex le dio al compañero “una salida”. ¿Qué quiere decir aquí?' },
         choices: [
@@ -161,7 +161,7 @@ BOOK_QUESTIONS['citizenship-safety'] = { levels: [
           { icon: '🚪', en: 'The exit door of the building', es: 'La puerta de salida del edificio' },
           { icon: '🗺️', en: 'A shortcut home', es: 'Un atajo a casa' },
         ],
-        hint: { en: 'Good try! Think about what Alex suggested doing instead.', es: '¡Buen intento! Piensa en lo que Alex sugirió hacer en su lugar.' },
+        hint: { en: 'Good try! Think about what Alex suggested doing instead.', es: '¡Buen intento! Piensa en lo que Alex sugirió hacer en vez de eso.' },
         why: { en: 'Yes! Heading somewhere else for a different activity let the classmate step away from the group.', es: '¡Sí! Ir a otro lugar a hacer otra actividad le permitió al compañero alejarse del grupo.' } },
       { kind: 'infer', after: 5, look: 5,
         q: { en: 'Alex said, “Everyone else was just watching, so I almost did too.” What does this show?', es: 'Alex dijo: “Todos los demás solo estaban mirando, así que casi hice lo mismo.” ¿Qué muestra esto?' },

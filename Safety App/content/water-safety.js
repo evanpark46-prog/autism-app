@@ -121,7 +121,7 @@
                   "outcome": [
                     "Alex tells a friend good swimmers can swim alone.",
                     "The friend swims alone in the deep end.",
-                    "The friend gets tired and swallows water. The lifeguard has to jump in to help."
+                    "The friend gets tired and swallows water. No grown-up is close by to help."
                   ],
                   "feedback": "Even good swimmers should always have a grown-up watching."
                 },
@@ -265,7 +265,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Are the buoys just there to make the beach look nice?"
+                  "text": "Are the buoys just there to make the swimming area look nice?"
                 }
               ],
               "choices": [
@@ -322,7 +322,7 @@
               "type": "narrative",
               "illustration": "water-play",
               "kicker": "Step 1",
-              "text": "Swimming in a lake, Alex suddenly feels a strong current pulling away from shore, faster than expected, and starts to feel a little panicked.",
+              "text": "Swimming in a lake, Alex suddenly feels a strong current pulling Alex away from shore, faster than expected, and starts to feel a little panicked.",
               "cta": "story_next"
             },
             {
@@ -393,7 +393,7 @@
               "type": "narrative",
               "illustration": "water-safe",
               "kicker": "Step 2",
-              "text": "Alex stays as calm as possible, waves for the lifeguard, and swims parallel to shore, getting clear of the current until help arrives.",
+              "text": "Alex stays as calm as possible, waves for the lifeguard, and swims parallel to shore to get out of the current while help is on the way.",
               "cta": "story_next"
             },
             {
@@ -407,14 +407,14 @@
               "text": "Alex starts swimming to get out of the current. What’s the safest way to do it?",
               "choices": [
                 {
-                  "text": "Swim parallel is always faster than swimming toward shore in general, so just swim any direction.",
+                  "text": "Direction doesn’t matter — just swim whichever way feels fastest.",
                   "correct": false,
                   "outcome": [
                     "Alex decides direction doesn’t matter and swims whichever way feels fastest.",
                     "Alex ends up swimming farther out, still inside the current’s pull.",
                     "Alex is more tired and farther from shore than before."
                   ],
-                  "feedback": "It’s not about general speed — it’s specifically about escaping a narrow current’s pull first."
+                  "feedback": "Direction matters — swim parallel to the shore first to get out of a narrow current’s pull."
                 },
                 {
                   "text": "Swim parallel to the shore to get out of the current’s pull, then head to shore once clear of it.",
@@ -511,7 +511,7 @@
         "back": "It can tire you out quickly — swimming parallel is often more effective."
       },
       {
-        "front": "Even a good swimmer should follow which rule every time?",
+        "front": "What rule should even a good swimmer follow every time?",
         "back": "Always swim with a grown-up watching."
       }
     ],
@@ -552,8 +552,8 @@
   },
   "es": {
     "title": "Seguridad en el agua",
-    "tagline": "Mantenerse seguro en piscinas, lagos, y la playa.",
-    "practicePrompt": "Esta semana, preguntále a un adulto dónde está el salvavidas o el área segura para nadar antes de acercarte al agua.",
+    "tagline": "Cómo mantenerse a salvo en piscinas, lagos y la playa.",
+    "practicePrompt": "Esta semana, pregúntale a un adulto dónde está el salvavidas o el área segura para nadar antes de acercarte al agua.",
     "story": {
       "levels": [
         {
@@ -562,7 +562,7 @@
               "type": "narrative",
               "illustration": "water-play",
               "kicker": "Paso 1",
-              "text": "Alex está emocionado de saltar directo a la piscina en la casa de un amigo, pero no hay salvavidas ni ningún adulto mirando todavía.",
+              "text": "Alex tiene muchas ganas de saltar directo a la piscina en la casa de un amigo, pero no hay salvavidas ni ningún adulto mirando todavía.",
               "cta": "story_next"
             },
             {
@@ -577,7 +577,7 @@
                   "outcome": [
                     "Alex salta a la piscina de inmediato.",
                     "Ningún adulto está mirando.",
-                    "Si Alex necesita ayuda, nadie sabrá."
+                    "Si Alex necesita ayuda, nadie lo sabrá."
                   ],
                   "feedback": "Nunca entres al agua sin que un adulto esté mirando primero — incluso una piscina que se ve tranquila y divertida necesita supervisión."
                 },
@@ -613,7 +613,7 @@
                   "feedback": "Nunca hay que entrar sin un adulto mirando, sin importar qué tan divertido se vea."
                 },
                 {
-                  "text": "Decir que esperar a que un adulto mirara fue exactamente correcto.",
+                  "text": "Decir que esperar a que un adulto mirara fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esperar a que un adulto mire es exactamente la opción segura."
                 }
@@ -630,20 +630,20 @@
               "type": "decision",
               "illustration": "water-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Deberías nadar alguna vez solo, sin ningún adulto mirando?",
+              "text": "¿Deberías nadar alguna vez sin compañía, sin ningún adulto mirando?",
               "choices": [
                 {
                   "text": "No — siempre nada con un adulto mirando, cada vez.",
                   "correct": true,
-                  "feedback": "¡Exactamente correcto! Nadar con un adulto mirando, cada vez, es la regla segura."
+                  "feedback": "¡Exacto! Nadar con un adulto mirando, cada vez, es la regla segura."
                 },
                 {
-                  "text": "Sí, si eres muy buen nadador.",
+                  "text": "Sí, si nadas muy bien.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que los buenos nadadores nadan solos.",
                     "Alex nada sin ningún adulto mirando.",
-                    "Alex se cansa. Nadie está para ayudar."
+                    "Alex se cansa. No hay nadie para ayudar."
                   ],
                   "feedback": "Incluso los buenos nadadores siempre deben tener un adulto mirando — es la regla cada vez, sin importar qué tan bien nades."
                 }
@@ -659,24 +659,24 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Sigo necesitando que alguien me mire aunque sea buen nadador?"
+                  "text": "¿Sigo necesitando que alguien me mire aunque nade bien?"
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, si eres buen nadador puedes nadar solo.",
+                  "text": "Decir que sí, si nadas bien puedes nadar sin nadie mirando.",
                   "correct": false,
                   "outcome": [
-                    "Alex le dice a un amigo que puede nadar solo.",
+                    "Alex le dice a un amigo que los buenos nadadores pueden nadar solos.",
                     "El amigo nada solo en la parte honda.",
-                    "El amigo se cansa y traga agua. El salvavidas tiene que entrar a ayudar."
+                    "El amigo se cansa y traga agua. No hay ningún adulto cerca para ayudar."
                   ],
                   "feedback": "Incluso los buenos nadadores siempre deben tener un adulto mirando."
                 },
                 {
                   "text": "Decir que sí, siempre nada con un adulto mirando, cada vez.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — la regla es la misma sin importar qué tan bien nades."
+                  "feedback": "Exacto — la regla es la misma sin importar qué tan bien nades."
                 }
               ],
               "replySpeaker": "Adulto"
@@ -704,7 +704,7 @@
           ],
           "recap": [
             "Siempre espera a que un adulto mire antes de entrar al agua.",
-            "Nunca nades solo, aunque seas buen nadador.",
+            "Nunca nades sin compañía, aunque nades bien.",
             "Esta regla es la misma siempre, en una piscina, lago, o playa.",
             "El agua puede ser divertida y segura cuando un adulto está mirando.",
             "Las emergencias le pueden pasar a cualquier nadador, sin importar su habilidad — por eso la regla nunca cambia."
@@ -726,7 +726,7 @@
               "text": "Ir más allá de las boyas significa salir del área que el salvavidas puede ver y alcanzar fácilmente. ¿Cuál es la opción más segura?",
               "choices": [
                 {
-                  "text": "Nadar más allá de las boyas ya que parece más espacio divertido.",
+                  "text": "Nadar más allá de las boyas ya que parece que hay más espacio para divertirse.",
                   "correct": false,
                   "outcome": [
                     "Alex nada más allá de las boyas con sus amigos.",
@@ -738,7 +738,7 @@
                 {
                   "text": "Quedarse dentro de las boyas y la vista clara del salvavidas.",
                   "correct": true,
-                  "feedback": "Sí — quedarse dentro del área marcada y vigilada es exactamente la opción segura, aunque se sienta como menos espacio."
+                  "feedback": "Sí — quedarse dentro del área marcada y vigilada es exactamente la opción segura, aunque parezca que hay menos espacio."
                 }
               ]
             },
@@ -789,7 +789,7 @@
                 {
                   "text": "Para mostrar qué áreas pueden vigilar y alcanzar rápidamente si alguien necesita ayuda.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — el área marcada es donde la ayuda puede llegar rápidamente si es necesario."
+                  "feedback": "Exacto — el área marcada es donde la ayuda puede llegar rápidamente si es necesario."
                 },
                 {
                   "text": "Solo para que el área de natación se vea más bonita.",
@@ -799,7 +799,7 @@
                     "Alex nada más allá de ellas sin pensarlo.",
                     "Ahora Alex está fuera del área que el salvavidas puede vigilar y alcanzar rápido."
                   ],
-                  "feedback": "No es sobre la apariencia — las boyas marcan el área que un salvavidas realmente puede vigilar y alcanzar a tiempo para ayudar."
+                  "feedback": "No se trata de cómo se ve — las boyas marcan el área que un salvavidas realmente puede vigilar y alcanzar a tiempo para ayudar."
                 }
               ]
             },
@@ -809,11 +809,11 @@
               "lines": [
                 {
                   "speaker": "Salvavidas",
-                  "text": "Buen trabajo quedándote en el área marcada."
+                  "text": "¡Muy bien, te quedaste en el área marcada!"
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Las boyas solo están ahí para que la playa se vea bonita?"
+                  "text": "¿Las boyas solo están ahí para que el área de natación se vea bonita?"
                 }
               ],
               "choices": [
@@ -825,12 +825,12 @@
                     "Los amigos nadan más allá de las boyas, lejos del salvavidas.",
                     "Un amigo se cansa allá, y el salvavidas tarda mucho más en alcanzarlo."
                   ],
-                  "feedback": "No es sobre la apariencia — las boyas marcan el área que un salvavidas puede vigilar y alcanzar."
+                  "feedback": "No se trata de cómo se ve — las boyas marcan el área que un salvavidas puede vigilar y alcanzar."
                 },
                 {
                   "text": "Decir que las boyas muestran dónde un salvavidas puede vigilar y alcanzar a los nadadores rápidamente.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese es su propósito real."
+                  "feedback": "Exacto — ese es su propósito real."
                 }
               ],
               "replySpeaker": "Salvavidas"
@@ -859,7 +859,7 @@
           "recap": [
             "Quédate dentro de las áreas marcadas como seguras por los salvavidas, como dentro de las líneas de boyas.",
             "Estos marcadores muestran dónde un salvavidas puede vigilarte y alcanzarte rápidamente.",
-            "Puede sentirse como menos espacio, pero es el espacio más seguro.",
+            "Puede parecer que hay menos espacio, pero es el espacio más seguro.",
             "Siempre sigue las instrucciones del salvavidas y las señales de seguridad en el agua.",
             "El área marcada con boyas es donde la ayuda realmente puede alcanzarte rápidamente."
           ]
@@ -870,7 +870,7 @@
               "type": "narrative",
               "illustration": "water-play",
               "kicker": "Paso 1",
-              "text": "Nadando en un lago, Alex de repente siente una corriente fuerte que lo aleja de la orilla, más rápido de lo esperado, y empieza a sentir un poco de pánico.",
+              "text": "Nadando en un lago, Alex de repente siente una corriente fuerte que jala a Alex lejos de la orilla, más rápido de lo esperado, y empieza a sentir un poco de pánico.",
               "cta": "story_next"
             },
             {
@@ -890,7 +890,7 @@
                   "feedback": "Luchar directamente contra una corriente fuerte puede cansarte rápido — un enfoque más inteligente es nadar en paralelo a la orilla primero, luego dirigirse hacia la orilla una vez libre de la corriente, y pedir ayuda."
                 },
                 {
-                  "text": "Mantener la calma, saludar y pedir ayuda, y si es posible nadar en paralelo a la orilla para salir de la corriente antes de dirigirse hacia la orilla.",
+                  "text": "Mantener la calma, hacer señas con los brazos y pedir ayuda, y si es posible nadar en paralelo a la orilla para salir de la corriente antes de dirigirse hacia la orilla.",
                   "correct": true,
                   "feedback": "Sí — mantener la calma lo más posible, pedir ayuda, y nadar en paralelo para escapar de la corriente antes de dirigirse a la orilla es el enfoque más seguro."
                 },
@@ -925,10 +925,10 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que nadar fuerte contra la corriente es el mejor plan.",
-                    "Alex no le hace caso al salvavidas y empuja directo hacia la orilla.",
-                    "Alex se cansa rápido mientras la corriente sigue jalando, y al salvavidas le cuesta más alcanzarlo."
+                    "Alex no le hace caso al salvavidas y nada con fuerza directo hacia la orilla.",
+                    "Alex se cansa rápido mientras la corriente sigue jalando, y al salvavidas le cuesta más alcanzar a Alex."
                   ],
-                  "feedback": "Luchar directamente lo habría cansado rápido — nadar en paralelo fue lo correcto."
+                  "feedback": "Luchar directamente contra la corriente habría cansado rápido a Alex — nadar en paralelo fue lo correcto."
                 },
                 {
                   "text": "Decir que nadar en paralelo a la orilla y pedir ayuda fue la respuesta correcta.",
@@ -941,7 +941,7 @@
               "type": "narrative",
               "illustration": "water-safe",
               "kicker": "Paso 2",
-              "text": "Alex se mantiene lo más calmado posible, hace señas al salvavidas, y nada en paralelo a la orilla, alejándose de la corriente hasta que llega la ayuda.",
+              "text": "Alex mantiene la calma lo más posible, hace señas al salvavidas y nada en paralelo a la orilla para salir de la corriente mientras llega la ayuda.",
               "cta": "story_next"
             },
             {
@@ -949,25 +949,25 @@
               "illustration": "water-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Alex sintió una corriente inesperada que lo jalaba en el agua.",
-                "Alex se mantuvo calmado e hizo señas y pidió ayuda."
+                "Alex sintió en el agua una corriente inesperada que jalaba a Alex.",
+                "Alex mantuvo la calma, hizo señas y pidió ayuda."
               ],
               "text": "Alex empieza a nadar para salir de la corriente. ¿Cuál es la forma más segura de hacerlo?",
               "choices": [
                 {
-                  "text": "Nadar en paralelo siempre es más rápido que nadar hacia la orilla en general, así que puede nadar en cualquier dirección.",
+                  "text": "La dirección no importa — solo hay que nadar hacia donde se sienta más rápido.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que la dirección no importa y nada hacia donde se sienta más rápido.",
                     "Alex termina nadando más lejos, todavía dentro del tirón de la corriente.",
-                    "Alex está más cansado y más lejos de la orilla que antes."
+                    "Alex tiene más cansancio y está más lejos de la orilla que antes."
                   ],
-                  "feedback": "No es sobre la velocidad en general — es específicamente sobre escapar del tirón de una corriente angosta primero."
+                  "feedback": "La dirección sí importa — primero nada en paralelo a la orilla para salir del tirón de una corriente angosta."
                 },
                 {
                   "text": "Nadar en paralelo a la orilla para salir del tirón de la corriente, y luego dirigirse a la orilla una vez libre de ella.",
                   "correct": true,
-                  "feedback": "Exactamente — las corrientes suelen ser angostas, así que nadar de lado saca del tirón más rápido que luchar de frente."
+                  "feedback": "Exactamente — las corrientes suelen ser angostas, así que nadar en paralelo te saca del tirón más rápido que luchar de frente."
                 }
               ]
             },
@@ -990,15 +990,15 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que nadar directo contra una corriente fuerte siempre es lo más rápido.",
-                    "La próxima vez que una corriente lo atrapa, Alex lucha directo hacia la orilla.",
+                    "La próxima vez que una corriente atrapa a Alex, lucha directo hacia la orilla.",
                     "Alex se cansa muy rápido y todavía no ha escapado del tirón de la corriente."
                   ],
                   "feedback": "Eso no es cierto — te cansa rápido sin necesariamente escapar de la corriente."
                 },
                 {
-                  "text": "Decir que nadar en paralelo escapa del tirón de la corriente más rápido que luchar de frente.",
+                  "text": "Decir que nadar en paralelo te saca del tirón de la corriente más rápido que luchar de frente.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — por eso nadar en paralelo funciona mejor."
+                  "feedback": "Exacto — por eso nadar en paralelo funciona mejor."
                 }
               ],
               "replySpeaker": "Salvavidas"
@@ -1007,7 +1007,7 @@
               "type": "decision",
               "illustration": "water-safe",
               "kicker": "Última pregunta",
-              "text": "¿Por qué importa tanto mantener la calma cuando quedas atrapado en una corriente?",
+              "text": "¿Por qué importa tanto mantener la calma cuando una corriente te atrapa?",
               "choices": [
                 {
                   "text": "Porque el pánico desperdicia energía y hace más difícil pensar con claridad y nadar de forma efectiva.",
@@ -1019,8 +1019,8 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que mantener la calma hará que la corriente desaparezca.",
-                    "Alex se queda tranquilo y solo espera, pero la corriente sigue jalando igual de fuerte.",
-                    "Alex se aleja más de la orilla sin hacer señas, hasta que el salvavidas lo ve y nada para ayudar."
+                    "Alex mantiene la calma y solo espera, pero la corriente sigue jalando igual de fuerte.",
+                    "Alex se aleja más de la orilla sin hacer señas, hasta que el salvavidas ve a Alex y nada para ayudar."
                   ],
                   "feedback": "Mantener la calma no elimina la corriente — pero te ayuda a responder de forma más efectiva."
                 }
@@ -1028,7 +1028,7 @@
             }
           ],
           "recap": [
-            "Si quedas atrapado en una corriente, intenta mantener la calma en lugar de entrar en pánico.",
+            "Si una corriente te atrapa, intenta mantener la calma en lugar de entrar en pánico.",
             "Nadar en paralelo a la orilla puede ayudarte a escapar del tirón de una corriente angosta.",
             "Pide ayuda y haz señas de inmediato, especialmente a un salvavidas.",
             "Luchar directamente contra una corriente fuerte puede cansarte rápido — no es la respuesta más efectiva.",

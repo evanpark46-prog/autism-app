@@ -80,7 +80,7 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
             { ok: true, icon: '📖', en: 'The story says it turns out only one or two kids skipped it.', es: 'El cuento dice que resulta que solo uno o dos niños se la saltaron.' },
-            { icon: '🧑‍🏫', en: 'The teacher said everyone did the assignment.', es: 'La maestra dijo que todos hicieron la tarea.' },
+            { icon: '🧑‍🏫', en: 'The teacher said everyone did the assignment.', es: 'El maestro dijo que todos hicieron la tarea.' },
             { icon: '💬', en: 'The friends said, “Everyone else already skipped it.”', es: 'Los amigos dijeron: “Todos los demás ya se la saltaron.”' },
           ],
           hint: { en: 'Look at what happened later in the story.', es: 'Mira lo que pasó después en el cuento.' },
@@ -110,7 +110,7 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
         choices: [
           { ok: true, icon: '📝', en: 'Completed the assignment', es: 'Completó la tarea' },
           { icon: '🏠', en: 'Went home early', es: 'Se fue temprano a casa' },
-          { icon: '🙈', en: 'Hid from the teacher', es: 'Se escondió de la maestra' },
+          { icon: '🙈', en: 'Hid from the teacher', es: 'Se escondió del maestro' },
         ],
         hint: { en: 'Good try! Look at the page after Alex answered the friends.', es: '¡Buen intento! Mira la página después de que Alex les contestó a los amigos.' },
         why: { en: 'Yes! Alex completed the assignment and stuck with that choice.', es: '¡Sí! Alex completó la tarea y mantuvo su decisión.' } },
@@ -144,7 +144,7 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
           { icon: '🍰', en: 'To get some cake', es: 'A buscar pastel' },
         ],
         hint: { en: 'Good try! Look at what Alex said to the classmate.', es: '¡Buen intento! Mira lo que Alex le dijo al compañero.' },
-        why: { en: 'Yes! Alex said, “No thanks, I’m going to go find my other friend.”', es: '¡Sí! Alex dijo: “No gracias, voy a buscar a mi otro amigo.”' } },
+        why: { en: 'Yes! Alex said, “No thanks, I’m going to go find my other friend.”', es: '¡Sí! Alex dijo: “No, gracias, voy a buscar a mi otro amigo.”' } },
       { kind: 'sequence', after: 3, look: 3,
         q: { en: 'What happened right after Alex calmly said no?', es: '¿Qué pasó justo después de que Alex dijo que no con calma?' },
         choices: [
@@ -157,9 +157,9 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How did Alex feel while the group was pushing?', es: '¿Cómo se sintió Alex mientras el grupo presionaba?' },
         choices: [
-          { ok: true, icon: '😬', en: 'Worried about being called a baby', es: 'Preocupado de que le dijeran bebé' },
-          { icon: '😆', en: 'Excited to try it', es: 'Emocionado por intentarlo' },
-          { icon: '🥱', en: 'Bored by the party', es: 'Aburrido de la fiesta' },
+          { ok: true, icon: '😬', en: 'Worried about being called a baby', es: 'Con miedo de que le dijeran bebé' },
+          { icon: '😆', en: 'Excited to try it', es: 'Con ganas de intentarlo' },
+          { icon: '🥱', en: 'Bored by the party', es: 'Con aburrimiento en la fiesta' },
         ],
         hint: { en: 'Good try! Look at what Alex told the friend afterward.', es: '¡Buen intento! Mira lo que Alex le contó al amigo después.' },
         why: { en: 'Yes! Being called a baby worried Alex, but Alex still said no.', es: '¡Sí! A Alex le preocupaba que le dijeran bebé, pero aun así dijo que no.' },
@@ -191,6 +191,6 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
           { icon: '🧑‍🏫', en: 'Only grown-ups can say no', es: 'Solo los adultos pueden decir que no' },
         ],
         hint: { en: 'Good try! Think about how Alex said no, and what happened next.', es: '¡Buen intento! Piensa en cómo dijo que no Alex, y en lo que pasó después.' },
-        why: { en: 'Yes! Phrases like “don’t be a baby” are a tactic, not a real reason. Alex stayed calm and the moment passed.', es: '¡Sí! Frases como “no seas bebé” son una táctica, no una razón real. Alex se mantuvo tranquilo y el momento pasó.' } },
+        why: { en: 'Yes! Phrases like “don’t be a baby” are a tactic, not a real reason. Alex stayed calm and the moment passed.', es: '¡Sí! Frases como “no seas bebé” son una táctica, no una razón real. Alex mantuvo la calma y el momento pasó.' } },
     ] },
 ] };

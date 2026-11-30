@@ -121,7 +121,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Yes, thank you for listening. What if you hadn’t noticed I was overwhelmed?"
+                  "text": "Yes, thank you for listening. What should I do if a grown-up doesn’t notice I’m overwhelmed?"
                 }
               ],
               "choices": [
@@ -501,7 +501,7 @@
             }
           ],
           "recap": [
-            "It’s okay to speak up even when no one is being mean, just when you feel unheard or left out.",
+            "It’s okay to speak up even when no one is being mean, whenever you feel unheard or left out.",
             "Asking to be included, or asking for a teacher’s support, are both strong choices.",
             "Quietly going along or quietly doing your own thing usually doesn’t solve the real problem.",
             "Self-advocacy matters in everyday moments, not just emergencies.",
@@ -642,7 +642,7 @@
     }
   },
   "es": {
-    "title": "Hablar por mí mismo",
+    "title": "Hablar por mí",
     "tagline": "Está bien decir cuando algo se siente mal o cuando necesitas ayuda.",
     "practicePrompt": "Esta semana, practica decir “necesito ayuda” o “eso no se siente bien” en voz alta con un adulto.",
     "story": {
@@ -653,27 +653,27 @@
               "type": "narrative",
               "illustration": "advocacy-uncomfortable",
               "kicker": "Paso 1",
-              "text": "En la escuela, una actividad en el salón es muy ruidosa y brillante, y Alex empieza a sentirse abrumado.",
+              "text": "En la escuela, una actividad en el salón es muy ruidosa y brillante, y todo empieza a abrumar a Alex.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "advocacy-uncomfortable",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex se siente abrumado por el ruido y las luces. ¿Cuál es la opción más segura y útil?",
+              "text": "El ruido y las luces abruman a Alex. ¿Cuál es la opción más segura y útil?",
               "choices": [
                 {
-                  "text": "Quedarse callado e intentar aguantar el sentimiento incómodo.",
+                  "text": "No decir nada e intentar aguantar el sentimiento incómodo.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado y sigue trabajando.",
+                    "Alex no dice nada y sigue trabajando.",
                     "El ruido y las luces se sienten cada vez más fuertes.",
                     "Alex suelta el lápiz y no puede terminar. El maestro no sabe por qué."
                   ],
-                  "feedback": "No tienes que simplemente aguantar — decirle a un adulto de confianza cómo te sientes siempre está bien, y les ayuda a ayudarte."
+                  "feedback": "No tienes que simplemente aguantar — decirle a un adulto de confianza cómo te sientes siempre está bien, y le ayuda a ayudarte."
                 },
                 {
-                  "text": "Decirle a un adulto de confianza, como un maestro, “Me siento abrumado, ¿puedo tomar un descanso?”",
+                  "text": "Decirle a un adulto de confianza, como un maestro: “Todo esto me abruma, ¿puedo tomar un descanso?”",
                   "correct": true,
                   "feedback": "¡Sí! Nombrar cómo te sientes y pedir lo que necesitas es exactamente lo correcto."
                 },
@@ -695,7 +695,7 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "Me siento abrumado, ¿puedo tomar un descanso?"
+                  "text": "Todo esto me abruma, ¿puedo tomar un descanso?"
                 },
                 {
                   "speaker": "Maestro",
@@ -704,10 +704,10 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse quedado callado y aguantar.",
+                  "text": "Decir que Alex debería haberse aguantado sin decir nada.",
                   "correct": false,
                   "outcome": [
-                    "Alex piensa: “Debí quedarme callado.”",
+                    "Alex piensa: “Debí aguantarme sin decir nada.”",
                     "La próxima vez, Alex no pide un descanso.",
                     "Alex se tapa los oídos y deja de trabajar. Nadie sabe por qué."
                   ],
@@ -731,7 +731,7 @@
               "type": "decision",
               "illustration": "advocacy-help",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué es importante decirle a un adulto de confianza cuando algo se siente mal, en lugar de simplemente quedarte callado?",
+              "text": "¿Por qué es importante decirle a un adulto de confianza cuando algo se siente mal, en lugar de simplemente no decir nada?",
               "choices": [
                 {
                   "text": "Porque los adultos de confianza no pueden ayudar con algo que no saben.",
@@ -739,12 +739,12 @@
                   "feedback": "Exactamente — hablar les da a las personas la oportunidad de realmente ayudarte."
                 },
                 {
-                  "text": "Porque quedarse callado siempre hace que los sentimientos incómodos desaparezcan solos.",
+                  "text": "Porque no decir nada siempre hace que los sentimientos incómodos desaparezcan solos.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que callarse hace que los sentimientos feos se vayan.",
-                    "Alex se queda callado. El ruido sigue y sigue.",
-                    "Ningún adulto sabe, así que el ruido y las luces siguen igual."
+                    "Alex no dice nada. El ruido sigue y sigue.",
+                    "Ningún adulto lo sabe, así que el ruido y las luces siguen igual."
                   ],
                   "feedback": "Los sentimientos incómodos no siempre desaparecen solos — hablar es una forma más confiable de lograr que las cosas cambien."
                 }
@@ -760,12 +760,12 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Sí, gracias por escucharme. ¿Y si no hubieras notado que estaba abrumado?"
+                  "text": "Sí, gracias por escucharme. ¿Qué hago si un adulto no se da cuenta de que algo me abruma?"
                 }
               ],
               "choices": [
                 {
-                  "text": "Esperar en silencio a que un adulto de confianza se dé cuenta solo.",
+                  "text": "Esperar en silencio a que un adulto de confianza se dé cuenta por su cuenta.",
                   "correct": false,
                   "outcome": [
                     "Alex espera en silencio a que el maestro se dé cuenta.",
@@ -777,7 +777,7 @@
                 {
                   "text": "Decírselo directamente, ya que no pueden leer tu mente.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — decirlo directamente es la forma más confiable de obtener ayuda."
+                  "feedback": "¡Así es! Decirlo directamente es la forma más confiable de obtener ayuda."
                 }
               ],
               "replySpeaker": "Maestro"
@@ -793,7 +793,7 @@
                   "right": "Le da a alguien la oportunidad de realmente ayudarte"
                 },
                 {
-                  "left": "Quedarse callado y esperar",
+                  "left": "No decir nada y esperar",
                   "right": "No arregla un sentimiento incómodo"
                 },
                 {
@@ -837,7 +837,7 @@
                   "feedback": "Esperar que se detenga solo a menudo no funciona — decirle a un adulto de confianza le da a la situación una oportunidad real de cambiar."
                 },
                 {
-                  "text": "Decirle claramente al compañero, “Por favor detente, eso no está bien,” y también contarle a un adulto de confianza lo que ha estado pasando.",
+                  "text": "Decirle claramente al compañero: “Por favor, detente, eso no está bien”, y también contarle a un adulto de confianza lo que ha estado pasando.",
                   "correct": true,
                   "feedback": "Sí — hablar en el momento y también avisarle a un adulto de confianza te da apoyo y una mejor oportunidad de que las burlas se detengan."
                 },
@@ -872,7 +872,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que hablar fue un error.",
-                    "La próxima vez que alguien se burla de él, Alex se queda callado y lo ignora.",
+                    "La próxima vez que alguien se burla de Alex, Alex no dice nada y lo ignora.",
                     "Las burlas siguen, porque el otro niño nunca se entera de que le molestan a Alex."
                   ],
                   "feedback": "Ignorarlo probablemente no habría cambiado nada — hablar claramente fue lo correcto."
@@ -900,7 +900,7 @@
                 {
                   "text": "Los adultos de confianza a menudo pueden resolver el problema de una manera que realmente ayuda, aunque se sienta un poco atemorizante decirlo.",
                   "correct": true,
-                  "feedback": "Exactamente — esa preocupación es comprensible, pero los adultos de confianza están ahí para ayudar a manejar estas situaciones, a menudo mejor que manejarlas solo."
+                  "feedback": "Exactamente — esa preocupación es comprensible, pero los adultos de confianza están ahí para ayudar a manejar estas situaciones, a menudo mejor que si lo manejas sin ayuda."
                 },
                 {
                   "text": "Es mejor nunca contarle nada a un adulto, por si acaso empeora las cosas.",
@@ -932,7 +932,7 @@
                   "text": "Decir que esa preocupación significa que nunca debería contarle a un adulto.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que estar preocupado significa que nunca debe contar nada.",
+                    "Alex cree que sentir preocupación significa que nunca debe contar nada.",
                     "La próxima vez que algo le molesta, Alex se lo oculta al maestro.",
                     "El maestro nunca se entera, así que el problema sigue pasando todos los días."
                   ],
@@ -941,7 +941,7 @@
                 {
                   "text": "Decir que los adultos de confianza a menudo pueden ayudar, aunque se sienta un poco atemorizante decirlo.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese miedo es normal, pero los adultos usualmente pueden ayudar."
+                  "feedback": "¡Así es! Ese miedo es normal, pero los adultos usualmente pueden ayudar."
                 }
               ],
               "replySpeaker": "Maestro"
@@ -981,14 +981,14 @@
               "type": "narrative",
               "illustration": "advocacy-uncomfortable",
               "kicker": "Paso 1",
-              "text": "Durante un proyecto en grupo, otro estudiante sigue tomando decisiones sobre la parte de Alex sin preguntar, y Alex siente que sus ideas no son escuchadas.",
+              "text": "Durante un proyecto en grupo, otro estudiante sigue tomando decisiones sobre la parte de Alex sin preguntar, y Alex siente que nadie escucha sus ideas.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "advocacy-uncomfortable",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex se siente ignorado pero el otro estudiante no está siendo malo, solo insistente. ¿Cuál es la opción más útil?",
+              "text": "Alex siente que no le hacen caso, pero el otro estudiante no está siendo malo, solo insistente. ¿Cuál es la opción más útil?",
               "choices": [
                 {
                   "text": "Seguir la corriente en todo para evitar cualquier conflicto.",
@@ -998,12 +998,12 @@
                     "La parte de Alex en el proyecto termina llena de ideas que no son suyas.",
                     "El maestro lo califica como trabajo en equipo y nunca escucha lo que Alex quería aportar."
                   ],
-                  "feedback": "Seguir la corriente en todo puede dejarte sintiéndote ignorado durante todo el proyecto — está bien hablar aunque nadie esté siendo malo."
+                  "feedback": "Seguir la corriente en todo puede hacerte sentir que no te escuchan durante todo el proyecto — está bien hablar aunque nadie esté siendo malo."
                 },
                 {
                   "text": "Decir claramente, “Yo también tengo ideas para esta parte, ¿podemos hablarlo juntos?” y pedirle apoyo a un maestro si sigue pasando.",
                   "correct": true,
-                  "feedback": "Sí — pedir ser incluido, y conseguir el apoyo de un maestro si es necesario, es una forma fuerte de defender tus propias necesidades."
+                  "feedback": "Sí — pedir que te incluyan, y conseguir el apoyo de un maestro si es necesario, es una forma fuerte de defender tus propias necesidades."
                 },
                 {
                   "text": "Hacer el trabajo por separado sin decirle a nadie por qué.",
@@ -1011,7 +1011,7 @@
                   "outcome": [
                     "Alex empieza a hacer en silencio su propia versión de su parte, sin decirle a nadie.",
                     "El otro estudiante se confunde, y ahora hay dos versiones que no coinciden.",
-                    "El grupo discute sobre cuál trabajo usar, y el problema real — que Alex no se siente escuchado — nunca se habla."
+                    "El grupo discute sobre cuál trabajo usar, y el problema real — que nadie escucha a Alex — nunca se habla."
                   ],
                   "feedback": "Hacer las cosas en silencio por tu cuenta sin explicar no resuelve el problema real — decir lo que necesitas funciona mejor."
                 }
@@ -1042,9 +1042,9 @@
                   "feedback": "Seguir la corriente en silencio no habría logrado que se escucharan las ideas de Alex — hablar sí lo logró."
                 },
                 {
-                  "text": "Decir que pedir ser incluido fue una decisión fuerte.",
+                  "text": "Decir que pedir participar fue una decisión fuerte.",
                   "correct": true,
-                  "feedback": "Sí — pedir claramente ser incluido es exactamente la decisión fuerte aquí."
+                  "feedback": "Sí — pedir claramente participar es exactamente la decisión fuerte aquí."
                 }
               ]
             },
@@ -1052,29 +1052,29 @@
               "type": "narrative",
               "illustration": "advocacy-help",
               "kicker": "Paso 2",
-              "text": "Alex habla, el otro estudiante acepta hablarlo juntos, y su maestro revisa para asegurarse de que ambos estudiantes tengan voz.",
+              "text": "Alex habla, el otro estudiante acepta hablarlo juntos, y su maestro está pendiente para asegurarse de que ambos estudiantes tengan voz.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "advocacy-help",
               "kicker": "Una pregunta más",
-              "text": "La autodefensa significa hablar por tus propias necesidades. ¿Por qué a veces puede sentirse más difícil que pedir ayuda con algo como estar perdido o lastimado?",
+              "text": "Abogar por ti significa decir lo que necesitas. ¿Por qué a veces puede ser más difícil que pedir ayuda cuando te pierdes o te lastimas?",
               "choices": [
                 {
                   "text": "Porque es menos obvio que algo está “mal,” así que puede sentirse más difícil saber que todavía está bien hablar.",
                   "correct": true,
-                  "feedback": "Exactamente — necesidades como ser escuchado o incluido pueden sentirse menos urgentes que algo como estar perdido, pero también importan, y siempre está bien hablar."
+                  "feedback": "Exactamente — necesidades como que te escuchen o te incluyan pueden sentirse menos urgentes que perderse, pero también importan, y siempre está bien hablar."
                 },
                 {
-                  "text": "Porque la autodefensa nunca es realmente importante comparada con emergencias más grandes.",
+                  "text": "Porque abogar por ti nunca es realmente importante comparado con emergencias más grandes.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que la autodefensa no es importante a menos que sea una emergencia.",
-                    "Entonces Alex se queda callado en el trabajo en grupo, en clase y con amigos cada vez que algo no parece grave.",
+                    "Alex cree que decir lo que necesita no es importante a menos que sea una emergencia.",
+                    "Entonces Alex no dice nada en el trabajo en grupo, en clase ni con amigos cada vez que algo no parece grave.",
                     "Los problemas pequeños se acumulan, como el asiento junto a la puerta ruidosa que nunca cambia, porque nadie sabe que Alex quiere algo diferente."
                   ],
-                  "feedback": "La autodefensa importa incluso cuando la situación no es una emergencia — sentirse escuchado y respetado también es importante."
+                  "feedback": "Abogar por ti importa incluso cuando la situación no es una emergencia — que te escuchen y te respeten también es importante."
                 }
               ]
             },
@@ -1088,7 +1088,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Está bien que hablara aunque nadie estaba siendo malo?"
+                  "text": "¿Está bien que haya hablado aunque nadie estuviera siendo malo?"
                 }
               ],
               "choices": [
@@ -1097,15 +1097,15 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que solo está bien hablar cuando alguien está siendo malo.",
-                    "La próxima vez que un amigo no lo deja hablar, Alex se queda callado porque el amigo no está siendo malo.",
+                    "La próxima vez que un amigo no deja hablar a Alex, Alex no dice nada porque el amigo no está siendo malo.",
                     "El amigo sigue interrumpiendo a Alex en cada conversación, porque no tiene idea de que algo anda mal."
                   ],
-                  "feedback": "Hablar importa cada vez que te sientes ignorado, sea que alguien esté siendo malo o no."
+                  "feedback": "Hablar importa cada vez que sientes que no te escuchan, sea que alguien esté siendo malo o no."
                 },
                 {
-                  "text": "Decir que está bien hablar cualquier vez que te sientas ignorado, sea malo o no.",
+                  "text": "Decir que está bien hablar cada vez que sientas que no te escuchan, haya alguien malo o no.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — sentirse ignorado ya es razón suficiente para hablar."
+                  "feedback": "¡Así es! Sentir que no te escuchan ya es razón suficiente para hablar."
                 }
               ],
               "replySpeaker": "Maestro"
@@ -1117,34 +1117,34 @@
               "stepsSoFar": [
                 "Un compañero seguía tomando decisiones sobre la parte de Alex sin preguntar.",
                 "Alex dijo, “Yo también tengo ideas para esta parte, ¿podemos hablarlo juntos?”",
-                "El compañero aceptó, y su maestro revisó para asegurarse de que ambos estudiantes tuvieran voz."
+                "El compañero aceptó, y su maestro estuvo pendiente para asegurarse de que ambos estudiantes tuvieran voz."
               ],
-              "text": "La autodefensa significa hablar por tus propias necesidades. Otro compañero dice que Alex probablemente no necesitaba hablar porque nada estaba realmente mal. ¿Qué debería recordar Alex?",
+              "text": "Abogar por ti significa decir lo que necesitas. Otro compañero dice que Alex probablemente no necesitaba hablar porque nada estaba realmente mal. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "La autodefensa solo importa realmente en grandes emergencias, no en momentos cotidianos.",
+                  "text": "Abogar por ti solo importa realmente en grandes emergencias, no en momentos cotidianos.",
                   "correct": false,
                   "outcome": [
-                    "Alex le da la razón al compañero: la autodefensa es solo para emergencias.",
+                    "Alex le da la razón al compañero: decir lo que necesita es solo para emergencias.",
                     "Alex deja de hablar de cosas cotidianas, como necesitar más tiempo o un asiento más tranquilo.",
                     "A Alex se le acaba el tiempo en los exámenes y sigue en el asiento ruidoso, y ningún maestro sabe que debe cambiarlo."
                   ],
-                  "feedback": "La autodefensa importa en los momentos cotidianos también, no solo en emergencias."
+                  "feedback": "Abogar por ti también importa en los momentos cotidianos, no solo en emergencias."
                 },
                 {
-                  "text": "Todavía está bien hablar cada vez que te sientes ignorado, aunque sea menos obvio que algo está mal.",
+                  "text": "Todavía está bien hablar cada vez que sientas que no te escuchan, aunque sea menos obvio que algo está mal.",
                   "correct": true,
-                  "feedback": "Exactamente — necesidades como ser escuchado o incluido también importan, incluso cuando no pasa nada urgente."
+                  "feedback": "Exactamente — necesidades como que te escuchen o te incluyan también importan, incluso cuando no pasa nada urgente."
                 }
               ]
             }
           ],
           "recap": [
-            "Está bien hablar incluso cuando nadie está siendo malo, solo cuando te sientes ignorado o excluido.",
-            "Pedir ser incluido, o pedir el apoyo de un maestro, son ambas opciones fuertes.",
+            "Está bien hablar incluso cuando nadie está siendo malo, cada vez que sientas que no te escuchan o que te dejan fuera.",
+            "Pedir participar, o pedir el apoyo de un maestro, son dos opciones fuertes.",
             "Seguir la corriente en silencio o hacer las cosas por tu cuenta en silencio usualmente no resuelve el problema real.",
-            "La autodefensa importa en los momentos cotidianos, no solo en emergencias.",
-            "Sentirse ignorado ya es razón suficiente para hablar, incluso si nadie está siendo malo."
+            "Abogar por ti importa en los momentos cotidianos, no solo en emergencias.",
+            "Sentir que no te escuchan ya es razón suficiente para hablar, incluso si nadie está siendo malo."
           ]
         }
       ]
@@ -1152,7 +1152,7 @@
     "flashcards": [
       {
         "front": "Si algo se siente abrumador, ¿qué puedes decirle a un adulto de confianza?",
-        "back": "“Me siento abrumado, ¿puedo tomar un descanso?” (o algo similar)."
+        "back": "“Todo esto me abruma, ¿puedo tomar un descanso?” (o algo similar)."
       },
       {
         "front": "¿Por qué deberías decirle a un adulto de confianza cuando algo se siente mal?",
@@ -1167,17 +1167,17 @@
         "back": "Falso — es una fortaleza, no algo de lo que sentirse mal."
       },
       {
-        "front": "Te sientes excluido de un proyecto en grupo. ¿Está bien hablar aunque nadie esté siendo malo?",
-        "back": "Sí — sentirse ignorado o excluido también vale la pena mencionarlo."
+        "front": "Sientes que te dejan fuera de un proyecto en grupo. ¿Está bien hablar aunque nadie esté siendo malo?",
+        "back": "Sí — sentir que no te escuchan o que te dejan fuera también vale la pena decirlo."
       },
       {
-        "front": "¿Qué es la autodefensa?",
-        "back": "Hablar por tus propias necesidades y sentimientos."
+        "front": "¿Qué significa abogar por ti?",
+        "back": "Decir lo que necesitas y lo que sientes."
       }
     ],
     "video": {
       "youtubeId": "plU2JksBYV0",
-      "title": "Hablar por ti mismo",
+      "title": "Hablar por ti",
       "checkpoints": [
         {
           "time": 25,

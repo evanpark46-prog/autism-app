@@ -14,7 +14,7 @@
               "type": "narrative",
               "illustration": "store-lost",
               "kicker": "Step 1",
-              "text": "Alex is at the grocery store with a parent. Alex stops to look at cereal, then looks up — the parent isn’t nearby anymore.",
+              "text": "Alex is at the grocery store with Mom. Alex stops to look at cereal, then looks up — Mom isn’t nearby anymore.",
               "cta": "story_next"
             },
             {
@@ -152,7 +152,7 @@
               "pairs": [
                 {
                   "left": "A worker with a uniform or name tag",
-                  "right": "It’s their actual job to help, and they have store systems to use"
+                  "right": "It’s their job to help, and they can use the store speaker"
                 },
                 {
                   "left": "Staying inside the building",
@@ -250,7 +250,7 @@
               "type": "narrative",
               "illustration": "store-helper",
               "kicker": "Step 2",
-              "text": "Alex finds a staff member at a help point, who calls Alex’s chaperone over the radio and stays with Alex.",
+              "text": "The staff member takes Alex to a help point, calls Alex’s chaperone over the radio, and stays with Alex.",
               "cta": "story_next"
             },
             {
@@ -584,14 +584,14 @@
               "type": "narrative",
               "illustration": "store-lost",
               "kicker": "Paso 1",
-              "text": "Alex está en el supermercado con su papá o mamá. Alex se detiene a mirar los cereales, y cuando levanta la vista, su adulto ya no está cerca.",
+              "text": "Alex está en el supermercado con su mamá. Alex se detiene a mirar los cereales, y cuando levanta la vista, su mamá ya no está cerca.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "store-lost",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "¿Cuál es lo más seguro que Alex puede hacer en este momento?",
+              "text": "¿Qué es lo más seguro que Alex puede hacer en este momento?",
               "choices": [
                 {
                   "text": "Salir a revisar el estacionamiento.",
@@ -601,15 +601,15 @@
                     "Hay muchos carros y nadie que trabaje ahí.",
                     "Su mamá está adentro buscando. Ahora no encuentra a Alex."
                   ],
-                  "feedback": "Salir solo del edificio hace que sea mucho más difícil que tu adulto (y el personal) te encuentren."
+                  "feedback": "Salir del edificio sin tu adulto hace que sea mucho más difícil que tu adulto (y el personal) te encuentren."
                 },
                 {
-                  "text": "Esconderse entre la ropa hasta que alguien lo encuentre.",
+                  "text": "Esconderse entre la ropa hasta que alguien encuentre a Alex.",
                   "correct": false,
                   "outcome": [
                     "Alex se esconde entre la ropa.",
                     "Su mamá pasa cerca y no ve a Alex.",
-                    "Alex sigue escondido y solo. Su mamá sigue buscando."
+                    "Alex sigue entre la ropa, sin nadie cerca. Su mamá sigue buscando."
                   ],
                   "feedback": "Esconderse hace más difícil que te vean. Es mejor que alguien que pueda ayudarte te vea."
                 },
@@ -640,9 +640,9 @@
                   "outcome": [
                     "Alex pasa junto a la cajera y sigue mirando el mismo pasillo.",
                     "Su mamá no está ahí. El pasillo sigue vacío.",
-                    "Su mamá está en otra parte de la tienda, y nadie sabe que Alex está perdido."
+                    "Su mamá está en otra parte de la tienda, y nadie sabe que Alex se perdió."
                   ],
-                  "feedback": "Mirar solo por tu cuenta no ayuda tanto como pedirle ayuda directamente a alguien del personal."
+                  "feedback": "Buscar por tu cuenta no ayuda tanto como pedirle ayuda directamente a alguien del personal."
                 },
                 {
                   "text": "Decir “Sí, no encuentro a mi papá o mamá. ¿Me puede ayudar?”",
@@ -671,7 +671,7 @@
                   "outcome": [
                     "Alex se aleja de la cajera para buscar.",
                     "Su mamá oye el altavoz y va con la cajera.",
-                    "Alex ya no está. Ahora su mamá no lo encuentra."
+                    "Alex ya no está. Ahora su mamá no encuentra a Alex."
                   ],
                   "feedback": "Moverse de nuevo hace más difícil que tu adulto te encuentre después de escuchar el anuncio."
                 },
@@ -700,11 +700,11 @@
                   "text": "Intentar encontrar mi propio camino la próxima vez.",
                   "correct": false,
                   "outcome": [
-                    "La próxima vez, Alex intenta encontrar el camino solo.",
+                    "La próxima vez, Alex intenta encontrar el camino sin ayuda.",
                     "Alex camina de aquí para allá y se confunde más.",
-                    "Alex termina todavía más lejos de su mamá, y nadie sabe que está perdido."
+                    "Alex termina todavía más lejos de su mamá, y nadie sabe que se perdió."
                   ],
-                  "feedback": "Buscar a alguien del personal sigue siendo la forma más rápida y segura — no intentes manejarlo solo."
+                  "feedback": "Buscar a alguien del personal sigue siendo la forma más rápida y segura — no intentes resolverlo sin ayuda."
                 },
                 {
                   "text": "Buscar a un trabajador con uniforme o gafete y pedir ayuda, siempre.",
@@ -722,7 +722,7 @@
               "pairs": [
                 {
                   "left": "Un trabajador con uniforme o gafete",
-                  "right": "Es su trabajo real ayudar, y tienen sistemas de la tienda para usar"
+                  "right": "Su trabajo es ayudar, y pueden usar el altavoz de la tienda"
                 },
                 {
                   "left": "Quedarse dentro del edificio",
@@ -736,9 +736,9 @@
             }
           ],
           "recap": [
-            "Quédate dentro del edificio — no salgas solo a buscar.",
+            "Quédate dentro del edificio — no salgas a buscar sin tu adulto.",
             "Busca a un trabajador con uniforme o gafete.",
-            "Dí claramente: “No encuentro a mi papá o mamá. ¿Me puede ayudar?”",
+            "Di claramente: “No encuentro a mi papá o mamá. ¿Me puede ayudar?”",
             "Quédate con esa persona hasta que llegue tu adulto.",
             "El personal tiene el trabajo y las herramientas, como el altavoz de la tienda, para ayudar a encontrar a tu adulto."
           ]
@@ -756,20 +756,20 @@
               "type": "decision",
               "illustration": "store-lost",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex está perdido en un lugar concurrido, no solo en una tienda. ¿Cuál es el primer paso más seguro?",
+              "text": "Alex se perdió en un lugar concurrido, no solo en una tienda. ¿Cuál es el primer paso más seguro?",
               "choices": [
                 {
-                  "text": "Buscar la atracción más cercana y hacer fila para mantenerse ocupado mientras espera.",
+                  "text": "Buscar la atracción más cercana y hacer fila para pasar el tiempo mientras espera.",
                   "correct": false,
                   "outcome": [
                     "Alex hace fila en la atracción más cercana.",
                     "La fila da muchas vueltas, y Alex termina lejos del lugar del descanso.",
-                    "El grupo regresa a buscarlo, pero nadie lo ve en la fila tan larga."
+                    "El grupo regresa a buscar, pero nadie encuentra a Alex en la fila tan larga."
                   ],
                   "feedback": "Hacer fila te aleja más de donde el grupo podría buscarte — es más seguro conseguir ayuda para encontrarlos."
                 },
                 {
-                  "text": "Ir con un miembro del personal, un punto de ayuda, o seguridad, y explicar lo que pasó.",
+                  "text": "Ir con alguien del personal, a un punto de ayuda o con seguridad, y explicar lo que pasó.",
                   "correct": true,
                   "feedback": "Sí — el personal, los puntos de ayuda y seguridad están exactamente para esto, incluso en un lugar más grande y concurrido que una tienda."
                 },
@@ -778,7 +778,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex camina por el parque gritando los nombres del grupo.",
-                    "Hay tanto ruido que nadie lo escucha, y Alex termina en un lugar nuevo.",
+                    "Hay tanto ruido que nadie escucha a Alex, y Alex termina en un lugar nuevo.",
                     "Ahora Alex está aún más lejos del grupo y no sabe dónde están."
                   ],
                   "feedback": "Caminar mientras buscas puede alejarte más de donde te separaste — es más seguro que un miembro del personal ayude a buscar."
@@ -795,19 +795,19 @@
                 },
                 {
                   "speaker": "Personal del parque",
-                  "text": "¡Hola! ¿Estás solo aquí?"
+                  "text": "¡Hola! ¿No hay nadie contigo?"
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir “No, estoy bien,” y seguir caminando solo.",
+                  "text": "Decir “No, estoy bien”, y seguir caminando sin ayuda.",
                   "correct": false,
                   "outcome": [
                     "Alex dice: “No, estoy bien”, y se aleja del personal del parque.",
                     "Alex pasa por atracciones y puestos de comida, pero el grupo no aparece.",
-                    "Ahora Alex está solo otra vez, y la persona que pudo ayudarlo ya no está."
+                    "Ahora Alex vuelve a estar sin nadie, y la persona que pudo ayudar ya no está."
                   ],
-                  "feedback": "Es más seguro explicar lo que pasó, aunque sientas que puedes manejarlo solo."
+                  "feedback": "Es más seguro explicar lo que pasó, aunque sientas que puedes resolverlo por tu cuenta."
                 },
                 {
                   "text": "Explicar que Alex se separó del grupo.",
@@ -820,7 +820,7 @@
               "type": "narrative",
               "illustration": "store-helper",
               "kicker": "Paso 2",
-              "text": "Alex encuentra a un miembro del personal en un punto de ayuda, quien llama al acompañante de Alex por radio y se queda con Alex.",
+              "text": "El miembro del personal lleva a Alex a un punto de ayuda, llama al acompañante de Alex por radio y se queda con Alex.",
               "cta": "story_next"
             },
             {
@@ -866,14 +866,14 @@
                   "outcome": [
                     "Alex cree que la regla es solo para parques de diversiones.",
                     "Después, Alex se separa de su familia en un centro comercial lleno y no busca al personal.",
-                    "Alex camina solo por todas partes, y encontrar a su familia tarda mucho más."
+                    "Alex camina sin ayuda por todas partes, y encontrar a su familia tarda mucho más."
                   ],
                   "feedback": "Esta regla en realidad funciona en cualquier lugar grande o concurrido — tiendas, parques, eventos, donde sea."
                 },
                 {
-                  "text": "Sí, buscar al personal y quedarse quieto funciona en cualquier lugar grande o concurrido.",
+                  "text": "Sí, buscar al personal y quedarse en un lugar funciona en cualquier lugar grande o concurrido.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esta regla aplica en todos lados, no solo aquí."
+                  "feedback": "¡Exacto! Esta regla sirve en todos lados, no solo aquí."
                 }
               ],
               "replySpeaker": "Personal del parque"
@@ -889,11 +889,11 @@
                   "right": "Significa que tu acompañante no sabrá a dónde fuiste"
                 },
                 {
-                  "left": "Personal, un punto de ayuda, o seguridad",
+                  "left": "Personal, un punto de ayuda o seguridad",
                   "right": "Están ahí para ayudar incluso en un lugar grande y concurrido"
                 },
                 {
-                  "left": "La regla de \"buscar personal y quedarse quieto\"",
+                  "left": "La regla de “buscar al personal y quedarse en un lugar”",
                   "right": "Funciona en cualquier lugar grande o concurrido, no solo tiendas"
                 }
               ]
@@ -901,7 +901,7 @@
           ],
           "recap": [
             "La regla de “busca a alguien del personal y quédate ahí” funciona en cualquier lugar concurrido, no solo en tiendas.",
-            "Los puntos de ayuda, seguridad, y personal con uniforme o gafete están ahí para ayudar exactamente con esto.",
+            "Los puntos de ayuda, seguridad y el personal con uniforme o gafete están ahí para ayudar exactamente con esto.",
             "Buscar por tu cuenta puede alejarte más de donde te separaste.",
             "Una vez que alguien está contactando a tu adulto, quédate en ese lugar hasta que llegue.",
             "Esta regla funciona en cualquier lugar grande o concurrido, no solo en un tipo específico de lugar."
@@ -927,8 +927,8 @@
                   "correct": false,
                   "outcome": [
                     "Alex empieza a empujar y abrirse paso entre la multitud para encontrar al primo.",
-                    "La gente empuja de vuelta, y la multitud lleva a Alex más lejos de donde estaban.",
-                    "Alex queda rodeado de desconocidos y ruido, y nadie nota que necesita ayuda."
+                    "La gente también empuja, y la multitud lleva a Alex más lejos de donde estaba.",
+                    "Alex queda en medio de desconocidos y ruido, y nadie nota que necesita ayuda."
                   ],
                   "feedback": "Abrirse paso entre una multitud densa y ruidosa puede ser inseguro y hace más difícil que alguien note que necesitas ayuda."
                 },
@@ -942,7 +942,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex se queda firme en medio de la multitud apretada.",
-                    "La multitud sigue moviéndose y empujando, y Alex termina arrastrado de todas formas.",
+                    "La multitud sigue moviéndose y empujando, y arrastra a Alex de todas formas.",
                     "Ahora Alex está en un lugar cualquiera de la multitud, no en un sitio donde alguien pensaría buscar."
                   ],
                   "feedback": "Quedarte en medio de una multitud en movimiento no es lo mismo que quedarte en un lugar donde te puedan encontrar — es más seguro moverte hacia un lugar claro y con personal, como una salida o un mostrador de información."
@@ -959,19 +959,19 @@
                 },
                 {
                   "speaker": "Seguridad",
-                  "text": "¿Estás perdido? Vamos al mostrador de información."
+                  "text": "¿Te perdiste? Vamos al mostrador de información."
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que está bien y seguir buscando solo.",
+                  "text": "Decir que está bien y seguir buscando sin ayuda.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a seguridad: “Está bien”, y vuelve a meterse en la multitud.",
                     "Sin señal y con la música tan fuerte, Alex no ve al primo por ningún lado.",
-                    "Alex está solo en la multitud otra vez, y la persona que pudo ayudarlo ya no está."
+                    "Alex vuelve a estar sin nadie en la multitud, y la persona que pudo ayudar ya no está."
                   ],
-                  "feedback": "Ir con seguridad a un lugar fijo y visible es mucho más seguro que seguir buscando solo en una multitud ruidosa."
+                  "feedback": "Ir con seguridad a un lugar fijo y visible es mucho más seguro que seguir buscando por tu cuenta en una multitud ruidosa."
                 },
                 {
                   "text": "Ir con seguridad al mostrador de información.",
@@ -984,7 +984,7 @@
               "type": "narrative",
               "illustration": "store-helper",
               "kicker": "Paso 2",
-              "text": "Alex llega a un mostrador de información cerca de una salida. El personal ahí tiene un sistema para reunir a grupos separados y llaman al primo por los altavoces del lugar.",
+              "text": "Alex llega a un mostrador de información cerca de una salida. El personal ahí tiene un sistema para reunir a grupos separados y llama al primo por los altavoces del lugar.",
               "cta": "story_next"
             },
             {
@@ -1003,7 +1003,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex cree que un lugar de encuentro significa que nunca necesita al personal.",
-                    "En el siguiente evento, Alex espera solo en el lugar de encuentro y no le avisa a nadie.",
+                    "En el siguiente evento, Alex espera sin compañía en el lugar de encuentro y no le avisa a nadie.",
                     "El primo está atrapado al otro lado del lugar, y Alex espera mucho tiempo sin que nadie lo sepa."
                   ],
                   "feedback": "Un lugar de encuentro es un buen plan de respaldo, pero sigue siendo inteligente también involucrar al personal, especialmente en un lugar grande o desconocido."
@@ -1059,14 +1059,14 @@
                   "outcome": [
                     "Alex empieza a creer que tener un lugar de encuentro significa nunca involucrar al personal.",
                     "La próxima vez, el lugar de encuentro está cerrado, y Alex no le pide ayuda a nadie.",
-                    "Alex termina atascado y sin saber adónde ir, sin plan de respaldo y sin nadie que lo ayude."
+                    "Alex se queda sin saber adónde ir, sin plan de respaldo y sin nadie que le ayude."
                   ],
                   "feedback": "Un plan es un gran respaldo, pero el personal tiene herramientas, como los altavoces, que pueden ayudar aún más rápido."
                 },
                 {
                   "text": "Un plan es un gran respaldo, pero el personal tiene herramientas, como los altavoces, que pueden ayudar aún más rápido.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — un plan y la ayuda del personal funcionan mejor juntos."
+                  "feedback": "¡Exacto! Un plan y la ayuda del personal funcionan mejor juntos."
                 }
               ]
             }
@@ -1076,7 +1076,7 @@
             "Abrirse paso entre una multitud densa para buscar es más arriesgado que ir a un lugar fijo y visible.",
             "Acordar un lugar de encuentro antes de un evento grande es un buen plan de respaldo.",
             "Incluso con un plan de lugar de encuentro, sigue siendo inteligente involucrar al personal o seguridad.",
-            "Un plan y la ayuda del personal funcionan mejor juntos, no en lugar uno del otro."
+            "Un plan y la ayuda del personal funcionan mejor juntos, no uno en lugar del otro."
           ]
         }
       ]
@@ -1084,7 +1084,7 @@
     "flashcards": [
       {
         "front": "Si te separas de tu adulto en una tienda, ¿cuál es la primera regla?",
-        "back": "Quédate dentro de la tienda — no salgas solo."
+        "back": "Quédate dentro de la tienda — no salgas sin tu adulto."
       },
       {
         "front": "¿A quién es seguro pedirle ayuda en una tienda?",
@@ -1104,7 +1104,7 @@
       },
       {
         "front": "¿A quién debes pedirle ayuda primero, a otro cliente o a alguien del personal?",
-        "back": "Alguien del personal con uniforme o gafete es la opción más segura primero."
+        "back": "Lo más seguro es pedirle ayuda primero a alguien del personal con uniforme o gafete."
       }
     ],
     "video": {

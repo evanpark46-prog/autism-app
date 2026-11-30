@@ -497,17 +497,17 @@
               "type": "narrative",
               "illustration": "dating-alert",
               "kicker": "Paso 1",
-              "text": "Alex ha empezado a pasar tiempo con alguien de su clase, Jamie, a quien le gusta a Alex. Un día Jamie quiere tomarse de las manos, pero Alex todavía no está seguro.",
+              "text": "Alex ha empezado a pasar tiempo con Jamie, alguien de su clase que le gusta. Un día Jamie quiere tomarse de las manos, pero Alex todavía tiene dudas.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "dating-alert",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Alex todavía no está seguro de tomarse de las manos. ¿Qué está bien que haga Alex?",
+              "text": "Alex todavía tiene dudas sobre tomarse de las manos. ¿Qué está bien que haga Alex?",
               "choices": [
                 {
-                  "text": "Decir “todavía no estoy listo para eso” — está bien decirlo, aunque Jamie haya preguntado amablemente.",
+                  "text": "Decir “todavía no quiero hacer eso” — está bien decirlo, aunque Jamie lo haya pedido con amabilidad.",
                   "correct": true,
                   "feedback": "Sí — siempre puedes decir todavía no, o no, incluso a alguien que te gusta."
                 },
@@ -550,14 +550,14 @@
                 {
                   "text": "Decir que eso es lo que hace un amigo o pareja respetuoso — aceptar tu “todavía no” sin presionar.",
                   "correct": true,
-                  "feedback": "Exactamente — respetar tu respuesta sin insistir es lo que se ve el respeto."
+                  "feedback": "Exacto — respetar tu respuesta sin insistir es así como se ve el respeto."
                 },
                 {
                   "text": "Decir que Jamie debería haber seguido preguntando hasta que Alex aceptara.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que Jamie debería seguir preguntando.",
-                    "Alex sigue preguntándole a un amigo después de que dice que no.",
+                    "Alex sigue preguntándole a un amigo después de que ese amigo le dijo que no.",
                     "El amigo dice: “¡Dije que no!” y se va a jugar con otra persona."
                   ],
                   "feedback": "Alguien que te respeta acepta tu respuesta la primera vez, sin repetir el pedido para cansarte."
@@ -568,7 +568,7 @@
               "type": "narrative",
               "illustration": "dating-safe",
               "kicker": "Paso 2",
-              "text": "Unas semanas después, Alex se siente cómodo y decide tomarse de las manos con Jamie. Jamie pregunta primero y espera la respuesta de Alex.",
+              "text": "Unas semanas después, Alex se siente a gusto y decide tomarse de las manos con Jamie. Jamie pregunta primero y espera la respuesta de Alex.",
               "cta": "story_next"
             },
             {
@@ -590,7 +590,7 @@
                     "Alex se enoja con Jamie por preguntar otra vez.",
                     "Jamie se va, y el juego se acaba."
                   ],
-                  "feedback": "Preguntar primero es sobre respeto, no sobre olvidar — verificar cada vez es exactamente correcto."
+                  "feedback": "Preguntar primero es una forma de respeto, no un olvido — preguntar cada vez es justo lo correcto."
                 }
               ]
             },
@@ -606,11 +606,11 @@
                 },
                 {
                   "left": "Alguien que acepta tu respuesta sin insistir",
-                  "right": "Lo que se ve el respeto"
+                  "right": "Así se ve el respeto"
                 },
                 {
                   "left": "Preguntar primero, cada vez",
-                  "right": "La forma correcta de verificar, aunque ya hayas preguntado antes"
+                  "right": "La forma correcta de asegurarte, aunque ya hayas preguntado antes"
                 }
               ]
             }
@@ -648,7 +648,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex deja de pasar tiempo con otros amigos para demostrarle cariño a Riley.",
-                    "Los amigos de Alex dejan de invitarlo a comer y a jugar.",
+                    "Los amigos de Alex dejan de invitar a Alex a comer y a jugar.",
                     "En el almuerzo, la mesa de los amigos está llena, y Alex solo puede sentarse con Riley."
                   ],
                   "feedback": "En realidad esa es una táctica de presión común — el cariño real no requiere renunciar a tus otras amistades."
@@ -682,7 +682,7 @@
                 {
                   "text": "Decir que la presión para aislarte de amigos o familia es una señal de alerta, sin importar cómo se diga.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — el lenguaje de aislamiento es una señal de alerta por sí sola."
+                  "feedback": "Exacto — el lenguaje que busca aislarte es una señal de alerta por sí solo."
                 },
                 {
                   "text": "Decir que solo es un problema si pasa muchas veces.",
@@ -692,7 +692,7 @@
                     "Riley sigue pidiéndole a Alex que no vea a sus amigos.",
                     "Para cuando pasa muchas veces, Alex ya ve mucho menos a sus amigos."
                   ],
-                  "feedback": "Incluso una vez, la presión para aislarte vale la pena tenerla en cuenta, sin esperar a que se repita."
+                  "feedback": "Aunque pase una sola vez, vale la pena prestar atención a la presión para aislarte, sin esperar a que se repita."
                 }
               ],
               "replySpeaker": "Amigo de confianza"
@@ -713,10 +713,10 @@
                 {
                   "text": "Respetando las otras amistades de Alex, aunque eso signifique no conseguir todo lo que pidió al principio.",
                   "correct": true,
-                  "feedback": "Sí — el respeto significa aceptar los límites, no conseguir lo que quieres sin importar qué."
+                  "feedback": "Sí — el respeto significa aceptar los límites, no conseguir lo que quieres a toda costa."
                 },
                 {
-                  "text": "Estando molesto hasta que Alex ceda.",
+                  "text": "Enojándose hasta que Alex ceda.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que es normal que Riley siga molesto.",
@@ -741,15 +741,15 @@
                 {
                   "text": "Esas frases a menudo se usan para presionar a alguien a hacer algo con lo que no está cómodo — notar la frase misma es una habilidad útil.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — reconocer el patrón te ayuda a notar la presión incluso cuando se disfraza de cariño."
+                  "feedback": "Exacto — reconocer el patrón te ayuda a notar la presión incluso cuando se disfraza de cariño."
                 },
                 {
-                  "text": "Esas frases siempre significan que la persona de verdad quiere más.",
+                  "text": "Esas frases siempre significan que a la persona de verdad le importas más.",
                   "correct": false,
                   "outcome": [
-                    "Alex cree que esas frases siempre significan que Riley lo quiere más.",
+                    "Alex cree que esas frases siempre significan que Riley quiere más a Alex.",
                     "Cuando Riley dice: “Si de verdad te gustara, harías…”, Alex dice que sí cada vez.",
-                    "Alex sigue haciendo cosas con las que no está cómodo, solo para parecer cariñoso."
+                    "Alex sigue haciendo cosas que le incomodan, solo para mostrar cariño."
                   ],
                   "feedback": "Esa frase en realidad es una táctica de presión común, no prueba de cariño."
                 }
@@ -785,10 +785,10 @@
                   "feedback": "Sí — la vigilancia constante y el control sobre tu tiempo son señales de alerta de una dinámica poco sana."
                 },
                 {
-                  "text": "Esto es solo cómo se ve querer mucho a alguien.",
+                  "text": "Así es simplemente querer mucho a alguien.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide que revisar su ubicación todo el tiempo solo significa que la pareja lo quiere mucho.",
+                    "Alex decide que revisar su ubicación todo el tiempo solo significa que la pareja quiere mucho a Alex.",
                     "La pareja empieza a pedir más reportes y a molestarse más seguido.",
                     "Pronto Alex tiene que mandar su ubicación cada hora, y recibe un mensaje enojado cada vez que se atrasa."
                   ],
@@ -800,7 +800,7 @@
                   "outcome": [
                     "Alex empieza a responder cada mensaje en segundos para que la pareja no se moleste.",
                     "Alex revisa el teléfono en clase, en la comida y cuando está con amigos.",
-                    "A Alex lo regañan por usar el teléfono en clase, y la pareja agrega reglas nuevas de todas formas."
+                    "A Alex le llaman la atención por usar el teléfono en clase, y la pareja agrega reglas nuevas de todas formas."
                   ],
                   "feedback": "Cambiar tu propio comportamiento para manejar el control de otra persona no es la meta — reconocer el patrón es lo que importa aquí."
                 }
@@ -823,13 +823,13 @@
                 {
                   "text": "Decir que las relaciones sanas implican confianza, no vigilancia constante ni control.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — la confianza, no la vigilancia, es la versión sana de la cercanía."
+                  "feedback": "Exacto — la confianza, no la vigilancia, es la versión sana de la cercanía."
                 },
                 {
-                  "text": "Decir que Alex debería acostumbrarse a ser vigilado ya que es una relación seria.",
+                  "text": "Decir que Alex debería acostumbrarse a la vigilancia ya que es una relación seria.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide acostumbrarse a ser vigilado.",
+                    "Alex decide acostumbrarse a la vigilancia.",
                     "Alex comparte su ubicación todo el tiempo y deja de contarle al consejero cómo se siente.",
                     "El patrón de control sigue, y Alex tiene cada vez menos espacio para ser simplemente Alex."
                   ],
@@ -842,7 +842,7 @@
               "type": "narrative",
               "illustration": "dating-safe",
               "kicker": "Paso 2",
-              "text": "Alex decide hablar con un adulto de confianza y hace un plan: avisarle a un amigo los planes reales con anticipación, y tener una palabra clave para escribir si Alex alguna vez necesita que lo recojan sin tener que explicar por qué.",
+              "text": "Alex decide hablar con un adulto de confianza y hace un plan: avisarle a un amigo los planes reales con anticipación, y tener una palabra clave para escribir si alguna vez necesita que alguien pase a recoger a Alex sin tener que explicar por qué.",
               "cta": "story_next"
             },
             {
@@ -861,7 +861,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex decide que no necesita una palabra clave porque todavía no ha pasado nada malo.",
-                    "Una noche en una fiesta, Alex se siente incómodo y quiere irse sin llamar la atención.",
+                    "Una noche en una fiesta, Alex siente incomodidad y quiere irse sin llamar la atención.",
                     "Sin una palabra clave para mandar a casa, Alex no puede irse sin llamar la atención y se queda hasta que termina la fiesta."
                   ],
                   "feedback": "Un plan de seguridad es más útil cuando se prepara con anticipación, antes de que pase algo."
@@ -882,7 +882,7 @@
                 {
                   "text": "Siempre puedes cambiar de opinión, pedir ayuda, o dejar una situación — nunca necesitas una razón “suficientemente buena”, y los adultos de confianza están ahí para ayudar.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — nunca necesitas justificar querer sentirte seguro, y siempre hay ayuda disponible."
+                  "feedback": "Exacto — nunca necesitas justificar querer sentirte a salvo, y siempre hay ayuda disponible."
                 },
                 {
                   "text": "Hay que tener una razón muy seria antes de que esté bien pedir ayuda o irse.",
@@ -930,7 +930,7 @@
       },
       {
         "front": "¿Necesitas una razón “suficientemente grande” para pedir ayuda o dejar una relación?",
-        "back": "No — confiar en tu instinto es suficiente. Nunca necesitas justificar querer sentirte seguro."
+        "back": "No — confiar en tu instinto es suficiente. Nunca necesitas justificar querer sentirte a salvo."
       }
     ],
     "video": {
@@ -946,7 +946,7 @@
               "correct": true
             },
             {
-              "text": "Significa que de verdad le importa.",
+              "text": "Significa que de verdad le importas.",
               "correct": false
             }
           ]

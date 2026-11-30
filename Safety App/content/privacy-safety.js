@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just let the cousin walk in since it’s family.",
+                  "text": "Say Alex should have just let the cousin walk in since they’re family.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks family can always walk in.",
@@ -168,7 +168,7 @@
               "type": "narrative",
               "illustration": "privacy-uncomfortable",
               "kicker": "Step 1",
-              "text": "A classmate wants to know Alex’s home address and what school Alex goes to, while chatting in an online kids’ game.",
+              "text": "An online friend Alex only knows from a kids’ game wants to know Alex’s home address and what school Alex goes to.",
               "cta": "story_next"
             },
             {
@@ -322,7 +322,7 @@
               "type": "narrative",
               "illustration": "privacy-uncomfortable",
               "kicker": "Step 1",
-              "text": "Alex’s friend wants to post a photo of Alex, with the school name visible in the background, on a public social media account without asking first.",
+              "text": "Alex’s friend wants to post a photo of Alex, with the school name visible in the background, on a public social media account.",
               "cta": "story_next"
             },
             {
@@ -368,7 +368,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Sure, just check with me first and maybe crop out the school name."
+                  "text": "Sure — just show me before you post it, and maybe crop out the school name."
                 }
               ],
               "choices": [
@@ -380,7 +380,7 @@
                     "Next time, the friend posts a photo showing Alex’s street sign without checking.",
                     "Identifying details end up public before Alex even knows the photo exists."
                   ],
-                  "feedback": "Letting it post without checking risks sharing identifying details unintentionally."
+                  "feedback": "Letting them post without checking risks sharing identifying details by accident."
                 },
                 {
                   "text": "Say asking the friend to check first was a smart privacy habit.",
@@ -446,7 +446,7 @@
                 {
                   "text": "Say background details can reveal things by accident, even without meaning to share them.",
                   "correct": true,
-                  "feedback": "Exactly right — that’s exactly why it was worth cropping out."
+                  "feedback": "Exactly right — that’s why it was worth cropping out."
                 }
               ],
               "replySpeaker": "Friend"
@@ -475,7 +475,7 @@
                 {
                   "text": "Background details can reveal identifying information by accident, even in an otherwise normal photo.",
                   "correct": true,
-                  "feedback": "Exactly — that’s exactly why it was worth checking and cropping it out."
+                  "feedback": "Exactly — that’s why it was worth checking and cropping it out."
                 }
               ]
             }
@@ -573,7 +573,7 @@
               "text": "Alex quiere privacidad en este momento. ¿Qué está bien que Alex diga?",
               "choices": [
                 {
-                  "text": "Decir: “Por favor toca la puerta y espera — necesito privacidad ahora,” y pedirle que cierre la puerta.",
+                  "text": "Decir: “Por favor toca la puerta y espera — necesito privacidad ahora”, y pedirle que cierre la puerta.",
                   "correct": true,
                   "feedback": "¡Sí! Está bien pedir privacidad y que la gente toque la puerta primero."
                 },
@@ -624,7 +624,7 @@
               "type": "narrative",
               "illustration": "privacy-safe",
               "kicker": "Paso 2",
-              "text": "El primo toca la puerta la próxima vez y espera afuera hasta que Alex está listo. Alex se siente cómodo.",
+              "text": "El primo toca la puerta la próxima vez y espera afuera hasta que Alex termina. Alex se siente a gusto.",
               "cta": "story_next"
             },
             {
@@ -659,7 +659,7 @@
                   "text": "¿Es raro que me guste cerrar la puerta cuando me cambio?"
                 },
                 {
-                  "speaker": "Padre",
+                  "speaker": "Mamá o papá",
                   "text": "Para nada — todos merecen privacidad para eso."
                 }
               ],
@@ -672,7 +672,7 @@
                     "Alex deja de cerrar la puerta del baño.",
                     "La gente puede entrar en cualquier momento. Alex no tiene espacio privado."
                   ],
-                  "feedback": "Eso no es correcto — cerrar la puerta para privacidad es saludable y normal."
+                  "feedback": "Eso no es correcto — cerrar la puerta para tener privacidad es saludable y normal."
                 },
                 {
                   "text": "Decir que es algo normal y saludable querer privacidad.",
@@ -680,7 +680,7 @@
                   "feedback": "Exactamente correcto — querer privacidad es completamente normal."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá o papá"
             },
             {
               "type": "matching",
@@ -694,7 +694,7 @@
                 },
                 {
                   "left": "Respetar la privacidad de otra persona",
-                  "right": "Tocar la puerta y esperar por ella también"
+                  "right": "Tocar la puerta y esperar también"
                 },
                 {
                   "left": "La privacidad",
@@ -717,7 +717,7 @@
               "type": "narrative",
               "illustration": "privacy-uncomfortable",
               "kicker": "Paso 1",
-              "text": "Un compañero quiere saber la dirección de casa de Alex y a qué escuela va, mientras conversan en un juego en línea para niños.",
+              "text": "Un amigo en línea, a quien Alex solo conoce de un juego para niños, quiere saber la dirección de casa de Alex y a qué escuela va.",
               "cta": "story_next"
             },
             {
@@ -737,7 +737,7 @@
                   "feedback": "Incluso un contacto amigable de un juego en línea no debería obtener tu dirección o el nombre de tu escuela — esa es información privada que se debe mantener entre tú y personas que conoces en la vida real, con el visto bueno de un adulto de confianza."
                 },
                 {
-                  "text": "Decir: “No comparto ese tipo de información en línea,” y contarle a un adulto de confianza sobre la pregunta.",
+                  "text": "Decir: “No comparto ese tipo de información en línea”, y contarle a un adulto de confianza sobre la pregunta.",
                   "correct": true,
                   "feedback": "Sí — mantener esa información privada en línea, y contarle a un adulto de confianza, es exactamente la respuesta segura."
                 }
@@ -778,7 +778,7 @@
               "type": "narrative",
               "illustration": "privacy-safe",
               "kicker": "Paso 2",
-              "text": "Alex le cuenta a un padre, quien explica que los detalles personales como direcciones y escuelas deben mantenerse privados en línea.",
+              "text": "Alex le cuenta a su mamá o a su papá, quien le explica que los datos personales, como la dirección y la escuela, deben mantenerse privados en línea.",
               "cta": "story_next"
             },
             {
@@ -809,7 +809,7 @@
               "illustration": "privacy-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Mamá o papá",
                   "text": "Qué bueno que me contaste sobre esa pregunta."
                 },
                 {
@@ -819,7 +819,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que cada detalle sobre ti mismo es igualmente privado.",
+                  "text": "Decir que cada detalle sobre ti es igualmente privado.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que cada detalle es tan privado como una dirección.",
@@ -834,7 +834,7 @@
                   "feedback": "Exactamente correcto — la preocupación real son los detalles identificables, no cada pequeño dato."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá o papá"
             },
             {
               "type": "matching",
@@ -871,7 +871,7 @@
               "type": "narrative",
               "illustration": "privacy-uncomfortable",
               "kicker": "Paso 1",
-              "text": "El amigo de Alex quiere publicar una foto de Alex, con el nombre de la escuela visible en el fondo, en una cuenta pública de redes sociales sin preguntar primero.",
+              "text": "El amigo de Alex quiere publicar una foto de Alex, con el nombre de la escuela visible en el fondo, en una cuenta pública de redes sociales.",
               "cta": "story_next"
             },
             {
@@ -893,7 +893,7 @@
                 {
                   "text": "Pedirle al amigo que consulte con Alex antes de publicar, y sugerir recortar o difuminar el nombre de la escuela si se llega a publicar.",
                   "correct": true,
-                  "feedback": "Sí — pedir que te consulten primero, y ser cuidadoso con los detalles identificables en el fondo, es un buen hábito de privacidad."
+                  "feedback": "Sí — pedir que te consulten primero, y tener cuidado con los detalles identificables en el fondo, es un buen hábito de privacidad."
                 },
                 {
                   "text": "Molestarse y no volver a hablarle nunca al amigo por una foto.",
@@ -917,7 +917,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Claro, solo consúltame primero y tal vez recorta el nombre de la escuela."
+                  "text": "Claro — solo muéstramela antes de publicarla, y tal vez recorta el nombre de la escuela."
                 }
               ],
               "choices": [
@@ -929,7 +929,7 @@
                     "La próxima vez, el amigo publica una foto donde se ve el letrero de la calle de Alex, sin consultar.",
                     "Los detalles identificables quedan públicos antes de que Alex sepa que la foto existe."
                   ],
-                  "feedback": "Dejarla publicar sin revisar arriesga compartir detalles identificables sin querer."
+                  "feedback": "Dejar que la publique sin revisar puede compartir detalles identificables sin querer."
                 },
                 {
                   "text": "Decir que pedirle al amigo que consultara primero fue un buen hábito de privacidad.",
@@ -1067,7 +1067,7 @@
     ],
     "video": {
       "youtubeId": "MjPpG2e71Ec",
-      "title": "Entendiendo la privacidad",
+      "title": "Entender la privacidad",
       "checkpoints": [
         {
           "time": 20,

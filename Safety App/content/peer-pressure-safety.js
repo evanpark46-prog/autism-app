@@ -175,7 +175,7 @@
               "type": "decision",
               "illustration": "peer-pressure-moment",
               "kicker": "What should Alex do?",
-              "text": "There’s pressure using “everyone else is doing it.” What’s the best choice?",
+              "text": "The friends are using “everyone else is doing it” to pressure Alex. What’s the best choice?",
               "choices": [
                 {
                   "text": "Skip the assignment too, since it seems like everyone is doing it.",
@@ -282,7 +282,7 @@
                 {
                   "text": "Say “everyone else is doing it” is often exaggerated and isn’t a good reason on its own.",
                   "correct": true,
-                  "feedback": "Exactly right — this situation proved exactly that."
+                  "feedback": "Exactly right — this situation proved it."
                 }
               ],
               "replySpeaker": "Classmate"
@@ -563,7 +563,7 @@
               "type": "narrative",
               "illustration": "peer-pressure-moment",
               "kicker": "Paso 1",
-              "text": "Unos compañeros están subiendo más alto de lo permitido en el equipo del patio y le dicen a Alex que suba también, diciendo que es divertido.",
+              "text": "Unos compañeros están subiendo más alto de lo permitido en el equipo del patio y le dicen a Alex que suba también, porque es divertido.",
               "cta": "story_next"
             },
             {
@@ -573,7 +573,7 @@
               "text": "Los otros niños quieren que Alex suba a un lugar que no está permitido. ¿Cuál es la opción más segura?",
               "choices": [
                 {
-                  "text": "Subir también para que Alex no se quede afuera.",
+                  "text": "Subir también para que Alex no se quede fuera del grupo.",
                   "correct": false,
                   "outcome": [
                     "Alex sube alto con los niños.",
@@ -583,7 +583,7 @@
                   "feedback": "Hacer algo inseguro solo para encajar no vale la pena — está bien decir que no, aunque otros lo estén haciendo."
                 },
                 {
-                  "text": "Decir, “Eso no está permitido, me voy a quedar aquí abajo,” y tal vez buscar a un maestro.",
+                  "text": "Decir: “Eso no está permitido, me voy a quedar aquí abajo”, y tal vez buscar a un maestro.",
                   "correct": true,
                   "feedback": "¡Sí! Decir que no a algo inseguro, aunque otros lo estén haciendo, es exactamente la decisión valiente y segura."
                 }
@@ -604,7 +604,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber subido también para no quedarse afuera.",
+                  "text": "Decir que Alex debió subir también para no quedarse fuera del grupo.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa que subir era mejor.",
@@ -636,7 +636,7 @@
                 {
                   "text": "No — siempre puedes tomar tu propia decisión segura.",
                   "correct": true,
-                  "feedback": "¡Exactamente correcto! Siempre puedes elegir tu propia decisión, aunque otros estén haciendo algo diferente."
+                  "feedback": "¡Exactamente correcto! Siempre puedes tomar tu propia decisión, aunque otros estén haciendo algo diferente."
                 },
                 {
                   "text": "Sí — siempre tienes que hacer lo que hace el grupo.",
@@ -677,7 +677,7 @@
                 {
                   "text": "Decir que no, siempre puedes tomar tu propia decisión segura.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esa decisión siempre es tuya para tomar."
+                  "feedback": "Exactamente correcto — esa decisión siempre te toca a ti."
                 }
               ],
               "replySpeaker": "Maestro"
@@ -698,7 +698,7 @@
                 },
                 {
                   "left": "Tu propia decisión segura",
-                  "right": "Siempre es tuya para tomar, sin importar qué hagan los demás"
+                  "right": "Siempre te toca a ti, sin importar qué hagan los demás"
                 }
               ]
             }
@@ -717,14 +717,14 @@
               "type": "narrative",
               "illustration": "peer-pressure-moment",
               "kicker": "Paso 1",
-              "text": "Un grupo de amigos reta a Alex a intentar saltarse una tarea de clase, diciendo, “todos los demás ya se la saltaron, no es gran cosa.”",
+              "text": "Un grupo de amigos reta a Alex a saltarse una tarea de clase, diciendo: “Todos los demás ya se la saltaron, no es gran cosa”.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "peer-pressure-moment",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Hay presión usando “todos los demás lo están haciendo.” ¿Cuál es la mejor opción?",
+              "text": "Los amigos usan “todos los demás lo están haciendo” para presionar a Alex. ¿Cuál es la mejor opción?",
               "choices": [
                 {
                   "text": "Saltarse la tarea también, ya que parece que todos lo están haciendo.",
@@ -737,7 +737,7 @@
                   "feedback": "“Todos los demás lo están haciendo” a menudo ni siquiera es cierto, y no cambia lo que es realmente la decisión responsable para Alex."
                 },
                 {
-                  "text": "Decir, “Prefiero simplemente hacerla,” y hacer la tarea de todos modos.",
+                  "text": "Decir: “Prefiero hacerla”, y hacer la tarea de todos modos.",
                   "correct": true,
                   "feedback": "Sí — mantener tu propia decisión, aunque otros insistan, muestra independencia real."
                 }
@@ -753,19 +753,19 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Prefiero simplemente hacerla."
+                  "text": "Prefiero hacerla."
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberla saltado también ya que parece que todos lo hacen.",
+                  "text": "Decir que Alex debió saltársela también, ya que parece que todos lo hacen.",
                   "correct": false,
                   "outcome": [
-                    "Alex empieza a pensar que saltarla habría estado bien.",
+                    "Alex empieza a pensar que saltársela habría estado bien.",
                     "La próxima vez que sus amigos dicen “todos lo hacen”, Alex se salta una tarea.",
                     "Alex se atrasa en clase y tiene que quedarse en el recreo para ponerse al día."
                   ],
-                  "feedback": "Esa frase a menudo ni siquiera es cierta, y no convierte saltarla en la decisión responsable."
+                  "feedback": "Esa frase a menudo ni siquiera es cierta, y no convierte saltársela en la decisión responsable."
                 },
                 {
                   "text": "Decir que mantener la decisión de hacer la tarea de todos modos fue correcto.",
@@ -785,7 +785,7 @@
               "type": "decision",
               "illustration": "peer-pressure-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Es “todos los demás lo están haciendo” usualmente una razón confiable para tomar una decisión?",
+              "text": "¿“Todos los demás lo están haciendo” suele ser una razón confiable para tomar una decisión?",
               "choices": [
                 {
                   "text": "No — a menudo es exagerado, y aunque fuera cierto, no lo convierte en la decisión correcta para ti.",
@@ -831,7 +831,7 @@
                 {
                   "text": "Decir que “todos los demás lo están haciendo” a menudo es exagerado y no es una buena razón por sí sola.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esta situación lo demostró exactamente."
+                  "feedback": "Exactamente correcto — esta situación lo demostró."
                 }
               ],
               "replySpeaker": "Compañero"
@@ -843,7 +843,7 @@
               "text": "Toca una idea a la izquierda, luego toca lo que significa a la derecha.",
               "pairs": [
                 {
-                  "left": "\"Todos los demás lo están haciendo\"",
+                  "left": "“Todos los demás lo están haciendo”",
                   "right": "A menudo exagerado, y no una buena razón por sí sola"
                 },
                 {
@@ -893,7 +893,7 @@
                 {
                   "text": "Decir que no con calma pero firmeza, y si es necesario, salir de la situación o buscar a otra persona de confianza cerca.",
                   "correct": true,
-                  "feedback": "Sí — un no calmado y firme, y estar dispuesto a salir de la situación si es necesario, es exactamente la respuesta segura que funciona mejor."
+                  "feedback": "Sí — un no calmado y firme, y animarte a salir de la situación si es necesario, es exactamente la respuesta segura que funciona mejor."
                 },
                 {
                   "text": "Meterse en una larga discusión tratando de convencer a todos de que están equivocados.",
@@ -901,9 +901,9 @@
                   "outcome": [
                     "Alex empieza una larga discusión, tratando de demostrar que todos están equivocados.",
                     "Las voces suben, más chicos se acercan, y las burlas empeoran en vez de parar.",
-                    "Alex sigue atrapado en medio, las burlas continúan, y nadie cambió de opinión."
+                    "Alex sigue en medio de todo, las burlas continúan, y nadie cambió de opinión."
                   ],
-                  "feedback": "Las discusiones largas en el momento a menudo no cambian la mente de nadie y pueden escalar las cosas — un no calmado y firme, y alejarse, suele ser más efectivo."
+                  "feedback": "Las discusiones largas en el momento a menudo no cambian la opinión de nadie y pueden empeorar las cosas — un no calmado y firme, y alejarse, suele ser más efectivo."
                 }
               ]
             },
@@ -917,7 +917,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "No gracias, voy a buscar a mi otro amigo."
+                  "text": "No, gracias, voy a buscar a mi otro amigo."
                 }
               ],
               "choices": [
@@ -932,7 +932,7 @@
                   "feedback": "Ceder para evitar burlas lleva a una decisión que en realidad no quieres — buscar a otro amigo fue mejor."
                 },
                 {
-                  "text": "Decir que decir que no con calma y buscar a otro amigo fue la respuesta más efectiva.",
+                  "text": "Decir que negarse con calma y buscar a otro amigo fue lo más efectivo.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta segura y efectiva."
                 }
@@ -949,10 +949,10 @@
               "type": "decision",
               "illustration": "peer-pressure-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué aparecen frases como “no seas bebé” o “es solo esta vez” específicamente cuando alguien está siendo presionado a hacer algo riesgoso?",
+              "text": "¿Por qué aparecen frases como “no seas bebé” o “es solo esta vez” justamente cuando presionan a alguien para hacer algo riesgoso?",
               "choices": [
                 {
-                  "text": "Porque están diseñadas para hacer que decir no se sienta vergonzoso, lo cual puede anular el buen juicio en el momento si no estás preparado para ello.",
+                  "text": "Porque están diseñadas para hacer que decir no se sienta vergonzoso, lo cual puede anular el buen juicio en el momento si no lo esperas.",
                   "correct": true,
                   "feedback": "Exactamente — reconocer ese patrón de antemano puede facilitar mucho mantenerte firme cuando realmente pasa."
                 },
@@ -964,7 +964,7 @@
                     "Así que cuando alguien dice “es solo esta vez”, Alex se relaja y deja de pensarlo bien.",
                     "Alex entra directo a una situación riesgosa sin notar la presión que venía con ella."
                   ],
-                  "feedback": "Esas frases se usan comúnmente específicamente para presionar a la gente a hacer cosas que no son inofensivas — reconocer el patrón es lo que importa."
+                  "feedback": "Esas frases se usan a menudo justamente para presionar a la gente a hacer cosas que no son inofensivas — reconocer el patrón es lo que importa."
                 }
               ]
             },
@@ -990,7 +990,7 @@
                     "La próxima vez que lo escucha, Alex ignora el sentimiento incómodo y le sigue la corriente.",
                     "Alex termina con el grupo dentro de una obra cerrada, donde nadie está vigilando."
                   ],
-                  "feedback": "En realidad se usan comúnmente para presionar a la gente hacia cosas riesgosas — ese es el patrón a reconocer."
+                  "feedback": "En realidad se usan a menudo para presionar a la gente a hacer cosas riesgosas — ese es el patrón a reconocer."
                 },
                 {
                   "text": "Decir que esas frases están diseñadas para hacer que decir no se sienta vergonzoso.",
@@ -1005,24 +1005,24 @@
               "illustration": "peer-pressure-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Un grupo presionó a Alex para intentar algo riesgoso, diciendo \"no seas bebé\" y \"es solo esta vez.\"",
+                "Un grupo presionó a Alex para intentar algo riesgoso, diciendo “no seas bebé” y “es solo esta vez”.",
                 "Alex dijo que no con calma y encontró a otro amigo cerca.",
                 "Un par de niños se burlaron brevemente, pero el momento pasó."
               ],
               "text": "Un amigo después le pregunta a Alex por qué no simplemente discutió para demostrar que los demás estaban equivocados. ¿Qué debería recordar Alex?",
               "choices": [
                 {
-                  "text": "Una larga discusión en el momento es la forma más efectiva de cambiar la mente de alguien.",
+                  "text": "Una larga discusión en el momento es la forma más efectiva de hacer que alguien cambie de opinión.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que la próxima vez, una larga discusión es lo mejor.",
                     "En la próxima fiesta, Alex discute por mucho tiempo mientras el grupo sigue presionando y burlándose.",
-                    "La discusión no lleva a nada, las cosas se calientan más, y Alex queda atrapado en la presión mucho más tiempo."
+                    "La discusión no lleva a nada, las cosas se calientan más, y Alex sigue bajo presión mucho más tiempo."
                   ],
-                  "feedback": "Las discusiones largas en el momento a menudo no cambian la mente de nadie y pueden escalar las cosas."
+                  "feedback": "Las discusiones largas en el momento a menudo no cambian la opinión de nadie y pueden empeorar las cosas."
                 },
                 {
-                  "text": "Un \"no\" calmado y firme —y estar dispuesto a alejarte— es más efectivo que discutir.",
+                  "text": "Un “no” calmado y firme —y alejarte si hace falta— es más efectivo que discutir.",
                   "correct": true,
                   "feedback": "Exactamente — ver la presión como una táctica, no como una razón real, hace más fácil mantenerte firme."
                 }
@@ -1032,7 +1032,7 @@
           "recap": [
             "Frases como “no seas bebé” o “es solo esta vez” son tácticas de presión comunes.",
             "Reconocer este patrón de antemano hace más fácil mantenerte firme cuando pasa.",
-            "Un “no” calmado y firme —y estar dispuesto a alejarte— es más efectivo que discutir.",
+            "Un “no” calmado y firme —y alejarte si hace falta— es más efectivo que discutir.",
             "Encontrar a otra persona de confianza cerca puede ayudar si un grupo te está presionando.",
             "Ver una frase de presión como una táctica, no como una razón real, hace más fácil mantenerte firme."
           ]

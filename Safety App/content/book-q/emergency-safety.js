@@ -97,7 +97,7 @@ BOOK_QUESTIONS['emergency-safety'] = { levels: [
         then: {
           q: { en: 'How do you know?', es: '¿Cómo lo sabes?' },
           choices: [
-            { ok: true, icon: '💬', en: 'The dispatcher said, “You did a great job staying calm and clear.”', es: 'El operador dijo: “Hiciste un gran trabajo manteniendo la calma y siendo claro.”' },
+            { ok: true, icon: '💬', en: 'The dispatcher said, “You did a great job staying calm and clear.”', es: 'El operador dijo: “Hiciste un gran trabajo manteniendo la calma y hablando con claridad.”' },
             { icon: '📵', en: 'The dispatcher said to call back later.', es: 'El operador dijo que volviera a llamar más tarde.' },
             { icon: '🔇', en: 'The dispatcher stopped talking.', es: 'El operador dejó de hablar.' },
           ],
@@ -137,14 +137,14 @@ BOOK_QUESTIONS['emergency-safety'] = { levels: [
         clueWhy: { en: 'Good thinking! When something unexpected happens, a trusted adult can help.', es: '¡Bien pensado! Cuando pasa algo inesperado, un adulto de confianza puede ayudar.' },
         guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
       { kind: 'vocab', after: 1, look: 0,
-        q: { en: 'Alex was home alone “as allowed.” What does “as allowed” mean?', es: 'Alex estaba solo en casa “como está permitido”. ¿Qué quiere decir “como está permitido”?' },
+        q: { en: 'Alex was home alone “as allowed.” What does “as allowed” mean?', es: 'Alex estaba a solas en casa “como está permitido”. ¿Qué quiere decir “como está permitido”?' },
         choices: [
           { ok: true, icon: '👍', en: 'Alex’s grown-ups had said it was okay', es: 'Los adultos de Alex habían dicho que estaba bien' },
           { icon: '🙊', en: 'Alex was not supposed to be there', es: 'Alex no debía estar ahí' },
           { icon: '⏱️', en: 'Alex was in a big hurry', es: 'Alex tenía mucha prisa' },
         ],
         hint: { en: 'Good try! Think about what “allowed” means.', es: '¡Buen intento! Piensa en lo que quiere decir “permitido”.' },
-        why: { en: 'Yes! “Allowed” means a grown-up said yes to staying home alone for a short time.', es: '¡Sí! “Permitido” quiere decir que un adulto dijo que sí a quedarse solo un rato corto.' } },
+        why: { en: 'Yes! “Allowed” means a grown-up said yes to staying home alone for a short time.', es: '¡Sí! “Permitido” quiere decir que un adulto dijo que sí a quedarse a solas un rato corto.' } },
       { kind: 'feeling', after: 2, look: 2,
         q: { en: 'How did Dad feel when Alex sent a text?', es: '¿Cómo se sintió papá cuando Alex le envió un mensaje?' },
         choices: [
@@ -170,8 +170,8 @@ BOOK_QUESTIONS['emergency-safety'] = { levels: [
           { icon: '🪟', en: 'A window breaking', es: 'Una ventana que se rompió' },
           { icon: '🚗', en: 'A car bumping the house', es: 'Un carro que chocó con la casa' },
         ],
-        hint: { en: 'Good try! Look at what Dad told Alex.', es: '¡Buen intento! Mira lo que papá le dijo a Alex.' },
-        why: { en: 'Yes! Dad said it was just a tree branch falling.', es: '¡Sí! Papá dijo que solo fue una rama de árbol cayendo.' } },
+        hint: { en: 'Good try! Look at what Dad found.', es: '¡Buen intento! Mira lo que descubrió papá.' },
+        why: { en: 'Yes! Dad found out it was just a tree branch falling.', es: '¡Sí! Papá descubrió que solo fue una rama de árbol que cayó.' } },
     ],
     recap: [
       { kind: 'infer', look: 3,
@@ -188,7 +188,7 @@ BOOK_QUESTIONS['emergency-safety'] = { levels: [
         choices: [
           { ok: true, icon: '📞', en: 'Stay inside, tell a trusted adult, and call 911 if it’s a real emergency', es: 'Quédate adentro, avísale a un adulto de confianza y llama al 911 si es una emergencia real' },
           { icon: '🌙', en: 'Wait quietly in the dark until morning', es: 'Espera en silencio en la oscuridad hasta la mañana' },
-          { icon: '🧍', en: 'Solve every problem all by yourself', es: 'Resuelve todos los problemas tú solo' },
+          { icon: '🧍', en: 'Solve every problem all by yourself', es: 'Resuelve todos los problemas sin ayuda de nadie' },
         ],
         hint: { en: 'Good try! Think about Alex’s plan and backup plan.', es: '¡Buen intento! Piensa en el plan de Alex y en su plan de respaldo.' },
         why: { en: 'Yes! Alex reached Dad first, and knew 911 was the backup in a real emergency.', es: '¡Sí! Alex contactó primero a papá, y sabía que el 911 era el respaldo en una emergencia real.' } },

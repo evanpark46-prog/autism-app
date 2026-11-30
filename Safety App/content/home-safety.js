@@ -50,7 +50,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Should I have at least peeked out first?"
+                  "text": "Should I have opened the door a little to see who it was?"
                 }
               ],
               "choices": [
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say running near stairs is fine anywhere in the house.",
+                  "text": "Say running is fine anywhere in the house, even near stairs.",
                   "correct": false,
                   "outcome": [
                     "Alex races to the stairs.",
@@ -189,7 +189,7 @@
                 {
                   "text": "Suggest waiting for a parent, or texting to check first.",
                   "correct": true,
-                  "feedback": "Yes — suggesting a parent check in first is a smart, safety-focused idea."
+                  "feedback": "Yes — suggesting a check-in with a parent first is a smart, safety-focused idea."
                 }
               ]
             },
@@ -341,7 +341,7 @@
                   "feedback": "Water can make certain kitchen fires (like grease fires) much worse — the safer response depends on the type, but leaving and calling for help is usually safest if unsure."
                 },
                 {
-                  "text": "If it’s small and near an exit, and Alex knows how, use a fire extinguisher or turn off the burner, then get out and call 911 if it doesn’t stop right away; if unsure or it’s growing, just get out and call 911 immediately.",
+                  "text": "If it’s very small and Alex can safely reach the stove, turn off the burner and slide a lid onto the pan; if it doesn’t go out right away, it’s growing, or Alex is unsure, get out, close the door, and call 911 from outside.",
                   "correct": true,
                   "feedback": "Yes — knowing your limits, acting only if it’s simple and safe, and getting out and calling 911 when in doubt is exactly the right approach."
                 },
@@ -367,7 +367,7 @@
                 },
                 {
                   "speaker": "Alex (thinking)",
-                  "text": "I know how to turn off this burner safely."
+                  "text": "I know how to turn off this burner and put a lid on the pan."
                 }
               ],
               "choices": [
@@ -379,10 +379,10 @@
                     "Next time a greasy pan flares up, Alex pours water on it.",
                     "The flames spread across the stove, turning a small problem into a much bigger one."
                   ],
-                  "feedback": "Water can make certain fires worse — turning off the burner was the safer move."
+                  "feedback": "Water can make certain fires worse — turning off the burner and covering the pan was the safer move."
                 },
                 {
-                  "text": "Say turning off the burner and then calling to report it was the right approach.",
+                  "text": "Say turning off the burner, covering the pan, and then calling a parent was the right approach.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right approach for a small, manageable fire."
                 }
@@ -392,7 +392,7 @@
               "type": "narrative",
               "illustration": "home-safe",
               "kicker": "Step 2",
-              "text": "Alex turns off the burner, the small fire goes out, and Alex still calls a parent right away to let them know what happened.",
+              "text": "Alex turns off the burner and slides a lid onto the pan. The small fire goes out, and Alex still calls a parent right away to let them know what happened.",
               "cta": "story_next"
             },
             {
@@ -401,8 +401,8 @@
               "kicker": "What comes next?",
               "stepsSoFar": [
                 "A small fire started near the stove.",
-                "Alex turned off the burner and got everyone out safely.",
-                "Alex called 911 to let them know what happened."
+                "Alex turned off the burner and covered the pan, and the fire went out.",
+                "Alex called a parent right away to tell them what happened."
               ],
               "text": "A grown-up says the fire was already handled, so maybe calling wasn’t needed. What should Alex remember?",
               "choices": [
@@ -417,7 +417,7 @@
                   "feedback": "Not every situation requires firefighters in person, but calling to report it is always a reasonable, safe choice."
                 },
                 {
-                  "text": "It’s always better to have professionals aware, even if things end up fine — you’re never in trouble for calling.",
+                  "text": "It’s always better to let a grown-up or 911 know, even if things end up fine — you’re never in trouble for calling.",
                   "correct": true,
                   "feedback": "Exactly — calling is always an acceptable choice, even for something that turns out okay."
                 }
@@ -598,7 +598,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Debería al menos haber espiado primero?"
+                  "text": "¿Debí abrir la puerta un poquito para ver quién era?"
                 }
               ],
               "choices": [
@@ -608,7 +608,7 @@
                   "outcome": [
                     "Alex piensa: “La próxima vez, abriré la puerta.”",
                     "La próxima vez, Alex le abre a alguien nuevo.",
-                    "La persona está ahí mismo, y ningún adulto sabe."
+                    "La persona está ahí mismo, y ningún adulto lo sabe."
                   ],
                   "feedback": "Abrir la puerta no es seguro — no abrirla fue la decisión correcta."
                 },
@@ -623,14 +623,14 @@
               "type": "narrative",
               "illustration": "home-safe",
               "kicker": "Paso 2",
-              "text": "El adulto de Alex revisa y se encarga de la puerta. Alex se queda seguro adentro.",
+              "text": "El adulto de Alex revisa y se encarga de la puerta. Alex se queda adentro, a salvo.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "home-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Está bien correr salvajemente cerca de las escaleras, o en la cocina mientras alguien está cocinando?",
+              "text": "¿Está bien correr sin control cerca de las escaleras, o en la cocina mientras alguien está cocinando?",
               "choices": [
                 {
                   "text": "No — es más seguro caminar con cuidado en esos lugares.",
@@ -655,7 +655,7 @@
               "lines": [
                 {
                   "speaker": "Hermano",
-                  "text": "¡Te reto a llegar a las escaleras!"
+                  "text": "¡A ver quién llega primero a las escaleras!"
                 },
                 {
                   "speaker": "Alex",
@@ -664,7 +664,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que correr cerca de las escaleras está bien en cualquier parte de la casa.",
+                  "text": "Decir que correr está bien en cualquier parte de la casa, incluso cerca de las escaleras.",
                   "correct": false,
                   "outcome": [
                     "Alex corre hacia las escaleras.",
@@ -715,29 +715,29 @@
               "type": "narrative",
               "illustration": "home-alone",
               "kicker": "Paso 1",
-              "text": "Mientras está en casa con un hermano mayor, Alex nota que el hermano está a punto de intentar cocinar algo en la estufa sin que un padre lo sepa.",
+              "text": "Mientras está en casa con un hermano mayor, Alex nota que el hermano está a punto de intentar cocinar algo en la estufa sin que mamá lo sepa.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "home-alone",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Esto involucra la estufa y ningún padre lo sabe. ¿Cuál es la opción más segura?",
+              "text": "Se trata de la estufa, y mamá no lo sabe. ¿Cuál es la opción más segura?",
               "choices": [
                 {
                   "text": "No decir nada ya que es la decisión del hermano.",
                   "correct": false,
                   "outcome": [
-                    "Alex se queda callado y deja que el hermano prenda la estufa.",
+                    "Alex no dice nada y deja que el hermano prenda la estufa.",
                     "El hermano se aleja un minuto, y la sartén empieza a echar humo.",
-                    "Ahora los dos están solos con una sartén humeante, y ningún padre lo sabe."
+                    "Ahora los dos están solos con una sartén humeante, y mamá no lo sabe."
                   ],
-                  "feedback": "Usar la estufa sin que un padre lo sepa, especialmente para niños, tiene un riesgo real — vale la pena decir algo."
+                  "feedback": "Que los niños usen la estufa sin que mamá o papá lo sepan es un riesgo real — vale la pena decir algo."
                 },
                 {
-                  "text": "Sugerir esperar a un padre, o enviarle un mensaje para consultar primero.",
+                  "text": "Sugerir esperar a mamá, o mandarle un mensaje para preguntarle primero.",
                   "correct": true,
-                  "feedback": "Sí — sugerir que un padre revise primero es una idea inteligente y enfocada en la seguridad."
+                  "feedback": "Sí — sugerir preguntarle primero a mamá es una idea inteligente y pensada en la seguridad."
                 }
               ]
             },
@@ -756,17 +756,17 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse quedado callado ya que es la decisión del hermano.",
+                  "text": "Decir que Alex no debería haber dicho nada, ya que es la decisión del hermano.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide quedarse callado la próxima vez.",
+                    "Alex decide no decir nada la próxima vez.",
                     "La próxima vez, el hermano cocina solo y olvida una sartén en la hornilla.",
-                    "La cocina se llena de humo, y ningún padre sabía que alguien estaba cocinando."
+                    "La cocina se llena de humo, y mamá ni siquiera sabía que alguien estaba cocinando."
                   ],
                   "feedback": "Esto tiene un riesgo real — decir algo fue la mejor decisión."
                 },
                 {
-                  "text": "Decir que sugerir consultar con un padre primero fue una idea inteligente.",
+                  "text": "Decir que sugerir preguntarle primero a mamá fue una idea inteligente.",
                   "correct": true,
                   "feedback": "Sí — consultar primero es exactamente la idea inteligente y enfocada en la seguridad."
                 }
@@ -776,14 +776,14 @@
               "type": "narrative",
               "illustration": "home-safe",
               "kicker": "Paso 2",
-              "text": "El hermano le envía un mensaje a un padre, quien dice que está bien con algunos recordatorios de seguridad. Cocinan juntos de forma segura.",
+              "text": "El hermano le manda un mensaje a mamá, que dice que está bien, con algunos recordatorios de seguridad. Cocinan juntos de forma segura.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "home-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué usualmente necesita usar la estufa o el horno el visto bueno de un padre, incluso para niños mayores?",
+              "text": "¿Por qué, normalmente, se necesita el permiso de mamá o papá para usar la estufa o el horno, incluso para niños mayores?",
               "choices": [
                 {
                   "text": "Porque las estufas y hornos tienen riesgos reales como quemaduras o incendios que vale la pena verificar.",
@@ -796,9 +796,9 @@
                   "outcome": [
                     "Alex cree que los niños nunca deberían estar en la cocina.",
                     "Alex ni siquiera entra a buscar un vaso de agua o a ayudar a poner la mesa.",
-                    "Alex se pierde ayudar con la cena, y todavía no aprende qué hace riesgosa a la estufa."
+                    "Alex no ayuda con la cena, y todavía no aprende qué hace riesgosa a la estufa."
                   ],
-                  "feedback": "Eso es demasiado estricto — el punto es consultar sobre tareas riesgosas específicas como la estufa, no evitar la cocina por completo."
+                  "feedback": "Eso es demasiado estricto — lo importante es consultar sobre tareas riesgosas específicas como la estufa, no evitar la cocina por completo."
                 }
               ]
             },
@@ -807,7 +807,7 @@
               "illustration": "home-safe",
               "lines": [
                 {
-                  "speaker": "Padre (por mensaje)",
+                  "speaker": "Mamá (por mensaje)",
                   "text": "Claro, adelante, solo cuídense con la hornilla."
                 },
                 {
@@ -822,9 +822,9 @@
                   "outcome": [
                     "Alex le dice al hermano: “Los niños nunca deberían estar en la cocina, nunca.”",
                     "El hermano pone los ojos en blanco y deja de escuchar a Alex.",
-                    "Ahora, cuando Alex tenga una preocupación real de seguridad, tal vez el hermano no lo tome en serio."
+                    "Ahora, cuando Alex tenga una preocupación real de seguridad, tal vez el hermano no le haga caso."
                   ],
-                  "feedback": "Eso es demasiado estricto — consultar es sobre el riesgo específico, no evitar la cocina por completo."
+                  "feedback": "Eso es demasiado estricto — preguntar primero tiene que ver con el riesgo específico, no con evitar la cocina por completo."
                 },
                 {
                   "text": "Decir que consultar sobre el uso de la estufa es un hábito de seguridad razonable a cualquier edad.",
@@ -832,7 +832,7 @@
                   "feedback": "Exactamente correcto — ese hábito tiene sentido sin importar la edad."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá"
             },
             {
               "type": "matching",
@@ -849,16 +849,16 @@
                   "right": "Tiene riesgos reales, como quemaduras o fuego, que vale la pena consultar"
                 },
                 {
-                  "left": "Esperar a un padre",
-                  "right": "La opción más segura antes de usar la estufa solo"
+                  "left": "Esperar a mamá o papá",
+                  "right": "La opción más segura antes de usar la estufa sin un adulto"
                 }
               ]
             }
           ],
           "recap": [
-            "Usar la estufa o el horno usualmente necesita el visto bueno de un padre, incluso para niños mayores.",
-            "Está bien sugerir consultar con un padre primero, incluso a un hermano.",
-            "Esto es sobre riesgos reales como quemaduras o incendios, no solo una regla al azar.",
+            "Para usar la estufa o el horno, normalmente se necesita el permiso de mamá o papá, incluso para niños mayores.",
+            "Está bien sugerir preguntarles primero a mamá o papá, incluso a un hermano.",
+            "Se trata de riesgos reales como quemaduras o incendios, no de una regla al azar.",
             "Un mensaje rápido para consultar puede prevenir un accidente real.",
             "Consultar sobre el uso de la estufa es un hábito razonable a cualquier edad, no solo para niños pequeños."
           ]
@@ -869,14 +869,14 @@
               "type": "narrative",
               "illustration": "home-alone",
               "kicker": "Paso 1",
-              "text": "Alex está solo en casa por más tiempo de lo usual (con permiso) cuando empieza un pequeño incendio en la cocina por algo que quedó en la estufa.",
+              "text": "A Alex le toca quedarse en casa sin adultos más tiempo de lo normal (con permiso) cuando empieza un pequeño incendio en la cocina por algo que quedó en la estufa.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "home-alone",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "Hay un pequeño incendio real comenzando. ¿Cuál es la opción más segura?",
+              "text": "Está empezando un pequeño incendio de verdad. ¿Cuál es la opción más segura?",
               "choices": [
                 {
                   "text": "Intentar apagarlo con agua.",
@@ -886,18 +886,18 @@
                     "La grasa encendida salpica, y las llamas suben más alto.",
                     "El pequeño incendio de repente es más grande, y Alex tiene que alejarse de la estufa."
                   ],
-                  "feedback": "El agua puede empeorar mucho ciertos incendios de cocina (como los de grasa) — la respuesta más segura depende del tipo, pero salir y llamar por ayuda usualmente es lo más seguro si no estás seguro."
+                  "feedback": "El agua puede empeorar mucho ciertos incendios de cocina (como los de grasa) — la respuesta más segura depende del tipo, pero si no estás seguro, salir y pedir ayuda suele ser lo más seguro."
                 },
                 {
-                  "text": "Si es pequeño y está cerca de una salida, y Alex sabe cómo, usar un extintor o apagar la hornilla, luego salir y llamar al 911 si no se detiene enseguida; si no está seguro o está creciendo, simplemente salir y llamar al 911 de inmediato.",
+                  "text": "Si es muy pequeño y Alex puede llegar a la estufa sin peligro, apagar la hornilla y poner una tapa sobre la sartén; si no se apaga enseguida, si está creciendo o si Alex tiene dudas, salir, cerrar la puerta y llamar al 911 desde afuera.",
                   "correct": true,
                   "feedback": "Sí — conocer tus límites, actuar solo si es simple y seguro, y salir y llamar al 911 cuando tienes dudas es exactamente el enfoque correcto."
                 },
                 {
-                  "text": "Intentar manejarlo completamente solo sin importar qué tan grande se ponga, para no preocupar a nadie.",
+                  "text": "Intentar encargarse sin ayuda, sin importar qué tan grande se ponga, para no preocupar a nadie.",
                   "correct": false,
                   "outcome": [
-                    "Alex sigue intentando apagar el fuego solo, para que nadie se preocupe.",
+                    "Alex sigue intentando apagar el fuego sin ayuda, para que nadie se preocupe.",
                     "El fuego crece más rápido de lo que Alex puede manejar, y el humo llena la cocina.",
                     "Ahora Alex está en un cuarto lleno de humo, y todavía nadie sabe que necesita ayuda."
                   ],
@@ -915,22 +915,22 @@
                 },
                 {
                   "speaker": "Alex (pensando)",
-                  "text": "Sé cómo apagar esta hornilla de forma segura."
+                  "text": "Sé cómo apagar esta hornilla y ponerle una tapa a la sartén."
                 }
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería intentar apagarlo con agua sin importar qué.",
+                  "text": "Decir que Alex debería intentar apagarlo con agua, pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que siempre hay que usar agua, sin importar qué tipo de incendio sea.",
                     "La próxima vez que una sartén con grasa se enciende, Alex le echa agua.",
                     "Las llamas se extienden por la estufa, y un problema pequeño se vuelve mucho más grande."
                   ],
-                  "feedback": "El agua puede empeorar ciertos incendios — apagar la hornilla fue la decisión más segura."
+                  "feedback": "El agua puede empeorar ciertos incendios — apagar la hornilla y tapar la sartén fue la decisión más segura."
                 },
                 {
-                  "text": "Decir que apagar la hornilla y luego llamar para reportarlo fue el enfoque correcto.",
+                  "text": "Decir que apagar la hornilla, tapar la sartén y luego llamar a mamá fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — ese es exactamente el enfoque correcto para un incendio pequeño y manejable."
                 }
@@ -940,7 +940,7 @@
               "type": "narrative",
               "illustration": "home-safe",
               "kicker": "Paso 2",
-              "text": "Alex apaga la hornilla, el pequeño incendio se extingue, y Alex igual llama a un padre de inmediato para contarle lo que pasó.",
+              "text": "Alex apaga la hornilla y pone una tapa sobre la sartén. El pequeño incendio se apaga, y Alex igual llama de inmediato a su mamá para contarle lo que pasó.",
               "cta": "story_next"
             },
             {
@@ -949,8 +949,8 @@
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
                 "Un pequeño incendio comenzó cerca de la estufa.",
-                "Alex apagó la hornilla y sacó a todos de forma segura.",
-                "Alex llamó al 911 para contarles lo que pasó."
+                "Alex apagó la hornilla y tapó la sartén, y el fuego se apagó.",
+                "Alex llamó de inmediato a su mamá para contarle lo que pasó."
               ],
               "text": "Un adulto dice que el incendio ya estaba controlado, así que tal vez no era necesario llamar. ¿Qué debería recordar Alex?",
               "choices": [
@@ -960,12 +960,12 @@
                   "outcome": [
                     "Alex cree que cada pequeño incendio necesita que vengan bomberos en persona.",
                     "Después de que un fueguito se apaga en segundos, Alex entra en pánico e insiste en que vengan los camiones de bomberos.",
-                    "La próxima vez que pasa algo pequeño, Alex se queda callado en vez de contarle a alguien, y ningún adulto lo revisa."
+                    "La próxima vez que pasa algo pequeño, Alex no le cuenta a nadie, y ningún adulto lo revisa."
                   ],
                   "feedback": "No toda situación requiere bomberos en persona, pero llamar para reportarlo siempre es una opción razonable y segura."
                 },
                 {
-                  "text": "Siempre es mejor que los profesionales estén al tanto, aunque las cosas terminen bien — nunca estás en problemas por llamar.",
+                  "text": "Siempre es mejor avisarle a un adulto o al 911, aunque las cosas terminen bien — nunca te vas a meter en problemas por llamar.",
                   "correct": true,
                   "feedback": "Exactamente — llamar siempre es una opción aceptable, aunque algo termine bien."
                 }
@@ -976,12 +976,12 @@
               "illustration": "home-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Mamá",
                   "text": "Me alegra que me llamaras para contarme, aunque ya se había apagado."
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Estuvo mal llamar ya que resultó estar bien?"
+                  "text": "¿Estuvo mal llamar, si al final todo salió bien?"
                 }
               ],
               "choices": [
@@ -989,7 +989,7 @@
                   "text": "Decir que cada incendio siempre requiere que vengan bomberos en persona.",
                   "correct": false,
                   "outcome": [
-                    "Alex le dice a su padre que cada incendio necesita bomberos en persona.",
+                    "Alex le dice a su mamá que cada incendio necesita bomberos en persona.",
                     "Alex empieza a pensar que hasta una llamada rápida significa que algo enorme salió mal.",
                     "La próxima vez que empieza un fuego pequeño, Alex no llama ni le cuenta a nadie, así que nadie viene a ayudar."
                   ],
@@ -1001,7 +1001,7 @@
                   "feedback": "Exactamente correcto — llamar siempre es una opción aceptable."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Mamá"
             },
             {
               "type": "decision",
@@ -1047,7 +1047,7 @@
         "back": "No — camina con cuidado en esos lugares."
       },
       {
-        "front": "¿Por qué usar la estufa usualmente necesita el visto bueno de un padre?",
+        "front": "¿Por qué normalmente se necesita el permiso de mamá o papá para usar la estufa?",
         "back": "Por riesgos reales como quemaduras o incendios."
       },
       {
@@ -1090,7 +1090,7 @@
               "correct": true
             },
             {
-              "text": "Intentar manejarlo solo sin importar qué.",
+              "text": "Intentar manejarlo sin ayuda, pase lo que pase.",
               "correct": false
             }
           ]

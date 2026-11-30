@@ -155,7 +155,7 @@
           ],
           "recap": [
             "A fun surprise, like a present, is a safe secret.",
-            "An unsafe secret uses a scary threat, or says “never” tell a grown-up.",
+            "An unsafe secret uses a scary threat, or says to “never” tell a grown-up.",
             "Safe secrets make people happy; unsafe secrets make you feel scared or worried.",
             "Always tell a trusted adult about an unsafe secret, right away.",
             "A scary threat attached to a secret is a clear sign to tell a trusted adult."
@@ -182,7 +182,7 @@
                   "outcome": [
                     "Alex promises and never says a word.",
                     "The friend’s mom finds the hidden pieces and asks, “Who broke my mug?”",
-                    "The friend gets in more trouble for hiding it, and Mom finds out Alex knew all along."
+                    "The friend gets in more trouble for hiding it, and the friend’s mom finds out Alex knew all along."
                   ],
                   "feedback": "This kind of secret is about hiding something from a parent that they’ll probably need to know about — it’s better to gently encourage the friend to tell, or tell a trusted adult yourself."
                 },
@@ -443,7 +443,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, accepting or almost keeping any gift means you’re in trouble.",
+                  "text": "Say yes, almost keeping the secret means you’re in trouble.",
                   "correct": false,
                   "outcome": [
                     "Alex believes almost keeping the secret means Alex is in trouble.",
@@ -563,7 +563,7 @@
   "es": {
     "title": "Secretos seguros y no seguros",
     "tagline": "Aprender la diferencia entre secretos divertidos y secretos que hay que contar.",
-    "practicePrompt": "Esta semana, preguntále a un adulto de confianza: ¿qué secreto debería contarte siempre?",
+    "practicePrompt": "Esta semana, pregúntale a un adulto de confianza: ¿qué secreto debería contarte siempre?",
     "story": {
       "levels": [
         {
@@ -572,7 +572,7 @@
               "type": "narrative",
               "illustration": "secret-worried",
               "kicker": "Paso 1",
-              "text": "El hermano mayor de Alex susurra: “No le digas a mamá, pero le compré un regalo de cumpleaños — es un secreto hasta el sábado!”",
+              "text": "El hermano mayor de Alex susurra: “No le digas a mamá, pero le compré un regalo de cumpleaños — ¡es un secreto hasta el sábado!”",
               "cta": "story_next"
             },
             {
@@ -604,7 +604,7 @@
               "lines": [
                 {
                   "speaker": "Hermano",
-                  "text": "Shh, no le digas a mamá sobre el regalo."
+                  "text": "Shh, ¡no le digas a mamá lo del regalo!"
                 },
                 {
                   "speaker": "Alex",
@@ -645,7 +645,7 @@
                 {
                   "text": "No — ese es un secreto no seguro, y Alex debería contarle a un adulto de confianza de inmediato.",
                   "correct": true,
-                  "feedback": "Exactamente correcto. Un secreto que usa una amenaza aterradora, o que te dicen que NUNCA le cuentes a un adulto, es un secreto no seguro que hay que contar de inmediato."
+                  "feedback": "Exacto. Un secreto que usa una amenaza que da miedo, o que te dicen que NUNCA le cuentes a un adulto, es un secreto no seguro que hay que contar de inmediato."
                 },
                 {
                   "text": "Sí — Alex debería guardarlo porque le dijeron que lo hiciera.",
@@ -669,7 +669,7 @@
                 },
                 {
                   "speaker": "Alex (pensando)",
-                  "text": "Eso suena aterrador — necesito contarle a alguien."
+                  "text": "Eso me da miedo — necesito contarle a alguien."
                 }
               ],
               "choices": [
@@ -686,7 +686,7 @@
                 {
                   "text": "Contarle a un adulto de confianza de inmediato porque ese es un secreto no seguro.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — una amenaza así es una señal clara de contarle a un adulto de confianza."
+                  "feedback": "Exacto — una amenaza así es una señal clara de que hay que contarle a un adulto de confianza."
                 }
               ]
             },
@@ -702,7 +702,7 @@
                 },
                 {
                   "left": "Un secreto no seguro",
-                  "right": "Involucra miedo o una regla de \"nunca contar\""
+                  "right": "Involucra miedo o una regla de “nunca contar”"
                 },
                 {
                   "left": "Contarle a un adulto de confianza",
@@ -713,10 +713,10 @@
           ],
           "recap": [
             "Una sorpresa divertida, como un regalo, es un secreto seguro.",
-            "Un secreto no seguro usa una amenaza aterradora, o dice “nunca” le cuentes a un adulto.",
+            "Un secreto no seguro usa una amenaza que da miedo, o te dice que “nunca” le cuentes a un adulto.",
             "Los secretos seguros hacen feliz a la gente; los secretos no seguros te hacen sentir asustado o preocupado.",
             "Siempre cuéntale a un adulto de confianza sobre un secreto no seguro, de inmediato.",
-            "Una amenaza aterradora unida a un secreto es una señal clara de contarle a un adulto de confianza."
+            "Una amenaza que da miedo unida a un secreto es una señal clara de que hay que contarle a un adulto de confianza."
           ]
         },
         {
@@ -742,22 +742,22 @@
                     "La mamá del amigo encuentra los pedazos escondidos y pregunta: “¿Quién rompió mi taza?”",
                     "El amigo se mete en más problemas por esconderlo, y la mamá descubre que Alex lo sabía desde el principio."
                   ],
-                  "feedback": "Este tipo de secreto es sobre ocultarle algo a un padre que probablemente necesite saber — es mejor animar suavemente al amigo a contarlo, o contarle a un adulto de confianza tú mismo."
+                  "feedback": "Este tipo de secreto se trata de ocultarle a una mamá o un papá algo que probablemente necesite saber — es mejor animar con amabilidad al amigo a contarlo, o contárselo tú a un adulto de confianza."
                 },
                 {
                   "text": "Decir: “Creo que deberías contarle a tu mamá, fue un accidente,” y animarlo, o contarle a un adulto de confianza si realmente le preocupa a Alex.",
                   "correct": true,
-                  "feedback": "Sí — animar suavemente a ser honesto, o contarle a un adulto de confianza si te preocupa, es una buena manera de manejar secretos que involucran ocultarle algo a un padre."
+                  "feedback": "Sí — animar con amabilidad a decir la verdad, o contarle a un adulto de confianza si te preocupa, es una buena manera de manejar secretos que se tratan de ocultarle algo a una mamá o un papá."
                 },
                 {
-                  "text": "Contarle a todos en la escuela de inmediato para ser gracioso.",
+                  "text": "Contarle a todos en la escuela de inmediato para hacer reír.",
                   "correct": false,
                   "outcome": [
-                    "Alex le cuenta a todos en la escuela sobre la taza rota para ser gracioso.",
+                    "Alex le cuenta a todos en la escuela lo de la taza rota para hacerlos reír.",
                     "Los niños se ríen y se burlan del amigo.",
                     "El amigo deja de sentarse con Alex y ya no le cuenta sus secretos."
                   ],
-                  "feedback": "Difundir el secreto de alguien para ser gracioso no es amable y no es el punto — la meta es la honestidad con el padre, no avergonzar a tu amigo."
+                  "feedback": "Difundir el secreto de alguien para hacer reír no es amable y no es lo importante — la meta es que el amigo sea honesto con su mamá, no avergonzarlo."
                 }
               ]
             },
@@ -776,14 +776,14 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber prometido y quedarse callado.",
+                  "text": "Decir que Alex debería haber prometido y no decir nada.",
                   "correct": false,
                   "outcome": [
                     "Alex solo promete y no dice nada.",
                     "El amigo sigue preocupado por los pedazos escondidos.",
                     "El amigo nunca tiene la oportunidad de arreglar las cosas con su mamá."
                   ],
-                  "feedback": "Solo prometer y quedarse callado no habría ayudado al amigo a arreglar la situación."
+                  "feedback": "Solo prometer y no decir nada no habría ayudado al amigo a arreglar la situación."
                 },
                 {
                   "text": "Decir que animar a la honestidad fue una buena decisión.",
@@ -806,7 +806,7 @@
               "text": "¿Cómo puedes saber la diferencia entre un secreto que está bien guardar en silencio y uno que deberías contarle a un adulto de confianza?",
               "choices": [
                 {
-                  "text": "Pregúntate: ¿este secreto involucra a alguien lastimado, asustado, o en problemas, o es solo una sorpresa divertida?",
+                  "text": "Pregúntate: ¿este secreto involucra a alguien lastimado, asustado o en problemas, o es solo una sorpresa divertida?",
                   "correct": true,
                   "feedback": "Exactamente — esa pregunta es una buena manera de distinguir los secretos seguros (como las sorpresas) de los que un adulto de confianza necesita saber."
                 },
@@ -818,7 +818,7 @@
                     "Después, un amigo le cuenta a Alex que se lastimó y le dice: “No le digas a nadie.”",
                     "Alex se calla, así que ningún adulto sabe que el amigo necesita ayuda."
                   ],
-                  "feedback": "No todo secreto debe guardarse automáticamente — de qué se trata realmente el secreto importa mucho."
+                  "feedback": "No todo secreto debe guardarse automáticamente — lo que importa mucho es de qué se trata el secreto."
                 }
               ]
             },
@@ -837,7 +837,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que cualquier secreto siempre debe guardarse sin importar qué.",
+                  "text": "Decir que cualquier secreto siempre debe guardarse, pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que todo secreto siempre debe guardarse.",
@@ -849,7 +849,7 @@
                 {
                   "text": "Decir que hay que preguntarse si involucra a alguien lastimado, asustado o en problemas.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — esa pregunta distingue los secretos seguros de los que vale la pena contarle a un adulto."
+                  "feedback": "Exacto — esa pregunta distingue los secretos seguros de los que vale la pena contarle a un adulto."
                 }
               ],
               "replySpeaker": "Amigo"
@@ -877,9 +877,9 @@
           ],
           "recap": [
             "Las sorpresas divertidas está bien guardarlas en secreto por un rato.",
-            "Los secretos sobre alguien ocultando un error, o alguien lastimado o asustado, valen la pena contárselos a un adulto de confianza.",
+            "Vale la pena contarle a un adulto de confianza los secretos sobre alguien que oculta un error, o sobre alguien lastimado o asustado.",
             "Animar suavemente a un amigo a ser honesto suele ser un primer paso amable.",
-            "Pregúntate: ¿este secreto es sobre algo aterrador, dañino, o alguien en problemas?",
+            "Pregúntate: ¿este secreto es sobre algo que da miedo, algo que hace daño o alguien en problemas?",
             "Animar a la honestidad ayuda a arreglar el problema real en lugar de ocultarlo."
           ]
         },
@@ -889,14 +889,14 @@
               "type": "narrative",
               "illustration": "secret-worried",
               "kicker": "Paso 1",
-              "text": "Un adulto que Alex conoce un poco dice: “Te conseguiré ese juego que quieres, pero esto tiene que ser nuestro secreto — no le digas a tus papás sobre nuestras visitas.”",
+              "text": "Un adulto que Alex conoce un poco dice: “Te conseguiré ese juego que quieres, pero esto tiene que ser nuestro secreto — no les digas a tus papás sobre nuestras visitas.”",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "secret-worried",
               "kicker": "¿Qué debería hacer Alex?",
-              "text": "El adulto está ofreciendo algo que Alex quiere a cambio de un secreto de sus papás. ¿Cuál es la opción más segura?",
+              "text": "El adulto le ofrece a Alex algo que quiere a cambio de ocultarles algo a sus papás. ¿Cuál es la opción más segura?",
               "choices": [
                 {
                   "text": "Aceptar el juego y guardar el secreto porque parece un regalo agradable.",
@@ -906,18 +906,18 @@
                     "El adulto empieza a pedir más visitas y le recuerda a Alex que no diga nada.",
                     "Los papás de Alex nunca se enteran, así que ningún adulto de confianza puede intervenir y detenerlo."
                   ],
-                  "feedback": "Un adulto que ofrece regalos a cambio de secreto de tus papás es una señal de advertencia seria, sin importar qué tan agradable sea el regalo o el adulto."
+                  "feedback": "Un adulto que ofrece regalos a cambio de que les ocultes algo a tus papás es una señal de advertencia seria, sin importar qué tan bonito sea el regalo o qué tan amable parezca el adulto."
                 },
                 {
                   "text": "Decir que no a guardar el secreto, y contarle a un adulto de confianza sobre la oferta y la petición de secreto.",
                   "correct": true,
-                  "feedback": "Sí — contarle a un adulto de confianza sobre que te ofrecieron algo a cambio de un secreto de tus papás es exactamente lo correcto."
+                  "feedback": "Sí — contarle a un adulto de confianza que te ofrecieron algo a cambio de ocultarles algo a tus papás es exactamente lo correcto."
                 },
                 {
-                  "text": "Aceptar el regalo ahora, pero contarle a un padre en unos meses.",
+                  "text": "Aceptar el regalo ahora, pero contárselo a papá en unos meses.",
                   "correct": false,
                   "outcome": [
-                    "Alex acepta el regalo y planea contarle a un padre más adelante.",
+                    "Alex acepta el regalo y planea contárselo a su papá más adelante.",
                     "Durante los siguientes meses, las visitas siguen y el adulto sigue pidiéndole a Alex que no diga nada.",
                     "Cuando Alex por fin lo cuenta, el secreto ya lleva meses y ningún adulto de confianza pudo intervenir."
                   ],
@@ -931,11 +931,11 @@
               "lines": [
                 {
                   "speaker": "Adulto",
-                  "text": "Te conseguiré ese juego, pero no le digas a tus papás sobre nuestras visitas."
+                  "text": "Te conseguiré ese juego, pero no les digas a tus papás sobre nuestras visitas."
                 },
                 {
                   "speaker": "Alex (pensando)",
-                  "text": "Esto no se siente bien — necesito contarle a alguien."
+                  "text": "Esto no me parece bien — necesito contarle a alguien."
                 }
               ],
               "choices": [
@@ -947,12 +947,12 @@
                     "El adulto trae más regalos y sigue diciendo: “Recuerda, esto es solo entre nosotros.”",
                     "Los papás de Alex siguen sin saberlo, así que las visitas y los regalos continúan y nadie interviene."
                   ],
-                  "feedback": "Un regalo unido al secreto de los papás es una señal de advertencia seria — no guardes ese secreto."
+                  "feedback": "Un regalo a cambio de ocultarles algo a los papás es una señal de advertencia seria — no guardes ese secreto."
                 },
                 {
                   "text": "Decir que no y contarle a un adulto de confianza sobre la oferta.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — contarle a un adulto de confianza es la respuesta segura aquí."
+                  "feedback": "Exacto — contarle a un adulto de confianza es la respuesta segura aquí."
                 }
               ]
             },
@@ -960,19 +960,19 @@
               "type": "narrative",
               "illustration": "secret-safe",
               "kicker": "Paso 2",
-              "text": "Alex le cuenta a un padre de inmediato. El padre le agradece a Alex, se lo toma en serio, y ayuda a asegurarse de que Alex esté seguro.",
+              "text": "Alex le cuenta a su papá de inmediato. Su papá le da las gracias a Alex, se lo toma en serio y ayuda a asegurarse de que Alex esté a salvo.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "secret-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué “te daré algo, pero guarda nuestro secreto de tus papás” se considera un patrón clásico de secreto no seguro?",
+              "text": "¿Por qué “te daré algo, pero no les cuentes nuestro secreto a tus papás” se considera un patrón clásico de secreto no seguro?",
               "choices": [
                 {
-                  "text": "Porque combina una recompensa con una regla de ocultar algo específicamente de los papás, que es una forma conocida en que la gente intenta mantener a los niños callados.",
+                  "text": "Porque combina una recompensa con la regla de ocultarles algo específicamente a los papás, que es una forma conocida en que la gente intenta mantener a los niños callados.",
                   "correct": true,
-                  "feedback": "Exactamente — esa combinación específica (un regalo o recompensa más el secreto de los papás) es una señal de advertencia bien conocida que se enseña en programas de seguridad exactamente por esta razón."
+                  "feedback": "Exactamente — esa combinación específica (un regalo o recompensa más ocultarles algo a los papás) es una señal de advertencia bien conocida que se enseña en programas de seguridad justamente por esta razón."
                 },
                 {
                   "text": "Porque recibir cualquier regalo de cualquier adulto siempre es peligroso.",
@@ -982,7 +982,7 @@
                     "Cuando el abuelo le da un regalo de cumpleaños, Alex lo rechaza y lo empuja lejos.",
                     "El abuelo vuelve a guardar el regalo en la bolsa, y la fiesta se detiene un momento, todo por un regalo normal y seguro."
                   ],
-                  "feedback": "Los regalos por sí solos no son automáticamente peligrosos — la señal de advertencia es un regalo combinado con presión para ocultar algo específicamente de tus papás."
+                  "feedback": "Los regalos por sí solos no son automáticamente peligrosos — la señal de advertencia es un regalo combinado con presión para ocultarles algo específicamente a tus papás."
                 }
               ]
             },
@@ -991,7 +991,7 @@
               "illustration": "secret-safe",
               "lines": [
                 {
-                  "speaker": "Padre",
+                  "speaker": "Papá",
                   "text": "Gracias por contarme esto de inmediato."
                 },
                 {
@@ -1001,31 +1001,31 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, casi guardar cualquier secreto significa estar en problemas.",
+                  "text": "Decir que sí, casi guardar el secreto significa estar en problemas.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que casi guardar un secreto significa estar en problemas.",
-                    "La próxima vez que algo no se siente bien, Alex duda en contarlo por miedo a meterse en problemas.",
-                    "El miedo a los problemas mantiene a Alex callado justo cuando contarlo ayudaría más."
+                    "La próxima vez que algo no le parezca bien, Alex duda en contarlo por miedo a meterse en problemas.",
+                    "El miedo a meterse en problemas hace que Alex no diga nada justo cuando contarlo ayudaría más."
                   ],
                   "feedback": "Eso no es cierto — nunca estás en problemas por contarle esto a un adulto de confianza."
                 },
                 {
                   "text": "Decir que no, nunca estás en problemas por contarle esto a un adulto de confianza.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — contarlo siempre ayuda, y nunca es algo por lo que meterse en problemas."
+                  "feedback": "Exacto — contarlo siempre ayuda, y nunca es algo por lo que te vayas a meter en problemas."
                 }
               ],
-              "replySpeaker": "Padre"
+              "replySpeaker": "Papá"
             },
             {
               "type": "sequence",
               "illustration": "secret-safe",
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
-                "Un adulto le ofreció a Alex un juego a cambio de guardar en secreto sus visitas de sus papás.",
+                "Un adulto le ofreció a Alex un juego a cambio de no contarles a sus papás de sus visitas.",
                 "Alex dijo que no a guardar el secreto.",
-                "Alex le contó a un padre de inmediato sobre la oferta."
+                "Alex le contó a su papá de inmediato lo de la oferta."
               ],
               "text": "Otro adulto después le ofrece a Alex algo parecido, pero dice que esta vez es diferente porque es un amigo de la familia. ¿Qué debería recordar Alex?",
               "choices": [
@@ -1037,22 +1037,22 @@
                     "Alex acepta el regalo y se lo guarda en secreto a sus papás.",
                     "El mismo patrón no seguro empieza otra vez, y esta vez ningún adulto de confianza lo sabe."
                   ],
-                  "feedback": "Qué tan conocida sea la persona no cambia el patrón — una recompensa más el secreto de los papás sigue siendo una señal de advertencia."
+                  "feedback": "Qué tan conocida sea la persona no cambia el patrón — una recompensa a cambio de ocultarles algo a los papás sigue siendo una señal de advertencia."
                 },
                 {
-                  "text": "Una recompensa combinada con el secreto de los papás es una señal de advertencia sin importar quién la ofrezca.",
+                  "text": "Una recompensa a cambio de ocultarles algo a los papás es una señal de advertencia sin importar quién la ofrezca.",
                   "correct": true,
-                  "feedback": "Exactamente correcto — ese patrón específico es una señal de advertencia bien conocida, sin importar de quién venga."
+                  "feedback": "Exacto — ese patrón específico es una señal de advertencia bien conocida, sin importar de quién venga."
                 }
               ]
             }
           ],
           "recap": [
-            "Un regalo o recompensa combinado con “guarda este secreto de tus papás” es una señal de advertencia bien conocida.",
-            "Esto es cierto sin importar qué tan agradable, conocido, o de confianza parezca el adulto.",
+            "Un regalo o recompensa combinado con “no les cuentes esto a tus papás” es una señal de advertencia bien conocida.",
+            "Esto es cierto sin importar qué tan agradable, conocido o de confianza parezca el adulto.",
             "Cuéntale a un adulto de confianza sobre la oferta y la petición de secreto lo antes posible.",
             "Nunca estás en problemas por contarle a un adulto de confianza algo como esto.",
-            "Ese patrón específico — una recompensa más el secreto de los papás — es una señal de advertencia bien conocida."
+            "Ese patrón específico — una recompensa a cambio de ocultarles algo a los papás — es una señal de advertencia bien conocida."
           ]
         }
       ]
@@ -1067,15 +1067,15 @@
         "back": "Usa una amenaza aterradora, o te dicen que NUNCA le cuentes a un adulto."
       },
       {
-        "front": "Un amigo te pide ocultar un error de su padre. ¿Cuál es una buena respuesta?",
+        "front": "Un amigo te pide que le ocultes un error a su mamá o a su papá. ¿Cuál es una buena respuesta?",
         "back": "Animarlo suavemente a decir la verdad, o contarle a un adulto de confianza si te preocupa."
       },
       {
         "front": "¿Cómo puedes saber si un secreto debe contarse a un adulto de confianza?",
-        "back": "Pregúntate si involucra a alguien lastimado, asustado, o en problemas."
+        "back": "Pregúntate si involucra a alguien lastimado, asustado o en problemas."
       },
       {
-        "front": "Un adulto te ofrece un regalo si guardas en secreto las visitas de tus papás. ¿Qué debes hacer?",
+        "front": "Un adulto te ofrece un regalo si no les cuentas a tus papás de las visitas. ¿Qué debes hacer?",
         "back": "Decir que no y contarle a un adulto de confianza sobre la oferta de inmediato."
       },
       {
@@ -1110,7 +1110,7 @@
               "correct": true
             },
             {
-              "text": "Mantener la promesa sin importar qué.",
+              "text": "Cumplir la promesa, pase lo que pase.",
               "correct": false
             }
           ]

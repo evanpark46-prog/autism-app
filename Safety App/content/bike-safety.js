@@ -282,7 +282,7 @@
                 {
                   "text": "Say drivers backing out are often focused on the street, not the sidewalk.",
                   "correct": true,
-                  "feedback": "Exactly right — that’s exactly what just happened."
+                  "feedback": "Exactly right — that’s just what happened."
                 }
               ],
               "replySpeaker": "Driver"
@@ -295,7 +295,7 @@
               "pairs": [
                 {
                   "left": "Having the right of way",
-                  "right": "Doesn’t matter if the driver hasn’t actually seen you"
+                  "right": "Doesn’t protect you if the driver hasn’t actually seen you"
                 },
                 {
                   "left": "A driver backing out of a driveway",
@@ -400,7 +400,7 @@
               "type": "decision",
               "illustration": "bike-safe",
               "kicker": "One more check",
-              "text": "Why does signaling and positioning early matter more as bike riding gets closer to real traffic situations, compared to riding in a driveway or empty lot?",
+              "text": "Why do signaling and positioning early matter more as bike riding gets closer to real traffic situations, compared to riding in a driveway or empty lot?",
               "choices": [
                 {
                   "text": "Because drivers need time to notice and react to your intentions — last-second moves in traffic leave much less room for error.",
@@ -623,7 +623,7 @@
   },
   "es": {
     "title": "Seguridad en bicicleta",
-    "tagline": "Andar en bicicleta de forma segura — cascos, señales de mano, y vigilar el tráfico.",
+    "tagline": "Andar en bicicleta de forma segura — cascos, señales de mano y vigilar el tráfico.",
     "practicePrompt": "Esta semana, revisa que tu casco te quede bien antes de tu próximo paseo en bicicleta.",
     "story": {
       "levels": [
@@ -633,7 +633,7 @@
               "type": "narrative",
               "illustration": "bike-ride",
               "kicker": "Paso 1",
-              "text": "Alex está emocionado de andar en su bicicleta nueva pero olvidó ponerse el casco primero.",
+              "text": "Alex tiene muchas ganas de andar en su bicicleta nueva, pero olvidó ponerse el casco primero.",
               "cta": "story_next"
             },
             {
@@ -674,7 +674,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber andado ahora y ponerse el casco después.",
+                  "text": "Decir que Alex debió salir a andar ya y ponerse el casco después.",
                   "correct": false,
                   "outcome": [
                     "Alex deja el casco en el pasto.",
@@ -726,7 +726,7 @@
               "lines": [
                 {
                   "speaker": "Adulto",
-                  "text": "Buen trabajo usando tu casco incluso para un paseo corto."
+                  "text": "Muy bien por usar tu casco incluso para un paseo corto."
                 },
                 {
                   "speaker": "Alex",
@@ -742,7 +742,7 @@
                     "Alex gira muy rápido y se cae.",
                     "Alex se raspa la rodilla. El paseo se acaba por hoy."
                   ],
-                  "feedback": "Las caídas también pueden pasar en paseos cortos — la regla es cada vez."
+                  "feedback": "Las caídas también pueden pasar en paseos cortos — la regla es cada paseo, cada vez."
                 },
                 {
                   "text": "Decir que sí, cada vez, sin importar qué tan corto sea el paseo.",
@@ -802,9 +802,9 @@
                   "outcome": [
                     "Alex sigue andando a la misma velocidad por la entrada de auto.",
                     "El carro sigue saliendo en reversa, y el conductor tiene que frenar de golpe.",
-                    "Alex se desvía, se cae en la acera, y se raspa una mano."
+                    "Alex se desvía, se cae en la acera y se raspa una mano."
                   ],
-                  "feedback": "Aunque técnicamente tengas el derecho de paso, un conductor que aún no te ha visto es un peligro real — es más seguro reducir la velocidad o detenerte hasta que estés seguro de que te vio."
+                  "feedback": "Aunque técnicamente tengas el derecho de paso, un conductor que aún no te ha visto es un peligro real — es más seguro reducir la velocidad o detenerte hasta que sepas con seguridad que te vio."
                 },
                 {
                   "text": "Reducir la velocidad o detenerse, y asegurarse de que el conductor te vea antes de continuar.",
@@ -819,7 +819,7 @@
               "lines": [
                 {
                   "speaker": "Amigo",
-                  "text": "Ese carro probablemente ya nos vio, sigue andando!"
+                  "text": "Ese carro probablemente ya nos vio, ¡sigue andando!"
                 },
                 {
                   "speaker": "Alex",
@@ -838,7 +838,7 @@
                   "feedback": "El derecho de paso no protege si el conductor no te ha visto realmente — detenerse fue más seguro."
                 },
                 {
-                  "text": "Decir que detenerse para asegurarse de que el conductor lo notara fue la opción segura.",
+                  "text": "Decir que detenerse hasta que el conductor se diera cuenta fue la opción segura.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la opción segura en una entrada de auto."
                 }
@@ -848,14 +848,14 @@
               "type": "narrative",
               "illustration": "bike-safe",
               "kicker": "Paso 2",
-              "text": "Alex se detiene, el conductor lo nota y espera, y Alex sigue andando de forma segura pasando la entrada.",
+              "text": "Alex se detiene, el conductor se da cuenta y espera, y Alex sigue andando de forma segura más allá de la entrada.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "bike-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué son las entradas de autos un lugar extra importante para tener cuidado en bicicleta?",
+              "text": "¿Por qué las entradas de autos son un lugar especialmente importante para tener cuidado en bicicleta?",
               "choices": [
                 {
                   "text": "Porque los conductores que salen en reversa podrían no esperar o ver una bicicleta en la acera de inmediato.",
@@ -914,7 +914,7 @@
               "pairs": [
                 {
                   "left": "Tener el derecho de paso",
-                  "right": "No importa si el conductor no te ha visto realmente"
+                  "right": "No te protege si el conductor no te ha visto realmente"
                 },
                 {
                   "left": "Un conductor saliendo en reversa",
@@ -928,11 +928,11 @@
             }
           ],
           "recap": [
-            "Reduce la velocidad o detente en las entradas de autos hasta que estés seguro de que un conductor te ha visto.",
+            "Reduce la velocidad o detente en las entradas de autos hasta que sepas con seguridad que un conductor te ha visto.",
             "Tener el derecho de paso no te protege si un conductor no te ha notado.",
             "Los conductores que salen en reversa a menudo están concentrados en la calle, no en la acera.",
             "Unos segundos extra de precaución en las entradas de autos valen la pena.",
-            "Ser visto realmente por un conductor importa más que quién técnicamente tiene el derecho de paso."
+            "Que un conductor realmente te vea importa más que quién técnicamente tiene el derecho de paso."
           ]
         },
         {
@@ -941,7 +941,7 @@
               "type": "narrative",
               "illustration": "bike-ride",
               "kicker": "Paso 1",
-              "text": "Alex anda con amigos en una calle con tráfico ligero y quiere girar a la izquierda en una intersección próxima, necesitando señalizar e incorporarse de forma segura a la posición correcta del carril primero.",
+              "text": "Alex anda con amigos en una calle con tráfico ligero y quiere girar a la izquierda en la próxima intersección. Primero tiene que señalizar y colocarse con cuidado en la posición correcta del carril.",
               "cta": "story_next"
             },
             {
@@ -958,12 +958,12 @@
                     "Un carro detrás del grupo no lo esperaba y tiene que frenar fuerte y tocar el claxon.",
                     "Alex termina el giro tambaleándose, y los amigos de atrás tienen que frenar fuerte y casi chocan entre ellos."
                   ],
-                  "feedback": "Girar de repente sin señalizar no le da ninguna advertencia a los conductores — esa es una causa común de accidentes de bicicleta en intersecciones."
+                  "feedback": "Girar de repente sin señalizar no les da ninguna advertencia a los conductores — esa es una causa común de accidentes de bicicleta en intersecciones."
                 },
                 {
-                  "text": "Mirar atrás para ver el tráfico, señalizar el giro con una señal de mano, y moverse a la posición correcta del carril bien antes de la intersección.",
+                  "text": "Mirar atrás para ver el tráfico, señalizar el giro con una señal de mano y colocarse en la posición correcta del carril bien antes de la intersección.",
                   "correct": true,
-                  "feedback": "Sí — revisar el tráfico, señalizar claramente, y posicionarse temprano son exactamente los pasos correctos para un giro seguro."
+                  "feedback": "Sí — revisar el tráfico, señalizar claramente y colocarse en posición con tiempo son exactamente los pasos correctos para un giro seguro."
                 },
                 {
                   "text": "Andar por la acera a través de la intersección para evitar el tráfico por completo.",
@@ -987,7 +987,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Déjame revisar atrás y señalizar primero, solo para estar seguro."
+                  "text": "Déjame revisar atrás y señalizar primero, por si acaso."
                 }
               ],
               "choices": [
@@ -1012,7 +1012,7 @@
               "type": "narrative",
               "illustration": "bike-safe",
               "kicker": "Paso 2",
-              "text": "Alex revisa atrás, señaliza claramente con la mano, y se mueve a la posición temprano, completando el giro a la izquierda de forma segura con el grupo.",
+              "text": "Alex revisa atrás, señaliza claramente con la mano y se coloca en posición con tiempo, completando el giro a la izquierda de forma segura con el grupo.",
               "cta": "story_next"
             },
             {
@@ -1076,7 +1076,7 @@
               "kicker": "¿Qué sigue?",
               "stepsSoFar": [
                 "Alex quería girar a la izquierda en una calle con tráfico ligero.",
-                "Alex revisó atrás, señalizó con la mano, y se movió a posición temprano.",
+                "Alex revisó atrás, señalizó con la mano y se colocó en posición con tiempo.",
                 "Alex completó el giro a la izquierda de forma segura con el grupo."
               ],
               "text": "Un amigo después dice que señalizar realmente no importa porque la mayoría de los conductores no está prestando atención de todos modos. ¿Qué debería recordar Alex?",
@@ -1100,7 +1100,7 @@
             }
           ],
           "recap": [
-            "Revisa atrás por el tráfico antes de hacer un giro.",
+            "Mira hacia atrás para ver si viene tráfico antes de hacer un giro.",
             "Señaliza tu giro claramente con una señal de mano.",
             "Muévete a la posición correcta del carril bien antes de la intersección, no en el último segundo.",
             "En tráfico real, los conductores necesitan aviso anticipado — los movimientos de último segundo dejan poco margen de error.",
@@ -1128,7 +1128,7 @@
       },
       {
         "front": "¿Qué debes hacer antes de girar a la izquierda en bicicleta en el tráfico?",
-        "back": "Revisar atrás, señalizar claramente, y moverte a posición temprano."
+        "back": "Revisar atrás, señalizar claramente y colocarte en posición con tiempo."
       },
       {
         "front": "¿Por qué importa más señalizar temprano en tráfico real que en un lote vacío?",
@@ -1158,7 +1158,7 @@
           "question": "Un carro sale en reversa de una entrada y no ha visto al personaje. ¿Qué debería hacer?",
           "choices": [
             {
-              "text": "Reducir la velocidad o detenerse hasta ser notado.",
+              "text": "Reducir la velocidad o detenerse hasta que el conductor se dé cuenta.",
               "correct": true
             },
             {
@@ -1186,7 +1186,7 @@
           "question": "El personaje quiere girar a la izquierda entre el tráfico. ¿Qué debería hacer primero?",
           "choices": [
             {
-              "text": "Mirar hacia atrás, señalizar con el brazo, y verificar que esté despejado.",
+              "text": "Mirar hacia atrás, señalizar con el brazo y verificar que esté despejado.",
               "correct": true
             },
             {
@@ -1214,7 +1214,7 @@
           "question": "La cadena del personaje se afloja mientras anda en bicicleta. ¿Cuál es la opción más segura?",
           "choices": [
             {
-              "text": "Detenerse de forma segura, bajarse de la bicicleta, y avisarle a un adulto.",
+              "text": "Detenerse de forma segura, bajarse de la bicicleta y avisarle a un adulto.",
               "correct": true
             },
             {

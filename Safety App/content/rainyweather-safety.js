@@ -167,7 +167,7 @@
           "recap": [
             "When you hear thunder, head inside right away — “When thunder roars, go indoors.”",
             "Don’t stand under tall trees during a storm.",
-            "Wait until the storm has clearly passed before going back outside.",
+            "Wait 30 minutes after the last thunder before going back outside.",
             "Watching a storm from inside, through a window, is a safe way to see it.",
             "Seeing lightning, even without hearing thunder yet, is also a reason to go inside."
           ]
@@ -686,7 +686,7 @@
               "lines": [
                 {
                   "speaker": "Mamá",
-                  "text": "Buena decisión al entrar en cuanto escuchaste el trueno."
+                  "text": "Hiciste bien en entrar en cuanto escuchaste el trueno."
                 },
                 {
                   "speaker": "Alex",
@@ -736,7 +736,7 @@
           "recap": [
             "Cuando escuches un trueno, entra de inmediato — “Si hay truenos, adentro.”",
             "No te quedes debajo de árboles altos durante una tormenta.",
-            "Espera hasta que la tormenta haya pasado claramente antes de volver a salir.",
+            "Espera 30 minutos después del último trueno antes de volver a salir.",
             "Observar una tormenta desde adentro, por una ventana, es una forma segura de verla.",
             "Ver un rayo, incluso sin escuchar un trueno todavía, también es razón para entrar."
           ]
@@ -762,14 +762,14 @@
                   "outcome": [
                     "Alex corre rápido por la acera mojada y resbalosa.",
                     "El zapato de Alex se resbala en un charco, y Alex se cae.",
-                    "Alex se raspa la rodilla, y ahora está empapado y adolorido."
+                    "Alex se raspa la rodilla, y ahora tiene la ropa empapada y le duele."
                   ],
                   "feedback": "Correr en una acera mojada y resbalosa hace que sea mucho más fácil caerse — caminar con cuidado es más seguro, aunque tome un poco más de tiempo."
                 },
                 {
-                  "text": "Caminar con cuidado, observar los charcos y lugares resbalosos, y estar extra alerta cerca de las calles ya que los conductores pueden tener dificultad para ver.",
+                  "text": "Caminar con cuidado, fijarse en los charcos y lugares resbalosos, y estar muy alerta cerca de las calles, ya que a los conductores les puede costar verte.",
                   "correct": true,
-                  "feedback": "Correcto — caminar con cuidado y ser extra visible para los conductores importa mucho en la lluvia, cuando todos ven peor."
+                  "feedback": "Correcto — caminar con cuidado y asegurarte de que los conductores te vean importa mucho con lluvia, cuando todos ven peor."
                 },
                 {
                   "text": "Tomar un atajo por un área de pasto que parece que podría inundarse.",
@@ -803,12 +803,12 @@
                   "outcome": [
                     "Alex compite con su amigo y corre lo más rápido posible.",
                     "Alex se resbala en un lugar mojado y se cae en la acera.",
-                    "Alex se raspa las manos y tiene que caminar a casa despacio y adolorido."
+                    "Alex se raspa las manos y tiene que caminar a casa despacio, con dolor."
                   ],
                   "feedback": "Correr en aceras mojadas hace que sea mucho más fácil resbalar y caer."
                 },
                 {
-                  "text": "Caminar con cuidado en su lugar.",
+                  "text": "Mejor caminar con cuidado.",
                   "correct": true,
                   "feedback": "Sí — caminar con cuidado es la opción más segura en suelo mojado y resbaloso."
                 }
@@ -818,19 +818,19 @@
               "type": "narrative",
               "illustration": "storm-safe",
               "kicker": "Paso 2",
-              "text": "Alex camina con cuidado, evita los charcos profundos, y llega a casa un poco mojado pero seguro.",
+              "text": "Alex camina con cuidado, evita los charcos profundos, y llega a casa a salvo, aunque con la ropa un poco mojada.",
               "cta": "story_next"
             },
             {
               "type": "decision",
               "illustration": "storm-safe",
               "kicker": "Una pregunta más",
-              "text": "¿Por qué es extra importante ser visible para los conductores cuando está lloviendo?",
+              "text": "¿Por qué es muy importante que los conductores te vean cuando está lloviendo?",
               "choices": [
                 {
                   "text": "Porque la lluvia y el cielo gris hacen más difícil que los conductores vean a las personas caminando.",
                   "correct": true,
-                  "feedback": "Sí — con lluvia, la visibilidad de los conductores ya está reducida, así que ser más notorio ayuda a mantenerte seguro."
+                  "feedback": "Sí — con lluvia, los conductores ya ven menos, así que hacerte notar ayuda a mantenerte a salvo."
                 },
                 {
                   "text": "Porque la lluvia hace que los carros vayan más lento automáticamente, así que no importa.",
@@ -840,7 +840,7 @@
                     "Alex se acerca a la calle sin mirar con cuidado.",
                     "Un conductor no ve a Alex por la lluvia y tiene que frenar fuerte y tocar la bocina."
                   ],
-                  "feedback": "La lluvia no hace que todos los conductores vayan más lento o noten a los peatones automáticamente — seguir siendo visible sigue siendo importante."
+                  "feedback": "La lluvia no hace que todos los conductores vayan más lento o vean a los peatones — sigue siendo importante que te vean."
                 }
               ]
             },
@@ -850,18 +850,18 @@
               "lines": [
                 {
                   "speaker": "Mamá",
-                  "text": "Te mojaste un poco pero llegaste a casa seguro."
+                  "text": "Te mojaste un poco, pero llegaste a casa a salvo."
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Por qué tenía que tener extra cuidado cerca de la calle?"
+                  "text": "¿Por qué debía tener más cuidado cerca de la calle?"
                 }
               ],
               "choices": [
                 {
                   "text": "Porque a los conductores les cuesta más ver a los peatones con lluvia.",
                   "correct": true,
-                  "feedback": "Exactamente — la visibilidad reducida significa que necesitas ser extra notorio cerca de las calles."
+                  "feedback": "Exactamente — como los conductores ven menos, necesitas hacerte notar más cerca de las calles."
                 },
                 {
                   "text": "Porque los carros no pueden manejar en absoluto cuando llueve.",
@@ -869,7 +869,7 @@
                   "outcome": [
                     "Alex cree que los carros no pueden manejar cuando llueve.",
                     "Alex camina junto a la calle sin fijarse en los carros.",
-                    "Un carro pasa salpicando muy cerca, y Alex queda empapado de agua sucia."
+                    "Un carro pasa salpicando muy cerca, y Alex termina con la ropa empapada de agua sucia."
                   ],
                   "feedback": "Los carros sí pueden seguir manejando en la lluvia — precisamente por eso ser visible importa."
                 }
@@ -926,14 +926,14 @@
                   "outcome": [
                     "Alex abre la puerta principal y sale a revisar qué tan profunda está el agua.",
                     "El agua es más profunda de lo que parecía, y jala con fuerza las piernas de Alex.",
-                    "Alex logra volver adentro, empapado y asustado, y ningún adulto sabía que había salido."
+                    "Alex logra volver adentro, con la ropa empapada y mucho miedo, y ningún adulto sabía que había salido."
                   ],
                   "feedback": "El agua de una inundación puede ser más profunda, más rápida, o más peligrosa de lo que parece — es más seguro quedarse adentro y avisarle a un adulto."
                 },
                 {
-                  "text": "Avisarle a un adulto de inmediato sobre el agua y la alerta, y mantenerse alejado del agua y de cualquier puerta que lleve afuera.",
+                  "text": "Avisarle a un adulto de inmediato sobre el agua y la alerta, y mantenerse lejos del agua y de cualquier puerta que dé afuera.",
                   "correct": true,
-                  "feedback": "Sí — avisarle a un adulto de inmediato, y mantenerse alejado del agua, es la respuesta más segura a una alerta de inundación."
+                  "feedback": "Sí — avisarle a un adulto de inmediato, y mantenerse lejos del agua, es la respuesta más segura a una alerta de inundación."
                 },
                 {
                   "text": "Ignorarlo porque probablemente es solo un poco de agua.",
@@ -992,7 +992,7 @@
               "stepsSoFar": [
                 "Había una alerta de inundación, y el agua empezó a acumularse afuera.",
                 "Alex le avisó a un adulto de inmediato.",
-                "Alex se mantuvo alejado del agua y de las puertas que dan hacia afuera."
+                "Alex se mantuvo lejos del agua y de las puertas que dan hacia afuera."
               ],
               "text": "El agua afuera sigue subiendo. ¿Qué debería recordar Alex sobre ella?",
               "choices": [
@@ -1002,12 +1002,12 @@
                   "outcome": [
                     "Alex cree que el agua de una inundación siempre está quieta y poco profunda.",
                     "Alex se mete a revisarla, y el agua se mueve más rápido de lo que parecía.",
-                    "Alex pierde el equilibrio con algo escondido bajo el agua y tiene que regresar como puede, empapado y asustado."
+                    "Alex pierde el equilibrio con algo escondido bajo el agua y tiene que regresar como puede, con la ropa empapada y temblando de miedo."
                   ],
                   "feedback": "El agua de una inundación suele ser impredecible, no tranquila y poco profunda — por eso es más seguro evitarla."
                 },
                 {
-                  "text": "Puede ser más profunda, ocultar peligros, o moverse más rápido de lo que parece, así que es más seguro mantenerse alejado.",
+                  "text": "Puede ser más profunda, ocultar peligros, o moverse más rápido de lo que parece, así que es más seguro mantenerse lejos.",
                   "correct": true,
                   "feedback": "Exactamente — el agua de una inundación puede ocultar desniveles, escombros, o corrientes rápidas."
                 }
@@ -1019,11 +1019,11 @@
               "lines": [
                 {
                   "speaker": "Papá",
-                  "text": "Qué bueno que nos avisaste sobre el agua acumulándose."
+                  "text": "Qué bueno que nos avisaste del agua que se estaba acumulando."
                 },
                 {
                   "speaker": "Alex",
-                  "text": "¿Por qué no podemos simplemente adivinar qué tan profunda está mirando?"
+                  "text": "¿Por qué no podemos adivinar qué tan profunda está con solo mirarla?"
                 }
               ],
               "choices": [
@@ -1038,7 +1038,7 @@
                   "outcome": [
                     "Alex cree que el agua de la inundación siempre es poco profunda y segura de revisar.",
                     "Alex adivina la profundidad mirándola y baja del porche.",
-                    "El agua es mucho más profunda de lo que parecía, y Alex queda empapado hasta la cintura y tiene que regresar con dificultad al porche."
+                    "El agua es mucho más profunda de lo que parecía: a Alex le llega hasta la cintura, y tiene que regresar con dificultad al porche."
                   ],
                   "feedback": "Eso no es cierto — el agua de una inundación suele ser impredecible y puede ocultar peligro real."
                 }
@@ -1057,14 +1057,14 @@
                   "feedback": "Exactamente — la confirmación de un adulto de confianza es lo que te dice que realmente es seguro otra vez."
                 },
                 {
-                  "text": "Ir a revisar todo tú mismo de inmediato.",
+                  "text": "Ir de inmediato a revisar todo por tu cuenta.",
                   "correct": false,
                   "outcome": [
-                    "En cuanto se levanta la alerta, Alex sale solo a revisar todo.",
+                    "En cuanto se levanta la alerta, Alex sale sin ningún adulto a revisar todo.",
                     "El patio sigue lleno de lodo y resbaloso, con un hoyo profundo escondido bajo un charco.",
                     "Alex se resbala y se raspa la rodilla, y no hay ningún adulto ahí para ayudar."
                   ],
-                  "feedback": "Revisarlo tú mismo primero no es seguro — espera a que un adulto de confianza lo confirme."
+                  "feedback": "Revisarlo por tu cuenta primero no es seguro — espera a que un adulto de confianza lo confirme."
                 }
               ]
             }
@@ -1093,7 +1093,7 @@
         "back": "Porque correr en una superficie mojada y resbalosa hace que sea mucho más fácil caerse."
       },
       {
-        "front": "¿Por qué es extra importante ser visible para los conductores cuando llueve?",
+        "front": "¿Por qué es muy importante que los conductores te vean cuando llueve?",
         "back": "Porque la lluvia y el cielo gris hacen más difícil que los conductores vean a las personas caminando."
       },
       {
