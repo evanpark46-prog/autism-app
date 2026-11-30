@@ -341,6 +341,120 @@ const FILM_EPISODES = {
     ]
    }
   ]
+ },
+ "lost-safety": {
+  "n": 4,
+  "title": {
+   "en": "Market Day",
+   "es": "Día de mercado"
+  },
+  "theme": "green",
+  "base": "video/lost-safety/",
+  "start": "main1",
+  "end": "main4",
+  "rescue": "rescue",
+  "sticker": {
+   "en": "Steady Ground",
+   "es": "Terreno Firme"
+  },
+  "heroTip": {
+   "en": "If you can't find your grown-up, stay inside and find a worker with a uniform or name tag. Then stay right there with them.",
+   "es": "Si no encuentras a tu adulto, quédate adentro y busca a un trabajador con uniforme o gafete. Luego quédate ahí mismo con esa persona."
+  },
+  "questions": [
+   {
+    "after": "main1",
+    "q": {
+     "en": "Alex can't find Mom in the store. What should Alex do?",
+     "es": "Alex no encuentra a mamá en la tienda. ¿Qué debería hacer Alex?"
+    },
+    "choices": [
+     {
+      "icon": "🧑‍💼",
+      "ok": true,
+      "en": "Stay inside and find a worker with a uniform or name tag.",
+      "es": "Quedarse adentro y buscar a un trabajador con uniforme o gafete.",
+      "next": "main2"
+     },
+     {
+      "icon": "🚗",
+      "ok": false,
+      "en": "Go outside to check the parking lot.",
+      "es": "Salir a revisar el estacionamiento.",
+      "next": "w1a",
+      "tip": {
+       "en": "Stay inside the store. Leaving makes it much harder for your grown-up to find you.",
+       "es": "Quédate dentro de la tienda. Si sales, es mucho más difícil que tu adulto te encuentre."
+      }
+     },
+     {
+      "icon": "🙈",
+      "ok": false,
+      "en": "Hide and wait until someone finds you.",
+      "es": "Esconderse y esperar a que alguien te encuentre.",
+      "next": "w1b",
+      "tip": {
+       "en": "Hiding makes it harder for people to see you. Be where a helper can see you.",
+       "es": "Esconderte hace más difícil que te vean. Quédate donde alguien que pueda ayudarte te vea."
+      }
+     }
+    ]
+   },
+   {
+    "after": "main2",
+    "q": {
+     "en": "The cashier asks, \"Are you looking for someone?\" What should Alex say?",
+     "es": "La cajera pregunta: \"¿Estás buscando a alguien?\" ¿Qué debería decir Alex?"
+    },
+    "choices": [
+     {
+      "icon": "🗣️",
+      "ok": true,
+      "en": "\"Yes. I can't find my mom. Can you help me?\"",
+      "es": "\"Sí. No encuentro a mi mamá. ¿Me puede ayudar?\"",
+      "next": "main3"
+     },
+     {
+      "icon": "🙅",
+      "ok": false,
+      "en": "\"No, I'm fine,\" and keep looking alone.",
+      "es": "\"No, estoy bien\", y seguir buscando sin ayuda.",
+      "next": "w2",
+      "tip": {
+       "en": "Tell the worker what happened. Asking for help is the fastest way to find your grown-up.",
+       "es": "Dile al trabajador lo que pasó. Pedir ayuda es la forma más rápida de encontrar a tu adulto."
+      }
+     }
+    ]
+   },
+   {
+    "after": "main3",
+    "q": {
+     "en": "The cashier called Mom. What should Alex do while waiting?",
+     "es": "La cajera llamó a mamá. ¿Qué debería hacer Alex mientras espera?"
+    },
+    "choices": [
+     {
+      "icon": "🧍",
+      "ok": true,
+      "en": "Stay right next to the cashier.",
+      "es": "Quedarse justo al lado de la cajera.",
+      "next": "main4"
+     },
+     {
+      "icon": "🚶",
+      "ok": false,
+      "en": "Walk around and look on my own.",
+      "es": "Caminar y buscar por mi cuenta.",
+      "next": "w3",
+      "tip": {
+       "en": "Stay with the helper. When your grown-up hears the call, they'll come right there!",
+       "es": "Quédate con la persona que te ayuda. Cuando tu adulto escuche el llamado, ¡irá justo ahí!"
+      }
+     }
+    ]
+   }
+  ]
  }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = { FILM_EPISODES };
