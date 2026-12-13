@@ -137,6 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
   else if (page === 'villain') initVillainPage();
   else if (page === 'storybook') initStoryBookPage();
   else if (page === 'say-it') initSayItPage();
+  else if (page === 'songs') initSongsPage();
   else if (page === 'hero-route') initHeroRoutePage();
   else if (page === 'movie') initMoviePage();
   else if (page === 'spot-danger') initSpotDangerPage();

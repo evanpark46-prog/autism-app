@@ -280,6 +280,23 @@ function initTopicPage(){
     document.title = `${content.title} — ${t('brand')}`;
     renderHeroPin();
     renderHeroBuddy();
+    renderSongLink();
+  }
+
+  // Lessons with a Hero Jukebox song (js/songs-data.js) get a pill under the tagline.
+  function renderSongLink(){
+    if (!taglineEl || typeof songFor !== 'function') return;
+    const song = songFor(meta.id);
+    let link = taglineEl.parentNode.querySelector('.topic-song-link');
+    if (!song){ if (link) link.remove(); return; }
+    if (!link){
+      link = document.createElement('a');
+      link.className = 'topic-song-link';
+      taglineEl.insertAdjacentElement('afterend', link);
+    }
+    const es = getLang() === 'es';
+    link.href = `songs.html?id=${encodeURIComponent(meta.id)}`;
+    link.innerHTML = `<span aria-hidden="true">🎵</span> ${escapeHtml(es ? 'Canta la canción' : 'Sing the song')}: <strong>${escapeHtml(song.title[es ? 'es' : 'en'] || song.title.en)}</strong>`;
   }
 
   // The superhero buddy for this lesson -- shown once here in the always-

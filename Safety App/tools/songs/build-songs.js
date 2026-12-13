@@ -1,0 +1,255 @@
+#!/usr/bin/env node
+/* ==========================================================================
+   Hero Jukebox audio builder
+   For each song in js/songs-data.js:
+     1. builds the timeline with js/song-core.js (the same code the page uses
+        for the bouncing ball, so the words land exactly on the notes)
+     2. writes two MIDI files: the BAND (bass, guitar strum, drums, a
+        glockenspiel that carries the tune in the intro/gaps/outro) and the
+        TUNE (flute + soft glockenspiel playing the sung melody, one per
+        language because the syllables can split notes differently)
+     3. renders them with FluidSynth + the GeneralUser GS soundfont
+     4. levels both stems with ONE shared gain (so the page can mix them) and
+        encodes audio/songs/<id>/backing.mp3 + melody-<lang>.mp3
+
+   Usage:  node tools/songs/build-songs.js [song-id ...]   (default: all)
+   Needs:  FluidSynth + GeneralUser-GS.sf2 in ~/.cache/fluidsynth (see
+           FLUID / SF2 below; override with env FLUIDSYNTH / SOUNDFONT),
+           ffmpeg on PATH.
+   ========================================================================== */
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const os = require('os');
+const { execFileSync } = require('child_process');
+
+const ROOT = path.resolve(__dirname, '..', '..');
+const HOME = os.homedir();
+const FLUID = process.env.FLUIDSYNTH || path.join(HOME, '.cache/fluidsynth/fs/fluidsynth-v2.6.3-win10-x64-cpp11/bin/fluidsynth.exe');
+const SF2 = process.env.SOUNDFONT || path.join(HOME, '.cache/fluidsynth/GeneralUser-GS.sf2');
+const WORK = path.join(os.tmpdir(), 'hero-jukebox-build');
+const LANGS = ['en', 'es'];
+
+// ---- load the shared song code ------------------------------------------
+const ctx = vm.createContext({ console });
+for (const f of ['js/song-tunes.js', 'js/songs-data.js', 'js/song-core.js']){
+  vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
+}
+vm.runInContext('this.__ = { SONG_TUNES, SONG_CHORDS, SONGS, songTimeline };', ctx);
+const { SONG_TUNES, SONG_CHORDS, SONGS, songTimeline } = ctx.__;
+
+// ---- tiny deterministic random (humanizing) -------------------------------
+function rng(seed){ let s = seed >>> 0 || 1; return () => { s ^= s << 13; s >>>= 0; s ^= s >> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+
+// ---- MIDI writer ------------------------------------------------------------
+const PPQ = 480;
+function vlq(n){ const b = [n & 0x7f]; while ((n >>= 7)) b.unshift((n & 0x7f) | 0x80); return b; }
+function trackBytes(events){
+  // events: { tick, data:[bytes] }; sorted, note-offs before note-ons at the same tick
+  events.sort((a, b) => a.tick - b.tick || a.order - b.order);
+  const out = []; let last = 0;
+  events.forEach(e => { out.push(...vlq(Math.max(0, e.tick - last)), ...e.data); last = Math.max(last, e.tick); });
+  out.push(0, 0xff, 0x2f, 0);
+  const len = out.length;
+  return [0x4d, 0x54, 0x72, 0x6b, (len >>> 24) & 255, (len >>> 16) & 255, (len >>> 8) & 255, len & 255, ...out];
+}
+function midiFile(tracks){
+  const head = [0x4d, 0x54, 0x68, 0x64, 0, 0, 0, 6, 0, 1, 0, tracks.length, (PPQ >> 8) & 255, PPQ & 255];
+  return Buffer.from([...head, ...tracks.flatMap(trackBytes)]);
+}
+class Part {
+  constructor(ch, program, opts){
+    this.ch = ch; this.ev = [];
+    if (program != null) this.ev.push({ tick: 0, order: 0, data: [0xc0 | ch, program] });
+    const o = opts || {};
+    // CC7 volume, CC10 pan, CC91 reverb send, CC93 chorus send
+    [[7, o.vol == null ? 100 : o.vol], [10, o.pan == null ? 64 : o.pan], [91, o.rev == null ? 40 : o.rev], [93, o.cho || 0]]
+      .forEach(([cc, v]) => this.ev.push({ tick: 0, order: 0, data: [0xb0 | ch, cc, v] }));
+  }
+  note(beat, beats, pitch, vel, jitterTicks){
+    const t0 = Math.max(0, Math.round(beat * PPQ + (jitterTicks || 0)));
+    const t1 = Math.max(t0 + 1, Math.round((beat + beats) * PPQ));
+    const v = Math.max(1, Math.min(127, Math.round(vel)));
+    this.ev.push({ tick: t0, order: 2, data: [0x90 | this.ch, pitch, v] });
+    this.ev.push({ tick: t1, order: 1, data: [0x80 | this.ch, pitch, 0] });
+  }
+}
+function tempoTrack(bpm){
+  const us = Math.round(60000000 / bpm);
+  return [{ tick: 0, order: 0, data: [0xff, 0x51, 3, (us >> 16) & 255, (us >> 8) & 255, us & 255] },
+    { tick: 0, order: 0, data: [0xff, 0x58, 4, 4, 2, 24, 8] }];
+}
+
+// ---- arrangement ---------------------------------------------------------------
+const GM = { flute: 73, glock: 9, steelGtr: 25, nylonGtr: 24, acBass: 32, piano: 0, marimba: 12 };
+const DR = { kick: 36, side: 37, snare: 38, clap: 39, hatC: 42, hatP: 44, tomLo: 45, tomMid: 47, tomHi: 50, crash: 49, tamb: 54, shaker: 70, wood: 76 };
+
+function chordPitches(sym, low, high){
+  const c = SONG_CHORDS[sym];
+  if (!c) throw new Error('Unknown chord ' + sym);
+  const [root, ivs] = c, pcs = ivs.map(i => (root + i) % 12), out = [];
+  for (let p = low; p <= high; p++) if (pcs.includes(p % 12)) out.push(p);
+  return out;
+}
+const chordRoot = (sym) => SONG_CHORDS[sym][0];
+
+function buildBand(T, seed){
+  const r = rng(seed);
+  const hum = (n) => (r() - 0.5) * 2 * n;
+  const bass = new Part(0, GM.acBass, { vol: 104, pan: 60, rev: 20 });
+  const gtr = new Part(1, GM.steelGtr, { vol: 82, pan: 44, rev: 50, cho: 30 });
+  const keys = new Part(2, GM.piano, { vol: 58, pan: 84, rev: 55 });
+  const glock = new Part(3, GM.glock, { vol: 84, pan: 76, rev: 70 });
+  const drums = new Part(9, null, { vol: 96, rev: 30 });
+  const bpb = T.beatsPerBar;
+  const partAt = (b) => T.parts.find(p => b >= p.b0 && b < p.b1) || T.parts[T.parts.length - 1];
+
+  // Bass: root on 1, fifth on 3 (root again for short chords), little walk-up into a new chord.
+  T.chords.forEach((c, i) => {
+    const root = 36 + ((chordRoot(c.c) - 36 % 12 + 12) % 12); // C2..B2
+    const r2 = root < 40 ? root + 12 : root;                     // keep it out of the mud
+    const fifth = r2 + 7 > 55 ? r2 - 5 : r2 + 7;
+    const kind = partAt(c.b).kind;
+    if (kind === 'end'){ bass.note(c.b, c.d - 0.1, r2, 100); return; }
+    if (c.d >= 4){
+      bass.note(c.b, 1.6, r2, 100 + hum(6), hum(4));
+      bass.note(c.b + 2, 1.4, fifth, 88 + hum(6), hum(4));
+      const next = T.chords[i + 1];
+      if (next && next.c !== c.c) bass.note(c.b + 3.5, 0.45, fifth + (fifth > r2 ? 2 : -2), 76, hum(4));
+    } else if (c.d >= 2){
+      bass.note(c.b, c.d * 0.8, r2, 98 + hum(6), hum(4));
+    } else {
+      bass.note(c.b, c.d * 0.85, r2, 92 + hum(6), hum(4));
+    }
+  });
+
+  // Guitar: a bouncy down-down-up-up-down-up strum on every beat group.
+  const STRUM = [[0, 'D', 92], [1, 'D', 78], [1.5, 'U', 62], [2.5, 'U', 66], [3, 'D', 80], [3.5, 'U', 60]];
+  T.chords.forEach(c => {
+    const kind = partAt(c.b).kind;
+    const voicing = chordPitches(c.c, 52, 67).slice(-5); // E3..G4
+    if (kind === 'end' || kind === 'count'){
+      // one big ringing strum (count bar: just a muted pulse on the beat)
+      if (kind === 'end') voicing.forEach((p, k) => gtr.note(c.b, c.d, p, 92 - k * 3, k * 14));
+      else for (let q = 0; q < c.d; q++) voicing.slice(-3).forEach((p, k) => gtr.note(c.b + q, 0.18, p, 56, k * 8));
+      return;
+    }
+    const barStart = Math.floor(c.b / bpb + 1e-6) * bpb;
+    STRUM.forEach(([off, dir, vel]) => {
+      const at = barStart + off;
+      if (at < c.b - 1e-6 || at >= c.b + c.d - 1e-6) return;
+      const next = STRUM.find(s => barStart + s[0] > at + 1e-6);
+      const len = Math.min((next ? barStart + next[0] : barStart + bpb) - at, c.b + c.d - at) - 0.04;
+      const strings = dir === 'D' ? voicing : voicing.slice(-3).reverse();
+      strings.forEach((p, k) => gtr.note(at, len, p, vel + hum(5) - k * 2, k * 10 + hum(3)));
+    });
+  });
+
+  // Soft piano pads on beat 1 of each chord (adds warmth under the strum).
+  T.chords.forEach(c => {
+    const kind = partAt(c.b).kind;
+    if (kind === 'count') return;
+    chordPitches(c.c, 60, 76).slice(0, 3).forEach((p, k) => keys.note(c.b, Math.min(c.d, 4) - 0.1, p, 50 + hum(4), k * 6));
+  });
+
+  // Glockenspiel carries the tune whenever nobody is singing.
+  T.inst.forEach(n => glock.note(n.b, Math.min(n.d, 1) * 0.9, n.m + 12, 92 + hum(6), hum(3)));
+  // ...and a little sparkle answer in each gap.
+  T.parts.filter(p => p.kind === 'gap').forEach(p => {
+    const top = chordPitches(T.chords.find(c => c.b >= p.b0 - 1e-6).c, 72, 86);
+    [0, 0.5, 1, 1.5].forEach((o, k) => glock.note(p.b0 + o, 0.45, top[k % top.length], 80 - k * 4));
+  });
+
+  // Drums: kick on 1 & 3, claps on 2 & 4, a soft shaker on the eighths;
+  // tambourine joins on the chorus lines; crashes mark each new verse.
+  for (let bar = 0; bar * bpb < T.totalBeats; bar++){
+    const b0 = bar * bpb, part = partAt(b0), kind = part.kind;
+    if (kind === 'count'){
+      for (let q = 0; q < bpb; q++) drums.note(b0 + q, 0.2, DR.side, q === 0 ? 100 : 84);
+      continue;
+    }
+    if (kind === 'end'){ drums.note(b0, 2, DR.crash, 104); drums.note(b0, 0.5, DR.kick, 112); break; }
+    const line = T.lines.find(l => b0 >= l.b0 && b0 < l.b1);
+    const chorus = line && line.li >= 6;
+    const isGap = kind === 'gap';
+    for (let q = 0; q < bpb; q++){
+      const at = b0 + q;
+      if (q % 2 === 0 && !(isGap && q === 2)) drums.note(at, 0.3, DR.kick, (q === 0 ? 104 : 92) + hum(5), hum(3));
+      if (q % 2 === 1 && !isGap) drums.note(at, 0.3, DR.clap, 84 + hum(6), hum(4));
+      drums.note(at, 0.2, DR.shaker, 50 + hum(6), hum(4));
+      drums.note(at + 0.5, 0.2, DR.shaker, 36 + hum(6), hum(4));
+      if (chorus) drums.note(at + 0.5, 0.2, DR.tamb, 54 + hum(6), hum(4));
+    }
+    if (isGap){ // tom fill into the next verse
+      [[2, DR.tomHi], [2.5, DR.tomHi], [3, DR.tomMid], [3.5, DR.tomLo]].forEach(([o, n], k) => drums.note(b0 + o, 0.3, n, 88 + k * 4));
+    }
+    if (part.b0 === b0 && (kind === 'verse' || kind === 'outro')) drums.note(b0, 1.5, DR.crash, kind === 'verse' && part.verse === 0 ? 96 : 84);
+  }
+
+  const tempo = tempoTrack(T.bpm);
+  return midiFile([tempo, bass.ev, gtr.ev, keys.ev, glock.ev, drums.ev]);
+}
+
+function buildTune(T, seed){
+  const r = rng(seed);
+  const hum = (n) => (r() - 0.5) * 2 * n;
+  const flute = new Part(0, GM.flute, { vol: 110, pan: 64, rev: 60 });
+  const glock = new Part(1, GM.glock, { vol: 64, pan: 64, rev: 60 });
+  T.notes.forEach((n, i) => {
+    const prev = T.notes[i - 1];
+    // slightly shorter notes so repeated pitches re-articulate like syllables
+    const len = Math.max(0.12, n.d - (n.d <= 0.5 ? 0.06 : 0.1));
+    const accent = (Math.abs(n.b % T.beatsPerBar) < 1e-6) ? 8 : 0;
+    flute.note(n.b, len, n.m, 92 + accent + hum(5), hum(3));
+    if (!prev || prev.m !== n.m || n.d >= 1) glock.note(n.b, Math.min(len, 0.6), n.m + 12, 70 + accent + hum(5), hum(3));
+    else glock.note(n.b, Math.min(len, 0.4), n.m + 12, 58 + hum(4), hum(3));
+  });
+  return midiFile([tempoTrack(T.bpm), flute.ev, glock.ev]);
+}
+
+// ---- render + encode -------------------------------------------------------------
+function render(mid, wav){
+  execFileSync(FLUID, ['-ni', '-q', '-g', '0.55', '-r', '44100', '-o', 'synth.reverb.room-size=0.45', '-o', 'synth.reverb.level=0.6', '-F', wav, SF2, mid], { stdio: 'pipe' });
+}
+function maxVolume(inputs){
+  const args = ['-hide_banner', '-nostats'];
+  inputs.forEach(f => args.push('-i', f));
+  args.push('-filter_complex', `amix=inputs=${inputs.length}:normalize=0,volumedetect`, '-f', 'null', '-');
+  const txt = require('child_process').spawnSync('ffmpeg', args, { encoding: 'utf8' }).stderr || '';
+  const m = txt.match(/max_volume:\s*(-?[\d.]+) dB/);
+  const mean = txt.match(/mean_volume:\s*(-?[\d.]+) dB/);
+  return { max: m ? parseFloat(m[1]) : 0, mean: mean ? parseFloat(mean[1]) : -20 };
+}
+function encode(wav, mp3, gainDb, seconds, mono){
+  execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', wav, '-t', seconds.toFixed(2),
+    '-af', `volume=${gainDb.toFixed(2)}dB,afade=t=out:st=${(seconds - 1.2).toFixed(2)}:d=1.2`,
+    '-ac', mono ? '1' : '2', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', mono ? '64k' : '112k', mp3], { stdio: 'pipe' });
+}
+
+function buildSong(song){
+  const dir = path.join(WORK, song.id); fs.mkdirSync(dir, { recursive: true });
+  const outDir = path.join(ROOT, 'audio', 'songs', song.id); fs.mkdirSync(outDir, { recursive: true });
+  const seed = [...song.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const timelines = Object.fromEntries(LANGS.map(l => [l, songTimeline(song, l)]));
+  const T = timelines.en;
+  LANGS.forEach(l => { if (timelines[l].totalBeats !== T.totalBeats) throw new Error(`${song.id}: ${l} timeline length differs`); });
+  fs.writeFileSync(path.join(dir, 'band.mid'), buildBand(T, seed));
+  render(path.join(dir, 'band.mid'), path.join(dir, 'band.wav'));
+  LANGS.forEach(l => {
+    fs.writeFileSync(path.join(dir, `tune-${l}.mid`), buildTune(timelines[l], seed + 1));
+    render(path.join(dir, `tune-${l}.mid`), path.join(dir, `tune-${l}.wav`));
+  });
+  // one shared gain: loudest full mix peaks at -1.5 dBFS
+  const peaks = LANGS.map(l => maxVolume([path.join(dir, 'band.wav'), path.join(dir, `tune-${l}.wav`)]));
+  const gain = -1.5 - Math.max(...peaks.map(p => p.max));
+  const seconds = T.totalBeats * 60 / T.bpm + 2.0; // + reverb tail
+  encode(path.join(dir, 'band.wav'), path.join(outDir, 'backing.mp3'), gain, seconds);
+  LANGS.forEach(l => encode(path.join(dir, `tune-${l}.wav`), path.join(outDir, `melody-${l}.mp3`), gain, seconds, true));
+  const size = fs.readdirSync(outDir).reduce((s, f) => s + fs.statSync(path.join(outDir, f)).size, 0);
+  console.log(`${song.id}: ${seconds.toFixed(1)} s, gain ${gain.toFixed(1)} dB, mean ${peaks[0].mean} dB, ${(size / 1024).toFixed(0)} KB`);
+}
+
+if (!fs.existsSync(FLUID)) { console.error('FluidSynth not found at ' + FLUID); process.exit(1); }
+if (!fs.existsSync(SF2)) { console.error('Soundfont not found at ' + SF2); process.exit(1); }
+const want = process.argv.slice(2);
+SONGS.filter(s => !want.length || want.includes(s.id)).forEach(buildSong);
