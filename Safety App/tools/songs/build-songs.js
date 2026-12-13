@@ -1,21 +1,29 @@
 #!/usr/bin/env node
 /* ==========================================================================
    Hero Jukebox audio builder
-   For each song in js/songs-data.js:
+   For each song in js/songs-data.js, at two speeds (normal + "slower",
+   about 80%):
      1. builds the timeline with js/song-core.js (the same code the page uses
         for the bouncing ball, so the words land exactly on the notes)
-     2. writes two MIDI files: the BAND (bass, guitar strum, drums, a
+     2. writes MIDI for the BAND (bass, guitar strum, drums, piano, and a
         glockenspiel that carries the tune in the intro/gaps/outro) and the
-        TUNE (flute + soft glockenspiel playing the sung melody, one per
-        language because the syllables can split notes differently)
+        TUNE (flute + soft glockenspiel on the sung melody, per language)
      3. renders them with FluidSynth + the GeneralUser GS soundfont
-     4. levels both stems with ONE shared gain (so the page can mix them) and
-        encodes audio/songs/<id>/backing.mp3 + melody-<lang>.mp3
+     4. makes the SINGING VOICE with tools/songs/sing.py (Kokoro TTS words
+        re-pitched onto the melody, an octave below the flute by default:
+        song.voiceOctave) and mixes it over the tune into one LEAD stem
+     5. levels everything with ONE shared gain (so the page can mix the
+        stems) and encodes audio/songs/<id>/band[-slow].mp3 and
+        lead-<lang>[-slow].mp3
 
    Usage:  node tools/songs/build-songs.js [song-id ...]   (default: all)
    Needs:  FluidSynth + GeneralUser-GS.sf2 in ~/.cache/fluidsynth (see
            FLUID / SF2 below; override with env FLUIDSYNTH / SOUNDFONT),
-           ffmpeg on PATH.
+           ffmpeg on PATH, and for the voice: system Python with
+           kokoro-onnx installed to ~/.cache/kokoro/pkgs
+           (python -m pip install --target ~/.cache/kokoro/pkgs kokoro-onnx soundfile)
+           plus the model in ~/.cache/kokoro/model (kokoro-v1.0.onnx,
+           voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx releases).
    ========================================================================== */
 const fs = require('fs');
 const path = require('path');
@@ -223,30 +231,101 @@ function maxVolume(inputs){
 function encode(wav, mp3, gainDb, seconds, mono){
   execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', wav, '-t', seconds.toFixed(2),
     '-af', `volume=${gainDb.toFixed(2)}dB,afade=t=out:st=${(seconds - 1.2).toFixed(2)}:d=1.2`,
-    '-ac', mono ? '1' : '2', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', mono ? '64k' : '112k', mp3], { stdio: 'pipe' });
+    '-ac', mono ? '1' : '2', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', mono ? '56k' : '96k', mp3], { stdio: 'pipe' });
+}
+
+// ---- the singing voice (tools/songs/sing.py) ----------------------------------------
+const VOICES = { en: { voice: 'af_heart', espeak: 'en-us' }, es: { voice: 'ef_dora', espeak: 'es' } };
+const PY = process.env.SONG_PYTHON || 'python';
+const KOKORO_PKGS = process.env.KOKORO_PKGS || path.join(HOME, '.cache/kokoro/pkgs');
+const midiHz = (m) => 440 * Math.pow(2, (m - 69) / 12);
+
+// What the TTS should say for a lyric word said on its own.
+function sayWord(text, lang){
+  let w = text.replace(/[“”"¿¡?!,.:;…]/g, '').trim();
+  if (lang === 'en'){
+    if (w !== 'I') w = w.toLowerCase();
+    w = w.replace(/’/g, "'").replace(/^grown-up$/, 'grown up');
+    if (w === 'a') w = 'uh';
+    if (w === 'the') w = 'thuh';
+  } else {
+    w = w.toLowerCase().replace(/(^| )y( |$)/g, '$1i$2');
+  }
+  return w;
+}
+
+// One job per language: every word, its syllables and their notes at both speeds.
+function voiceJob(song, lang, timelines, dir){
+  const oct = song.voiceOctave == null ? -1 : song.voiceOctave;
+  const words = [];
+  const T = timelines.normal, S = timelines.slow;
+  const secs = (TL, b) => b * 60 / TL.bpm;
+  let cur = null;
+  T.syl.forEach((syl, i) => {
+    if (!cur) cur = { text: '', syls: [] };
+    cur.text += syl.text;
+    const notesOf = (TL) => {
+      const s2 = TL.syl[i];
+      return TL.notes.filter(n => n.b >= s2.b - 1e-6 && n.b < s2.b + s2.d - 1e-6)
+        .map(n => [+secs(TL, n.b).toFixed(4), +secs(TL, n.d).toFixed(4), +midiHz(n.m + 12 * oct).toFixed(2)]);
+    };
+    cur.syls.push({ text: syl.text.replace(/[^\p{L}' ]/gu, ''), normal: notesOf(T), slow: notesOf(S) });
+    if (syl.wordEnd){ cur.say = sayWord(cur.text, lang); delete cur.text; words.push(cur); cur = null; }
+  });
+  const job = {
+    lang, ...VOICES[lang], words,
+    out: { normal: path.join(dir, `voice-${lang}.wav`), slow: path.join(dir, `voice-${lang}-slow.wav`) },
+    length: { normal: secs(T, T.totalBeats) + 2, slow: secs(S, S.totalBeats) + 2 },
+  };
+  const jp = path.join(dir, `voice-${lang}.json`);
+  fs.writeFileSync(jp, JSON.stringify(job));
+  return jp;
+}
+function sing(jobPath){
+  execFileSync(PY, [path.join(__dirname, 'sing.py'), jobPath], { stdio: 'inherit', env: { ...process.env, PYTHONPATH: KOKORO_PKGS } });
+}
+// lead stem = singing voice (a little room reverb) + the flute/glockenspiel tune under it
+function mixLead(voiceWav, tuneWav, out){
+  execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', voiceWav, '-i', tuneWav, '-filter_complex',
+    '[0:a]aresample=44100,highpass=f=90,aecho=0.8:0.55:40|85:0.2|0.1[v];[1:a]pan=mono|c0=0.5*c0+0.5*c1[t];[v][t]amix=inputs=2:weights=1 0.42:normalize=0',
+    '-ac', '1', out], { stdio: 'pipe' });
 }
 
 function buildSong(song){
   const dir = path.join(WORK, song.id); fs.mkdirSync(dir, { recursive: true });
   const outDir = path.join(ROOT, 'audio', 'songs', song.id); fs.mkdirSync(outDir, { recursive: true });
   const seed = [...song.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const timelines = Object.fromEntries(LANGS.map(l => [l, songTimeline(song, l)]));
-  const T = timelines.en;
-  LANGS.forEach(l => { if (timelines[l].totalBeats !== T.totalBeats) throw new Error(`${song.id}: ${l} timeline length differs`); });
-  fs.writeFileSync(path.join(dir, 'band.mid'), buildBand(T, seed));
-  render(path.join(dir, 'band.mid'), path.join(dir, 'band.wav'));
-  LANGS.forEach(l => {
-    fs.writeFileSync(path.join(dir, `tune-${l}.mid`), buildTune(timelines[l], seed + 1));
-    render(path.join(dir, `tune-${l}.mid`), path.join(dir, `tune-${l}.wav`));
+  const SPEEDS = { normal: '', slow: '-slow' };
+  const TL = {};   // TL[speed][lang]
+  Object.keys(SPEEDS).forEach(sp => {
+    TL[sp] = Object.fromEntries(LANGS.map(l => [l, songTimeline(song, l, { slow: sp === 'slow' })]));
+    LANGS.forEach(l => { if (TL[sp][l].totalBeats !== TL[sp].en.totalBeats) throw new Error(`${song.id}: ${l} timeline length differs`); });
   });
-  // one shared gain: loudest full mix peaks at -1.5 dBFS
-  const peaks = LANGS.map(l => maxVolume([path.join(dir, 'band.wav'), path.join(dir, `tune-${l}.wav`)]));
+  // the singer (slow + normal from the same recorded words)
+  LANGS.forEach(l => sing(voiceJob(song, l, { normal: TL.normal[l], slow: TL.slow[l] }, dir)));
+  const pairs = [];
+  Object.entries(SPEEDS).forEach(([sp, suf]) => {
+    const T = TL[sp].en;
+    fs.writeFileSync(path.join(dir, `band${suf}.mid`), buildBand(T, seed));
+    render(path.join(dir, `band${suf}.mid`), path.join(dir, `band${suf}.wav`));
+    LANGS.forEach(l => {
+      fs.writeFileSync(path.join(dir, `tune-${l}${suf}.mid`), buildTune(TL[sp][l], seed + 1));
+      render(path.join(dir, `tune-${l}${suf}.mid`), path.join(dir, `tune-${l}${suf}.wav`));
+      mixLead(path.join(dir, `voice-${l}${suf}.wav`), path.join(dir, `tune-${l}${suf}.wav`), path.join(dir, `lead-${l}${suf}.wav`));
+      pairs.push({ sp, suf, l, seconds: T.totalBeats * 60 / T.bpm + 2.0 });
+    });
+  });
+  // one shared gain for every file of the song: loudest full mix peaks at -1.5 dBFS
+  const peaks = pairs.map(p => maxVolume([path.join(dir, `band${p.suf}.wav`), path.join(dir, `lead-${p.l}${p.suf}.wav`)]));
   const gain = -1.5 - Math.max(...peaks.map(p => p.max));
-  const seconds = T.totalBeats * 60 / T.bpm + 2.0; // + reverb tail
-  encode(path.join(dir, 'band.wav'), path.join(outDir, 'backing.mp3'), gain, seconds);
-  LANGS.forEach(l => encode(path.join(dir, `tune-${l}.wav`), path.join(outDir, `melody-${l}.mp3`), gain, seconds, true));
+  fs.readdirSync(outDir).forEach(f => fs.unlinkSync(path.join(outDir, f)));   // drop files from older layouts
+  Object.entries(SPEEDS).forEach(([sp, suf]) => {
+    const seconds = pairs.find(p => p.sp === sp).seconds;
+    encode(path.join(dir, `band${suf}.wav`), path.join(outDir, `band${suf}.mp3`), gain, seconds);
+    LANGS.forEach(l => encode(path.join(dir, `lead-${l}${suf}.wav`), path.join(outDir, `lead-${l}${suf}.mp3`), gain, seconds, true));
+  });
   const size = fs.readdirSync(outDir).reduce((s, f) => s + fs.statSync(path.join(outDir, f)).size, 0);
-  console.log(`${song.id}: ${seconds.toFixed(1)} s, gain ${gain.toFixed(1)} dB, mean ${peaks[0].mean} dB, ${(size / 1024).toFixed(0)} KB`);
+  console.log(`${song.id}: gain ${gain.toFixed(1)} dB, mean ${peaks[0].mean} dB, ${(size / 1024).toFixed(0)} KB`);
 }
 
 if (!fs.existsSync(FLUID)) { console.error('FluidSynth not found at ' + FLUID); process.exit(1); }

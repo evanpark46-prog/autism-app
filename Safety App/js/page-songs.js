@@ -6,13 +6,17 @@
    with a bouncing ball.
 
    Audio: two stems decoded with Web Audio and started on the same clock,
-   so they stay locked together: the band (backing.mp3) and the tune
-   (melody-<lang>.mp3). "I'll sing it!" turns the tune down to a whisper so
-   the learner (or grown-up) carries the melody. Timing comes from
+   so they stay locked together: the band (band.mp3) and the lead
+   (lead-<lang>.mp3: the singing voice over the flute tune). "I'll sing it!"
+   turns the lead down to a whisper so the learner (or grown-up) carries the
+   melody. "Slower" swaps in the ~80% speed recordings (band-slow.mp3 ...),
+   keeping your place in the song. Timing comes from
    songTimeline() in js/song-core.js, the same code that wrote the notes.
    ========================================================================== */
 
 const SONGS_PROGRESS_KEY = 'safetylib_songs_v1';
+const SONGS_SPEED_KEY = 'safetylib_song_speed';
+function songSlowPref(){ try { return localStorage.getItem(SONGS_SPEED_KEY) === 'slow'; } catch (e) { return false; } }
 const SONG_MELODY_FULL = 1.0;
 const SONG_MELODY_SOFT = 0.12;
 
@@ -21,33 +25,35 @@ const SONG_UI = {
     title: 'Hero Jukebox', lead: 'Sing the safety rules! Every lesson gets its own song to a tune you already know.',
     pick: 'Pick a song', tune: 'To the tune of', soon: 'More songs are on the way: one for every lesson!',
     back: '← Jukebox', play: 'Play', pause: 'Pause', restart: 'Start over', singIt: 'I’ll sing it!', singItOn: 'I’m singing!',
-    repeat: 'Play again', repeatOn: 'Playing again', loading: 'Warming up the jukebox…', ready: 'Get ready to sing!',
+    repeat: 'Play again', repeatOn: 'Playing again', slower: 'Slower', slowerOn: 'Slower: on', switching: 'Changing the speed…', loading: 'Warming up the jukebox…', ready: 'Get ready to sing!',
     verse: 'Verse', done: 'Great singing!', doneSub: 'You sang the whole song.', again: 'Sing again', other: 'Pick another song',
     words: 'All the words', grownups: 'Tips for grown-ups', loadFail: 'The song couldn’t load. Check your internet connection and try again.',
     tryAgain: 'Try again', sung: 'Sung {n}×', lesson: 'Lesson', openLesson: 'Go to the lesson',
     tips: [
-      'Listen together first. After a few times, tap “I’ll sing it!” so the tune gets quiet and your child leads.',
+      'Listen together first. After a few times, tap “I’ll sing it!” so the singer gets quiet and your child leads.',
+      'Need more time for the words? Tap “Slower”. Your choice is remembered.',
       'Leave a gap: sing “No, go…” and wait. Let your child fill in the last word.',
       'Add moves: hand up for NO, point away for GO, hands by your mouth for TELL. Movement helps the words stick.',
       'Sing it again later, in the real place: at the park, in the store, on the walk home.',
     ],
-    credit: 'Tune: traditional (public domain). New words and music arrangement: Safety Superheroes. Instruments: GeneralUser GS soundfont by S. Christian Collins.',
+    credit: 'Tune: traditional (public domain). New words and music arrangement: Safety Superheroes. Singing voice: made from the app’s Kokoro reading voice. Instruments: GeneralUser GS soundfont by S. Christian Collins.',
   },
   es: {
     title: 'Rocola de Héroes', lead: '¡Canta las reglas de seguridad! Cada lección tiene su propia canción con una melodía que ya conoces.',
     pick: 'Elige una canción', tune: 'Con la melodía de', soon: '¡Vienen más canciones: una para cada lección!',
     back: '← Rocola', play: 'Tocar', pause: 'Pausa', restart: 'Empezar otra vez', singIt: '¡Yo la canto!', singItOn: '¡Estoy cantando!',
-    repeat: 'Repetir', repeatOn: 'Repitiendo', loading: 'Preparando la rocola…', ready: '¡Prepárate para cantar!',
+    repeat: 'Repetir', repeatOn: 'Repitiendo', slower: 'Más lento', slowerOn: 'Más lento: sí', switching: 'Cambiando la velocidad…', loading: 'Preparando la rocola…', ready: '¡Prepárate para cantar!',
     verse: 'Estrofa', done: '¡Qué bien cantaste!', doneSub: 'Cantaste toda la canción.', again: 'Cantar otra vez', other: 'Elegir otra canción',
     words: 'Toda la letra', grownups: 'Consejos para adultos', loadFail: 'La canción no se pudo cargar. Revisa tu conexión a internet e inténtalo otra vez.',
     tryAgain: 'Intentar otra vez', sung: 'Cantada {n}×', lesson: 'Lección', openLesson: 'Ir a la lección',
     tips: [
-      'Primero escuchen juntos. Después de unas veces, toquen “¡Yo la canto!” para que la melodía baje y su hijo dirija.',
+      'Primero escuchen juntos. Después de unas veces, toquen “¡Yo la canto!” para que la voz baje y su hijo dirija.',
+      '¿Necesitan más tiempo para las palabras? Toquen “Más lento”. Se recuerda su elección.',
       'Dejen un espacio: canten “Di que…” y esperen. Que su hijo complete la última palabra.',
       'Agreguen movimientos: mano arriba para NO, señalar lejos para VE, manos junto a la boca para CUENTA. El movimiento ayuda a recordar.',
       'Vuelvan a cantarla después, en el lugar real: en el parque, en la tienda, de camino a casa.',
     ],
-    credit: 'Melodía: tradicional (dominio público). Letra nueva y arreglo musical: Safety Superheroes. Instrumentos: soundfont GeneralUser GS de S. Christian Collins.',
+    credit: 'Melodía: tradicional (dominio público). Letra nueva y arreglo musical: Safety Superheroes. Voz cantada: hecha con la voz de lectura Kokoro de la app. Instrumentos: soundfont GeneralUser GS de S. Christian Collins.',
   },
 };
 const sui = (k, vars) => {
@@ -191,14 +197,15 @@ const songPlayer = {
     this.melodyGain = this.ctx.createGain(); this.melodyGain.connect(this.master);
     return this.ctx;
   },
-  async load(song, lang){
-    const key = `${song.id}/${lang}/${song.v}`;
+  async load(song, lang, slow){
+    const suf = slow ? '-slow' : '';
+    const key = `${song.id}/${lang}/${song.v}${suf}`;
     if (this.loadedKey === key && this.band && this.tune) return;
     const ctx = this.ensureCtx();
     if (!ctx) throw new Error('no Web Audio');
     const get = (f) => fetch(`${SONG_BASE}${song.id}/${f}?v=${song.v}`).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
       .then(buf => new Promise((res, rej) => { const p = ctx.decodeAudioData(buf, res, rej); if (p && p.then) p.then(res, rej); }));
-    const [band, tune] = await Promise.all([get('backing.mp3'), get(`melody-${lang}.mp3`)]);
+    const [band, tune] = await Promise.all([get(`band${suf}.mp3`), get(`lead-${lang}${suf}.mp3`)]);
     this.stop();
     this.band = band; this.tune = tune; this.loadedKey = key;
     this.duration = Math.min(band.duration, tune.duration);
@@ -257,7 +264,9 @@ function renderStage(root, song){
   const lang = getLang();
   const m = songMeta(song.id);
   const tune = SONG_TUNES[song.tune];
-  const T = songTimeline(song, lang);
+  const prevSt = songStage;
+  const slow = prevSt && prevSt.song === song && prevSt.slow != null ? prevSt.slow : songSlowPref();
+  const T = songTimeline(song, lang, { slow });
   const hero = typeof animalHeroSvg === 'function' ? animalHeroSvg(song.id, m.theme, m.emblem, {}) : '';
   const prev = songStage;
   const keep = prev && prev.song === song ? { soft: prev.soft, repeat: prev.repeat } : { soft: false, repeat: false };
@@ -321,6 +330,7 @@ function renderStage(root, song){
         <button type="button" class="song-btn song-btn--play" data-song-play aria-label="${escapeHtml(sui('play'))}"><span data-song-play-icon>▶</span></button>
         <button type="button" class="song-btn" data-song-restart>⟲ <span>${escapeHtml(sui('restart'))}</span></button>
         <button type="button" class="song-btn song-btn--toggle" data-song-soft aria-pressed="${keep.soft}">🎤 <span data-song-soft-label>${escapeHtml(sui(keep.soft ? 'singItOn' : 'singIt'))}</span></button>
+        <button type="button" class="song-btn song-btn--toggle" data-song-slow aria-pressed="${slow}">🐢 <span data-song-slow-label>${escapeHtml(sui(slow ? 'slowerOn' : 'slower'))}</span></button>
         <button type="button" class="song-btn song-btn--toggle" data-song-repeat aria-pressed="${keep.repeat}">🔁 <span data-song-repeat-label>${escapeHtml(sui(keep.repeat ? 'repeatOn' : 'repeat'))}</span></button>
       </div>
       <p class="song-status" data-song-status role="status">${escapeHtml(sui('loading'))}</p>
@@ -335,7 +345,7 @@ function renderStage(root, song){
 
   const $ = (s) => root.querySelector(s);
   const st = songStage = {
-    song, T, lang, root, soft: keep.soft, repeat: keep.repeat, raf: 0,
+    song, T, lang, root, slow, soft: keep.soft, repeat: keep.repeat, raf: 0,
     picKey: null, rowKey: null, sylIdx: -1, lineIdx: -1, beatInt: -1, countN: -1, ended: false, ready: false,
     el: { screen: $('[data-song-screen]'), pic: $('[data-song-pic]'), rows: $('[data-song-rows]'), next: $('[data-song-next]'), ball: $('[data-song-ball]'),
       lyrics: $('[data-song-lyrics]'), overlay: $('[data-song-overlay]'), count: $('[data-song-count]'), end: $('[data-song-end]'), fill: $('[data-song-fill]'),
@@ -364,6 +374,18 @@ function renderStage(root, song){
     $('[data-song-soft-label]').textContent = sui(st.soft ? 'singItOn' : 'singIt');
     songPlayer.setMelody(st.soft ? SONG_MELODY_SOFT : SONG_MELODY_FULL);
   });
+  $('[data-song-slow]').addEventListener('click', () => {
+    if (!st.ready) return;
+    // keep the same place in the song (in beats), then reload at the other speed
+    st.resumeBeat = songPlayer.now() * T.bpm / 60;
+    st.resumePlay = songPlayer.playing;
+    st.slow = !st.slow;
+    try { localStorage.setItem(SONGS_SPEED_KEY, st.slow ? 'slow' : 'normal'); } catch (e) { /* ignore */ }
+    songPlayer.pause();
+    st.el.status.textContent = sui('switching');
+    if (st.raf) cancelAnimationFrame(st.raf);
+    renderStage(root, song);
+  });
   $('[data-song-repeat]').addEventListener('click', (e) => {
     st.repeat = !st.repeat;
     e.currentTarget.setAttribute('aria-pressed', String(st.repeat));
@@ -389,12 +411,15 @@ function renderStage(root, song){
     route();
   }));
 
-  songPlayer.load(song, lang).then(() => {
+  songPlayer.load(song, lang, slow).then(() => {
     if (songStage !== st) return;
     st.ready = true;
     songPlayer.setMelody(st.soft ? SONG_MELODY_SOFT : SONG_MELODY_FULL);
     st.el.status.textContent = '';
-    if (prev && prev.song === song && prev.resumeAt != null){ songPlayer.offset = prev.resumeAt; }
+    if (prev && prev.song === song && prev.resumeBeat != null){
+      songPlayer.offset = Math.max(0, prev.resumeBeat * 60 / T.bpm);
+      if (prev.resumePlay){ pauseBackgroundMusic(); songPlayer.play(); }
+    }
     syncButtons(st);
     frame(st);
   }).catch(err => {
@@ -592,7 +617,7 @@ function initSongsPage(){
   route();
   window.addEventListener('popstate', route);
   window.addEventListener('safetylib:langchange', () => {
-    if (songStage){ songStage.resumeAt = null; songPlayer.pause(); }
+    if (songStage){ songStage.resumeBeat = null; songPlayer.pause(); }
     route();
   });
   document.addEventListener('visibilitychange', () => { if (document.hidden && songPlayer.playing){ songPlayer.pause(); if (songStage) syncButtons(songStage); } });

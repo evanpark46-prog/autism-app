@@ -32,11 +32,17 @@ function songParseLine(text){
 
 function songLineBeats(line){ return line.notes.reduce((s, n) => s + n[1], 0); }
 
-function songTimeline(song, lang){
+// opts.slow: the slower version (about 80% speed) for learners who need more time.
+function songBpm(song, slow){
+  const base = song.bpm || SONG_TUNES[song.tune].bpm;
+  return slow ? (song.slowBpm || Math.round(base * 0.8)) : base;
+}
+
+function songTimeline(song, lang, opts){
   const tune = SONG_TUNES[song.tune];
   if (!tune) throw new Error(`Unknown tune "${song.tune}" in song ${song.id}`);
   const bpb = tune.beatsPerBar || 4;
-  const T = { id: song.id, lang, bpm: song.bpm || tune.bpm, beatsPerBar: bpb, notes: [], inst: [], chords: [], syl: [], lines: [], parts: [] };
+  const T = { id: song.id, lang, slow: !!(opts && opts.slow), bpm: songBpm(song, opts && opts.slow), beatsPerBar: bpb, notes: [], inst: [], chords: [], syl: [], lines: [], parts: [] };
   let b = 0;
 
   const addChords = (line, at) => { let c = at; line.chords.forEach(([sym, d]) => { T.chords.push({ b: c, d, c: sym }); c += d; }); };
@@ -127,4 +133,4 @@ function songLineText(T, line){
   return s.trim();
 }
 
-if (typeof module !== 'undefined') module.exports = { songParseLine, songTimeline, songLineText };
+if (typeof module !== 'undefined') module.exports = { songParseLine, songTimeline, songLineText, songBpm };

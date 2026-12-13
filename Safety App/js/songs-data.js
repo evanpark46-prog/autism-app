@@ -19,7 +19,8 @@
    tile lights up on each syllable of that line (keyed by line index).
 
    v: bump after re-rendering the audio so browsers fetch the new files.
-   Audio: audio/songs/<id>/backing.mp3 + melody-<lang>.mp3, rendered by
+   Audio: audio/songs/<id>/band[-slow].mp3 + lead-<lang>[-slow].mp3 (singing
+   voice over the tune), rendered by
    `node tools/songs/build-songs.js <id>`.
    ========================================================================== */
 
@@ -27,7 +28,7 @@ const SONGS = [
   {
     id: 'stranger-safety',
     tune: 'frere-jacques',
-    v: 1,
+    v: 2,
     title: { en: 'No, Go, Tell!', es: '¡Di que no!' },
     hook: { en: 'Say NO. GO to your grown-up. TELL them.', es: 'Di que NO. VE con quien te cuida. CUÉNTASELO.' },
     tiles: { en: ['NO', 'GO', 'TELL'], es: ['NO', 'VE', 'CUENTA'] },
