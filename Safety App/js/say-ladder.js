@@ -86,6 +86,38 @@
     return Array.from(byKey.values());
   }
 
+  /* ---------- situations (new ones when stuck) ---------- */
+
+  // Every situation a phrase can be practiced in. A "family" is one kind of
+  // situation (one card's front, or one of its `alts` templates); a template
+  // with {slots} makes many variants ("A stranger at the {place} says...").
+  function buildPool(cards, phrase){
+    const families = [];
+    phrase.cards.forEach(ci => {
+      const card = cards[ci];
+      families.push({ id: `c${ci}`, cardIdx: ci, variants: [{ id: `c${ci}`, front: card.front, act: card.act || '' }] });
+      (card.alts || []).forEach((alt, j) => {
+        const tpl = typeof alt === 'string' ? alt : alt.front;
+        const act = (typeof alt === 'object' && alt.act) || card.act || '';
+        const slots = card.slots || {};
+        const names = Array.from(new Set((tpl.match(/\{(\w+)\}/g) || []).map(m => m.slice(1, -1)))).filter(n => (slots[n] || []).length);
+        let combos = [[]];
+        names.forEach(n => {
+          const next = [];
+          combos.forEach(c => slots[n].forEach((_, k) => next.push(c.concat(k))));
+          combos = next.slice(0, 60);
+        });
+        const variants = combos.map(c => ({
+          id: `c${ci}a${j}:${c.join('.')}`,
+          front: names.reduce((txt, n, i) => txt.split(`{${n}}`).join(slots[n][c[i]]), tpl),
+          act,
+        }));
+        families.push({ id: `c${ci}a${j}`, cardIdx: ci, variants });
+      });
+    });
+    return families;
+  }
+
   /* ---------- script fading ---------- */
 
   // Returns [{ text, hidden }] tokens for the phrase at a help step. Words
@@ -122,7 +154,9 @@
   function entryKey(topicId, level, lang, phraseKey){ return `${topicId}|${level}|${lang}|${phraseKey}`; }
 
   function freshEntry(){
-    return { step: 0, cleanDays: [], mastered: false, due: 0, interval: 0, last: 0, tries: 0, history: [] };
+    // seen: situation variant id -> times shown. stuck: situations where the
+    // learner got stuck ([{ fam, text }]), to switch away from and come back to.
+    return { step: 0, cleanDays: [], mastered: false, due: 0, interval: 0, last: 0, tries: 0, history: [], seen: {}, stuck: [] };
   }
 
   /* ---------- the adaptive rule ---------- */
@@ -132,6 +166,8 @@
   function applyResult(entry, result, now){
     const e = Object.assign(freshEntry(), entry || {});
     e.cleanDays = (e.cleanDays || []).slice();
+    e.seen = Object.assign({}, e.seen || {});
+    e.stuck = (e.stuck || []).slice();
     e.history = (e.history || []).slice(-29);
     const before = e.step;
     const today = dayStamp(now);
@@ -239,11 +275,12 @@
       key: x.key, phrase: x.phrase, entry: x.entry,
       review: x.entry.mastered, startStep: x.entry.step,
       readyAt: 0, trials: 0, done: false, results: [],
-      lastCard: -1, cardUses: {},
+      pool: buildPool(cards, x.phrase), lastFam: null, famUses: {}, checkedBack: {},
     }));
     const fillerList = fillers.map(x => ({
       key: x.key, phrase: x.phrase, entry: x.entry, filler: true, echo: echoFillers,
-      startStep: x.entry.step, trials: 0, results: [], lastCard: -1, cardUses: {},
+      startStep: x.entry.step, trials: 0, results: [],
+      pool: buildPool(cards, x.phrase), lastFam: null, famUses: {}, checkedBack: {},
     }));
 
     let clock = 0;
@@ -251,14 +288,58 @@
     let lastKey = null;
     let notYetStreak = 0;
 
-    function pickCard(item){
-      const options = item.phrase.cards;
-      if (options.length === 1) return options[0];
-      // Least-used situation first, never the same one twice in a row.
-      const ranked = options
-        .filter(c => c !== item.lastCard)
-        .sort((a, b) => (item.cardUses[a] || 0) - (item.cardUses[b] || 0));
-      return ranked[0];
+    const random = opts.random || Math.random;
+    const pickRandom = arr => arr[Math.floor(random() * arr.length)];
+
+    // Chooses the situation for a phrase's next try:
+    // - stuck last time ("not yet", or help twice in a row in the same
+    //   situation): switch to a DIFFERENT kind of situation, in a version
+    //   the learner hasn't seen
+    // - said it alone, and a situation was hard before: go back to it once
+    //   (does the skill carry over?)
+    // - otherwise: the least-used kind, never the same one twice in a row
+    function pickScenario(item){
+      const pool = item.pool;
+      const stuckFams = new Set((item.entry.stuck || []).map(x => x.fam));
+      const last = item.results[item.results.length - 1];
+      const prev = item.results[item.results.length - 2];
+      const stuckNow = last && (last.r === 'notyet'
+        || (last.r === 'help' && prev && prev.r === 'help' && prev.fam === last.fam && last.s > 0));
+      let reason = 'rotate';
+      let candidates;
+      if (stuckNow){
+        reason = 'switch';
+        candidates = pool.filter(f => f.id !== item.lastFam && !stuckFams.has(f.id));
+      } else if (last && last.r === 'own' && prev && prev.r === 'own' && !item.filler){
+        // Two successes in a row elsewhere: now try the hard one again.
+        candidates = pool.filter(f => stuckFams.has(f.id) && f.id !== item.lastFam && !item.checkedBack[f.id]);
+        if (candidates.length) reason = 'checkback';
+      }
+      if (!candidates || !candidates.length){
+        if (reason !== 'switch') reason = 'rotate';
+        candidates = pool.filter(f => f.id !== item.lastFam && (reason !== 'rotate' || !stuckFams.has(f.id)));
+      }
+      if (!candidates.length) candidates = pool.filter(f => f.id !== item.lastFam);
+      if (!candidates.length) candidates = pool;
+      const seen = item.entry.seen || {};
+      const unseenIn = f => f.variants.filter(v => !seen[v.id]);
+      // Kinds of situation with something new in them first, then least used.
+      const ranked = candidates.slice().sort((a, b) =>
+        (unseenIn(b).length ? 1 : 0) - (unseenIn(a).length ? 1 : 0)
+        || (item.famUses[a.id] || 0) - (item.famUses[b.id] || 0));
+      const bestScore = f => [(unseenIn(f).length ? 1 : 0), -(item.famUses[f.id] || 0)].join('|');
+      const top = ranked.filter(f => bestScore(f) === bestScore(ranked[0]));
+      const family = reason === 'checkback' ? ranked[0] : pickRandom(top);
+      const fresh = unseenIn(family);
+      // A check-back replays the exact situation that was hard.
+      const stuckRec = reason === 'checkback' ? (item.entry.stuck || []).find(x => x.fam === family.id) : null;
+      const variant = (stuckRec && family.variants.find(v => v.id === stuckRec.variant))
+        || (fresh.length ? pickRandom(fresh)
+        : family.variants.slice().sort((a, b) => (seen[a.id] || 0) - (seen[b.id] || 0))[0]);
+      if (reason === 'checkback') item.checkedBack[family.id] = (item.checkedBack[family.id] || 0) + 1;
+      item.lastFam = family.id;
+      item.famUses[family.id] = (item.famUses[family.id] || 0) + 1;
+      return { family: family.id, cardIdx: family.cardIdx, front: variant.front, act: variant.act, variant: variant.id, isNew: !seen[variant.id], reason };
     }
 
     function next(){
@@ -277,13 +358,11 @@
           item = waiting.find(t => t.key !== lastKey) || waiting[0];
         }
       }
-      const cardIdx = pickCard(item);
-      item.lastCard = cardIdx;
-      item.cardUses[cardIdx] = (item.cardUses[cardIdx] || 0) + 1;
+      const scenario = pickScenario(item);
       lastKey = item.key;
       // Fillers are known phrases: show them faded, as a quick win.
       const step = item.filler ? (item.echo ? 0 : Math.max(item.entry.step, 3)) : item.entry.step;
-      return { item, cardIdx, step, delay: delayFor(step), mask: maskPhrase(item.phrase.text, step) };
+      return { item, cardIdx: scenario.cardIdx, scenario, step, delay: delayFor(step), mask: maskPhrase(item.phrase.text, step) };
     }
 
     // Records the answer for the trial `next()` returned. `save` writes it.
@@ -291,37 +370,59 @@
       const item = trial.item;
       clock += 1;
       item.trials += 1;
-      item.results.push({ r: result, s: trial.step });
+      const sc = trial.scenario || {};
+      item.results.push({ r: result, s: trial.step, fam: sc.family });
       notYetStreak = result === 'notyet' ? notYetStreak + 1 : 0;
+
+      // Situation bookkeeping, saved with the phrase: what's been shown, and
+      // which kinds of situation were hard (cleared once said alone there).
+      const noteScenario = entry => {
+        if (!sc.variant) return entry;
+        const e = Object.assign({}, entry, { seen: Object.assign({}, entry.seen || {}), stuck: (entry.stuck || []).slice() });
+        e.seen[sc.variant] = (e.seen[sc.variant] || 0) + 1;
+        const keys = Object.keys(e.seen);
+        if (keys.length > 150) keys.slice(0, keys.length - 150).forEach(k => delete e.seen[k]);
+        const prevSame = item.results[item.results.length - 2];
+        const stuckHere = result === 'notyet'
+          || (result === 'help' && trial.step > 0 && prevSame && prevSame.r === 'help' && prevSame.fam === sc.family);
+        if (stuckHere && !e.stuck.some(x => x.fam === sc.family)) e.stuck.push({ fam: sc.family, variant: sc.variant, text: sc.front });
+        if (result === 'own') e.stuck = e.stuck.filter(x => x.fam !== sc.family);
+        return e;
+      };
 
       if (item.filler){
         // Echo fillers are exposure only and never change the record.
-        if (item.echo) return { result, entry: item.entry, done: false };
+        if (item.echo) return { result, entry: item.entry, done: false, scenario: sc };
         // A miss on a "known" phrase means it isn't known after all.
         if (result !== 'own'){
-          const updated = applyResult(item.entry, result, opts.now || Date.now());
+          const updated = noteScenario(applyResult(item.entry, result, opts.now || Date.now()));
           if (save) save(item.key, updated);
           item.entry = updated;
           const idx = fillerList.indexOf(item);
           if (idx >= 0) fillerList.splice(idx, 1);
           targets.push(Object.assign(item, { filler: false, review: false, readyAt: clock + 1, done: false }));
         }
-        return { result, entry: item.entry, done: false };
+        return { result, entry: item.entry, done: false, scenario: sc };
       }
 
-      const updated = applyResult(item.entry, result, opts.now || Date.now());
+      const updated = noteScenario(applyResult(item.entry, result, opts.now || Date.now()));
       item.entry = updated;
       if (save) save(item.key, updated);
 
       const reachedTop = result === 'own' && trial.step >= MAX_STEP;
-      if (reachedTop || item.trials >= plan.repCap){
+      // Before calling it done for today, go back once to a situation that
+      // was hard, if there is one (and tries are left).
+      const pendingCheck = (updated.stuck || []).some(x => !item.checkedBack[x.fam] && x.fam !== sc.family);
+      if (reachedTop && pendingCheck && item.trials < plan.repCap){
+        item.readyAt = clock + 2;
+      } else if (reachedTop || item.trials >= plan.repCap){
         item.done = true;
       } else {
         // Misses come back almost right away; successes after a known phrase
         // or two, so there's a short gap to remember across.
         item.readyAt = clock + (result === 'notyet' ? 1 : result === 'help' ? 2 : 2);
       }
-      return { result, entry: updated, done: item.done, reachedTop };
+      return { result, entry: updated, done: item.done, reachedTop, scenario: sc, switching: result === 'notyet' && item.pool.length > 1 };
     }
 
     function progress(){
@@ -362,7 +463,7 @@
 
   root.SayLadder = {
     MAX_STEP, DAYS_TO_MASTER, DELAYS, LEVEL_PLAN,
-    normalize, stripQuotes, isSayCard, groupPhrases, maskPhrase, delayFor,
+    normalize, stripQuotes, isSayCard, groupPhrases, buildPool, maskPhrase, delayFor,
     applyResult, createSession, saveEntry, levelStatus, resetLevel, dayStamp,
   };
 })(typeof window !== 'undefined' ? window : globalThis);

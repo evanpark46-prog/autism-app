@@ -305,7 +305,34 @@
               "front": "A stranger says, “Want some candy?”",
               "back": "“No, thank you!”",
               "act": "Go to your grown-up and tell them.",
-              "say": true
+              "say": true,
+              "alts": [
+                "A stranger at the {place} says, “Do you want {treat}?”",
+                "A stranger says, “Come pet my {animal}!”",
+                "A stranger at the {place} offers you {treat}.",
+                "A stranger in a car says, “Hop in, I’ll give you a ride!”"
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "store",
+                  "playground",
+                  "pool"
+                ],
+                "treat": [
+                  "a cookie",
+                  "ice cream",
+                  "a balloon",
+                  "a sticker",
+                  "a toy car"
+                ],
+                "animal": [
+                  "kitten",
+                  "bunny",
+                  "puppy",
+                  "pony"
+                ]
+              }
             },
             {
               "front": "A stranger says, “Come see my puppy!”",
@@ -323,7 +350,26 @@
               "front": "A stranger says, “Come with me.”",
               "back": "“No! I won’t go!”",
               "act": "Run to your grown-up.",
-              "say": true
+              "say": true,
+              "alts": [
+                "A stranger at the {place} says, “Come with me to {where}.”",
+                "A stranger takes your hand and says, “Let’s go!”",
+                "A stranger says, “Your mom said you should come with me.”"
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "store",
+                  "playground",
+                  "pool"
+                ],
+                "where": [
+                  "my house",
+                  "my car",
+                  "the woods",
+                  "see something cool"
+                ]
+              }
             },
             {
               "front": "A stranger says, “Let’s go to the store.”",
@@ -341,7 +387,29 @@
               "front": "You can’t find your grown-up.",
               "back": "“I need help!”",
               "act": "Ask a worker or a mom with kids.",
-              "say": true
+              "say": true,
+              "alts": [
+                {
+                  "front": "You get lost at the {place}.",
+                  "act": "Ask a worker or a mom with kids, and stay there."
+                },
+                {
+                  "front": "Someone you don’t know won’t leave you alone.",
+                  "act": "Go to your grown-up or a helper."
+                },
+                {
+                  "front": "A stranger is following you.",
+                  "act": "Go where there are lots of people and find a helper."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "store",
+                  "zoo",
+                  "fair",
+                  "beach"
+                ]
+              }
             },
             {
               "front": "You feel scared.",
@@ -353,7 +421,25 @@
               "front": "A stranger talked to you. Now you see your grown-up.",
               "back": "“A stranger talked to me.”",
               "act": "Tell your grown-up everything.",
-              "say": true
+              "say": true,
+              "alts": [
+                "At the {place}, a stranger offered you {treat}. Now you see your grown-up.",
+                "A stranger waved and asked you to come over. Now your grown-up is here."
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "store",
+                  "playground",
+                  "pool"
+                ],
+                "treat": [
+                  "a cookie",
+                  "ice cream",
+                  "a balloon",
+                  "a sticker"
+                ]
+              }
             },
             {
               "front": "A stranger asked your name. Now you are with your grown-up.",
@@ -657,7 +743,30 @@
               "front": "A neighbor asks you to come inside to see their new kittens.",
               "back": "“I need to check with my mom or dad first.”",
               "act": "Go find your mom or dad and ask.",
-              "say": true
+              "say": true,
+              "alts": [
+                "{who} asks you to come to {where}.",
+                "Your friend’s family invites you to {plan} right now."
+              ],
+              "slots": {
+                "who": [
+                  "A neighbor",
+                  "A friend’s parent",
+                  "A teenager from down the street",
+                  "A grown-up from church"
+                ],
+                "where": [
+                  "their house",
+                  "the store with them",
+                  "the park with them",
+                  "see their new pet"
+                ],
+                "plan": [
+                  "get ice cream",
+                  "go swimming",
+                  "watch a movie at their house"
+                ]
+              }
             },
             {
               "front": "Your friend’s big brother offers you a ride home.",
@@ -675,7 +784,24 @@
               "front": "Someone you don’t know says, “Your dad sent me to pick you up.”",
               "back": "“What’s our safe word?”",
               "act": "Wrong word or no word? Go inside and tell a teacher.",
-              "say": true
+              "say": true,
+              "alts": [
+                "Someone you don’t know at {place} says, “{who} sent me to get you.”",
+                "A grown-up says, “There’s an emergency. Come with me now!”"
+              ],
+              "slots": {
+                "place": [
+                  "school",
+                  "soccer practice",
+                  "the library",
+                  "the park"
+                ],
+                "who": [
+                  "Your mom",
+                  "Your dad",
+                  "Your grandma"
+                ]
+              }
             },
             {
               "front": "A grown-up at pickup says, “Your mom said I should take you home.”",
@@ -687,7 +813,23 @@
               "front": "A stranger grabs your hand and starts pulling.",
               "back": "“No! I don’t know you!”",
               "act": "Yell, pull away, and run to other people.",
-              "say": true
+              "say": true,
+              "alts": [
+                "At the {place}, a stranger grabs your {part} and pulls.",
+                "A stranger tries to pick you up."
+              ],
+              "slots": {
+                "place": [
+                  "store",
+                  "park",
+                  "parking lot"
+                ],
+                "part": [
+                  "arm",
+                  "backpack",
+                  "hand"
+                ]
+              }
             },
             {
               "front": "A stranger keeps following you after you said no.",
@@ -699,7 +841,22 @@
               "front": "You can’t find your mom in the store.",
               "back": "“Can you help me? I’m lost.”",
               "act": "Ask a worker with a name tag. Stay in the store.",
-              "say": true
+              "say": true,
+              "alts": [
+                {
+                  "front": "You can’t find your family at the {place}.",
+                  "act": "Ask a worker in a uniform or with a name tag, and stay there."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "zoo",
+                  "mall",
+                  "beach",
+                  "museum",
+                  "airport"
+                ]
+              }
             },
             {
               "front": "You can’t see your dad at the park.",
@@ -1082,7 +1239,24 @@
               "front": "A relative you rarely see offers to take you out for ice cream.",
               "back": "“I need to check with my parents first, even though I know you.”",
               "act": "Find your parents or call them before you go.",
-              "say": true
+              "say": true,
+              "alts": [
+                "{who} offers to drive you to {where} without asking your parents."
+              ],
+              "slots": {
+                "who": [
+                  "Your aunt",
+                  "Your older cousin",
+                  "Your neighbor",
+                  "Your friend’s older brother"
+                ],
+                "where": [
+                  "the mall",
+                  "their apartment",
+                  "a party",
+                  "the lake"
+                ]
+              }
             },
             {
               "front": "A family friend offers you a ride home after practice.",
@@ -1094,7 +1268,24 @@
               "front": "An adult gives you a gift and says, “Don’t tell your parents.”",
               "back": "“I don’t keep secrets from my parents.”",
               "act": "Tell your parents about it that same day.",
-              "say": true
+              "say": true,
+              "alts": [
+                "{who} says, “This is just between us. Don’t tell your parents.”",
+                "Someone you met {where} asks you to keep your chats a secret."
+              ],
+              "slots": {
+                "who": [
+                  "A coach",
+                  "An older kid",
+                  "A neighbor",
+                  "A friend’s uncle"
+                ],
+                "where": [
+                  "online",
+                  "in a game",
+                  "at camp"
+                ]
+              }
             },
             {
               "front": "An older teen says, “Let’s go to the arcade, but don’t tell your mom where we went.”",
@@ -1106,7 +1297,18 @@
               "front": "You lose your family at a crowded concert.",
               "back": "“Can you help me find my parents?”",
               "act": "Ask a staff member with a badge, and stay put.",
-              "say": true
+              "say": true,
+              "alts": [
+                "You get separated from your family at {place}."
+              ],
+              "slots": {
+                "place": [
+                  "a football game",
+                  "the airport",
+                  "a parade",
+                  "a big store"
+                ]
+              }
             },
             {
               "front": "You get separated from your family at a theme park.",
@@ -1118,7 +1320,20 @@
               "front": "Someone you’ve never met says your aunt sent them to get you.",
               "back": "“What’s our family safe word?”",
               "act": "If they don’t know it, go to a safe adult and call home.",
-              "say": true
+              "say": true,
+              "alts": [
+                {
+                  "front": "A message from a number you don’t know says, “{who} asked me to pick you up.”",
+                  "act": "Don’t answer. Show a trusted adult and call home."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Your mom",
+                  "Your dad",
+                  "Your grandpa"
+                ]
+              }
             },
             {
               "front": "A family friend you don’t know well says there’s an emergency and your dad asked them to get you.",
@@ -1130,7 +1345,18 @@
               "front": "After you say you need to check, they say, “It’s fine, I’ll call them from the car.”",
               "back": "“No. I’m going to find my parents now.”",
               "act": "Walk away to a safe adult. Don’t get in.",
-              "say": true
+              "say": true,
+              "alts": [
+                "A stranger offers you {offer} to help carry something to their van.",
+                "After you say no, the person says, “Don’t be like that. It’ll only take a minute.”"
+              ],
+              "slots": {
+                "offer": [
+                  "$20",
+                  "free game codes",
+                  "concert tickets"
+                ]
+              }
             },
             {
               "front": "A stranger offers you money to help find their lost dog.",
@@ -1480,7 +1706,34 @@
               "front": "Un desconocido dice: “¿Quieres un dulce?”",
               "back": "“¡No, gracias!”",
               "act": "Ve con tu mamá o tu papá y cuéntale.",
-              "say": true
+              "say": true,
+              "alts": [
+                "Un desconocido en {place} dice: “¿Quieres {treat}?”",
+                "Un desconocido dice: “¡Ven a acariciar a mi {animal}!”",
+                "Un desconocido en {place} te ofrece {treat}.",
+                "Un desconocido en un carro dice: “¡Súbete, te llevo!”"
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "la tienda",
+                  "el patio de juegos",
+                  "la piscina"
+                ],
+                "treat": [
+                  "una galleta",
+                  "un helado",
+                  "un globo",
+                  "una calcomanía",
+                  "un carrito"
+                ],
+                "animal": [
+                  "gatito",
+                  "conejito",
+                  "perrito",
+                  "poni"
+                ]
+              }
             },
             {
               "front": "Un desconocido dice: “¡Ven a ver a mi perrito!”",
@@ -1498,7 +1751,26 @@
               "front": "Un desconocido dice: “Ven conmigo.”",
               "back": "“¡No! ¡No me voy!”",
               "act": "Corre con tu mamá o tu papá.",
-              "say": true
+              "say": true,
+              "alts": [
+                "Un desconocido en {place} dice: “Ven conmigo a {where}.”",
+                "Un desconocido te toma de la mano y dice: “¡Vámonos!”",
+                "Un desconocido dice: “Tu mamá dijo que vinieras conmigo.”"
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "la tienda",
+                  "el patio de juegos",
+                  "la piscina"
+                ],
+                "where": [
+                  "mi casa",
+                  "mi carro",
+                  "el bosque",
+                  "ver algo genial"
+                ]
+              }
             },
             {
               "front": "Un desconocido dice: “Vamos a la tienda.”",
@@ -1516,7 +1788,29 @@
               "front": "No encuentras a tu mamá o tu papá.",
               "back": "“¡Necesito ayuda!”",
               "act": "Pídele ayuda a un trabajador o a una mamá con niños.",
-              "say": true
+              "say": true,
+              "alts": [
+                {
+                  "front": "Te pierdes en {place}.",
+                  "act": "Pídele ayuda a un trabajador o a una mamá con niños, y quédate ahí."
+                },
+                {
+                  "front": "Alguien que no conoces no te deja en paz.",
+                  "act": "Ve con tu mamá, tu papá o un ayudante."
+                },
+                {
+                  "front": "Un desconocido te está siguiendo.",
+                  "act": "Ve adonde haya mucha gente y busca a un ayudante."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "la tienda",
+                  "el zoológico",
+                  "la feria",
+                  "la playa"
+                ]
+              }
             },
             {
               "front": "Tienes miedo.",
@@ -1528,7 +1822,25 @@
               "front": "Un desconocido te habló. Ahora ves a tu mamá o tu papá.",
               "back": "“Un desconocido me habló.”",
               "act": "Cuéntale todo.",
-              "say": true
+              "say": true,
+              "alts": [
+                "En {place}, un desconocido te ofreció {treat}. Ahora ves a tu mamá o tu papá.",
+                "Un desconocido te saludó y te pidió que te acercaras. Ahora está aquí tu mamá o tu papá."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "la tienda",
+                  "el patio de juegos",
+                  "la piscina"
+                ],
+                "treat": [
+                  "una galleta",
+                  "un helado",
+                  "un globo",
+                  "una calcomanía"
+                ]
+              }
             },
             {
               "front": "Un desconocido te preguntó tu nombre. Ahora estás con tu mamá o tu papá.",
@@ -1832,7 +2144,30 @@
               "front": "Un vecino te invita a pasar a su casa para ver sus gatitos nuevos.",
               "back": "“Primero tengo que preguntarle a mi mamá o a mi papá.”",
               "act": "Busca a tu mamá o tu papá y pregúntale.",
-              "say": true
+              "say": true,
+              "alts": [
+                "{who} te pide que vayas a {where}.",
+                "La familia de tu amigo te invita a {plan} ahora mismo."
+              ],
+              "slots": {
+                "who": [
+                  "Un vecino",
+                  "La mamá de tu amigo",
+                  "Un muchacho de tu calle",
+                  "Una señora de la iglesia"
+                ],
+                "where": [
+                  "su casa",
+                  "la tienda",
+                  "el parque",
+                  "ver a su mascota nueva"
+                ],
+                "plan": [
+                  "tomar un helado",
+                  "nadar",
+                  "ver una película en su casa"
+                ]
+              }
             },
             {
               "front": "El hermano mayor de tu amigo te ofrece llevarte a casa.",
@@ -1850,7 +2185,24 @@
               "front": "Alguien que no conoces dice: “Tu papá me mandó a recogerte.”",
               "back": "“¿Cuál es nuestra palabra secreta?”",
               "act": "¿No sabe la palabra? Entra y cuéntale a un maestro.",
-              "say": true
+              "say": true,
+              "alts": [
+                "Alguien que no conoces en {place} dice: “{who} me mandó a buscarte.”",
+                "Un adulto dice: “Hay una emergencia. ¡Ven conmigo ya!”"
+              ],
+              "slots": {
+                "place": [
+                  "la escuela",
+                  "el entrenamiento de fútbol",
+                  "la biblioteca",
+                  "el parque"
+                ],
+                "who": [
+                  "Tu mamá",
+                  "Tu papá",
+                  "Tu abuela"
+                ]
+              }
             },
             {
               "front": "Un adulto a la salida de la escuela dice: “Tu mamá me dijo que te llevara a casa.”",
@@ -1862,7 +2214,23 @@
               "front": "Un desconocido te agarra la mano y empieza a jalarte.",
               "back": "“¡No! ¡No te conozco!”",
               "act": "Grita, suéltate y corre hacia otras personas.",
-              "say": true
+              "say": true,
+              "alts": [
+                "En {place}, un desconocido te agarra {part} y jala.",
+                "Un desconocido trata de cargarte."
+              ],
+              "slots": {
+                "place": [
+                  "la tienda",
+                  "el parque",
+                  "el estacionamiento"
+                ],
+                "part": [
+                  "el brazo",
+                  "la mochila",
+                  "la mano"
+                ]
+              }
             },
             {
               "front": "Un desconocido te sigue después de que le dijiste que no.",
@@ -1874,7 +2242,22 @@
               "front": "No encuentras a tu mamá en la tienda.",
               "back": "“¿Me puede ayudar? Me perdí.”",
               "act": "Pídele ayuda a un trabajador con gafete. Quédate en la tienda.",
-              "say": true
+              "say": true,
+              "alts": [
+                {
+                  "front": "No encuentras a tu familia en {place}.",
+                  "act": "Pídele ayuda a un trabajador con uniforme o gafete, y quédate ahí."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "el zoológico",
+                  "el centro comercial",
+                  "la playa",
+                  "el museo",
+                  "el aeropuerto"
+                ]
+              }
             },
             {
               "front": "No ves a tu papá en el parque.",
@@ -2257,7 +2640,24 @@
               "front": "Un pariente que casi nunca ves te ofrece llevarte por un helado.",
               "back": "“Primero tengo que preguntarles a mis papás, aunque te conozca.”",
               "act": "Busca a tus papás o llámalos antes de ir.",
-              "say": true
+              "say": true,
+              "alts": [
+                "{who} te ofrece llevarte a {where} sin preguntarles a tus papás."
+              ],
+              "slots": {
+                "who": [
+                  "Tu tía",
+                  "Tu primo mayor",
+                  "Tu vecino",
+                  "El hermano mayor de tu amigo"
+                ],
+                "where": [
+                  "el centro comercial",
+                  "su departamento",
+                  "una fiesta",
+                  "el lago"
+                ]
+              }
             },
             {
               "front": "Un amigo de la familia te ofrece llevarte a casa después del entrenamiento.",
@@ -2269,7 +2669,24 @@
               "front": "Un adulto te da un regalo y te dice: “No les digas a tus papás.”",
               "back": "“Yo no les guardo secretos a mis papás.”",
               "act": "Cuéntales a tus papás ese mismo día.",
-              "say": true
+              "say": true,
+              "alts": [
+                "{who} dice: “Esto queda entre nosotros. No les digas a tus papás.”",
+                "Alguien que conociste {where} te pide que mantengas sus conversaciones en secreto."
+              ],
+              "slots": {
+                "who": [
+                  "Un entrenador",
+                  "Un niño mayor",
+                  "Un vecino",
+                  "El tío de un amigo"
+                ],
+                "where": [
+                  "en internet",
+                  "en un juego",
+                  "en el campamento"
+                ]
+              }
             },
             {
               "front": "Un adolescente mayor te dice: “Vamos a las maquinitas, pero no le digas a tu mamá adónde fuimos.”",
@@ -2281,7 +2698,18 @@
               "front": "Pierdes a tu familia en un concierto lleno de gente.",
               "back": "“¿Me puede ayudar a encontrar a mis papás?”",
               "act": "Pídele ayuda a un empleado con gafete, y no te muevas.",
-              "say": true
+              "say": true,
+              "alts": [
+                "Te separas de tu familia en {place}."
+              ],
+              "slots": {
+                "place": [
+                  "un partido de fútbol",
+                  "el aeropuerto",
+                  "un desfile",
+                  "una tienda grande"
+                ]
+              }
             },
             {
               "front": "Te separas de tu familia en un parque de diversiones.",
@@ -2293,7 +2721,20 @@
               "front": "Alguien que nunca has visto dice que tu tía lo mandó a buscarte.",
               "back": "“¿Cuál es nuestra palabra secreta de familia?”",
               "act": "Si no la sabe, ve con un adulto de confianza y llama a casa.",
-              "say": true
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un mensaje de un número que no conoces dice: “{who} me pidió que te recogiera.”",
+                  "act": "No contestes. Enséñaselo a un adulto de confianza y llama a casa."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Tu mamá",
+                  "Tu papá",
+                  "Tu abuelo"
+                ]
+              }
             },
             {
               "front": "Un amigo de la familia que no conoces bien dice que hay una emergencia y que tu papá le pidió que te recogiera.",
@@ -2305,7 +2746,18 @@
               "front": "Después de que dices que tienes que preguntar, te dicen: “No pasa nada, yo los llamo desde el carro.”",
               "back": "“No. Voy a buscar a mis papás ahora.”",
               "act": "Aléjate hacia un adulto de confianza. No te subas.",
-              "say": true
+              "say": true,
+              "alts": [
+                "Un desconocido te ofrece {offer} por ayudarle a llevar algo a su camioneta.",
+                "Después de que dices que no, la persona dice: “No seas así. Solo es un minuto.”"
+              ],
+              "slots": {
+                "offer": [
+                  "20 dólares",
+                  "códigos de juegos gratis",
+                  "boletos para un concierto"
+                ]
+              }
             },
             {
               "front": "Un desconocido te ofrece dinero para que le ayudes a buscar a su perro perdido.",

@@ -16,6 +16,7 @@ const vm = require('vm');
 
 const ROOT = path.join(__dirname, '..');
 const VA = require(path.join(ROOT, 'js', 'voice-audio.js'));
+require(path.join(ROOT, 'js', 'say-ladder.js')); // defines globalThis.SayLadder
 const LANGS = ['en', 'es'];
 
 function writeIndexes(){
@@ -38,7 +39,7 @@ function loadGlobals(file, ctx){
   return ctx.__out;
 }
 
-const SKIP_KEYS = new Set(['id', 'type', 'illustration', 'cta', 'image', 'images', 'theme', 'icon', 'emblem', 'hero', 'topic', 'cat', 'e', 'emoji', 'scene', 'wall', 'floor', 'color', 'animal', 'fur', 'face', 'ears', 'snout', 'marks', 'markColor', 'beak', 'earColor', 'earInner', 'stress', 'lvl', 'href', 'url', 'key', 'kind']);
+const SKIP_KEYS = new Set(['id', 'type', 'illustration', 'cta', 'image', 'images', 'theme', 'icon', 'emblem', 'hero', 'topic', 'cat', 'e', 'emoji', 'scene', 'wall', 'floor', 'color', 'animal', 'fur', 'face', 'ears', 'snout', 'marks', 'markColor', 'beak', 'earColor', 'earInner', 'stress', 'lvl', 'href', 'url', 'key', 'kind', 'slots']);
 function strings(value, out, key){
   if (typeof value === 'string'){
     if (SKIP_KEYS.has(key)) return;
@@ -128,7 +129,15 @@ for (const id of Object.keys(ctx.TOPIC_CONTENT)){
     const c = ctx.TOPIC_CONTENT[id][lang];
     if (!c) continue;
     const levels = (c.story && c.story.levels) || [];
-    levels.forEach((lv, i) => { const out = []; strings(lv, out); out.forEach(s => add(lang, s, 2 + Math.min(i, 2))); });
+    levels.forEach((lv, i) => {
+      const out = []; strings(lv, out);
+      // Say It builds extra situations from flashcard `alts` + `slots`
+      // (js/say-ladder.js buildPool); record every version it can show.
+      const cards = lv.flashcards || [];
+      if (cards.some(card => card.alts)) SayLadder.groupPhrases(cards).forEach(ph =>
+        SayLadder.buildPool(cards, ph).forEach(f => f.variants.forEach(v => { out.push(v.front); if (v.act) out.push(v.act); })));
+      out.forEach(s => add(lang, s, 2 + Math.min(i, 2)));
+    });
     const rest = Object.assign({}, c, { story: Object.assign({}, c.story, { levels: [] }) });
     const out = []; strings(rest, out); out.forEach(s => add(lang, s, 3));
   }

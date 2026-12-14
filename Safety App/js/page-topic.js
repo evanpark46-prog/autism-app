@@ -1385,6 +1385,11 @@ function initTopicPage(){
     const trial = sayState.trial;
     const card = cards[trial.cardIdx];
     const sayCard = SayLadder.isSayCard(card);
+    // The situation comes from the phrase's pool (js/say-ladder.js): after
+    // getting stuck it's a new one; later the hard one comes back once.
+    const scenario = trial.scenario || { front: card.front, act: card.act, reason: 'rotate' };
+    const badge = scenario.reason === 'switch' ? t('say_badge_new')
+      : scenario.reason === 'checkback' ? t('say_badge_again') : '';
     const phrase = trial.item.phrase.text;
     const echoStep = trial.step === 0;
     const showMic = SPEECH_RECOGNITION_SUPPORTED && !sayState.manual;
@@ -1401,7 +1406,8 @@ function initTopicPage(){
         <div class="say-stars" aria-label="${prog.done} / ${prog.total}">${stars}</div>
         <div class="say-card${echoStep ? ' is-echo' : ''}" data-say-card>
           <div class="flashcard__label">${sayCard ? t('say_label') : t('remember_label')}</div>
-          <p class="say-situation" data-say-situation>${escapeHtml(card.front)}</p>
+          ${badge ? `<div class="say-badge say-badge--${scenario.reason}">${badge}</div>` : ''}
+          <p class="say-situation" data-say-situation>${escapeHtml(scenario.front)}</p>
           <div class="say-phrase${sayState.modeled ? ' is-revealed' : ''}" data-say-phrase>${phraseTokensHtml(trial.mask, sayState.modeled)}</div>
           <div class="say-wait" data-say-wait hidden><span data-say-wait-fill></span></div>
           <p class="say-cue" data-say-cue aria-live="polite"></p>
@@ -1474,7 +1480,7 @@ function initTopicPage(){
     // mid-try (mic toggle, tools) doesn't re-read; it restarts the wait.
     if (!sayState.trialStarted){
       sayState.trialStarted = true;
-      speakThen(card.front, startWait);
+      speakThen(badge ? `${badge.replace(/^[^\p{L}]+/u, '')} ${scenario.front}` : scenario.front, startWait);
     } else if (sayState.modeled){
       cueEl.textContent = t('say_together');
     } else if (sayState.listening || sayState.recording){
@@ -1579,6 +1585,7 @@ function initTopicPage(){
   function renderSayFeedback(panel, cards){
     const trial = sayState.trial;
     const card = cards[trial.cardIdx];
+    const act = (trial.scenario && trial.scenario.act) || card.act || '';
     const { result, outcome } = sayState.lastAnswer;
     const phrase = trial.item.phrase.text;
     const icon = SAY_RESULT_ICON[result];
@@ -1594,9 +1601,9 @@ function initTopicPage(){
           <div class="say-feedback__icon" aria-hidden="true">${icon}</div>
           <p class="say-feedback__head" data-say-fb-head>${headline}</p>
           <p class="say-phrase is-revealed say-feedback__phrase" data-say-fb-phrase>${escapeHtml(phrase)}</p>
-          ${result === 'notyet' ? `<p class="say-note">${t('say_fb_notyet_more')}</p>` : ''}
+          ${result === 'notyet' ? `<p class="say-note">${outcome && outcome.switching ? t('say_fb_notyet_new') : t('say_fb_notyet_more')}</p>` : ''}
           ${strong ? `<p class="say-strong">💪 ${t('say_fb_strong')}</p>` : ''}
-          ${card.act ? `<div class="say-do"><span class="say-do__label">${t('say_do_label')}</span> <span data-say-fb-act>${escapeHtml(card.act)}</span></div>` : ''}
+          ${act ? `<div class="say-do"><span class="say-do__label">${t('say_do_label')}</span> <span data-say-fb-act>${escapeHtml(act)}</span></div>` : ''}
         </div>
         ${ladderHtml(outcome.entry.mastered ? SayLadder.MAX_STEP : Math.min(outcome.entry.step, SayLadder.MAX_STEP))}
         ${offerBreak ? `
@@ -1615,10 +1622,10 @@ function initTopicPage(){
     // Spoken: the praise (or "listen"), the phrase as a model on a miss, and
     // the action to do next.
     const spoken = result === 'notyet'
-      ? [headline, phrase, card.act || ''].filter(Boolean).join(' ')
-      : [headline, card.act || ''].filter(Boolean).join(' ');
+      ? [headline, phrase, act].filter(Boolean).join(' ')
+      : [headline, act].filter(Boolean).join(' ');
     if (result === 'notyet' && typeof MyVoice !== 'undefined' && MyVoice.has(getLang(), phrase)){
-      speakThen(headline, () => sayModel(phrase, () => { if (card.act) speakThen(card.act, () => {}); }));
+      speakThen(headline, () => sayModel(phrase, () => { if (act) speakThen(act, () => {}); }));
     } else {
       speakThen(spoken, () => {});
     }
@@ -1636,6 +1643,14 @@ function initTopicPage(){
   function renderSayDone(panel, cards){
     renderHeroBuddy();
     const status = SayLadder.levelStatus(meta.id, flashState.level, getLang(), cards);
+    // Situations still on a phrase's "stuck" list: good ones to act out at home.
+    const tricky = status.flatMap(({ phrase, entry }) => (entry.stuck || []).map(x => ({ phrase: phrase.text, text: x.text })));
+    const trickyHtml = tricky.length ? `
+        <div class="say-tricky">
+          <h3 class="say-subhead">${t('say_tricky_heading')}</h3>
+          <p class="say-note">${t('say_tricky_lead')}</p>
+          <ul>${tricky.map(x => `<li><span>${escapeHtml(x.text)}</span> <strong>→ ${escapeHtml(x.phrase)}</strong></li>`).join('')}</ul>
+        </div>` : '';
     const rows = status.map(({ phrase, entry }) => {
       const mine = (sayState.log || []).filter(l => l.key.endsWith('|' + phrase.key) && !l.filler);
       const today = ['own', 'help', 'notyet']
@@ -1663,6 +1678,7 @@ function initTopicPage(){
           </table>
         </div>
         <p class="say-note">${t('say_done_note')}</p>
+        ${trickyHtml}
         <div class="say-actions">
           <button type="button" class="btn btn-primary" data-say-board>${t('say_board_btn')}</button>
           <button type="button" class="btn btn-secondary" data-say-again>${t('say_again')}</button>
