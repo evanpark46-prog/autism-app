@@ -302,44 +302,64 @@
           ],
           "flashcards": [
             {
-              "front": "If a stranger offers you candy or a toy, say:",
-              "back": "“No, thank you.”"
+              "front": "A stranger says, “Want some candy?”",
+              "back": "“No, thank you!”",
+              "act": "Go to your grown-up and tell them.",
+              "say": true
             },
             {
-              "front": "If a stranger asks you to go somewhere with them, say:",
-              "back": "“No.”"
+              "front": "A stranger says, “Come see my puppy!”",
+              "back": "“No, thank you!”",
+              "act": "Go to your grown-up and tell them.",
+              "say": true
             },
             {
-              "front": "If a stranger asks you to get in their car, say:",
-              "back": "“No.”"
+              "front": "A stranger says, “Want a ride?”",
+              "back": "“No, thank you!”",
+              "act": "Go to your grown-up and tell them.",
+              "say": true
             },
             {
-              "front": "If someone you don’t know won’t leave you alone, say:",
-              "back": "“No. Go away.”"
+              "front": "A stranger says, “Come with me.”",
+              "back": "“No! I won’t go!”",
+              "act": "Run to your grown-up.",
+              "say": true
             },
             {
-              "front": "If you feel scared or unsafe, say:",
-              "back": "“I need help!”"
+              "front": "A stranger says, “Let’s go to the store.”",
+              "back": "“No! I won’t go!”",
+              "act": "Run to your grown-up.",
+              "say": true
             },
             {
-              "front": "If you get lost, say:",
-              "back": "“I need help!”"
+              "front": "A stranger pulls your arm.",
+              "back": "“No! I won’t go!”",
+              "act": "Yell, pull away, and run to your grown-up.",
+              "say": true
             },
             {
-              "front": "After you say no to a stranger, what do you do next?",
-              "back": "Walk to a trusted grown-up and tell them."
+              "front": "You can’t find your grown-up.",
+              "back": "“I need help!”",
+              "act": "Ask a worker or a mom with kids.",
+              "say": true
             },
             {
-              "front": "Trusted grown-up",
-              "back": "A parent, teacher, or helper like a lifeguard."
+              "front": "You feel scared.",
+              "back": "“I need help!”",
+              "act": "Go to your grown-up or a helper.",
+              "say": true
             },
             {
-              "front": "Arm’s length",
-              "back": "A safe distance to stay from someone you don’t know."
+              "front": "A stranger talked to you. Now you see your grown-up.",
+              "back": "“A stranger talked to me.”",
+              "act": "Tell your grown-up everything.",
+              "say": true
             },
             {
-              "front": "Helper",
-              "back": "Someone whose job is to keep you safe, like a lifeguard or police officer."
+              "front": "A stranger asked your name. Now you are with your grown-up.",
+              "back": "“A stranger talked to me.”",
+              "act": "Tell your grown-up everything.",
+              "say": true
             }
           ]
         },
@@ -634,44 +654,64 @@
           ],
           "flashcards": [
             {
-              "front": "If someone says your parent sent them, say:",
-              "back": "“I need to check with my mom or dad first.”"
+              "front": "A neighbor asks you to come inside to see their new kittens.",
+              "back": "“I need to check with my mom or dad first.”",
+              "act": "Go find your mom or dad and ask.",
+              "say": true
             },
             {
-              "front": "If a stranger offers their own phone number to call, say:",
-              "back": "“I’ll use a number I already have instead.”"
+              "front": "Your friend’s big brother offers you a ride home.",
+              "back": "“I need to check with my mom or dad first.”",
+              "act": "Call or find your grown-up before you go anywhere.",
+              "say": true
             },
             {
-              "front": "Check first",
-              "back": "Call or text your own trusted adult before going anywhere new."
+              "front": "A coach you just met asks you to help carry boxes to their car.",
+              "back": "“I need to check with my mom or dad first.”",
+              "act": "Stay where you are and find your grown-up.",
+              "say": true
             },
             {
-              "front": "Safe word",
-              "back": "A secret word only your family knows, used to prove someone was really sent by a trusted adult."
+              "front": "Someone you don’t know says, “Your dad sent me to pick you up.”",
+              "back": "“What’s our safe word?”",
+              "act": "Wrong word or no word? Go inside and tell a teacher.",
+              "say": true
             },
             {
-              "front": "Warning sign",
-              "back": "A clue that something isn’t safe, like a wrong safe word."
+              "front": "A grown-up at pickup says, “Your mom said I should take you home.”",
+              "back": "“What’s our safe word?”",
+              "act": "Wrong word or no word? Stay with your teacher.",
+              "say": true
             },
             {
-              "front": "Public place",
-              "back": "Somewhere with other people around — a safer spot to wait while you check."
+              "front": "A stranger grabs your hand and starts pulling.",
+              "back": "“No! I don’t know you!”",
+              "act": "Yell, pull away, and run to other people.",
+              "say": true
             },
             {
-              "front": "If your trusted adult says they never sent anyone, say:",
-              "back": "“I need to tell another trusted adult right now.”"
+              "front": "A stranger keeps following you after you said no.",
+              "back": "“No! I don’t know you!”",
+              "act": "Go to a busy place and tell a grown-up.",
+              "say": true
             },
             {
-              "front": "If you’re not sure whether to trust someone, say:",
-              "back": "“I need to check first.”"
+              "front": "You can’t find your mom in the store.",
+              "back": "“Can you help me? I’m lost.”",
+              "act": "Ask a worker with a name tag. Stay in the store.",
+              "say": true
             },
             {
-              "front": "Every time",
-              "back": "The checking-first rule applies every single time — no exceptions."
+              "front": "You can’t see your dad at the park.",
+              "back": "“Can you help me? I’m lost.”",
+              "act": "Ask a mom or dad with kids, and stay where you are.",
+              "say": true
             },
             {
-              "front": "Being nice",
-              "back": "Doesn’t prove someone is telling the truth."
+              "front": "You get lost at the fair.",
+              "back": "“Can you help me? I’m lost.”",
+              "act": "Find a worker or a police officer.",
+              "say": true
             }
           ]
         },
@@ -1039,44 +1079,64 @@
           ],
           "flashcards": [
             {
-              "front": "Verify",
-              "back": "To check that something is actually true, instead of assuming."
+              "front": "A relative you rarely see offers to take you out for ice cream.",
+              "back": "“I need to check with my parents first, even though I know you.”",
+              "act": "Find your parents or call them before you go.",
+              "say": true
             },
             {
-              "front": "If it feels awkward to check with family, say:",
-              "back": "“Let me find my mom or dad first.”"
+              "front": "A family friend offers you a ride home after practice.",
+              "back": "“I need to check with my parents first, even though I know you.”",
+              "act": "Wait with your coach and call your parents.",
+              "say": true
             },
             {
-              "front": "Family safe word",
-              "back": "A private word that helps confirm a trusted adult really sent someone."
+              "front": "An adult gives you a gift and says, “Don’t tell your parents.”",
+              "back": "“I don’t keep secrets from my parents.”",
+              "act": "Tell your parents about it that same day.",
+              "say": true
             },
             {
-              "front": "If someone asks you to keep a secret from your parents, say:",
-              "back": "“I’m going to tell my parents about this.”"
+              "front": "An older teen says, “Let’s go to the arcade, but don’t tell your mom where we went.”",
+              "back": "“I don’t keep secrets from my parents.”",
+              "act": "Stay where you are and tell your mom.",
+              "say": true
             },
             {
-              "front": "If a relative you don’t see often asks you to go somewhere without checking first, say:",
-              "back": "“I need to check with my mom or dad first, even though I know you.”"
+              "front": "You lose your family at a crowded concert.",
+              "back": "“Can you help me find my parents?”",
+              "act": "Ask a staff member with a badge, and stay put.",
+              "say": true
             },
             {
-              "front": "Safe secret",
-              "back": "A fun surprise, like a birthday party."
+              "front": "You get separated from your family at a theme park.",
+              "back": "“Can you help me find my parents?”",
+              "act": "Go to a worker in uniform, not a random adult.",
+              "say": true
             },
             {
-              "front": "Warning-sign secret",
-              "back": "Being told to hide where you’re going, or who you’re with, from your parents."
+              "front": "Someone you’ve never met says your aunt sent them to get you.",
+              "back": "“What’s our family safe word?”",
+              "act": "If they don’t know it, go to a safe adult and call home.",
+              "say": true
             },
             {
-              "front": "If you lose sight of your parents in a crowd, ask a staff member:",
-              "back": "“Can you help me find my mom or dad?”"
+              "front": "A family friend you don’t know well says there’s an emergency and your dad asked them to get you.",
+              "back": "“What’s our family safe word?”",
+              "act": "No safe word means no. Call your dad yourself.",
+              "say": true
             },
             {
-              "front": "Consistent rule",
-              "back": "A rule that applies the same way every time, to everyone — not just sometimes."
+              "front": "After you say you need to check, they say, “It’s fine, I’ll call them from the car.”",
+              "back": "“No. I’m going to find my parents now.”",
+              "act": "Walk away to a safe adult. Don’t get in.",
+              "say": true
             },
             {
-              "front": "Trust based on verification",
-              "back": "Deciding who to trust by checking, not by how familiar someone seems."
+              "front": "A stranger offers you money to help find their lost dog.",
+              "back": "“No. I’m going to find my parents now.”",
+              "act": "Walk to your parents and tell them what happened.",
+              "say": true
             }
           ]
         }
@@ -1417,44 +1477,64 @@
           ],
           "flashcards": [
             {
-              "front": "Si un desconocido te ofrece un dulce o un juguete, di:",
-              "back": "“No, gracias.”"
+              "front": "Un desconocido dice: “¿Quieres un dulce?”",
+              "back": "“¡No, gracias!”",
+              "act": "Ve con tu mamá o tu papá y cuéntale.",
+              "say": true
             },
             {
-              "front": "Si un desconocido te pide ir a algún lugar con él, di:",
-              "back": "“No.”"
+              "front": "Un desconocido dice: “¡Ven a ver a mi perrito!”",
+              "back": "“¡No, gracias!”",
+              "act": "Ve con tu mamá o tu papá y cuéntale.",
+              "say": true
             },
             {
-              "front": "Si un desconocido te pide subir a su carro, di:",
-              "back": "“No.”"
+              "front": "Un desconocido dice: “¿Te llevo?”",
+              "back": "“¡No, gracias!”",
+              "act": "Ve con tu mamá o tu papá y cuéntale.",
+              "say": true
             },
             {
-              "front": "Si alguien que no conoces no te deja en paz, di:",
-              "back": "“No. Aléjate.”"
+              "front": "Un desconocido dice: “Ven conmigo.”",
+              "back": "“¡No! ¡No me voy!”",
+              "act": "Corre con tu mamá o tu papá.",
+              "say": true
             },
             {
-              "front": "Si te sientes asustado o inseguro, di:",
-              "back": "“¡Necesito ayuda!”"
+              "front": "Un desconocido dice: “Vamos a la tienda.”",
+              "back": "“¡No! ¡No me voy!”",
+              "act": "Corre con tu mamá o tu papá.",
+              "say": true
             },
             {
-              "front": "Si te pierdes, di:",
-              "back": "“¡Necesito ayuda!”"
+              "front": "Un desconocido te jala del brazo.",
+              "back": "“¡No! ¡No me voy!”",
+              "act": "Grita, suéltate y corre con tu mamá o tu papá.",
+              "say": true
             },
             {
-              "front": "Después de decirle que no a un desconocido, ¿qué haces?",
-              "back": "Caminas hacia un adulto de confianza y le cuentas."
+              "front": "No encuentras a tu mamá o tu papá.",
+              "back": "“¡Necesito ayuda!”",
+              "act": "Pídele ayuda a un trabajador o a una mamá con niños.",
+              "say": true
             },
             {
-              "front": "Adulto de confianza",
-              "back": "Mamá o papá, un maestro, o un ayudante como un salvavidas."
+              "front": "Tienes miedo.",
+              "back": "“¡Necesito ayuda!”",
+              "act": "Ve con tu mamá, tu papá o un ayudante.",
+              "say": true
             },
             {
-              "front": "Distancia de un brazo",
-              "back": "Una distancia segura entre tú y alguien que no conoces."
+              "front": "Un desconocido te habló. Ahora ves a tu mamá o tu papá.",
+              "back": "“Un desconocido me habló.”",
+              "act": "Cuéntale todo.",
+              "say": true
             },
             {
-              "front": "Ayudante",
-              "back": "Alguien cuyo trabajo es mantenerte seguro, como un salvavidas o un oficial de policía."
+              "front": "Un desconocido te preguntó tu nombre. Ahora estás con tu mamá o tu papá.",
+              "back": "“Un desconocido me habló.”",
+              "act": "Cuéntale todo.",
+              "say": true
             }
           ]
         },
@@ -1749,44 +1829,64 @@
           ],
           "flashcards": [
             {
-              "front": "Si alguien dice que tu mamá o tu papá lo envió, di:",
-              "back": "“Necesito confirmar con mi mamá o papá primero.”"
+              "front": "Un vecino te invita a pasar a su casa para ver sus gatitos nuevos.",
+              "back": "“Primero tengo que preguntarle a mi mamá o a mi papá.”",
+              "act": "Busca a tu mamá o tu papá y pregúntale.",
+              "say": true
             },
             {
-              "front": "Si un desconocido te ofrece su propio número para llamar, di:",
-              "back": "“Voy a usar un número que ya tengo.”"
+              "front": "El hermano mayor de tu amigo te ofrece llevarte a casa.",
+              "back": "“Primero tengo que preguntarle a mi mamá o a mi papá.”",
+              "act": "Llama o busca a tu mamá o tu papá antes de ir a cualquier lugar.",
+              "say": true
             },
             {
-              "front": "Confirma primero",
-              "back": "Llama o envíale un mensaje a tu propio adulto de confianza antes de ir a algún lugar nuevo."
+              "front": "Un entrenador que acabas de conocer te pide ayuda para llevar cajas a su carro.",
+              "back": "“Primero tengo que preguntarle a mi mamá o a mi papá.”",
+              "act": "Quédate donde estás y busca a tu mamá o tu papá.",
+              "say": true
             },
             {
-              "front": "Palabra secreta",
-              "back": "Una palabra secreta que solo tu familia conoce, usada para comprobar que un adulto de confianza realmente envió a alguien."
+              "front": "Alguien que no conoces dice: “Tu papá me mandó a recogerte.”",
+              "back": "“¿Cuál es nuestra palabra secreta?”",
+              "act": "¿No sabe la palabra? Entra y cuéntale a un maestro.",
+              "say": true
             },
             {
-              "front": "Señal de advertencia",
-              "back": "Una pista de que algo no es seguro, como una palabra secreta incorrecta."
+              "front": "Un adulto a la salida de la escuela dice: “Tu mamá me dijo que te llevara a casa.”",
+              "back": "“¿Cuál es nuestra palabra secreta?”",
+              "act": "¿No sabe la palabra? Quédate con tu maestro.",
+              "say": true
             },
             {
-              "front": "Lugar público",
-              "back": "Un lugar con otras personas cerca — un sitio más seguro para esperar mientras confirmas."
+              "front": "Un desconocido te agarra la mano y empieza a jalarte.",
+              "back": "“¡No! ¡No te conozco!”",
+              "act": "Grita, suéltate y corre hacia otras personas.",
+              "say": true
             },
             {
-              "front": "Si tu adulto de confianza dice que nunca envió a nadie, di:",
-              "back": "“Necesito contarle a otro adulto de confianza ahora mismo.”"
+              "front": "Un desconocido te sigue después de que le dijiste que no.",
+              "back": "“¡No! ¡No te conozco!”",
+              "act": "Ve a un lugar con mucha gente y cuéntale a un adulto.",
+              "say": true
             },
             {
-              "front": "Si no sabes si confiar en alguien, di:",
-              "back": "“Necesito confirmar primero.”"
+              "front": "No encuentras a tu mamá en la tienda.",
+              "back": "“¿Me puede ayudar? Me perdí.”",
+              "act": "Pídele ayuda a un trabajador con gafete. Quédate en la tienda.",
+              "say": true
             },
             {
-              "front": "Cada vez",
-              "back": "La regla de confirmar primero aplica siempre — sin excepciones."
+              "front": "No ves a tu papá en el parque.",
+              "back": "“¿Me puede ayudar? Me perdí.”",
+              "act": "Pídele ayuda a una mamá o un papá con niños, y quédate donde estás.",
+              "say": true
             },
             {
-              "front": "Ser agradable",
-              "back": "No prueba que alguien esté diciendo la verdad."
+              "front": "Te pierdes en la feria.",
+              "back": "“¿Me puede ayudar? Me perdí.”",
+              "act": "Busca a un trabajador o a un policía.",
+              "say": true
             }
           ]
         },
@@ -2154,44 +2254,64 @@
           ],
           "flashcards": [
             {
-              "front": "Confirmar",
-              "back": "Comprobar que algo es realmente cierto, en lugar de suponerlo."
+              "front": "Un pariente que casi nunca ves te ofrece llevarte por un helado.",
+              "back": "“Primero tengo que preguntarles a mis papás, aunque te conozca.”",
+              "act": "Busca a tus papás o llámalos antes de ir.",
+              "say": true
             },
             {
-              "front": "Si es incómodo confirmar con la familia, di:",
-              "back": "“Primero voy a buscar a mi mamá o papá.”"
+              "front": "Un amigo de la familia te ofrece llevarte a casa después del entrenamiento.",
+              "back": "“Primero tengo que preguntarles a mis papás, aunque te conozca.”",
+              "act": "Espera con tu entrenador y llama a tus papás.",
+              "say": true
             },
             {
-              "front": "Palabra secreta familiar",
-              "back": "Una palabra privada que ayuda a confirmar que un adulto de confianza realmente envió a alguien."
+              "front": "Un adulto te da un regalo y te dice: “No les digas a tus papás.”",
+              "back": "“Yo no les guardo secretos a mis papás.”",
+              "act": "Cuéntales a tus papás ese mismo día.",
+              "say": true
             },
             {
-              "front": "Si alguien te pide guardar un secreto de tus papás, di:",
-              "back": "“Le voy a contar esto a mis papás.”"
+              "front": "Un adolescente mayor te dice: “Vamos a las maquinitas, pero no le digas a tu mamá adónde fuimos.”",
+              "back": "“Yo no les guardo secretos a mis papás.”",
+              "act": "Quédate donde estás y cuéntale a tu mamá.",
+              "say": true
             },
             {
-              "front": "Si un pariente que no ves a menudo te pide ir a algún lugar sin confirmar primero, di:",
-              "back": "“Necesito confirmar con mi mamá o papá primero, aunque te conozca.”"
+              "front": "Pierdes a tu familia en un concierto lleno de gente.",
+              "back": "“¿Me puede ayudar a encontrar a mis papás?”",
+              "act": "Pídele ayuda a un empleado con gafete, y no te muevas.",
+              "say": true
             },
             {
-              "front": "Secreto seguro",
-              "back": "Una sorpresa divertida, como una fiesta de cumpleaños."
+              "front": "Te separas de tu familia en un parque de diversiones.",
+              "back": "“¿Me puede ayudar a encontrar a mis papás?”",
+              "act": "Ve con un trabajador con uniforme, no con cualquier adulto.",
+              "say": true
             },
             {
-              "front": "Secreto que es señal de advertencia",
-              "back": "Que te digan que les ocultes a tus papás a dónde vas o con quién estás."
+              "front": "Alguien que nunca has visto dice que tu tía lo mandó a buscarte.",
+              "back": "“¿Cuál es nuestra palabra secreta de familia?”",
+              "act": "Si no la sabe, ve con un adulto de confianza y llama a casa.",
+              "say": true
             },
             {
-              "front": "Si pierdes de vista a tus papás entre la multitud, pídele a un miembro del personal:",
-              "back": "“¿Me puedes ayudar a encontrar a mi mamá o papá?”"
+              "front": "Un amigo de la familia que no conoces bien dice que hay una emergencia y que tu papá le pidió que te recogiera.",
+              "back": "“¿Cuál es nuestra palabra secreta de familia?”",
+              "act": "Sin palabra secreta, la respuesta es no. Llama tú a tu papá.",
+              "say": true
             },
             {
-              "front": "Regla constante",
-              "back": "Una regla que aplica igual siempre, para todos — no solo algunas veces."
+              "front": "Después de que dices que tienes que preguntar, te dicen: “No pasa nada, yo los llamo desde el carro.”",
+              "back": "“No. Voy a buscar a mis papás ahora.”",
+              "act": "Aléjate hacia un adulto de confianza. No te subas.",
+              "say": true
             },
             {
-              "front": "Confianza basada en confirmar",
-              "back": "Decidir en quién confiar al confirmar, no por qué tan familiar parezca alguien."
+              "front": "Un desconocido te ofrece dinero para que le ayudes a buscar a su perro perdido.",
+              "back": "“No. Voy a buscar a mis papás ahora.”",
+              "act": "Camina hacia tus papás y cuéntales lo que pasó.",
+              "say": true
             }
           ]
         }

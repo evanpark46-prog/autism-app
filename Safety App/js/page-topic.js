@@ -126,141 +126,14 @@ function initTopicPage(){
     });
   }
   const flashState = { level: null, index: 0, flipped: false, hintLevel: 0 };
-  let flashMode = 'alone';
-
-  // "Guided" walks the learner through every card in two phases: (1) drill —
-  // repeat each phrase several times before moving to the next card, since
-  // repetition matters most for younger/less-verbal learners; then (2) a
-  // supportive, Quizlet-style multiple-choice quiz over the same deck.
-  const guidedState = {
-    level: null, phase: 'drill',
-    order: [], cardPos: 0, reps: 0, repsNeeded: 4,
-    listening: false, activeRecognition: null, manual: false,
-    lastHeardMatched: null, transcript: '',
-    quizOrder: [], quizIndex: 0, quizChoices: [], quizType: null,
-    quizStatement: '', quizStatementCorrect: false, quizAnswered: false,
-    quizWrongTries: 0, quizHint: false, quizRevealed: false,
-    quizCorrect: 0, quizTotal: 0,
-    // Cards where at least one wrong choice was clicked before landing on
-    // the right one (or the answer had to be revealed) -- getting there
-    // eventually via narrowed-down guessing isn't the same as knowing it,
-    // so these get re-shown on the done screen instead of counting as
-    // mastered and moved past.
-    missed: [],
+  // 'say' = adaptive Say It practice (js/say-ladder.js); 'alone' = flip cards.
+  let flashMode = 'say';
+  const sayState = {
+    level: null, lang: null, cards: [], session: null, trial: null, phase: 'intro',
+    trialStarted: false, modeled: false, heard: null, lastAnswer: null, log: [],
+    listening: false, recognition: null, manual: false, timers: [], token: 0,
+    recording: null, recordError: false, toolsOpen: false, breakOffered: false, returnTo: 'intro',
   };
-  function repsForLevel(levelIdx){
-    const reps = [5, 4, 3];
-    return reps[levelIdx] || 3;
-  }
-  function shuffledOrder(n){
-    const arr = Array.from({ length: n }, (_, i) => i);
-    for (let i = arr.length - 1; i > 0; i--){
-      const j = Math.floor(Math.random() * (i + 1));
-      [arr[i], arr[j]] = [arr[j], arr[i]];
-    }
-    return arr;
-  }
-  const LEARN_SCHEDULE_KEY = 'safetylib_learn_schedule_v1';
-  function readLearnSchedule(){
-    try { return JSON.parse(localStorage.getItem(LEARN_SCHEDULE_KEY) || '{}'); }
-    catch (err) { return {}; }
-  }
-  function writeLearnSchedule(schedule){
-    try { localStorage.setItem(LEARN_SCHEDULE_KEY, JSON.stringify(schedule)); }
-    catch (err) { /* storage may be unavailable */ }
-  }
-  function learnCardKey(levelIdx, cardIdx){ return `${meta.id}:${levelIdx}:${cardIdx}`; }
-  function dueLearnCards(levelIdx, cardCount){
-    const schedule = readLearnSchedule();
-    const now = Date.now();
-    const due = Array.from({ length: cardCount }, (_, cardIdx) => ({
-      cardIdx,
-      item: schedule[learnCardKey(levelIdx, cardIdx)] || { due: 0 },
-    })).filter(entry => (entry.item.due || 0) <= now);
-    if (due.length) return due.sort((a, b) => (a.item.due || 0) - (b.item.due || 0)).map(entry => entry.cardIdx);
-    const next = Array.from({ length: cardCount }, (_, cardIdx) => ({
-      cardIdx,
-      due: schedule[learnCardKey(levelIdx, cardIdx)]?.due || 0,
-    })).sort((a, b) => a.due - b.due)[0];
-    return next ? [next.cardIdx] : [];
-  }
-  function recordLearnResult(levelIdx, cardIdx, correct){
-    const schedule = readLearnSchedule();
-    const key = learnCardKey(levelIdx, cardIdx);
-    const previous = schedule[key] || { interval: 0, ease: 2.3, reps: 0, lapses: 0 };
-    if (correct){
-      const intervals = [1, 3, 7, 14, 30, 60, 120];
-      const nextInterval = previous.interval ? Math.round(previous.interval * previous.ease) : intervals[previous.reps] || 1;
-      schedule[key] = {
-        interval: Math.min(nextInterval, 365),
-        ease: Math.min(2.8, previous.ease + 0.1),
-        reps: previous.reps + 1,
-        lapses: previous.lapses || 0,
-        due: Date.now() + Math.min(nextInterval, 365) * 86400000,
-      };
-    } else {
-      schedule[key] = {
-        interval: 0,
-        ease: Math.max(1.3, previous.ease - 0.2),
-        reps: 0,
-        lapses: (previous.lapses || 0) + 1,
-        due: Date.now() + 6 * 3600000,
-      };
-    }
-    writeLearnSchedule(schedule);
-  }
-  function resetGuided(levelIdx, cardCount){
-    guidedState.phase = 'drill';
-    const dueCards = dueLearnCards(levelIdx, cardCount);
-    guidedState.order = shuffledOrder(dueCards.length).map(i => dueCards[i]);
-    guidedState.cardPos = 0;
-    guidedState.reps = 0;
-    guidedState.repsNeeded = repsForLevel(levelIdx);
-    guidedState.listening = false;
-    guidedState.activeRecognition = null;
-    guidedState.manual = false;
-    guidedState.lastHeardMatched = null;
-    guidedState.transcript = '';
-    guidedState.quizOrder = [];
-    guidedState.quizIndex = 0;
-    guidedState.quizChoices = [];
-    guidedState.quizType = null;
-    guidedState.quizStatement = '';
-    guidedState.quizStatementCorrect = false;
-    guidedState.quizAnswered = false;
-    guidedState.quizWrongTries = 0;
-    guidedState.quizHint = false;
-    guidedState.quizRevealed = false;
-    guidedState.quizCorrect = 0;
-    guidedState.quizTotal = 0;
-    guidedState.missed = [];
-  }
-  function buildQuizChoices(cards, correctIdx){
-    const correctCard = cards[correctIdx];
-    const otherIdxs = cards.map((_, i) => i).filter(i => i !== correctIdx);
-    const shuffledOthers = shuffledOrder(otherIdxs.length).map(i => otherIdxs[i]);
-    const distractors = shuffledOthers.slice(0, Math.min(3, shuffledOthers.length))
-      .map(i => ({ text: cards[i].back, correct: false, eliminated: false }));
-    const choices = [{ text: correctCard.back, correct: true, eliminated: false }, ...distractors];
-    return shuffledOrder(choices.length).map(i => choices[i]);
-  }
-
-  function buildLearnQuestion(cards, entry){
-    const card = cards[entry.cardIdx];
-    guidedState.quizType = entry.type;
-    guidedState.quizChoices = [];
-    guidedState.quizStatement = '';
-    guidedState.quizStatementCorrect = false;
-    guidedState.quizAnswered = false;
-    if (entry.type === 'multiple'){
-      guidedState.quizChoices = buildQuizChoices(cards, entry.cardIdx);
-    } else if (entry.type === 'truefalse'){
-      const makeTrue = Math.random() >= 0.5;
-      const other = cards.find((candidate, i) => i !== entry.cardIdx && candidate.back !== card.back);
-      guidedState.quizStatementCorrect = makeTrue || !other;
-      guidedState.quizStatement = guidedState.quizStatementCorrect ? card.back : other.back;
-    }
-  }
   const videoState = { previewing: false, previewIndex: 0, previewAnswered: false, player: null, nextCheckpoint: 0, awaitingAnswer: false, checkpointTimer: null, embedRetried: false };
 
   function currentContent(){
@@ -302,11 +175,11 @@ function initTopicPage(){
   // The superhero buddy for this lesson -- shown once here in the always-
   // visible topic-hero header, so it "accompanies" the learner across the
   // Video/Flashcards/Story tabs. On Video/Story (and the flashcard level
-  // chooser / guided-done screen) it's just a static intro. During actual
+  // chooser / Say It intro and summary) it's just a static intro. During actual
   // flashcard practice it becomes a tappable companion: `interactiveCtx`
   // (an { prompt, onTap } pair supplied by the caller) turns it into a
   // hint button whose message and action depend on exactly where the
-  // learner is (plain flip card, guided drill, or guided quiz).
+  // learner is (flip card, or a Say It try where tapping it says the phrase).
   function renderHeroBuddy(interactiveCtx){
     if (!heroBuddyEl || typeof heroFor !== 'function') return;
     const hero = heroFor(meta.id);
@@ -466,8 +339,7 @@ function initTopicPage(){
   }
 
   // Shared flip-toggle wiring for renderReviewSectionHtml()'s cards --
-  // used on both the story level-complete screen and the guided-quiz done
-  // screen.
+  // used on the story level-complete screen.
   function wireReviewCards(panel){
     panel.querySelectorAll('[data-review-card]').forEach(card => {
       const toggle = () => card.classList.toggle('flipped');
@@ -1194,6 +1066,10 @@ function initTopicPage(){
     return content.flashcards || [];
   }
 
+  function isSayCardSafe(card){
+    return typeof SayLadder !== 'undefined' ? SayLadder.isSayCard(card) : !!(card && card.say);
+  }
+
   function renderFlashLevelChooser(panel){
     renderHeroBuddy();
     const levelKeys = [
@@ -1228,8 +1104,8 @@ function initTopicPage(){
   function flashModeToggleHtml(active){
     return `
       <div class="flash-mode-toggle" role="group" aria-label="${t('flash_mode_group_label')}">
+        <button type="button" class="flash-mode-btn ${active === 'say' ? 'is-active' : ''}" data-flash-mode="say" aria-pressed="${active === 'say'}">${t('flash_mode_say')}</button>
         <button type="button" class="flash-mode-btn ${active === 'alone' ? 'is-active' : ''}" data-flash-mode="alone" aria-pressed="${active === 'alone'}">${t('flash_mode_alone')}</button>
-        <button type="button" class="flash-mode-btn ${active === 'guided' ? 'is-active' : ''}" data-flash-mode="guided" aria-pressed="${active === 'guided'}">${t('flash_mode_guided')}</button>
       </div>`;
   }
 
@@ -1252,14 +1128,17 @@ function initTopicPage(){
     const panel = document.querySelector('[data-panel="flashcards"]');
     if (!panel) return;
     stopSpeaking();
+    clearSayTimers();
+    stopSayListening();
+    if (typeof MyVoice !== 'undefined') MyVoice.stop();
 
     if (flashState.level === null){
       renderFlashLevelChooser(panel);
       return;
     }
 
-    if (flashMode === 'guided'){
-      renderGuided(panel);
+    if (flashMode === 'say'){
+      renderSay(panel);
       return;
     }
 
@@ -1275,12 +1154,13 @@ function initTopicPage(){
              aria-pressed="${flashState.flipped}" aria-label="${t('flash_flip')}">
           <div class="flashcard__inner">
             <div class="flashcard__face flashcard__face--front">
-              <div class="flashcard__label">${t('flash_front_label')}</div>
+              <div class="flashcard__label">${isSayCardSafe(card) ? t('say_label') : t('flash_front_label')}</div>
               <div class="flashcard__text">${typeof wrapGlossaryHtml === 'function' ? wrapGlossaryHtml(card.front, getLang()) : escapeHtml(card.front)}</div>
             </div>
             <div class="flashcard__face flashcard__face--back">
               <div class="flashcard__label">${t('flash_back_label')}</div>
               <div class="flashcard__text">${typeof wrapGlossaryHtml === 'function' ? wrapGlossaryHtml(card.back, getLang()) : escapeHtml(card.back)}</div>
+              ${card.act ? `<div class="flashcard__act"><strong>${t('say_do_label')}</strong> ${escapeHtml(card.act)}</div>` : ''}
             </div>
           </div>
         </div>
@@ -1333,370 +1213,500 @@ function initTopicPage(){
     });
   }
 
-  function stopGuidedListening(){
-    if (guidedState.activeRecognition){
-      try { guidedState.activeRecognition.abort(); } catch (err) { /* already stopped */ }
-      guidedState.activeRecognition = null;
+  /* ---------------- Say It practice (adaptive) ----------------
+     The engine (which phrase next, how much help, when it's learned) is in
+     js/say-ladder.js. This part draws it and runs one try:
+       1. read the situation aloud
+       2. step 0: the hero says the phrase right away and the child echoes;
+          later steps: a wait bar runs first (time delay), and the hero only
+          says it if the child hasn't answered when it fills
+       3. the child or a grown-up taps the result (or the mic hears it)
+       4. feedback, then the "do it" action (say it, then do it)            */
+
+  function clearSayTimers(){
+    sayState.timers.forEach(id => clearTimeout(id));
+    sayState.timers = [];
+    sayState.token += 1;
+  }
+  function sayLater(fn, ms){
+    const token = sayState.token;
+    const id = setTimeout(() => { if (token === sayState.token && sayPanelLive()) fn(); }, ms);
+    sayState.timers.push(id);
+  }
+  function sayPanelLive(){
+    const panel = document.querySelector('[data-panel="flashcards"]');
+    return !!(panel && panel.classList.contains('active') && flashMode === 'say');
+  }
+  function stopSayListening(){
+    if (sayState.recognition){
+      try { sayState.recognition.abort(); } catch (err) { /* already stopped */ }
+      sayState.recognition = null;
     }
-    guidedState.listening = false;
+    sayState.listening = false;
   }
 
-  function startGuidedListening(card, onHeard){
-    if (!SPEECH_RECOGNITION_SUPPORTED){
-      guidedState.manual = true;
-      renderFlashcards();
+  // Speaks text, then calls `then` once (when speech ends, or after a
+  // length-based fallback if the device can't speak or the event is lost).
+  function speakThen(text, then){
+    const token = sayState.token;
+    let called = false;
+    const finish = () => { if (called || token !== sayState.token) return; called = true; then(); };
+    const words = String(text).split(/\s+/).length;
+    const canSpeak = (typeof SPEECH_SUPPORTED !== 'undefined' && SPEECH_SUPPORTED) || typeof recordedKeys === 'function';
+    sayLater(finish, canSpeak ? 1500 + words * 650 : 800 + words * 300);
+    if (typeof speakQueue === 'function' && typeof voiceProfileFor === 'function'){
+      speakQueue(text, voiceProfileFor(null), { done: () => setTimeout(finish, 250) });
+    }
+  }
+
+  // Says the phrase as the model: the grown-up's own recording if there is
+  // one, otherwise the app voice.
+  function sayModel(text, then){
+    const lang = getLang();
+    if (typeof MyVoice !== 'undefined' && MyVoice.has(lang, text)){
+      const token = sayState.token;
+      if (typeof stopSpeaking === 'function') stopSpeaking();
+      MyVoice.play(lang, text).then(ok => {
+        if (token !== sayState.token) return;
+        if (ok){ if (then) then(); }
+        else speakThen(text, then || (() => {}));
+      });
       return;
     }
+    speakThen(text, then || (() => {}));
+  }
+
+  function phraseTokensHtml(mask, revealAll){
+    return mask.map(tok => {
+      if (revealAll || !tok.hidden) return `<span class="say-word${tok.partial && !revealAll ? ' is-partial' : ''}">${escapeHtml(revealAll && tok.partial ? '' : tok.text)}</span>`;
+      const width = Math.max(2, Math.min(7, tok.text.length));
+      return `<span class="say-word is-hidden" data-word="${escapeHtml(tok.text)}" style="--w:${width}ch" aria-label="blank"></span>`;
+    }).join(' ');
+  }
+
+  function ladderHtml(step){
+    const rungs = Array.from({ length: SayLadder.MAX_STEP + 1 }, (_, i) =>
+      `<span class="say-rung${i <= step ? ' is-on' : ''}"></span>`).join('');
+    return `<div class="say-ladder" role="img" aria-label="${t('say_ladder_label', { step: step + 1 })}" title="${t('say_ladder_label', { step: step + 1 })}">${rungs}</div>`;
+  }
+
+  function daysDotsHtml(entry){
+    if (entry.mastered) return `<span class="say-learned">${t('say_learned')}</span>`;
+    const n = (entry.cleanDays || []).length;
+    return `<span class="say-days" aria-label="${n} / ${SayLadder.DAYS_TO_MASTER}">${Array.from({ length: SayLadder.DAYS_TO_MASTER }, (_, i) => i < n ? '●' : '○').join(' ')}</span>`;
+  }
+
+  const SAY_RESULT_ICON = { own: '⭐', help: '🤝', notyet: '🔁' };
+
+  function sayChrome(){
+    const changeLevelBtn = `<button type="button" class="btn btn-ghost" data-flash-change-level>${t('level_change')}</button>`;
+    return `<div class="flash-level-bar">${changeLevelBtn}</div>${flashModeToggleHtml('say')}`;
+  }
+
+  function renderSay(panel){
+    const cards = getFlashcardsForLevel(currentContent(), flashState.level);
+    const lang = getLang();
+    if (sayState.level !== flashState.level || sayState.lang !== lang){
+      sayState.level = flashState.level;
+      sayState.lang = lang;
+      sayState.session = null;
+      sayState.phase = 'intro';
+    }
+    sayState.cards = cards;
+    if (sayState.phase === 'board') return renderSayBoard(panel, cards);
+    if (sayState.phase === 'done') return renderSayDone(panel, cards);
+    if (sayState.phase === 'trial' || sayState.phase === 'feedback'){
+      if (sayState.session && sayState.trial) return sayState.phase === 'trial' ? renderSayTrial(panel, cards) : renderSayFeedback(panel, cards);
+    }
+    renderSayIntro(panel, cards);
+  }
+
+  function newSaySession(cards){
+    sayState.session = SayLadder.createSession({ topicId: meta.id, level: flashState.level, lang: getLang(), cards });
+    sayState.log = [];
+    sayState.breakOffered = false;
+  }
+
+  function renderSayIntro(panel, cards){
+    renderHeroBuddy();
+    // A preview session shows which phrases today's practice will use; it's
+    // the same pick the real session makes, nothing is saved by previewing.
+    const preview = SayLadder.createSession({ topicId: meta.id, level: flashState.level, lang: getLang(), cards });
+    const statusByKey = new Map(SayLadder.levelStatus(meta.id, flashState.level, getLang(), cards).map(s => [s.phrase.key, s]));
+    const items = preview.targets.map(target => {
+      const status = statusByKey.get(target.phrase.key);
+      return `<li class="say-today-item"><span class="say-today-phrase">${escapeHtml(target.phrase.text)}</span>${status ? daysDotsHtml(status.entry) : ''}</li>`;
+    }).join('');
+    panel.innerHTML = `
+      <div class="flashcard-wrap say-wrap">
+        ${sayChrome()}
+        <div class="say-intro">
+          <h2>${t('say_intro_heading')}</h2>
+          <p class="story-text">${t('say_intro_lead')}</p>
+          ${preview.bonus ? `<p class="say-note">${t('say_intro_bonus')}</p>` : ''}
+          <h3 class="say-subhead">${t('say_intro_today')}</h3>
+          <ul class="say-today">${items}</ul>
+          <div class="say-actions">
+            <button type="button" class="btn btn-primary say-big" data-say-start>${t('say_start')}</button>
+            <button type="button" class="btn btn-secondary" data-say-board>${t('say_board_btn')}</button>
+          </div>
+          <details class="say-grownup">
+            <summary>${t('say_how_title')}</summary>
+            <p>${t('say_how_body')}</p>
+            <button type="button" class="btn btn-ghost" data-say-reset>${t('say_reset')}</button>
+          </details>
+        </div>
+      </div>`;
+    wireFlashChrome(panel);
+    panel.querySelector('[data-say-start]').addEventListener('click', () => {
+      newSaySession(cards);
+      nextSayTrial();
+    });
+    panel.querySelector('[data-say-board]').addEventListener('click', () => { sayState.returnTo = 'intro'; sayState.phase = 'board'; renderFlashcards(); });
+    panel.querySelector('[data-say-reset]').addEventListener('click', () => {
+      if (!window.confirm(t('say_reset_confirm'))) return;
+      SayLadder.resetLevel(meta.id, flashState.level, getLang());
+      renderFlashcards();
+    });
+  }
+
+  function nextSayTrial(){
+    const trial = sayState.session.next();
+    sayState.trial = trial;
+    sayState.trialStarted = false;
+    sayState.modeled = false;
+    sayState.heard = null;
+    sayState.lastAnswer = null;
+    sayState.phase = trial ? 'trial' : 'done';
+    renderFlashcards();
+  }
+
+  function renderSayTrial(panel, cards){
+    const trial = sayState.trial;
+    const card = cards[trial.cardIdx];
+    const sayCard = SayLadder.isSayCard(card);
+    const phrase = trial.item.phrase.text;
+    const echoStep = trial.step === 0;
+    const showMic = SPEECH_RECOGNITION_SUPPORTED && !sayState.manual;
+    const prog = sayState.session.progress();
+    const stars = sayState.session.targets.map(target =>
+      `<span class="say-star${target.done ? ' is-done' : ''}" aria-hidden="true">${target.done ? '★' : '☆'}</span>`).join('');
+    const lang = getLang();
+    const hasMine = typeof MyVoice !== 'undefined' && MyVoice.has(lang, phrase);
+    const canRecord = typeof MyVoice !== 'undefined' && MyVoice.RECORDING_SUPPORTED;
+
+    panel.innerHTML = `
+      <div class="flashcard-wrap say-wrap">
+        ${sayChrome()}
+        <div class="say-stars" aria-label="${prog.done} / ${prog.total}">${stars}</div>
+        <div class="say-card${echoStep ? ' is-echo' : ''}" data-say-card>
+          <div class="flashcard__label">${sayCard ? t('say_label') : t('remember_label')}</div>
+          <p class="say-situation" data-say-situation>${escapeHtml(card.front)}</p>
+          <div class="say-phrase${sayState.modeled ? ' is-revealed' : ''}" data-say-phrase>${phraseTokensHtml(trial.mask, sayState.modeled)}</div>
+          <div class="say-wait" data-say-wait hidden><span data-say-wait-fill></span></div>
+          <p class="say-cue" data-say-cue aria-live="polite"></p>
+        </div>
+        ${ladderHtml(trial.step)}
+        <div class="say-answers">
+          ${showMic ? `<button type="button" class="mic-btn${sayState.listening ? ' is-listening' : ''}" data-say-mic aria-label="${sayState.listening ? t('speak_cancel_btn') : t('speak_mic_btn')}">🎤</button>
+          ${sayState.listening ? `<p class="speak-hint">${t('speak_listening')}</p>` : ''}` : ''}
+          ${sayState.heard ? `<p class="speak-transcript">${t('say_heard')} “${escapeHtml(sayState.heard)}” ${t('say_heard_retry')}</p>` : ''}
+          <div class="say-result-btns">
+            ${echoStep || sayState.modeled ? '' : `<button type="button" class="btn say-result say-result--own" data-say-result="own">${t('say_btn_own')}</button>`}
+            <button type="button" class="btn say-result say-result--help" data-say-result="help">${echoStep ? t('say_btn_echo') : t('say_btn_help')}</button>
+            <button type="button" class="btn say-result say-result--notyet" data-say-result="notyet">${t('say_btn_notyet')}</button>
+          </div>
+          ${SPEECH_RECOGNITION_SUPPORTED ? `<button type="button" class="btn btn-ghost say-mic-toggle" data-say-mic-toggle>${sayState.manual ? t('speak_mic_retry_toggle') : t('speak_manual_toggle')}</button>` : ''}
+        </div>
+        <details class="say-grownup" ${sayState.toolsOpen ? 'open' : ''} data-say-tools>
+          <summary>${t('say_grownup_tools')}</summary>
+          <p class="say-note">${t('say_buttons_help')}</p>
+          <div class="say-actions">
+            <button type="button" class="btn btn-secondary" data-say-hear>${t('say_hear_now')}</button>
+            ${canRecord ? `<button type="button" class="btn btn-secondary" data-say-record>${sayState.recording ? t('say_record_stop') : t('say_record')}</button>` : ''}
+            ${hasMine ? `<button type="button" class="btn btn-ghost" data-say-record-delete>${t('say_record_delete')}</button>` : ''}
+          </div>
+          ${hasMine ? `<p class="say-note">${t('say_record_saved')}</p>` : ''}
+          ${canRecord ? `<p class="say-note">${t('say_record_note')}</p>` : ''}
+          ${sayState.recordError ? `<p class="say-note">${t('say_record_failed')}</p>` : ''}
+          <button type="button" class="btn btn-ghost" data-say-end>${t('say_end')}</button>
+        </details>
+      </div>`;
+
+    wireFlashChrome(panel);
+    const cueEl = panel.querySelector('[data-say-cue]');
+    const phraseEl = panel.querySelector('[data-say-phrase]');
+    const waitEl = panel.querySelector('[data-say-wait]');
+    const waitFill = panel.querySelector('[data-say-wait-fill]');
+
+    const reveal = () => {
+      phraseEl.classList.add('is-revealed');
+      phraseEl.innerHTML = phraseTokensHtml(trial.mask, true);
+    };
+    const model = (afterCue) => {
+      sayState.modeled = true;
+      waitEl.hidden = true;
+      reveal();
+      const ownBtn = panel.querySelector('[data-say-result="own"]');
+      if (ownBtn) ownBtn.remove();
+      cueEl.textContent = t('say_together');
+      sayModel(phrase, () => { cueEl.textContent = afterCue || t('say_together'); });
+    };
+
+    renderHeroBuddy({ prompt: t('say_companion_prompt'), onTap: () => { clearSayTimers(); model(); } });
+
+    // Time delay: the bar fills for `delay` seconds; if the child hasn't
+    // answered by then, the hero says it (so they never sit stuck).
+    const startWait = () => {
+      if (echoStep){
+        cueEl.textContent = t('say_echo_cue');
+        model(t('say_your_turn'));
+        return;
+      }
+      cueEl.textContent = t('say_your_turn');
+      const seconds = trial.delay * (typeof speechRateMult === 'function' ? Math.max(1, 1 / speechRateMult()) : 1);
+      waitEl.hidden = false;
+      waitFill.style.transitionDuration = `${seconds}s`;
+      requestAnimationFrame(() => requestAnimationFrame(() => { waitFill.style.width = '100%'; }));
+      sayLater(() => { if (!sayState.listening) model(); }, seconds * 1000);
+    };
+    // The try's timeline: read the situation, then wait or model. A redraw
+    // mid-try (mic toggle, tools) doesn't re-read; it restarts the wait.
+    if (!sayState.trialStarted){
+      sayState.trialStarted = true;
+      speakThen(card.front, startWait);
+    } else if (sayState.modeled){
+      cueEl.textContent = t('say_together');
+    } else if (sayState.listening || sayState.recording){
+      cueEl.textContent = t('say_your_turn');
+    } else {
+      startWait();
+    }
+
+    panel.querySelectorAll('[data-say-result]').forEach(btn => {
+      btn.addEventListener('click', () => answerSay(btn.dataset.sayResult));
+    });
+    const micBtn = panel.querySelector('[data-say-mic]');
+    if (micBtn) micBtn.addEventListener('click', () => {
+      if (sayState.listening){ stopSayListening(); renderFlashcards(); return; }
+      startSayListening(phrase);
+    });
+    const micToggle = panel.querySelector('[data-say-mic-toggle]');
+    if (micToggle) micToggle.addEventListener('click', () => { sayState.manual = !sayState.manual; stopSayListening(); rerenderSay(); });
+    const tools = panel.querySelector('[data-say-tools]');
+    tools.addEventListener('toggle', () => { sayState.toolsOpen = tools.open; });
+    panel.querySelector('[data-say-hear]').addEventListener('click', () => { clearSayTimers(); model(); });
+    panel.querySelector('[data-say-end]').addEventListener('click', () => { clearSayTimers(); stopSayListening(); sayState.phase = 'done'; renderFlashcards(); });
+    const recBtn = panel.querySelector('[data-say-record]');
+    if (recBtn) recBtn.addEventListener('click', () => {
+      sayState.recordError = false;
+      if (sayState.recording){
+        const handle = sayState.recording;
+        sayState.recording = null;
+        handle.stop().then(() => rerenderSay());
+        return;
+      }
+      clearSayTimers();
+      if (typeof stopSpeaking === 'function') stopSpeaking();
+      MyVoice.record(getLang(), phrase).then(handle => {
+        sayState.recording = handle;
+        rerenderSay();
+      }).catch(() => { sayState.recordError = true; rerenderSay(); });
+    });
+    const delBtn = panel.querySelector('[data-say-record-delete]');
+    if (delBtn) delBtn.addEventListener('click', () => { MyVoice.remove(getLang(), phrase).then(() => rerenderSay()); });
+  }
+
+  // Re-draws the current try without restarting its timeline or speech.
+  function rerenderSay(){
+    const panel = document.querySelector('[data-panel="flashcards"]');
+    if (!panel || flashMode !== 'say') return;
+    clearSayTimers();
+    renderSay(panel);
+  }
+
+  function startSayListening(phrase){
+    if (!SPEECH_RECOGNITION_SUPPORTED) return;
+    // Listening pauses the wait bar; the hero won't talk over the child.
+    clearSayTimers();
+    if (typeof stopSpeaking === 'function') stopSpeaking();
     const recognition = new SpeechRecognitionCtor();
     recognition.lang = getLang() === 'es' ? 'es-ES' : 'en-US';
     recognition.interimResults = false;
-    recognition.maxAlternatives = 1;
-    guidedState.activeRecognition = recognition;
-    guidedState.listening = true;
-    renderFlashcards();
-
+    recognition.maxAlternatives = 3;
+    sayState.recognition = recognition;
+    sayState.listening = true;
+    rerenderSay();
     recognition.onresult = (e) => {
-      const transcript = e.results[0][0].transcript;
-      guidedState.activeRecognition = null;
-      guidedState.listening = false;
-      guidedState.transcript = transcript;
-      guidedState.lastHeardMatched = speechMatches(transcript, card.back);
-      onHeard();
+      const alts = Array.from(e.results[0] || []).map(a => a.transcript);
+      sayState.recognition = null;
+      sayState.listening = false;
+      if (alts.some(alt => speechMatches(alt, phrase))){
+        answerSay(sayState.modeled || sayState.trial.step === 0 ? 'help' : 'own');
+        return;
+      }
+      sayState.heard = alts[0] || '';
+      rerenderSay();
     };
     recognition.onerror = (e) => {
-      guidedState.activeRecognition = null;
-      guidedState.listening = false;
-      if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'permission-denied'){
-        guidedState.manual = true;
-      }
-      renderFlashcards();
+      sayState.recognition = null;
+      sayState.listening = false;
+      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') sayState.manual = true;
+      rerenderSay();
     };
     recognition.onend = () => {
-      if (guidedState.listening){
-        guidedState.activeRecognition = null;
-        guidedState.listening = false;
-        renderFlashcards();
-      }
+      if (sayState.listening){ sayState.recognition = null; sayState.listening = false; rerenderSay(); }
     };
-    try {
-      recognition.start();
-    } catch (err){
-      guidedState.activeRecognition = null;
-      guidedState.listening = false;
-      guidedState.manual = true;
-      renderFlashcards();
-    }
+    try { recognition.start(); }
+    catch (err){ sayState.recognition = null; sayState.listening = false; sayState.manual = true; rerenderSay(); }
   }
 
-  function renderGuided(panel){
-    stopSpeaking();
-    const cards = getFlashcardsForLevel(currentContent(), flashState.level);
-    if (guidedState.level !== flashState.level){
-      guidedState.level = flashState.level;
-      resetGuided(flashState.level, cards.length);
-    }
-    if (guidedState.phase === 'drill') { renderGuidedDrill(panel, cards); return; }
-    if (guidedState.phase === 'quiz') { renderGuidedQuiz(panel, cards); return; }
-    renderGuidedDone(panel, cards);
+  function answerSay(result){
+    if (sayState.phase !== 'trial' || !sayState.trial) return;
+    clearSayTimers();
+    stopSayListening();
+    if (typeof stopSpeaking === 'function') stopSpeaking();
+    if (typeof MyVoice !== 'undefined') MyVoice.stop();
+    const trial = sayState.trial;
+    const outcome = sayState.session.answer(trial, result, SayLadder.saveEntry);
+    sayState.log.push({ key: trial.item.key, result, step: trial.step, filler: !!trial.item.filler });
+    sayState.lastAnswer = { result, outcome };
+    sayState.phase = 'feedback';
+    if (typeof trackEvent === 'function') trackEvent(meta.id, 'say_try');
+    renderFlashcards();
   }
 
-  function renderGuidedDrill(panel, cards){
-    const changeLevelBtn = `<button type="button" class="btn btn-ghost" data-flash-change-level>${t('level_change')}</button>`;
-    const card = cards[guidedState.order[guidedState.cardPos]];
-    const showManual = guidedState.manual || !SPEECH_RECOGNITION_SUPPORTED;
-
-    let matchNoteHtml = '';
-    if (guidedState.lastHeardMatched !== null){
-      matchNoteHtml = `<p class="speak-transcript">${guidedState.lastHeardMatched ? t('guided_drill_heard_match') : t('guided_drill_heard_note')} “${escapeHtml(guidedState.transcript)}”</p>`;
-    }
-
-    let controlsHtml;
-    if (showManual){
-      controlsHtml = `
-        <p class="speak-manual-note">${SPEECH_RECOGNITION_SUPPORTED ? t('guided_manual_note') : t('guided_no_mic_note')}</p>
-        <button type="button" class="btn btn-primary" data-guided-manual-rep>${t('guided_said_it_btn')}</button>
-        ${SPEECH_RECOGNITION_SUPPORTED ? `<button type="button" class="btn btn-ghost" data-speak-mic-retry>${t('speak_mic_retry_toggle')}</button>` : ''}
-      `;
-    } else if (guidedState.listening){
-      controlsHtml = `
-        <button type="button" class="mic-btn is-listening" data-guided-cancel aria-label="${t('speak_cancel_btn')}">🎤</button>
-        <p class="speak-hint">${t('speak_listening')}</p>
-      `;
-    } else {
-      controlsHtml = `
-        <button type="button" class="mic-btn" data-guided-mic aria-label="${t('speak_mic_btn')}">🎤</button>
-        <p class="speak-hint">${t('guided_tap_to_repeat')}</p>
-        <button type="button" class="btn btn-ghost" data-speak-manual-toggle>${t('speak_manual_toggle')}</button>
-      `;
-    }
-
-    const dots = Array.from({ length: guidedState.repsNeeded }, (_, i) =>
-      `<span class="rep-dot ${i < guidedState.reps ? 'done' : ''}"></span>`).join('');
+  function renderSayFeedback(panel, cards){
+    const trial = sayState.trial;
+    const card = cards[trial.cardIdx];
+    const { result, outcome } = sayState.lastAnswer;
+    const phrase = trial.item.phrase.text;
+    const icon = SAY_RESULT_ICON[result];
+    const headline = result === 'own' ? t('say_fb_own') : result === 'help' ? t('say_fb_help') : t('say_fb_notyet');
+    const strong = result === 'own' && outcome && outcome.reachedTop && !trial.item.filler;
+    const offerBreak = sayState.session.notYetStreak >= 3 && !sayState.breakOffered;
+    if (offerBreak) sayState.breakOffered = true;
 
     panel.innerHTML = `
-      <div class="flashcard-wrap">
-        <div class="flash-level-bar">${changeLevelBtn}</div>
-        ${flashModeToggleHtml('guided')}
-        <p class="guided-phase-label">${t('guided_drill_phase_label')}</p>
-        <div class="speak-quiz-card">
-          <div class="flashcard__label">${t('speak_prompt_label')}</div>
-          <div class="flashcard__text">${typeof wrapGlossaryHtml === 'function' ? wrapGlossaryHtml(card.front, getLang()) : escapeHtml(card.front)}</div>
-          <div class="guided-target-phrase" data-guided-target>${typeof wrapGlossaryHtml === 'function' ? wrapGlossaryHtml(card.back, getLang()) : escapeHtml(card.back)}</div>
-          ${speakButtonHtml()}
+      <div class="flashcard-wrap say-wrap">
+        ${sayChrome()}
+        <div class="say-card say-feedback say-feedback--${result}">
+          <div class="say-feedback__icon" aria-hidden="true">${icon}</div>
+          <p class="say-feedback__head" data-say-fb-head>${headline}</p>
+          <p class="say-phrase is-revealed say-feedback__phrase" data-say-fb-phrase>${escapeHtml(phrase)}</p>
+          ${result === 'notyet' ? `<p class="say-note">${t('say_fb_notyet_more')}</p>` : ''}
+          ${strong ? `<p class="say-strong">💪 ${t('say_fb_strong')}</p>` : ''}
+          ${card.act ? `<div class="say-do"><span class="say-do__label">${t('say_do_label')}</span> <span data-say-fb-act>${escapeHtml(card.act)}</span></div>` : ''}
         </div>
-        <div class="rep-dots">${dots}</div>
-        <p class="speak-hint">${t('guided_rep_indicator', { done: guidedState.reps, total: guidedState.repsNeeded })}</p>
-        <div class="speak-controls">${controlsHtml}</div>
-        ${matchNoteHtml}
-        <div class="flashcard-controls">
-          <span class="flashcard-counter">${t('flash_counter', { current: guidedState.cardPos + 1, total: cards.length })}</span>
-        </div>
+        ${ladderHtml(outcome.entry.mastered ? SayLadder.MAX_STEP : Math.min(outcome.entry.step, SayLadder.MAX_STEP))}
+        ${offerBreak ? `
+          <div class="say-break">
+            <p>${t('say_break_q')}</p>
+            <div class="say-actions">
+              <button type="button" class="btn btn-primary" data-say-break>${t('say_break_yes')}</button>
+              <button type="button" class="btn btn-secondary" data-say-next>${t('say_break_no')}</button>
+            </div>
+          </div>` : `<button type="button" class="btn btn-primary say-big" data-say-next>${t('say_next')}</button>`}
       </div>`;
-
-    wireSpeakButtonHighlighted(panel, [{ el: panel.querySelector('[data-guided-target]'), text: card.back }]);
     wireFlashChrome(panel);
-
-    const drillHero = typeof heroFor === 'function' ? heroFor(meta.id) : null;
-    const drillHeroName = drillHero ? (drillHero[getLang()] || drillHero.en).name : null;
-    renderHeroBuddy({
-      prompt: t('companion_drill_prompt'),
-      onTap: () => speak(card.back, drillHeroName),
-    });
-
-    const advanceRep = () => {
-      guidedState.reps += 1;
-      if (guidedState.reps >= guidedState.repsNeeded){
-        guidedState.cardPos += 1;
-        guidedState.reps = 0;
-        guidedState.lastHeardMatched = null;
-        guidedState.transcript = '';
-        if (guidedState.cardPos >= guidedState.order.length){
-          guidedState.phase = 'quiz';
-          const questionTypes = ['multiple', 'truefalse', 'written'];
-          guidedState.quizOrder = shuffledOrder(guidedState.order.length).map((orderIdx, i) => ({
-            cardIdx: guidedState.order[orderIdx],
-            type: questionTypes[i % questionTypes.length],
-          }));
-          guidedState.quizIndex = 0;
-          guidedState.quizType = null;
-        }
-      }
-      renderFlashcards();
-    };
-
-    const manualRepBtn = panel.querySelector('[data-guided-manual-rep]');
-    if (manualRepBtn) manualRepBtn.addEventListener('click', advanceRep);
-    const micBtn = panel.querySelector('[data-guided-mic]');
-    if (micBtn) micBtn.addEventListener('click', () => startGuidedListening(card, advanceRep));
-    const cancelBtn = panel.querySelector('[data-guided-cancel]');
-    if (cancelBtn) cancelBtn.addEventListener('click', () => { stopGuidedListening(); renderFlashcards(); });
-    const manualToggle = panel.querySelector('[data-speak-manual-toggle]');
-    if (manualToggle) manualToggle.addEventListener('click', () => { guidedState.manual = true; renderFlashcards(); });
-    const micRetry = panel.querySelector('[data-speak-mic-retry]');
-    if (micRetry) micRetry.addEventListener('click', () => { guidedState.manual = false; renderFlashcards(); });
-  }
-
-  function renderGuidedQuiz(panel, cards){
-    const changeLevelBtn = `<button type="button" class="btn btn-ghost" data-flash-change-level>${t('level_change')}</button>`;
-
-    if (guidedState.quizIndex >= guidedState.quizOrder.length){
-      guidedState.phase = 'done';
-      renderGuidedDone(panel, cards);
-      return;
-    }
-
-    const entry = guidedState.quizOrder[guidedState.quizIndex];
-    const cardIdx = entry.cardIdx;
-    const card = cards[cardIdx];
-    if (guidedState.quizType === null){
-      buildLearnQuestion(cards, entry);
-    }
-
-    const gotItRight = guidedState.quizChoices.some(c => c.correct && c.picked)
-      || (guidedState.quizAnswered && guidedState.lastHeardMatched)
-      || (guidedState.quizAnswered && guidedState.quizType === 'written' && guidedState.lastHeardMatched);
-    const showNext = gotItRight || guidedState.quizRevealed || guidedState.quizAnswered;
-
-    const choicesHtml = guidedState.quizChoices.map((choice, i) => {
-      let cls = 'choice-btn';
-      if (choice.picked) cls += choice.correct ? ' correct' : ' incorrect';
-      else if (choice.correct && guidedState.quizRevealed) cls += ' correct';
-      const disabled = choice.eliminated || showNext;
-      return `<button type="button" class="${cls}" data-quiz-choice="${i}" ${disabled ? 'disabled' : ''}>${escapeHtml(choice.text)}</button>`;
-    }).join('');
-
-    let feedbackHtml = '';
-    if (guidedState.quizAnswered && gotItRight){
-      feedbackHtml = `<div class="story-feedback good">${t('feedback_good_default')}</div>`;
-    } else if (guidedState.quizAnswered || (guidedState.quizWrongTries > 0 && !guidedState.quizRevealed)){
-      feedbackHtml = `<div class="story-feedback bad">${t('guided_quiz_try_again')}</div>`;
-    }
-
-    let questionBody = '';
-    if (guidedState.quizType === 'truefalse'){
-      questionBody = `
-        <p class="learn-question-prompt">${t('learn_truefalse_prompt')}</p>
-        <div class="learn-statement">${escapeHtml(guidedState.quizStatement)}</div>
-        <div class="story-choices learn-boolean-choices">
-          <button type="button" class="choice-btn ${guidedState.quizAnswered && guidedState.quizStatementCorrect ? 'correct' : ''}" data-quiz-boolean="true" ${showNext ? 'disabled' : ''}>${t('learn_true')}</button>
-          <button type="button" class="choice-btn ${guidedState.quizAnswered && !guidedState.quizStatementCorrect ? 'correct' : ''}" data-quiz-boolean="false" ${showNext ? 'disabled' : ''}>${t('learn_false')}</button>
-        </div>`;
-    } else if (guidedState.quizType === 'written'){
-      questionBody = `
-        <p class="learn-question-prompt">${t('learn_written_prompt')}</p>
-        <label class="learn-written-label" for="learn-written-answer">${t('learn_written_label')}</label>
-        <input id="learn-written-answer" class="learn-written-input" type="text" autocomplete="off" placeholder="${t('learn_written_placeholder')}" value="${escapeHtml(guidedState.transcript || '')}" ${showNext ? 'disabled' : ''}>
-        <button type="button" class="btn btn-primary" data-learn-submit ${showNext ? 'disabled' : ''}>${t('learn_check_answer')}</button>`;
-    } else {
-      questionBody = `<div class="story-choices">${choicesHtml}</div>`;
-    }
-
-    const progress = guidedState.quizOrder.length
-      ? Math.round((guidedState.quizIndex / guidedState.quizOrder.length) * 100)
-      : 0;
-    const typeKey = guidedState.quizType === 'truefalse' ? 'learn_type_truefalse' : guidedState.quizType === 'written' ? 'learn_type_written' : 'learn_type_multiple';
-
-    panel.innerHTML = `
-      <div class="flashcard-wrap">
-        <div class="flash-level-bar">${changeLevelBtn}</div>
-        ${flashModeToggleHtml('guided')}
-        <div class="learn-progress" aria-label="${t('learn_progress', { current: guidedState.quizIndex + 1, total: guidedState.quizOrder.length })}">
-          <div class="learn-progress__meta"><span>${t('guided_quiz_phase_label')}</span><strong>${t('learn_progress', { current: guidedState.quizIndex + 1, total: guidedState.quizOrder.length })}</strong></div>
-          <div class="learn-progress__track"><span style="width:${progress}%"></span></div>
-        </div>
-        <p class="guided-phase-label">${t(typeKey)}</p>
-        <div class="speak-quiz-card">
-          <div class="flashcard__label">${t('speak_prompt_label')}</div>
-          <div class="flashcard__text">${typeof wrapGlossaryHtml === 'function' ? wrapGlossaryHtml(card.front, getLang()) : escapeHtml(card.front)}</div>
-          ${speakButtonHtml()}
-        </div>
-        ${questionBody}
-        ${feedbackHtml}
-        ${guidedState.quizRevealed ? `<p class="learn-answer">${t('learn_answer_label')}: <strong>${escapeHtml(card.back)}</strong></p>` : ''}
-        <div class="flashcard-controls">
-          <span class="flashcard-counter">${t('flash_counter', { current: guidedState.quizIndex + 1, total: guidedState.quizOrder.length })}</span>
-          ${showNext ? `<button type="button" class="btn btn-primary" data-quiz-next>${t('flash_next')}</button>` : ''}
-        </div>
-      </div>`;
-
-    wireSpeakButtonHighlighted(panel, [{ el: panel.querySelector('.speak-quiz-card .flashcard__text'), text: card.front }]);
-    wireFlashChrome(panel);
-
-    if (showNext){
-      renderHeroBuddy();
-    } else if (!guidedState.quizHint){
-      renderHeroBuddy({
-        prompt: t('companion_quiz_hint_prompt'),
-        onTap: () => {
-          guidedState.quizHint = true;
-          const remainingWrong = guidedState.quizChoices.filter(c => !c.correct && !c.eliminated);
-          if (remainingWrong.length > 1) remainingWrong[0].eliminated = true;
-          renderFlashcards();
-        },
-      });
-    } else {
-      renderHeroBuddy({
-        prompt: t('companion_quiz_more_help_prompt'),
-        onTap: () => {
-          guidedState.quizRevealed = true;
-          guidedState.quizTotal += 1;
-          recordLearnResult(flashState.level, cardIdx, false);
-          guidedState.missed.push({ front: card.front, back: card.back });
-          renderFlashcards();
-        },
-      });
-    }
-
-    panel.querySelectorAll('[data-quiz-choice]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const i = Number(btn.dataset.quizChoice);
-        const choice = guidedState.quizChoices[i];
-        choice.picked = true;
-        if (choice.correct){
-          guidedState.quizCorrect += 1;
-          guidedState.quizTotal += 1;
-          recordLearnResult(flashState.level, cardIdx, guidedState.quizWrongTries === 0);
-          // Narrowing choices down by guessing wrong ones first still ends
-          // in a "correct" click -- that's not the same as knowing it, so
-          // it goes on the missed list for review just like a real miss.
-          if (guidedState.quizWrongTries > 0){
-            guidedState.missed.push({ front: card.front, back: card.back });
-          }
-        } else {
-          choice.eliminated = true;
-          guidedState.quizWrongTries += 1;
-        }
-        renderFlashcards();
-      });
-    });
-    panel.querySelectorAll('[data-quiz-boolean]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const answer = btn.dataset.quizBoolean === 'true';
-        guidedState.quizAnswered = true;
-        guidedState.lastHeardMatched = answer === guidedState.quizStatementCorrect;
-        guidedState.quizRevealed = !guidedState.lastHeardMatched;
-        guidedState.quizTotal += 1;
-        recordLearnResult(flashState.level, cardIdx, guidedState.lastHeardMatched);
-        if (guidedState.lastHeardMatched) guidedState.quizCorrect += 1;
-        else guidedState.missed.push({ front: card.front, back: card.back });
-        renderFlashcards();
-      });
-    });
-    const writtenSubmit = panel.querySelector('[data-learn-submit]');
-    if (writtenSubmit) writtenSubmit.addEventListener('click', () => {
-      const input = panel.querySelector('#learn-written-answer');
-      const answer = input ? input.value.trim() : '';
-      guidedState.transcript = answer;
-      guidedState.lastHeardMatched = typeof speechMatches === 'function' ? speechMatches(answer, card.back) : normalizeForCompare(answer) === normalizeForCompare(card.back);
-      guidedState.quizAnswered = true;
-      guidedState.quizRevealed = !guidedState.lastHeardMatched;
-      guidedState.quizTotal += 1;
-      recordLearnResult(flashState.level, cardIdx, guidedState.lastHeardMatched);
-      if (guidedState.lastHeardMatched) guidedState.quizCorrect += 1;
-      else guidedState.missed.push({ front: card.front, back: card.back });
-      renderFlashcards();
-    });
-    const nextBtn = panel.querySelector('[data-quiz-next]');
-    if (nextBtn) nextBtn.addEventListener('click', () => {
-      if (!gotItRight && !entry.requeued){
-        guidedState.quizOrder.push({ cardIdx, type: 'written', requeued: true });
-      }
-      guidedState.quizIndex += 1;
-      guidedState.quizChoices = [];
-      guidedState.quizType = null;
-      guidedState.quizStatement = '';
-      guidedState.quizStatementCorrect = false;
-      guidedState.quizAnswered = false;
-      guidedState.quizWrongTries = 0;
-      guidedState.quizHint = false;
-      guidedState.quizRevealed = false;
-      guidedState.lastHeardMatched = null;
-      guidedState.transcript = '';
-      renderFlashcards();
-    });
-  }
-
-  function renderGuidedDone(panel, cards){
     renderHeroBuddy();
-    const changeLevelBtn = `<button type="button" class="btn btn-ghost" data-flash-change-level>${t('level_change')}</button>`;
+    if (typeof playCorrectDing === 'function' && result !== 'notyet') { try { playCorrectDing(); } catch (e) {} }
+
+    // Spoken: the praise (or "listen"), the phrase as a model on a miss, and
+    // the action to do next.
+    const spoken = result === 'notyet'
+      ? [headline, phrase, card.act || ''].filter(Boolean).join(' ')
+      : [headline, card.act || ''].filter(Boolean).join(' ');
+    if (result === 'notyet' && typeof MyVoice !== 'undefined' && MyVoice.has(getLang(), phrase)){
+      speakThen(headline, () => sayModel(phrase, () => { if (card.act) speakThen(card.act, () => {}); }));
+    } else {
+      speakThen(spoken, () => {});
+    }
+
+    panel.querySelectorAll('[data-say-next]').forEach(btn => btn.addEventListener('click', () => {
+      clearSayTimers();
+      nextSayTrial();
+    }));
+    const breakBtn = panel.querySelector('[data-say-break]');
+    if (breakBtn) breakBtn.addEventListener('click', () => { clearSayTimers(); sayState.phase = 'done'; renderFlashcards(); });
+    const nextBtn = panel.querySelector('[data-say-next]');
+    if (nextBtn) nextBtn.focus({ preventScroll: true });
+  }
+
+  function renderSayDone(panel, cards){
+    renderHeroBuddy();
+    const status = SayLadder.levelStatus(meta.id, flashState.level, getLang(), cards);
+    const rows = status.map(({ phrase, entry }) => {
+      const mine = (sayState.log || []).filter(l => l.key.endsWith('|' + phrase.key) && !l.filler);
+      const today = ['own', 'help', 'notyet']
+        .map(r => { const n = mine.filter(l => l.result === r).length; return n ? `<span class="say-count">${SAY_RESULT_ICON[r]}${n}</span>` : ''; })
+        .join('');
+      return `<tr>
+        <td class="say-table__phrase">${escapeHtml(phrase.text)}</td>
+        <td class="say-table__today">${today || '—'}</td>
+        <td>${entry.tries ? ladderHtml(entry.mastered ? SayLadder.MAX_STEP : entry.step) : '—'}</td>
+        <td>${daysDotsHtml(entry)}</td>
+      </tr>`;
+    }).join('');
     panel.innerHTML = `
-      <div class="flashcard-wrap">
-        <div class="flash-level-bar">${changeLevelBtn}</div>
-        ${flashModeToggleHtml('guided')}
+      <div class="flashcard-wrap say-wrap">
+        ${sayChrome()}
         <div class="speak-summary">
           <div class="story-complete__badge">🎉</div>
-          <h2>${t('guided_done_heading')}</h2>
-          <p>${t('guided_done_body', { total: cards.length })}</p>
-          <p class="learn-spaced-note">${t('learn_spaced_note')}</p>
-          ${guidedState.quizTotal > 0 ? `<p>${t('guided_done_quiz_note', { correct: guidedState.quizCorrect, total: guidedState.quizTotal })}</p>` : ''}
-          <button type="button" class="btn btn-primary" data-guided-restart>${t('flash_restart')}</button>
+          <h2>${t('say_done_heading')}</h2>
+          <p>${t('say_done_lead')}</p>
         </div>
-        ${renderReviewSectionHtml(guidedState.missed)}
+        <div class="say-table-wrap">
+          <table class="say-table">
+            <thead><tr><th>${t('say_col_phrase')}</th><th>${t('say_col_today')}</th><th>${t('say_col_help')}</th><th>${t('say_col_days')}</th></tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+        <p class="say-note">${t('say_done_note')}</p>
+        <div class="say-actions">
+          <button type="button" class="btn btn-primary" data-say-board>${t('say_board_btn')}</button>
+          <button type="button" class="btn btn-secondary" data-say-again>${t('say_again')}</button>
+        </div>
       </div>`;
     wireFlashChrome(panel);
-    wireReviewCards(panel);
-    panel.querySelector('[data-guided-restart]').addEventListener('click', () => {
-      resetGuided(flashState.level, cards.length);
+    if (typeof maybeAutoSpeak === 'function') maybeAutoSpeak(t('say_done_heading'), 200);
+    panel.querySelector('[data-say-board]').addEventListener('click', () => { sayState.returnTo = 'done'; sayState.phase = 'board'; renderFlashcards(); });
+    panel.querySelector('[data-say-again]').addEventListener('click', () => {
+      newSaySession(cards);
+      nextSayTrial();
+    });
+  }
+
+  // One-tap phrase board (like an AAC "quick phrases" page): every phrase in
+  // this level as a big button that speaks it. Useful in real life, and for
+  // learners who answer by tapping instead of talking.
+  function renderSayBoard(panel, cards){
+    renderHeroBuddy();
+    const status = SayLadder.levelStatus(meta.id, flashState.level, getLang(), cards);
+    panel.innerHTML = `
+      <div class="flashcard-wrap say-wrap">
+        ${sayChrome()}
+        <h2>${t('say_board_heading')}</h2>
+        <p class="story-text">${t('say_board_lead')}</p>
+        <div class="say-board">
+          ${status.map(({ phrase, entry }, i) => `
+            <button type="button" class="say-board__btn${entry.mastered ? ' is-learned' : ''}" data-say-board-phrase="${i}">
+              <span class="say-board__text">${escapeHtml(phrase.text)}</span>
+              ${daysDotsHtml(entry)}
+            </button>`).join('')}
+        </div>
+        <button type="button" class="btn btn-ghost" data-say-board-back>${t('say_board_back')}</button>
+      </div>`;
+    wireFlashChrome(panel);
+    panel.querySelectorAll('[data-say-board-phrase]').forEach(btn => btn.addEventListener('click', () => {
+      clearSayTimers();
+      const phrase = status[Number(btn.dataset.sayBoardPhrase)].phrase.text;
+      panel.querySelectorAll('.say-board__btn').forEach(b => b.classList.remove('is-speaking'));
+      btn.classList.add('is-speaking');
+      sayModel(phrase, () => btn.classList.remove('is-speaking'));
+    }));
+    panel.querySelector('[data-say-board-back]').addEventListener('click', () => {
+      sayState.phase = sayState.returnTo === 'done' ? 'done' : 'intro';
       renderFlashcards();
     });
   }

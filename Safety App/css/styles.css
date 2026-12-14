@@ -1327,6 +1327,89 @@ main{max-width:1080px; margin:0 auto; padding:28px 20px 64px;}
   .mic-btn.is-listening{animation:none; box-shadow:0 0 0 6px rgba(214,120,159,.35);}
 }
 
+/* ---------- Say It practice (adaptive phrase ladder) ---------- */
+.flashcard__act{margin-top:10px; font-size:1rem; color:var(--ink-soft);}
+.say-wrap{gap:14px;}
+.say-intro{display:flex; flex-direction:column; align-items:center; gap:10px; text-align:center; width:100%; max-width:520px;}
+.say-subhead{margin:6px 0 0; font-size:1.05rem;}
+.say-today{list-style:none; margin:0; padding:0; width:100%; display:flex; flex-direction:column; gap:8px;}
+.say-today-item{display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px 16px; border-radius:var(--radius-md); background:var(--panel); border:1px solid var(--border); font-weight:700; text-align:left;}
+.say-actions{display:flex; flex-wrap:wrap; justify-content:center; gap:10px;}
+.say-big{font-size:1.15rem; padding:14px 28px;}
+.say-note{margin:0; max-width:480px; color:var(--ink-soft); font-size:.95rem; text-align:center;}
+.say-grownup{width:100%; max-width:520px; border:1px dashed var(--border); border-radius:var(--radius-md); padding:10px 14px; background:var(--panel); text-align:left;}
+.say-grownup summary{cursor:pointer; font-weight:800; color:var(--ink-soft);}
+.say-grownup[open]{display:flex; flex-direction:column; gap:10px;}
+.say-grownup p{margin:0; line-height:1.5;}
+.say-stars{display:flex; gap:6px; font-size:1.6rem; color:var(--amber, #e0a100);}
+.say-star.is-done{transform:scale(1.1);}
+.say-card{
+  width:100%; max-width:520px; border-radius:var(--radius-lg); background:var(--panel);
+  border:2px solid var(--border); box-shadow:var(--shadow); padding:22px 20px;
+  display:flex; flex-direction:column; align-items:center; gap:12px; text-align:center;
+}
+.say-situation{margin:0; font-size:1.25rem; font-weight:700; line-height:1.4;}
+.say-phrase{
+  min-height:2.4em; padding:10px 16px; border-radius:var(--radius-md); background:var(--rose-tint);
+  color:var(--rose-dark); font-size:1.5rem; font-weight:800; line-height:1.5; display:flex; flex-wrap:wrap;
+  justify-content:center; gap:.3em; width:100%;
+}
+.say-word{display:inline-block;}
+.say-word.is-hidden{width:var(--w, 4ch); border-bottom:4px solid currentColor; opacity:.55; height:1.1em;}
+.say-word.is-partial{opacity:.85;}
+.say-phrase.is-revealed .say-word{animation:say-pop .35s ease both;}
+@keyframes say-pop{from{transform:scale(.85); opacity:.4;} to{transform:none; opacity:1;}}
+.say-wait{width:100%; max-width:320px; height:10px; border-radius:999px; background:var(--border); overflow:hidden;}
+.say-wait span{display:block; height:100%; width:0; background:var(--green); border-radius:inherit; transition-property:width; transition-timing-function:linear;}
+.say-cue{margin:0; min-height:1.4em; font-weight:800; color:var(--ink-soft);}
+.say-ladder{display:flex; gap:5px; align-items:flex-end;}
+.say-rung{width:12px; border-radius:3px; background:var(--border);}
+.say-rung:nth-child(1){height:8px;} .say-rung:nth-child(2){height:12px;} .say-rung:nth-child(3){height:16px;}
+.say-rung:nth-child(4){height:20px;} .say-rung:nth-child(5){height:24px;}
+.say-rung.is-on{background:var(--green);}
+.say-answers{display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; max-width:520px;}
+.say-result-btns{display:flex; flex-direction:column; gap:10px; width:100%;}
+.say-result{width:100%; min-height:56px; font-size:1.1rem; font-weight:800; border-radius:var(--radius-md); border:2px solid var(--border); background:var(--panel); color:var(--ink); cursor:pointer;}
+.say-result--own{border-color:var(--green); background:var(--green-tint);}
+.say-result--help{border-color:var(--blue, #5b8def); background:var(--blue-tint, #e8f0ff);}
+.say-result--notyet{border-color:var(--border);}
+.say-result:hover{transform:translateY(-1px);}
+.say-mic-toggle{font-size:.9rem;}
+.say-feedback__icon{font-size:3rem; line-height:1;}
+.say-feedback__head{margin:0; font-size:1.4rem; font-weight:800;}
+.say-feedback--own{border-color:var(--green); background:linear-gradient(160deg, var(--green-tint), var(--panel) 70%);}
+.say-feedback--help{border-color:var(--blue, #5b8def);}
+.say-strong{margin:0; font-weight:800; color:var(--green);}
+.say-do{width:100%; padding:12px 14px; border-radius:var(--radius-md); background:var(--amber-tint); font-size:1.1rem; font-weight:700;}
+.say-do__label{font-weight:900;}
+.say-break{display:flex; flex-direction:column; align-items:center; gap:10px; text-align:center; padding:14px; border-radius:var(--radius-md); background:var(--panel); border:1px solid var(--border); max-width:520px;}
+.say-break p{margin:0; font-weight:700;}
+.say-days{letter-spacing:.1em; color:var(--green); font-weight:900; white-space:nowrap;}
+.say-learned{font-weight:800; white-space:nowrap;}
+.say-table-wrap{width:100%; max-width:640px; overflow-x:auto;}
+.say-table{width:100%; border-collapse:collapse; background:var(--panel); border-radius:var(--radius-md); overflow:hidden;}
+.say-table th, .say-table td{padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; vertical-align:middle;}
+.say-table th{font-size:.85rem; color:var(--ink-soft);}
+.say-table__phrase{font-weight:800;}
+.say-table__today{white-space:nowrap;}
+.say-count{display:inline-block; margin-right:6px; font-weight:800;}
+@media (max-width:520px){
+  .say-table th, .say-table td{padding:8px 6px;}
+  .say-table .say-ladder{gap:3px;} .say-table .say-rung{width:7px;}
+  .say-table__today{white-space:normal;}
+}
+.say-board{display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; width:100%; max-width:640px;}
+.say-board__btn{
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; min-height:110px;
+  padding:16px; border-radius:var(--radius-lg); border:2px solid var(--border); background:var(--panel);
+  font-size:1.2rem; font-weight:800; color:var(--ink); cursor:pointer; box-shadow:var(--shadow);
+}
+.say-board__btn.is-learned{border-color:var(--green);}
+.say-board__btn.is-speaking{border-color:var(--rose); background:var(--rose-tint);}
+@media (prefers-reduced-motion: reduce){
+  .say-phrase.is-revealed .say-word{animation:none;}
+}
+
 /* ---------- Printable worksheets ---------- */
 .worksheet-toolbar{display:flex; justify-content:space-between; gap:12px; margin-bottom:18px;}
 .worksheet-sheet{
