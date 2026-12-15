@@ -47,7 +47,7 @@ const LANGS = ['en', 'es'];
 
 // ---- load the shared song code ------------------------------------------
 const ctx = vm.createContext({ console });
-for (const f of ['js/song-tunes.js', 'js/songs-data.js', 'js/song-core.js']){
+for (const f of ['js/song-tunes.js', 'js/songs-data.js', 'js/songs-lessons.js', 'js/song-core.js']){
   vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx, { filename: f });
 }
 vm.runInContext('this.__ = { SONG_TUNES, SONG_CHORDS, SONGS, songTimeline };', ctx);

@@ -136,9 +136,10 @@ function jukeboxSvg(topicId, theme){
 /* ---- jukebox view ------------------------------------------------------------- */
 function renderJukebox(root){
   const prog = songProgress();
-  const first = SONGS[0];
+  const list = songsReady();
+  const first = list[0];
   const fm = songMeta(first.id);
-  const cards = SONGS.map((song, i) => {
+  const cards = list.map((song, i) => {
     const m = songMeta(song.id);
     const tune = SONG_TUNES[song.tune];
     const head = typeof animalHeroSvg === 'function' ? animalHeroSvg(song.id, m.theme, m.emblem, { headOnly: true }) : '';

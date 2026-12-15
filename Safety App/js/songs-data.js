@@ -70,4 +70,7 @@ const SONGS = [
   },
 ];
 
-function songFor(id){ return SONGS.find(s => s.id === id) || null; }
+// Songs whose audio is rendered (lesson songs from js/songs-lessons.js carry
+// ready: false until then).
+function songsReady(){ return SONGS.filter(s => s.ready !== false); }
+function songFor(id){ return songsReady().find(s => s.id === id) || null; }
