@@ -9,9 +9,13 @@
         glockenspiel that carries the tune in the intro/gaps/outro) and the
         TUNE (flute + soft glockenspiel on the sung melody, per language)
      3. renders them with FluidSynth + the GeneralUser GS soundfont
-     4. makes the SINGING VOICE with tools/songs/sing.py (Kokoro TTS words
-        re-pitched onto the melody, an octave below the flute by default:
-        song.voiceOctave) and mixes it over the tune into one LEAD stem
+     4. makes the SINGING VOICE and mixes it over the tune into one LEAD stem.
+        Singer per language (SINGERS below, or song.singer = { en: 'kokoro' }):
+          'chiaki'  tools/songs/sing_ds.py: the CHiAKi DiffSinger voicebank
+                    sings the notes in the melody's own octave (credit
+                    "Vocal: CHiAKi (DiffSinger)"; about 3-4 min per version)
+          'kokoro'  tools/songs/sing.py: Kokoro TTS words re-pitched onto the
+                    melody, an octave below the flute (song.voiceOctave)
      5. levels everything with ONE shared gain (so the page can mix the
         stems) and encodes audio/songs/<id>/band[-slow].mp3 and
         lead-<lang>[-slow].mp3
@@ -24,6 +28,9 @@
            (python -m pip install --target ~/.cache/kokoro/pkgs kokoro-onnx soundfile)
            plus the model in ~/.cache/kokoro/model (kokoro-v1.0.onnx,
            voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx releases).
+           CHiAKi: onnxruntime + numpy in the same package dir, and the voicebank
+           (huggingface.co/chiakic/chiaki-diffsinger) in ~/.cache/singing/chiaki/vb/Chiaki
+           (override with env CHIAKI_BANK). Never commit the voicebank.
    ========================================================================== */
 const fs = require('fs');
 const path = require('path');
@@ -284,6 +291,36 @@ function voiceJob(song, lang, timelines, dir){
 function sing(jobPath){
   execFileSync(PY, [path.join(__dirname, 'sing.py'), jobPath], { stdio: 'inherit', env: { ...process.env, PYTHONPATH: KOKORO_PKGS } });
 }
+// ---- the CHiAKi DiffSinger voice (tools/songs/sing_ds.py) ----------------------------
+const SINGERS = { en: 'chiaki', es: 'chiaki' };
+const CHIAKI_BANK = process.env.CHIAKI_BANK || path.join(HOME, '.cache/singing/chiaki/vb/Chiaki');
+const singerFor = (song, lang) => (song.singer && song.singer[lang]) || SINGERS[lang];
+// The song's timeline (the page's own songTimeline) as seconds + MIDI notes per syllable.
+function writeTimeline(song, TL, dir){
+  const res = { id: song.id, langs: {} };
+  LANGS.forEach(lang => {
+    res.langs[lang] = {};
+    ['normal', 'slow'].forEach(sp => {
+      const T = TL[sp][lang], secs = (b) => b * 60 / T.bpm;
+      res.langs[lang][sp] = {
+        bpm: T.bpm, total: secs(T.totalBeats),
+        syl: T.syl.map(s => ({ text: s.text, wordEnd: s.wordEnd, line: s.line,
+          notes: T.notes.filter(n => n.b >= s.b - 1e-6 && n.b < s.b + s.d - 1e-6).map(n => [+secs(n.b).toFixed(5), +secs(n.d).toFixed(5), n.m]) })),
+        lines: T.lines.map(l => ({ t0: secs(l.b0), t1: secs(l.b1), text: l.text, syl: l.syl })),
+      };
+    });
+  });
+  const p = path.join(dir, 'timeline.json');
+  fs.writeFileSync(p, JSON.stringify(res));
+  return p;
+}
+function singChiaki(tlPath, lang, speed, out){
+  const t = Date.now();
+  execFileSync(PY, [path.join(__dirname, 'sing_ds.py'), CHIAKI_BANK, tlPath, lang, speed, out],
+    { stdio: ['ignore', 'ignore', 'inherit'], env: { ...process.env, PYTHONPATH: KOKORO_PKGS } });
+  console.log(`  CHiAKi ${lang} ${speed}: ${((Date.now() - t) / 1000).toFixed(0)} s`);
+}
+
 // lead stem = singing voice (a little room reverb) + the flute/glockenspiel tune under it
 function mixLead(voiceWav, tuneWav, out){
   execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', voiceWav, '-i', tuneWav, '-filter_complex',
@@ -302,7 +339,15 @@ function buildSong(song){
     LANGS.forEach(l => { if (TL[sp][l].totalBeats !== TL[sp].en.totalBeats) throw new Error(`${song.id}: ${l} timeline length differs`); });
   });
   // the singer (slow + normal from the same recorded words)
-  LANGS.forEach(l => sing(voiceJob(song, l, { normal: TL.normal[l], slow: TL.slow[l] }, dir)));
+  const tlPath = writeTimeline(song, TL, dir);
+  LANGS.forEach(l => {
+    if (singerFor(song, l) === 'chiaki'){
+      if (!fs.existsSync(CHIAKI_BANK)) throw new Error('CHiAKi voicebank not found at ' + CHIAKI_BANK);
+      Object.entries(SPEEDS).forEach(([sp, suf]) => singChiaki(tlPath, l, sp, path.join(dir, `voice-${l}${suf}.wav`)));
+    } else {
+      sing(voiceJob(song, l, { normal: TL.normal[l], slow: TL.slow[l] }, dir));
+    }
+  });
   const pairs = [];
   Object.entries(SPEEDS).forEach(([sp, suf]) => {
     const T = TL[sp].en;

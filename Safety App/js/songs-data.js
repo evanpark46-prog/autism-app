@@ -28,7 +28,7 @@ const SONGS = [
   {
     id: 'stranger-safety',
     tune: 'frere-jacques',
-    v: 2,
+    v: 3,
     title: { en: 'No, Go, Tell!', es: '¡Di que no!' },
     hook: { en: 'Say NO. GO to your grown-up. TELL them.', es: 'Di que NO. VE con quien te cuida. CUÉNTASELO.' },
     tiles: { en: ['NO', 'GO', 'TELL'], es: ['NO', 'VE', 'CUENTA'] },

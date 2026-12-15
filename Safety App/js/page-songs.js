@@ -36,7 +36,7 @@ const SONG_UI = {
       'Add moves: hand up for NO, point away for GO, hands by your mouth for TELL. Movement helps the words stick.',
       'Sing it again later, in the real place: at the park, in the store, on the walk home.',
     ],
-    credit: 'Tune: traditional (public domain). New words and music arrangement: Safety Superheroes. Singing voice: made from the app’s Kokoro reading voice. Instruments: GeneralUser GS soundfont by S. Christian Collins.',
+    credit: 'Tune: traditional (public domain). New words and music arrangement: Safety Superheroes. Vocal: CHiAKi (DiffSinger). Instruments: GeneralUser GS soundfont by S. Christian Collins.',
   },
   es: {
     title: 'Rocola de Héroes', lead: '¡Canta las reglas de seguridad! Cada lección tiene su propia canción con una melodía que ya conoces.',
@@ -53,7 +53,7 @@ const SONG_UI = {
       'Agreguen movimientos: mano arriba para NO, señalar lejos para VE, manos junto a la boca para CUENTA. El movimiento ayuda a recordar.',
       'Vuelvan a cantarla después, en el lugar real: en el parque, en la tienda, de camino a casa.',
     ],
-    credit: 'Melodía: tradicional (dominio público). Letra nueva y arreglo musical: Safety Superheroes. Voz cantada: hecha con la voz de lectura Kokoro de la app. Instrumentos: soundfont GeneralUser GS de S. Christian Collins.',
+    credit: 'Melodía: tradicional (dominio público). Letra nueva y arreglo musical: Safety Superheroes. Voz cantada: CHiAKi (DiffSinger). Instrumentos: soundfont GeneralUser GS de S. Christian Collins.',
   },
 };
 const sui = (k, vars) => {
