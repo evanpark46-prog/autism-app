@@ -1380,6 +1380,43 @@ main{max-width:1080px; margin:0 auto; padding:28px 20px 64px;}
 .say-result--notyet{border-color:var(--border);}
 .say-result:hover{transform:translateY(-1px);}
 .say-mic-toggle{font-size:.9rem;}
+/* The kid's two buttons: big, few, obvious. */
+.say-kid-btns{display:grid; grid-template-columns:2fr 1fr; gap:12px; width:100%;}
+.say-kid{min-height:72px; font-size:1.35rem; font-weight:900; border-radius:var(--radius-lg); border:3px solid var(--border); background:var(--panel); color:var(--ink); cursor:pointer; box-shadow:0 4px 0 rgba(0,0,0,.12);}
+.say-kid:active{transform:translateY(3px); box-shadow:none;}
+.say-kid--said{border-color:var(--green); background:var(--green-tint);}
+.say-kid--help{border-color:var(--blue, #5b8def); background:var(--blue-tint, #e8f0ff); font-size:1.15rem;}
+.say-kid--notyet{font-size:1.05rem; color:var(--ink-soft);}
+.say-badge--repeat{background:var(--rose-tint); color:var(--rose-dark);}
+.say-adapt{margin:0; padding:8px 14px; border-radius:var(--radius-md); background:var(--blue-tint, #e8f0ff); font-weight:800; font-size:1.1rem;}
+.say-adapt.is-up{background:var(--green-tint); color:var(--ink);}
+/* Hero climb: the help level the learner can see. */
+.say-climb{width:100%; max-width:520px; display:flex; flex-direction:column; align-items:center; gap:8px;}
+.say-climb__rungs{list-style:none; margin:0; padding:0; width:100%; max-width:340px; display:flex; flex-direction:column; gap:4px;}
+.say-climb__rung{display:grid; grid-template-columns:40px 1fr; align-items:center; gap:8px; min-height:30px; padding:2px 10px 2px 4px; border-radius:10px; background:var(--panel); border:2px solid var(--border); font-size:.92rem; font-weight:700; color:var(--ink-soft);}
+.say-climb__rung:nth-child(1){margin-left:48px;} .say-climb__rung:nth-child(2){margin-left:36px;} .say-climb__rung:nth-child(3){margin-left:24px;} .say-climb__rung:nth-child(4){margin-left:12px;}
+.say-climb__rung.is-past{background:var(--green-tint); border-color:var(--green); color:var(--ink);}
+.say-climb__rung.is-here{background:var(--amber-tint); border-color:var(--amber, #e0a100); color:var(--ink); font-weight:900; font-size:1rem; min-height:42px;}
+.say-climb__hero{display:flex; justify-content:center;}
+.say-climb__hero .hero-portrait{flex:none;}
+.say-climb__rung.is-up .say-climb__hero{animation:say-climb-up .7s cubic-bezier(.3,1.5,.5,1) both;}
+.say-climb__rung.is-down .say-climb__hero{animation:say-climb-down .6s ease both;}
+.say-climb__rung.is-win .say-climb__hero{animation:say-climb-win .5s ease both;}
+@keyframes say-climb-up{from{transform:translateY(34px) scale(.9);} to{transform:none;}}
+@keyframes say-climb-down{from{transform:translateY(-30px);} to{transform:none;}}
+@keyframes say-climb-win{0%,100%{transform:none;} 40%{transform:translateY(-8px) rotate(-6deg);}}
+.say-climb__streak{display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:center;}
+.say-climb__dots{display:flex; gap:6px;}
+.say-dot{width:18px; height:18px; border-radius:50%; border:3px solid var(--amber, #e0a100); background:var(--panel);}
+.say-dot.is-on{background:var(--amber, #e0a100);}
+.say-climb__note{font-weight:800;}
+@media (prefers-reduced-motion: reduce){
+  .say-climb__rung .say-climb__hero{animation:none !important;}
+}
+@media (max-width:520px){
+  .say-kid{min-height:64px; font-size:1.15rem;}
+  .say-climb__rung{font-size:.85rem;}
+}
 .say-feedback__icon{font-size:3rem; line-height:1;}
 .say-feedback__head{margin:0; font-size:1.4rem; font-weight:800;}
 .say-feedback--own{border-color:var(--green); background:linear-gradient(160deg, var(--green-tint), var(--panel) 70%);}

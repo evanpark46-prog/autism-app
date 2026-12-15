@@ -17,9 +17,20 @@
    - Multiple exemplars: every card that shares the same `back` is one
      phrase, and its different situations take turns as the prompt.
 
+   - Repetition to a criterion (discrete-trial teaching): help fades only
+     after a STREAK of successes at the current step (3 in a row for the
+     youngest, 2 later), not after one lucky try.
+   - Massed, then expanding practice: a new phrase is said a few times back
+     to back first; after that the gap between its tries grows as the
+     learner succeeds (expanding rehearsal, Landauer & Bjork).
+   - Error correction (model-lead-test): after a "not yet" the same phrase
+     comes straight back with more help, so the next try is a success.
+
    "Adaptive" means each phrase has its own help step (0 = most help, 4 =
-   none) that moves after every try, and the number of repetitions follows
-   how the learner is doing rather than a fixed count.
+   none) and its own streak target. A miss steps the help back AND asks for
+   one more success before fading next time; a learner who gets the first
+   tries right climbs faster. So the amount of repetition follows the
+   learner instead of a fixed count.
 
    Pure logic + a little browser storage; no DOM. The UI lives in
    js/page-topic.js (renderSay*). Also loadable in Node for tests.
@@ -39,13 +50,17 @@
   //   4: nothing shown, just the situation (independent)
   const DELAYS = [0, 3, 4, 5, 6];
 
-  // Per-level session shape. Younger learners get fewer new phrases at once
-  // and more repetitions allowed per phrase.
+  // Per-level session shape (maxTries keeps a session to roughly 5-8
+  // minutes; whatever isn't finished carries over to next time). Younger
+  // learners get fewer new phrases at once,
+  // a longer success streak before help fades (climb), more back-to-back
+  // repetitions of a brand-new phrase (mass), and more tries allowed.
   const LEVEL_PLAN = [
-    { maxTargets: 2, repCap: 8, maxReviews: 3 },
-    { maxTargets: 3, repCap: 7, maxReviews: 4 },
-    { maxTargets: 3, repCap: 6, maxReviews: 4 },
+    { maxTargets: 2, repCap: 16, maxReviews: 3, climb: 3, mass: 3, maxTries: 32 },
+    { maxTargets: 3, repCap: 13, maxReviews: 4, climb: 2, mass: 2, maxTries: 36 },
+    { maxTargets: 3, repCap: 11, maxReviews: 4, climb: 2, mass: 2, maxTries: 36 },
   ];
+  const MAX_CLIMB = 4;
 
   function planFor(level){ return LEVEL_PLAN[level] || LEVEL_PLAN[2]; }
 
@@ -156,14 +171,17 @@
   function freshEntry(){
     // seen: situation variant id -> times shown. stuck: situations where the
     // learner got stuck ([{ fam, text }]), to switch away from and come back to.
-    return { step: 0, cleanDays: [], mastered: false, due: 0, interval: 0, last: 0, tries: 0, history: [], seen: {}, stuck: [] };
+    // streak: successes in a row at the current step.
+    return { step: 0, streak: 0, cleanDays: [], mastered: false, due: 0, interval: 0, last: 0, tries: 0, history: [], seen: {}, stuck: [] };
   }
 
   /* ---------- the adaptive rule ---------- */
 
   // result: 'own' (no help), 'help' (said it after the model / with help),
-  // 'notyet' (didn't say it). Returns a new entry; doesn't mutate.
-  function applyResult(entry, result, now){
+  // 'notyet' (didn't say it). need: successes in a row at a step before the
+  // help fades (default 1). Returns a new entry; doesn't mutate.
+  function applyResult(entry, result, now, need){
+    need = Math.max(1, need || 1);
     const e = Object.assign(freshEntry(), entry || {});
     e.cleanDays = (e.cleanDays || []).slice();
     e.seen = Object.assign({}, e.seen || {});
@@ -186,24 +204,30 @@
         e.step = result === 'help' ? 2 : 1;
         e.cleanDays = e.cleanDays.slice(0, result === 'help' ? DAYS_TO_MASTER - 1 : 0);
       }
-    } else if (result === 'own'){
+    } else if (result === 'own' || (result === 'help' && e.step === 0)){
+      // A success. (Step 0 is echo practice: the hero always says it first,
+      // so saying it along IS the success there.)
+      e.streak = (e.streak || 0) + 1;
       if (e.step >= MAX_STEP){
-        if (!e.cleanDays.includes(today)) e.cleanDays.push(today);
+        // A day counts toward "learned" once the phrase was said with no
+        // help, streak times in a row, that day.
+        if (e.streak >= need && !e.cleanDays.includes(today)) e.cleanDays.push(today);
         if (e.cleanDays.length >= DAYS_TO_MASTER){
           e.mastered = true;
           e.interval = 3;
           e.due = now + 3 * DAY_MS;
         }
+      } else if (e.streak >= need){
+        e.step += 1;
+        e.streak = 0;
       }
-      e.step = Math.min(MAX_STEP, e.step + 1);
-    } else if (result === 'help' && e.step === 0){
-      // Step 0 is echo practice: the hero always says it first, so saying
-      // it along is the success there and earns the first step up.
-      e.step = 1;
     } else if (result === 'notyet'){
       e.step = Math.max(0, e.step - 1);
+      e.streak = 0;
+    } else {
+      // 'help' above step 0: same support next time, streak starts over.
+      e.streak = 0;
     }
-    // Otherwise 'help' keeps the same step: same support, just sooner.
     e.history.push({ d: today, r: result, s: before });
     return e;
   }
@@ -274,6 +298,9 @@
     const targets = working.concat(reviews).map(x => ({
       key: x.key, phrase: x.phrase, entry: x.entry,
       review: x.entry.mastered, startStep: x.entry.step,
+      // extra: how many more (or fewer) successes in a row this phrase needs
+      // before help fades, adjusted after every try this session.
+      extra: 0, massLeft: x.entry.tries === 0 ? plan.mass : 0, repeatNow: false,
       readyAt: 0, trials: 0, done: false, results: [],
       pool: buildPool(cards, x.phrase), lastFam: null, famUses: {}, checkedBack: {},
     }));
@@ -282,6 +309,13 @@
       startStep: x.entry.step, trials: 0, results: [],
       pool: buildPool(cards, x.phrase), lastFam: null, famUses: {}, checkedBack: {},
     }));
+
+    // Successes in a row a phrase needs before its help fades. A learned
+    // phrase coming back for review only needs one clean try.
+    function needFor(item){
+      if (item.review) return 1;
+      return Math.max(1, Math.min(MAX_CLIMB, plan.climb + item.extra));
+    }
 
     let clock = 0;
     let fillerPos = 0;
@@ -344,10 +378,13 @@
 
     function next(){
       const open = targets.filter(t => !t.done);
-      if (!open.length) return null;
-      let item = open
-        .filter(t => t.readyAt <= clock && (t.key !== lastKey || open.length === 1))
-        .sort((a, b) => a.readyAt - b.readyAt)[0];
+      if (!open.length || clock >= plan.maxTries) return null;
+      // Back-to-back repeats are allowed on purpose: a brand-new phrase's
+      // first tries, and the retry right after a "not yet".
+      let item = open.find(t => t.repeatNow && t.key === lastKey)
+        || open
+          .filter(t => t.readyAt <= clock && (t.key !== lastKey || open.length === 1))
+          .sort((a, b) => a.readyAt - b.readyAt)[0];
       if (!item){
         const usable = fillerList.filter(f => f.key !== lastKey && f.trials < 2);
         if (usable.length){
@@ -362,7 +399,11 @@
       lastKey = item.key;
       // Fillers are known phrases: show them faded, as a quick win.
       const step = item.filler ? (item.echo ? 0 : Math.max(item.entry.step, 3)) : item.entry.step;
-      return { item, cardIdx: scenario.cardIdx, scenario, step, delay: delayFor(step), mask: maskPhrase(item.phrase.text, step) };
+      const need = item.filler ? 1 : needFor(item);
+      return {
+        item, cardIdx: scenario.cardIdx, scenario, step, delay: delayFor(step), mask: maskPhrase(item.phrase.text, step),
+        need, streak: item.filler ? 0 : Math.min(item.entry.streak || 0, need), repeat: !!item.repeatNow,
+      };
     }
 
     // Records the answer for the trial `next()` returned. `save` writes it.
@@ -395,7 +436,7 @@
         if (item.echo) return { result, entry: item.entry, done: false, scenario: sc };
         // A miss on a "known" phrase means it isn't known after all.
         if (result !== 'own'){
-          const updated = noteScenario(applyResult(item.entry, result, opts.now || Date.now()));
+          const updated = noteScenario(applyResult(item.entry, result, opts.now || Date.now(), plan.climb));
           if (save) save(item.key, updated);
           item.entry = updated;
           const idx = fillerList.indexOf(item);
@@ -405,30 +446,62 @@
         return { result, entry: item.entry, done: false, scenario: sc };
       }
 
-      const updated = noteScenario(applyResult(item.entry, result, opts.now || Date.now()));
+      const need = needFor(item);
+      const before = item.entry;
+      const updated = noteScenario(applyResult(before, result, opts.now || Date.now(), need));
       item.entry = updated;
       if (save) save(item.key, updated);
 
-      const reachedTop = result === 'own' && trial.step >= MAX_STEP;
+      const success = result === 'own' || (result === 'help' && trial.step === 0);
+      const climbed = updated.step > before.step;
+      const dropped = updated.step < before.step;
+      // Adapt the streak target for this phrase: a miss asks for one more
+      // success before the next fade; a clean start (first 3 tries right,
+      // no misses) asks for one fewer.
+      let pace = null;
+      if (!success && item.extra < 1){ item.extra += 1; pace = 'slower'; }
+      else if (success && item.extra >= 0 && plan.climb > 1 && item.results.length === 3
+        && item.results.every(r => r.r === 'own' || (r.r === 'help' && r.s === 0))){
+        item.extra -= 1; pace = 'faster';
+      }
+
+      // Done for today: said with no help at the top step, streak times in a
+      // row (or out of tries).
+      const reachedTop = result === 'own' && trial.step >= MAX_STEP && (updated.streak || 0) >= need;
       // Before calling it done for today, go back once to a situation that
       // was hard, if there is one (and tries are left).
       const pendingCheck = (updated.stuck || []).some(x => !item.checkedBack[x.fam] && x.fam !== sc.family);
+      item.repeatNow = false;
+      if (item.massLeft > 0) item.massLeft -= 1;
       if (reachedTop && pendingCheck && item.trials < plan.repCap){
         item.readyAt = clock + 2;
       } else if (reachedTop || item.trials >= plan.repCap){
         item.done = true;
+      } else if (result === 'notyet'){
+        // Error correction: straight back, with more help.
+        item.repeatNow = true;
+        item.readyAt = clock;
+      } else if (item.massLeft > 0){
+        // A brand-new phrase: say it again right away.
+        item.repeatNow = true;
+        item.readyAt = clock;
       } else {
-        // Misses come back almost right away; successes after a known phrase
-        // or two, so there's a short gap to remember across.
-        item.readyAt = clock + (result === 'notyet' ? 1 : result === 'help' ? 2 : 2);
+        // Expanding gaps: the more it's been said right today, the longer
+        // until it comes back (1, then 2, then 3 other tries in between).
+        const wins = item.results.filter(r => r.r === 'own' || (r.r === 'help' && r.s === 0)).length;
+        item.readyAt = clock + (success ? Math.min(3, 1 + Math.floor(wins / 3)) : 1);
       }
-      return { result, entry: updated, done: item.done, reachedTop, scenario: sc, switching: result === 'notyet' && item.pool.length > 1 };
+      return {
+        result, entry: updated, done: item.done, reachedTop, scenario: sc,
+        switching: result === 'notyet' && item.pool.length > 1,
+        success, climbed, dropped, pace, streak: updated.streak || 0, need: needFor(item), step: updated.step,
+      };
     }
 
     function progress(){
       const total = targets.length;
       const done = targets.filter(t => t.done).length;
-      return { total, done };
+      return { total, done, tries: clock, maxTries: plan.maxTries };
     }
 
     return {
@@ -462,7 +535,7 @@
   }
 
   root.SayLadder = {
-    MAX_STEP, DAYS_TO_MASTER, DELAYS, LEVEL_PLAN,
+    MAX_STEP, DAYS_TO_MASTER, DELAYS, LEVEL_PLAN, MAX_CLIMB,
     normalize, stripQuotes, isSayCard, groupPhrases, buildPool, maskPhrase, delayFor,
     applyResult, createSession, saveEntry, levelStatus, resetLevel, dayStamp,
   };

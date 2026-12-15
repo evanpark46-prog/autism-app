@@ -1290,6 +1290,33 @@ function initTopicPage(){
     return `<div class="say-ladder" role="img" aria-label="${t('say_ladder_label', { step: step + 1 })}" title="${t('say_ladder_label', { step: step + 1 })}">${rungs}</div>`;
   }
 
+  // The visible "hero climb": five labeled rungs (most help at the bottom),
+  // the lesson's hero standing on the current one, and streak dots showing
+  // how many more successes until the next climb. This is the adapting the
+  // learner can see: it steps down after a miss and up after a streak.
+  function climbHtml(step, streak, need, opts){
+    const o = opts || {};
+    const max = SayLadder.MAX_STEP;
+    const rungs = [];
+    for (let i = max; i >= 0; i--){
+      const here = i === step;
+      rungs.push(`<li class="say-climb__rung${i < step ? ' is-past' : ''}${here ? ' is-here' : ''}${here && o.anim ? ` is-${o.anim}` : ''}">
+        <span class="say-climb__hero" aria-hidden="true">${here ? heroPortraitHtml(meta.id, getLang(), meta.theme, 34) : ''}</span>
+        <span class="say-climb__label">${t('say_rung_' + i)}</span>
+      </li>`);
+    }
+    const left = Math.max(0, need - streak);
+    const dots = need > 1 || step >= max ? `<div class="say-climb__dots" aria-hidden="true">${Array.from({ length: need }, (_, i) => `<span class="say-dot${i < streak ? ' is-on' : ''}"></span>`).join('')}</div>` : '';
+    const note = o.mastered ? t('say_learned')
+      : left <= 0 ? ''
+      : step >= max ? (left === 1 ? t('say_streak_top_1') : t('say_streak_top', { n: left }))
+      : (left === 1 ? t('say_streak_more_1') : t('say_streak_more', { n: left }));
+    return `<div class="say-climb" role="img" aria-label="${escapeHtml(t('say_climb_title'))}: ${escapeHtml(t('say_rung_' + step))}. ${escapeHtml(note)}">
+      <ol class="say-climb__rungs">${rungs.join('')}</ol>
+      <div class="say-climb__streak">${dots}<span class="say-climb__note">${escapeHtml(note)}</span></div>
+    </div>`;
+  }
+
   function daysDotsHtml(entry){
     if (entry.mastered) return `<span class="say-learned">${t('say_learned')}</span>`;
     const n = (entry.cleanDays || []).length;
@@ -1390,6 +1417,14 @@ function initTopicPage(){
     const scenario = trial.scenario || { front: card.front, act: card.act, reason: 'rotate' };
     const badge = scenario.reason === 'switch' ? t('say_badge_new')
       : scenario.reason === 'checkback' ? t('say_badge_again') : '';
+    // Repetition the learner can see: "Again! 2 of 3" while a new phrase is
+    // said a few times in a row, "Let's try it together" right after a miss.
+    const item = trial.item;
+    const massTotal = (SayLadder.LEVEL_PLAN[flashState.level] || SayLadder.LEVEL_PLAN[2]).mass;
+    const lastRes = item.results && item.results[item.results.length - 1];
+    const repeatTag = item.filler ? ''
+      : trial.repeat && lastRes && lastRes.r === 'notyet' ? t('say_again_retry')
+      : item.massLeft > 0 ? t('say_again_mass', { i: massTotal - item.massLeft + 1, n: massTotal }) : '';
     const phrase = trial.item.phrase.text;
     const echoStep = trial.step === 0;
     const showMic = SPEECH_RECOGNITION_SUPPORTED && !sayState.manual;
@@ -1407,26 +1442,34 @@ function initTopicPage(){
         <div class="say-card${echoStep ? ' is-echo' : ''}" data-say-card>
           <div class="flashcard__label">${sayCard ? t('say_label') : t('remember_label')}</div>
           ${badge ? `<div class="say-badge say-badge--${scenario.reason}">${badge}</div>` : ''}
+          ${repeatTag ? `<div class="say-badge say-badge--repeat" data-say-repeat>${repeatTag}</div>` : ''}
           <p class="say-situation" data-say-situation>${escapeHtml(scenario.front)}</p>
           <div class="say-phrase${sayState.modeled ? ' is-revealed' : ''}" data-say-phrase>${phraseTokensHtml(trial.mask, sayState.modeled)}</div>
           <div class="say-wait" data-say-wait hidden><span data-say-wait-fill></span></div>
           <p class="say-cue" data-say-cue aria-live="polite"></p>
         </div>
-        ${ladderHtml(trial.step)}
         <div class="say-answers">
           ${showMic ? `<button type="button" class="mic-btn${sayState.listening ? ' is-listening' : ''}" data-say-mic aria-label="${sayState.listening ? t('speak_cancel_btn') : t('speak_mic_btn')}">🎤</button>
           ${sayState.listening ? `<p class="speak-hint">${t('speak_listening')}</p>` : ''}` : ''}
           ${sayState.heard ? `<p class="speak-transcript">${t('say_heard')} “${escapeHtml(sayState.heard)}” ${t('say_heard_retry')}</p>` : ''}
+          <div class="say-kid-btns">
+            <button type="button" class="btn say-kid say-kid--said" data-say-kid="said">${t('say_kid_said')}</button>
+            ${echoStep || sayState.modeled
+              ? `<button type="button" class="btn say-kid say-kid--notyet" data-say-result="notyet">${t('say_kid_notyet')}</button>`
+              : `<button type="button" class="btn say-kid say-kid--help" data-say-kid="help">${t('say_kid_help')}</button>`}
+          </div>
+        </div>
+        ${climbHtml(trial.step, trial.streak || 0, trial.need || 1)}
+        <details class="say-grownup" ${sayState.toolsOpen ? 'open' : ''} data-say-tools>
+          <summary>${t('say_grownup_tools')}</summary>
+          <p class="say-subhead">${t('say_grownup_mark')}</p>
           <div class="say-result-btns">
             ${echoStep || sayState.modeled ? '' : `<button type="button" class="btn say-result say-result--own" data-say-result="own">${t('say_btn_own')}</button>`}
             <button type="button" class="btn say-result say-result--help" data-say-result="help">${echoStep ? t('say_btn_echo') : t('say_btn_help')}</button>
             <button type="button" class="btn say-result say-result--notyet" data-say-result="notyet">${t('say_btn_notyet')}</button>
           </div>
-          ${SPEECH_RECOGNITION_SUPPORTED ? `<button type="button" class="btn btn-ghost say-mic-toggle" data-say-mic-toggle>${sayState.manual ? t('speak_mic_retry_toggle') : t('speak_manual_toggle')}</button>` : ''}
-        </div>
-        <details class="say-grownup" ${sayState.toolsOpen ? 'open' : ''} data-say-tools>
-          <summary>${t('say_grownup_tools')}</summary>
           <p class="say-note">${t('say_buttons_help')}</p>
+          ${SPEECH_RECOGNITION_SUPPORTED ? `<button type="button" class="btn btn-ghost say-mic-toggle" data-say-mic-toggle>${sayState.manual ? t('speak_mic_retry_toggle') : t('speak_manual_toggle')}</button>` : ''}
           <div class="say-actions">
             <button type="button" class="btn btn-secondary" data-say-hear>${t('say_hear_now')}</button>
             ${canRecord ? `<button type="button" class="btn btn-secondary" data-say-record>${sayState.recording ? t('say_record_stop') : t('say_record')}</button>` : ''}
@@ -1455,6 +1498,13 @@ function initTopicPage(){
       reveal();
       const ownBtn = panel.querySelector('[data-say-result="own"]');
       if (ownBtn) ownBtn.remove();
+      // Once the hero has said it, "Help me" becomes "Not yet".
+      const helpBtn = panel.querySelector('[data-say-kid="help"]');
+      if (helpBtn){
+        helpBtn.outerHTML = `<button type="button" class="btn say-kid say-kid--notyet" data-say-result="notyet">${t('say_kid_notyet')}</button>`;
+        const ny = panel.querySelector('.say-kid-btns [data-say-result="notyet"]');
+        if (ny) ny.addEventListener('click', () => answerSay('notyet'));
+      }
       cueEl.textContent = t('say_together');
       sayModel(phrase, () => { cueEl.textContent = afterCue || t('say_together'); });
     };
@@ -1491,6 +1541,15 @@ function initTopicPage(){
 
     panel.querySelectorAll('[data-say-result]').forEach(btn => {
       btn.addEventListener('click', () => answerSay(btn.dataset.sayResult));
+    });
+    // The kid's two buttons. "I said it!" counts as no help only if the hero
+    // hadn't said it yet on this try; "Help me" makes the hero say it now
+    // (the try goes on, and saying it after that counts as "with help").
+    panel.querySelectorAll('[data-say-kid]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.sayKid === 'said') answerSay(sayState.modeled || echoStep ? 'help' : 'own');
+        else { clearSayTimers(); model(t('say_your_turn')); }
+      });
     });
     const micBtn = panel.querySelector('[data-say-mic]');
     if (micBtn) micBtn.addEventListener('click', () => {
@@ -1593,6 +1652,16 @@ function initTopicPage(){
     const strong = result === 'own' && outcome && outcome.reachedTop && !trial.item.filler;
     const offerBreak = sayState.session.notYetStreak >= 3 && !sayState.breakOffered;
     if (offerBreak) sayState.breakOffered = true;
+    // What changed, in words: the visible side of the adapting.
+    const filler = !!trial.item.filler;
+    let adapt = '';
+    if (!filler && outcome){
+      if (outcome.climbed) adapt = `${t('say_fb_climbed')} ${t('say_rung_hint_' + Math.min(SayLadder.MAX_STEP, outcome.step))}`;
+      else if (outcome.dropped) adapt = t('say_fb_dropped');
+      else if (outcome.pace === 'slower') adapt = t('say_fb_slower');
+      else if (outcome.pace === 'faster') adapt = t('say_fb_faster');
+    }
+    const climbAnim = !filler && outcome ? (outcome.climbed ? 'up' : outcome.dropped ? 'down' : outcome.success ? 'win' : '') : '';
 
     panel.innerHTML = `
       <div class="flashcard-wrap say-wrap">
@@ -1602,10 +1671,12 @@ function initTopicPage(){
           <p class="say-feedback__head" data-say-fb-head>${headline}</p>
           <p class="say-phrase is-revealed say-feedback__phrase" data-say-fb-phrase>${escapeHtml(phrase)}</p>
           ${result === 'notyet' ? `<p class="say-note">${outcome && outcome.switching ? t('say_fb_notyet_new') : t('say_fb_notyet_more')}</p>` : ''}
+          ${adapt ? `<p class="say-adapt${outcome.climbed ? ' is-up' : ''}" data-say-adapt>${escapeHtml(adapt)}</p>` : ''}
           ${strong ? `<p class="say-strong">💪 ${t('say_fb_strong')}</p>` : ''}
           ${act ? `<div class="say-do"><span class="say-do__label">${t('say_do_label')}</span> <span data-say-fb-act>${escapeHtml(act)}</span></div>` : ''}
         </div>
-        ${ladderHtml(outcome.entry.mastered ? SayLadder.MAX_STEP : Math.min(outcome.entry.step, SayLadder.MAX_STEP))}
+        ${filler ? '' : climbHtml(outcome.entry.mastered ? SayLadder.MAX_STEP : Math.min(outcome.entry.step, SayLadder.MAX_STEP),
+          outcome.streak || 0, outcome.need || 1, { anim: climbAnim, mastered: outcome.entry.mastered })}
         ${offerBreak ? `
           <div class="say-break">
             <p>${t('say_break_q')}</p>
@@ -1621,13 +1692,17 @@ function initTopicPage(){
 
     // Spoken: the praise (or "listen"), the phrase as a model on a miss, and
     // the action to do next.
+    // After the feedback is spoken, the next try starts by itself (no extra
+    // tap for the child); "Next" still works to go sooner. Not when a break
+    // is being offered.
+    const autoNext = () => { if (!offerBreak) sayLater(() => nextSayTrial(), 1400); };
     const spoken = result === 'notyet'
       ? [headline, phrase, act].filter(Boolean).join(' ')
-      : [headline, act].filter(Boolean).join(' ');
+      : [headline, adapt.replace(/^[^\p{L}]+/u, ''), act].filter(Boolean).join(' ');
     if (result === 'notyet' && typeof MyVoice !== 'undefined' && MyVoice.has(getLang(), phrase)){
-      speakThen(headline, () => sayModel(phrase, () => { if (act) speakThen(act, () => {}); }));
+      speakThen(headline, () => sayModel(phrase, () => { if (act) speakThen(act, autoNext); else autoNext(); }));
     } else {
-      speakThen(spoken, () => {});
+      speakThen(spoken, autoNext);
     }
 
     panel.querySelectorAll('[data-say-next]').forEach(btn => btn.addEventListener('click', () => {
