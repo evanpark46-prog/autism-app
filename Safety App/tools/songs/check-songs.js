@@ -5,6 +5,8 @@
      name exists and draws without an error
    - titles, hooks and tiles exist in both languages; hl indexes are in range
 
+   - the singing voice can pronounce every line (skip with --no-sing)
+
    usage: node tools/songs/check-songs.js [id ...]   (no ids = all songs)    */
 const fs = require('fs');
 const path = require('path');
@@ -29,7 +31,7 @@ try {
 vm.runInContext('this.__ = { SONG_TUNES, SONGS, songTimeline, PICS: typeof SONG_PICS !== "undefined" ? SONG_PICS : {} };', ctx);
 const { SONG_TUNES, SONGS, songTimeline, PICS } = ctx.__;
 
-const want = process.argv.slice(2);
+const want = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const songs = want.length ? SONGS.filter(s => want.includes(s.id)) : SONGS;
 if (want.length && songs.length !== want.length) {
   console.log('! not found:', want.filter(id => !SONGS.some(s => s.id === id)).join(', '));
@@ -67,5 +69,12 @@ songs.forEach(song => {
   });
   if (!problems) console.log(`✓ ${song.id}${song.ready === false ? ' (no audio yet)' : ''}`);
 });
+// Can the singing voice pronounce every line? (same step the audio render
+// runs first; English words come from tools/songs/en_lexicon.py)
+if (!process.argv.includes('--no-sing') && songs.length) {
+  try {
+    require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-songs.js'), '--check', ...songs.map(s => s.id)], { stdio: 'inherit' });
+  } catch (err) { problems += 1; console.log('✗ the singer can\'t pronounce something above: fix the words, or add the word to OVERRIDES in tools/songs/en_lexicon.py'); }
+}
 console.log(problems ? `${problems} problem(s)` : `all ${songs.length} song(s) OK`);
 if (problems) process.exitCode = 1;

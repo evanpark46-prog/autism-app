@@ -7,7 +7,8 @@ Never commit the voicebank itself; only the rendered MP3s ship.
 Setup (system Python; venv python.exe files are blocked on this machine):
   python -m pip install --target ~/.cache/kokoro/pkgs onnxruntime numpy
   voicebank: huggingface.co/chiakic/chiaki-diffsinger, unzipped to ~/.cache/singing/chiaki/vb/Chiaki
-New English words need an entry in EN below (ARPAbet, one entry per sung syllable).
+English pronunciations come from tools/songs/en_lexicon.py (eSpeak, split per sung syllable;
+hand overrides there).
 
 Pipeline per phrase (one song line = one phrase), the same chain OpenUtau runs:
   linguistic-dur + dur      -> phoneme durations (fitted so every vowel starts on its note)
@@ -29,15 +30,8 @@ SR, HOP = 44100, 512
 FPS = SR / HOP
 
 # ---------------------------------------------------------------- lexicons
-# English: ARPAbet per sung syllable (lower case, as the voicebank's dsdict expects)
-EN = {
-    'some': 's ah m', 'one': 'w ah n', 'new': 'n uw', 'says': 's eh z', 'want': 'w aa n t', 'a': 'ax',
-    'treat': 't r iy t', 'no': 'n ow', 'thank': 'th ae ng k', 'you': 'y uw', 'i': 'ay', "won't": 'w ow n t',
-    'go': 'g ow', 'run': 'r ah n', 'and': 'ae n d', 'tell': 't eh l', 'my': 'm ay', 'grown': 'g r ow n',
-    'up': 'ah p', 'see': 's iy', 'pup': 'p ah p', 'ride': 'r ay d', 'when': 'w eh n', "don't": 'd ow n t',
-    'know': 'n ow', 'who': 'hh uw', 'is': 'ih z', 'say': 's ey', 'then': 'dh eh n', 'am': 'ae m',
-    'safe': 's ey f', 'su': 's uw', 'per': 'p er',
-}
+# English: tools/songs/en_lexicon.py (eSpeak -> ARPAbet, one group per sung syllable)
+from en_lexicon import lexicon_for, VOWELS as _EN_V
 EN_VOWELS = {'aa', 'ae', 'ah', 'ao', 'aw', 'ax', 'ay', 'eh', 'er', 'ey', 'ih', 'iy', 'ow', 'oy', 'uh', 'uw'}
 
 def strip_accents(s):
@@ -130,11 +124,12 @@ def build_phrase(syls, lang, gap_after, head=0.45, tail=0.35):
     pfx = lang + '/'
     syms, vowel, owner = ['SP'], [True], [-1]     # owner = syllable index whose note the phoneme belongs to
     prev = 'SP'
+    if lang == 'en':
+        lex, problems = lexicon_for(syls)
+        if problems: raise SystemExit('no English pronunciation for: ' + '; '.join(problems) + ' (add it to OVERRIDES in tools/songs/en_lexicon.py)')
     for k, s in enumerate(syls):
         if lang == 'en':
-            key = norm_en(s['text'])
-            if key not in EN: raise SystemExit(f'no EN lexicon entry for syllable "{s["text"]}" ({key})')
-            ph = EN[key].split()
+            ph = list(lex[k])
             vow = [p in EN_VOWELS for p in ph]
         else:
             ph = es_syllable(s['text'], prev)
@@ -247,6 +242,9 @@ def write_wav(path, y):
         w.writeframes((y * 32767).astype('<i2').tobytes())
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        try: stream.reconfigure(encoding='utf-8')
+        except Exception: pass
     ap = argparse.ArgumentParser()
     ap.add_argument('bank'); ap.add_argument('timeline'); ap.add_argument('lang'); ap.add_argument('speed'); ap.add_argument('out')
     ap.add_argument('--gender', type=float, default=0.0)
@@ -263,10 +261,19 @@ def main():
     ap.add_argument('--lines', default='')
     ap.add_argument('--debug', default='')
     ap.add_argument('--es-allophones', action='store_true', help='use fricative B/D/G between vowels (Spanish)')
+    ap.add_argument('--check', action='store_true', help='only check every line can be pronounced (no models, no audio)')
     opt = ap.parse_args()
     global ES_PLAIN_BDG
     ES_PLAIN_BDG = not opt.es_allophones
     tl = json.load(open(opt.timeline, encoding='utf8'))['langs'][opt.lang][opt.speed]
+    if opt.check:
+        bad = 0
+        for li, L in enumerate(tl['lines']):
+            try: build_phrase(tl['syl'][L['syl'][0]:L['syl'][1]], opt.lang, 0.0)
+            except SystemExit as e:
+                bad += 1
+                print(f'  {opt.lang} line {li + 1} {L["text"]!r}: {e}', flush=True)
+        sys.exit(1 if bad else 0)
     t0 = time.time()
     bank = Bank(opt.bank)
     print(f'loaded models in {time.time() - t0:.1f}s', flush=True)

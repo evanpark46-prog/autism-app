@@ -21,6 +21,7 @@
         lead-<lang>[-slow].mp3
 
    Usage:  node tools/songs/build-songs.js [song-id ...]   (default: all)
+           node tools/songs/build-songs.js --check [song-id ...]  (pronunciation only, no audio)
    Needs:  FluidSynth + GeneralUser-GS.sf2 in ~/.cache/fluidsynth (see
            FLUID / SF2 below; override with env FLUIDSYNTH / SOUNDFONT),
            ffmpeg on PATH, and for the voice: system Python with
@@ -314,6 +315,22 @@ function writeTimeline(song, TL, dir){
   fs.writeFileSync(p, JSON.stringify(res));
   return p;
 }
+// --check: can the singer pronounce every line? (no models, no audio)
+function checkSinging(song){
+  const dir = path.join(WORK, song.id); fs.mkdirSync(dir, { recursive: true });
+  const TL = { normal: Object.fromEntries(LANGS.map(l => [l, songTimeline(song, l, { slow: false })])) };
+  TL.slow = Object.fromEntries(LANGS.map(l => [l, songTimeline(song, l, { slow: true })]));
+  const tlPath = writeTimeline(song, TL, dir);
+  let ok = true;
+  LANGS.filter(l => singerFor(song, l) === 'chiaki').forEach(l => {
+    try {
+      execFileSync(PY, [path.join(__dirname, 'sing_ds.py'), CHIAKI_BANK, tlPath, l, 'normal', path.join(dir, 'check.wav'), '--check'],
+        { stdio: ['ignore', 'inherit', 'inherit'], env: { ...process.env, PYTHONPATH: KOKORO_PKGS } });
+    } catch (e) { ok = false; }
+  });
+  console.log(`${ok ? '✓' : '✗'} ${song.id} singing`);
+  return ok;
+}
 function singChiaki(tlPath, lang, speed, out){
   const t = Date.now();
   execFileSync(PY, [path.join(__dirname, 'sing_ds.py'), CHIAKI_BANK, tlPath, lang, speed, out],
@@ -375,5 +392,14 @@ function buildSong(song){
 
 if (!fs.existsSync(FLUID)) { console.error('FluidSynth not found at ' + FLUID); process.exit(1); }
 if (!fs.existsSync(SF2)) { console.error('Soundfont not found at ' + SF2); process.exit(1); }
-const want = process.argv.slice(2);
-SONGS.filter(s => !want.length || want.includes(s.id)).forEach(buildSong);
+const args = process.argv.slice(2);
+const CHECK = args.includes('--check');
+const want = args.filter(a => !a.startsWith('--'));
+const chosen = SONGS.filter(s => !want.length || want.includes(s.id));
+if (CHECK) {
+  const bad = chosen.filter(s => !checkSinging(s));
+  if (bad.length) { console.log(`${bad.length} song(s) can't be sung yet`); process.exitCode = 1; }
+} else {
+  // check pronunciations first so a song never stops halfway through a render
+  chosen.forEach(s => { if (!checkSinging(s)) throw new Error(`${s.id}: fix the words above first (tools/songs/en_lexicon.py OVERRIDES)`); buildSong(s); });
+}
