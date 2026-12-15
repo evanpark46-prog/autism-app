@@ -138,6 +138,109 @@
             "Even a small cut or scrape needs a grown-up to clean and cover it.",
             "Waiting quietly and watching is not the safe choice.",
             "A grown-up will take it from there once you tell them."
+          ],
+          "flashcards": [
+            {
+              "front": "Your friend is coughing hard and pointing at their throat.",
+              "back": "“Help! My friend is choking!”",
+              "act": "Yell for a grown-up right away.",
+              "say": true,
+              "alts": [
+                "At {place}, your friend grabs their throat and coughs hard.",
+                {
+                  "front": "Your friend can’t talk or cough after eating a grape.",
+                  "act": "Yell for a grown-up. This is an emergency."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "lunch",
+                  "snack time",
+                  "the party"
+                ]
+              }
+            },
+            {
+              "front": "Your friend is eating and starts coughing and coughing.",
+              "back": "“Help! My friend is choking!”",
+              "act": "Get a grown-up fast.",
+              "say": true
+            },
+            {
+              "front": "You fall and scrape your knee. It is bleeding a little.",
+              "back": "“I have a cut. Can you help?”",
+              "act": "Show your grown-up. Let them clean it and put on a bandage.",
+              "say": true,
+              "alts": [
+                "You cut your {part} on {what}."
+              ],
+              "slots": {
+                "part": [
+                  "finger",
+                  "hand"
+                ],
+                "what": [
+                  "a piece of paper",
+                  "a sharp rock",
+                  "a broken toy"
+                ]
+              }
+            },
+            {
+              "front": "You trip on the playground and see blood on your elbow.",
+              "back": "“I have a cut. Can you help?”",
+              "act": "Go to the teacher and show them.",
+              "say": true
+            },
+            {
+              "front": "Your friend falls off the swing and is crying.",
+              "back": "“Come quick! Someone is hurt!”",
+              "act": "Go get a grown-up and bring them back.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Your {who} falls down and is bleeding a little.",
+                  "act": "Get a grown-up to clean it and cover it."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "brother",
+                  "sister",
+                  "cousin"
+                ]
+              }
+            },
+            {
+              "front": "A kid at the park bumps their head and is crying.",
+              "back": "“Come quick! Someone is hurt!”",
+              "act": "Run to a grown-up and tell them.",
+              "say": true
+            },
+            {
+              "front": "You touch a hot pan by accident. Your finger hurts.",
+              "back": "“Ouch! That was hot!”",
+              "act": "Tell your grown-up. They will put cool water on it.",
+              "say": true,
+              "alts": [
+                "You touch {thing} by accident, and it hurts."
+              ],
+              "slots": {
+                "thing": [
+                  "the hot oven door",
+                  "a hot mug",
+                  "a hot light bulb",
+                  "the toaster"
+                ]
+              }
+            },
+            {
+              "front": "Hot soup spills on your hand.",
+              "back": "“Ouch! That was hot!”",
+              "act": "Tell a grown-up right away. Cool water helps.",
+              "say": true
+            }
           ]
         },
         {
@@ -277,6 +380,109 @@
             "If someone can’t talk or cough at all, get help immediately, including calling 911 if no adult is right there.",
             "Reassure the hurt person while you go get help.",
             "Stay nearby and ready to help once a grown-up arrives, in case they need something like calling for more help."
+          ],
+          "flashcards": [
+            {
+              "front": "At lunch, a classmate grabs their throat and can’t talk, cough, or breathe.",
+              "back": "“Help! Call 911! My friend can’t breathe!”",
+              "act": "Yell for help. Make sure someone calls 911.",
+              "say": true,
+              "alts": [
+                "Your friend chokes on a piece of {food} and can’t make a sound."
+              ],
+              "slots": {
+                "food": [
+                  "hot dog",
+                  "apple",
+                  "hard candy",
+                  "meat"
+                ]
+              }
+            },
+            {
+              "front": "Your friend is choking. They look scared and can’t talk at all.",
+              "back": "“Help! Call 911! My friend can’t breathe!”",
+              "act": "Yell for a grown-up and have someone call 911.",
+              "say": true
+            },
+            {
+              "front": "At recess, your friend trips and scrapes a knee. It’s bleeding a little.",
+              "back": "“I’ll be right back with a grown-up.”",
+              "act": "Run to the teacher on duty and come back with them.",
+              "say": true,
+              "alts": [
+                "Your {who} cuts their hand on {what} and starts to cry."
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "teammate",
+                  "classmate"
+                ],
+                "what": [
+                  "a sharp stick",
+                  "a metal fence"
+                ]
+              }
+            },
+            {
+              "front": "Your friend bumps their head on the slide and feels dizzy.",
+              "back": "“I’ll be right back with a grown-up.”",
+              "act": "Tell them to sit still. Get a grown-up fast.",
+              "say": true
+            },
+            {
+              "front": "A grown-up is helping your choking classmate.",
+              "back": "“What can I do to help?”",
+              "act": "Stay nearby and calm. Do what they ask, like calling 911.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "The {who} is helping someone who is hurt. You are standing close by.",
+                  "act": "Stay close and calm, and do what the grown-up asks."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "school nurse",
+                  "coach",
+                  "lifeguard",
+                  "teacher"
+                ]
+              }
+            },
+            {
+              "front": "Mom is helping Grandpa after he fell.",
+              "back": "“What can I do to help?”",
+              "act": "Stay close and calm. Get what Mom asks for.",
+              "say": true
+            },
+            {
+              "front": "You touch a hot pan, and your hand hurts.",
+              "back": "“I got burned. I need help.”",
+              "act": "Put it under cool running water and tell a grown-up.",
+              "say": true,
+              "alts": [
+                "{what} splashes on your arm.",
+                {
+                  "front": "You touch the hot part of a curling iron.",
+                  "act": "Cool it under running water. No ice. Tell a grown-up."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "Hot water from the kettle",
+                  "Hot cocoa",
+                  "Hot soup"
+                ]
+              }
+            },
+            {
+              "front": "You bump your arm on the oven door while cookies are baking.",
+              "back": "“I got burned. I need help.”",
+              "act": "Run cool water on it and tell a grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -418,6 +624,129 @@
             "If truly no adult is reachable, call 911 yourself and stay on the line with clear information, including the address.",
             "Your real job in a first-aid emergency is noticing, staying calm, and getting help fast.",
             "Giving clear, calm information helps 911 or a grown-up help faster."
+          ],
+          "flashcards": [
+            {
+              "front": "No adult is around. Your friend’s little sister can’t breathe, talk, or cough.",
+              "back": "“Someone is choking and can’t breathe.”",
+              "act": "Call 911 now. Say the address and stay on the line.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You call 911. {who} is choking and can’t make any sound.",
+                  "act": "Say the address. Stay on the line and follow directions."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Your friend",
+                  "Your little brother",
+                  "Your grandpa"
+                ]
+              }
+            },
+            {
+              "front": "The dispatcher answers, “911, what’s your emergency?” Your cousin is choking and can’t cough.",
+              "back": "“Someone is choking and can’t breathe.”",
+              "act": "Say the address. Stay on the line and follow directions.",
+              "say": true
+            },
+            {
+              "front": "Your friend’s little sibling is choking on food but can still cough and make sounds.",
+              "back": "“Keep coughing. I’m getting help.”",
+              "act": "Get an adult right away. Don’t hit their back.",
+              "say": true,
+              "alts": [
+                "At lunch, a {who} is coughing hard on a bite of food but can still talk a little."
+              ],
+              "slots": {
+                "who": [
+                  "classmate",
+                  "teammate",
+                  "friend"
+                ]
+              }
+            },
+            {
+              "front": "Your grandpa coughs hard after a bite of steak. He can still make sounds.",
+              "back": "“Keep coughing. I’m getting help.”",
+              "act": "Get another adult. Call 911 if he stops making sounds.",
+              "say": true
+            },
+            {
+              "front": "Your friend cuts their hand on a broken glass, and it’s bleeding.",
+              "back": "“Hold this cloth on it. I’ll get help.”",
+              "act": "Give them a clean cloth to press on it, then get an adult.",
+              "say": true,
+              "alts": [
+                "Your {who} scrapes their {part} badly, and it’s bleeding."
+              ],
+              "slots": {
+                "who": [
+                  "younger cousin",
+                  "teammate",
+                  "friend"
+                ],
+                "part": [
+                  "knee",
+                  "arm"
+                ]
+              }
+            },
+            {
+              "front": "A kid at the skate park cuts their leg on the ramp.",
+              "back": "“Hold this cloth on it. I’ll get help.”",
+              "act": "Give them a clean cloth to press on it. Find a staff member.",
+              "say": true
+            },
+            {
+              "front": "Your little brother touches a hot pan and cries.",
+              "back": "“Cool running water, not ice.”",
+              "act": "Hold the burn under cool running water for 10 minutes. Tell an adult.",
+              "say": true,
+              "alts": [
+                "You splash hot {what} on your hand while cooking.",
+                {
+                  "front": "Someone says, “Put ice on that burn!”",
+                  "act": "Use cool running water instead. No ice, no butter."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "water",
+                  "oil",
+                  "tea"
+                ]
+              }
+            },
+            {
+              "front": "Your friend grabs a hot curling iron by mistake and wants to put butter on it.",
+              "back": "“Cool running water, not ice.”",
+              "act": "Hold the burn under cool running water, then tell an adult.",
+              "say": true
+            },
+            {
+              "front": "Someone falls off their bike in front of you. You freeze and don’t know what to do.",
+              "back": "“Stay calm. Get help fast.”",
+              "act": "Take one slow breath. Then find an adult or call 911.",
+              "say": true,
+              "alts": [
+                "You see {what}, and your hands start shaking."
+              ],
+              "slots": {
+                "what": [
+                  "a lot of blood",
+                  "a friend fall and not get up",
+                  "someone choking at the next table"
+                ]
+              }
+            },
+            {
+              "front": "Your teammate gets hurt at practice, and everyone starts yelling.",
+              "back": "“Stay calm. Get help fast.”",
+              "act": "Take a breath. Go get the coach.",
+              "say": true
+            }
           ]
         }
       ]
@@ -619,6 +948,109 @@
             "Incluso una pequeña cortada o raspón necesita que un adulto la limpie y la cubra.",
             "Esperar en silencio y observar no es la opción segura.",
             "Un adulto se encargará una vez que le avises."
+          ],
+          "flashcards": [
+            {
+              "front": "Tu amigo tose muy fuerte y se señala la garganta.",
+              "back": "“¡Ayuda! ¡Alguien se está ahogando!”",
+              "act": "Llama a gritos a un adulto de inmediato.",
+              "say": true,
+              "alts": [
+                "{place}, tu amigo se agarra la garganta y tose muy fuerte.",
+                {
+                  "front": "Tu amigo no puede hablar ni toser después de comerse una uva.",
+                  "act": "Llama a gritos a un adulto. Es una emergencia."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "En el almuerzo",
+                  "A la hora de la merienda",
+                  "En la fiesta"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo está comiendo y empieza a toser y toser.",
+              "back": "“¡Ayuda! ¡Alguien se está ahogando!”",
+              "act": "Busca a un adulto rápido.",
+              "say": true
+            },
+            {
+              "front": "Te caes y te raspas la rodilla. Sangra un poco.",
+              "back": "“Me corté. Necesito ayuda.”",
+              "act": "Enséñale la herida a tu adulto. Deja que la limpie y le ponga una curita.",
+              "say": true,
+              "alts": [
+                "Te cortas {part} con {what}."
+              ],
+              "slots": {
+                "part": [
+                  "el dedo",
+                  "la mano"
+                ],
+                "what": [
+                  "una hoja de papel",
+                  "una piedra filosa",
+                  "un juguete roto"
+                ]
+              }
+            },
+            {
+              "front": "Te tropiezas en el patio de juegos y ves sangre en tu codo.",
+              "back": "“Me corté. Necesito ayuda.”",
+              "act": "Ve con la maestra y enséñaselo.",
+              "say": true
+            },
+            {
+              "front": "Tu amiga se cae del columpio y está llorando.",
+              "back": "“¡Vengan rápido! ¡Alguien se lastimó!”",
+              "act": "Ve a buscar a un adulto y tráelo.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "{who} se cae y sangra un poco.",
+                  "act": "Busca a un adulto para que limpie y cubra la herida."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu hermano",
+                  "Tu hermana",
+                  "Tu primo"
+                ]
+              }
+            },
+            {
+              "front": "Un niño en el parque se pega en la cabeza y está llorando.",
+              "back": "“¡Vengan rápido! ¡Alguien se lastimó!”",
+              "act": "Corre con un adulto y cuéntale.",
+              "say": true
+            },
+            {
+              "front": "Tocas una olla caliente sin querer. Te duele el dedo.",
+              "back": "“¡Ay! ¡Eso quema!”",
+              "act": "Avísale a tu adulto. Te va a poner agua fría.",
+              "say": true,
+              "alts": [
+                "Tocas {thing} sin querer, y te duele."
+              ],
+              "slots": {
+                "thing": [
+                  "la puerta caliente del horno",
+                  "una taza caliente",
+                  "un foco caliente",
+                  "el tostador"
+                ]
+              }
+            },
+            {
+              "front": "Se te cae sopa caliente en la mano.",
+              "back": "“¡Ay! ¡Eso quema!”",
+              "act": "Avísale a un adulto de inmediato. El agua fría ayuda.",
+              "say": true
+            }
           ]
         },
         {
@@ -759,6 +1191,109 @@
             "Si alguien no puede hablar ni toser en absoluto, busca ayuda de inmediato, incluyendo llamar al 911 si no hay un adulto cerca.",
             "Tranquiliza a la persona lastimada mientras vas a buscar ayuda.",
             "Cuando llegue un adulto, quédate cerca por si necesita algo, como llamar para pedir más ayuda."
+          ],
+          "flashcards": [
+            {
+              "front": "En el almuerzo, un compañero se agarra la garganta y no puede hablar, toser ni respirar.",
+              "back": "“¡Ayuda! ¡Llamen al 911! ¡No puede respirar!”",
+              "act": "Pide ayuda a gritos. Asegúrate de que alguien llame al 911.",
+              "say": true,
+              "alts": [
+                "Tu amigo se ahoga con un pedazo de {food} y no puede hacer ningún sonido."
+              ],
+              "slots": {
+                "food": [
+                  "salchicha",
+                  "manzana",
+                  "dulce duro",
+                  "carne"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo se está ahogando. Se ve asustado y no puede hablar nada.",
+              "back": "“¡Ayuda! ¡Llamen al 911! ¡No puede respirar!”",
+              "act": "Llama a gritos a un adulto y pide que alguien llame al 911.",
+              "say": true
+            },
+            {
+              "front": "En el recreo, tu amigo se tropieza y se raspa la rodilla. Sangra un poco.",
+              "back": "“Ya vuelvo con un adulto.”",
+              "act": "Corre con el maestro de turno y regresa con él.",
+              "say": true,
+              "alts": [
+                "{who} se corta la mano con {what} y empieza a llorar."
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu compañera de equipo",
+                  "Tu compañero de clase"
+                ],
+                "what": [
+                  "una rama filosa",
+                  "una cerca de metal"
+                ]
+              }
+            },
+            {
+              "front": "Tu amiga se pega en la cabeza con la resbaladilla y se siente mareada.",
+              "back": "“Ya vuelvo con un adulto.”",
+              "act": "Dile que se quede sentada sin moverse. Busca a un adulto rápido.",
+              "say": true
+            },
+            {
+              "front": "Un adulto está ayudando a tu compañero que se está ahogando.",
+              "back": "“¿Qué puedo hacer para ayudar?”",
+              "act": "Quédate cerca y con calma. Haz lo que te pida, como llamar al 911.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "{who} está ayudando a alguien que se lastimó. Tú estás cerca.",
+                  "act": "Quédate cerca y con calma, y haz lo que te pida el adulto."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "La enfermera de la escuela",
+                  "El entrenador",
+                  "La salvavidas",
+                  "El maestro"
+                ]
+              }
+            },
+            {
+              "front": "Mamá está ayudando al abuelo, que se cayó.",
+              "back": "“¿Qué puedo hacer para ayudar?”",
+              "act": "Quédate cerca y con calma. Trae lo que mamá te pida.",
+              "say": true
+            },
+            {
+              "front": "Tocas una sartén caliente y te duele la mano.",
+              "back": "“Me quemé. Necesito ayuda.”",
+              "act": "Pon la quemadura bajo el agua fría de la llave y avísale a un adulto.",
+              "say": true,
+              "alts": [
+                "Te salpica {what} en el brazo.",
+                {
+                  "front": "Tocas la parte caliente de un rizador de pelo.",
+                  "act": "Enfría la quemadura con agua fría de la llave. Sin hielo. Avísale a un adulto."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "agua caliente de la tetera",
+                  "chocolate caliente",
+                  "sopa caliente"
+                ]
+              }
+            },
+            {
+              "front": "Te pegas en el brazo con la puerta del horno mientras se hornean galletas.",
+              "back": "“Me quemé. Necesito ayuda.”",
+              "act": "Ponle agua fría de la llave y avísale a un adulto.",
+              "say": true
+            }
           ]
         },
         {
@@ -900,6 +1435,129 @@
             "Si de verdad no hay ningún adulto disponible, llama tú al 911 y quédate en la línea con información clara, incluyendo la dirección.",
             "Tu verdadero trabajo en una emergencia de primeros auxilios es notar, mantener la calma y buscar ayuda rápido.",
             "Dar información clara y calmada ayuda a que el 911 o un adulto ayuden más rápido."
+          ],
+          "flashcards": [
+            {
+              "front": "No hay ningún adulto cerca. La hermanita de tu amigo no puede respirar, hablar ni toser.",
+              "back": "“Alguien se está ahogando y no puede respirar.”",
+              "act": "Llama al 911 ya. Di la dirección y no cuelgues.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Llamas al 911. {who} se está ahogando y no puede hacer ningún sonido.",
+                  "act": "Di la dirección. No cuelgues y sigue las instrucciones."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu hermanito",
+                  "Tu abuelo"
+                ]
+              }
+            },
+            {
+              "front": "El operador contesta: “911, ¿cuál es su emergencia?” Tu primo se está ahogando y no puede toser.",
+              "back": "“Alguien se está ahogando y no puede respirar.”",
+              "act": "Di la dirección. No cuelgues y sigue las instrucciones.",
+              "say": true
+            },
+            {
+              "front": "El hermanito de tu amigo se está ahogando con comida, pero todavía puede toser y hacer sonidos.",
+              "back": "“Sigue tosiendo. Voy por ayuda.”",
+              "act": "Busca a un adulto de inmediato. No le pegues en la espalda.",
+              "say": true,
+              "alts": [
+                "En el almuerzo, {who} tose fuerte con un bocado de comida, pero todavía puede hablar un poco."
+              ],
+              "slots": {
+                "who": [
+                  "un compañero de clase",
+                  "una compañera de equipo",
+                  "tu amigo"
+                ]
+              }
+            },
+            {
+              "front": "Tu abuelo tose fuerte después de un bocado de carne. Todavía puede hacer sonidos.",
+              "back": "“Sigue tosiendo. Voy por ayuda.”",
+              "act": "Busca a otro adulto. Llama al 911 si deja de hacer sonidos.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo se corta la mano con un vaso roto, y le está sangrando.",
+              "back": "“Aprieta este trapo en la herida. Voy por ayuda.”",
+              "act": "Dale un trapo limpio para que lo apriete en la herida y busca a un adulto.",
+              "say": true,
+              "alts": [
+                "{who} se raspa mucho {part}, y le está sangrando."
+              ],
+              "slots": {
+                "who": [
+                  "Tu primo menor",
+                  "Tu compañera de equipo",
+                  "Tu amigo"
+                ],
+                "part": [
+                  "la rodilla",
+                  "el brazo"
+                ]
+              }
+            },
+            {
+              "front": "Un muchacho en el parque de patinetas se corta la pierna con la rampa.",
+              "back": "“Aprieta este trapo en la herida. Voy por ayuda.”",
+              "act": "Dale un trapo limpio para que lo apriete. Busca a alguien del personal.",
+              "say": true
+            },
+            {
+              "front": "Tu hermanito toca una sartén caliente y llora.",
+              "back": "“Agua fría de la llave, no hielo.”",
+              "act": "Pon la quemadura bajo el agua fría de la llave por 10 minutos. Avísale a un adulto.",
+              "say": true,
+              "alts": [
+                "Mientras cocinas, te salpica {what} en la mano.",
+                {
+                  "front": "Alguien dice: “¡Ponle hielo a esa quemadura!”",
+                  "act": "Usa agua fría de la llave. Nada de hielo ni mantequilla."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "agua caliente",
+                  "aceite caliente",
+                  "té caliente"
+                ]
+              }
+            },
+            {
+              "front": "Tu amiga agarra un rizador de pelo caliente sin querer y quiere ponerse mantequilla en la quemadura.",
+              "back": "“Agua fría de la llave, no hielo.”",
+              "act": "Pon la quemadura bajo el agua fría de la llave y avísale a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Alguien se cae de la bici frente a ti. Te paralizas y no sabes qué hacer.",
+              "back": "“Mantén la calma. Busca ayuda rápido.”",
+              "act": "Respira una vez despacio. Luego busca a un adulto o llama al 911.",
+              "say": true,
+              "alts": [
+                "Ves {what}, y te empiezan a temblar las manos."
+              ],
+              "slots": {
+                "what": [
+                  "mucha sangre",
+                  "que tu amigo se cae y no se levanta",
+                  "que alguien se ahoga en la mesa de al lado"
+                ]
+              }
+            },
+            {
+              "front": "Tu compañero de equipo se lastima en la práctica y todos empiezan a gritar.",
+              "back": "“Mantén la calma. Busca ayuda rápido.”",
+              "act": "Respira hondo. Ve a buscar al entrenador.",
+              "say": true
+            }
           ]
         }
       ]

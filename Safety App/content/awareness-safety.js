@@ -160,6 +160,104 @@
             "It’s okay to enjoy a toy or game, just not while you’re supposed to be watching for traffic.",
             "Paying attention helps you notice things before they become a problem.",
             "The habit of paying attention applies anywhere vehicles are moving, not just parking lots."
+          ],
+          "flashcards": [
+            {
+              "front": "You are walking in a parking lot and looking at your toy.",
+              "back": "“Look up! Look around!”",
+              "act": "Put it away and hold your grown-up’s hand.",
+              "say": true,
+              "alts": [
+                "You are walking {place} and looking at {thing}."
+              ],
+              "slots": {
+                "place": [
+                  "on the sidewalk",
+                  "near the street",
+                  "by the gas pumps"
+                ],
+                "thing": [
+                  "your toy",
+                  "a tablet",
+                  "a book"
+                ]
+              }
+            },
+            {
+              "front": "You are getting out of the car at the store, and you are still watching a show.",
+              "back": "“Look up! Look around!”",
+              "act": "Put it away, look around, and hold your grown-up’s hand.",
+              "say": true
+            },
+            {
+              "front": "You need to cross the parking lot with your grown-up.",
+              "back": "“Can I hold your hand?”",
+              "act": "Hold hands and look both ways.",
+              "say": true,
+              "alts": [
+                "You need to cross {where} with your grown-up."
+              ],
+              "slots": {
+                "where": [
+                  "the street",
+                  "the school pickup line",
+                  "the crosswalk"
+                ]
+              }
+            },
+            {
+              "front": "Cars are driving by fast near the sidewalk.",
+              "back": "“Can I hold your hand?”",
+              "act": "Hold hands and walk on the side away from the cars.",
+              "say": true
+            },
+            {
+              "front": "In the parking lot, a car is backing up.",
+              "back": "“I’ll wait for it to pass.”",
+              "act": "Stand still next to your grown-up until it’s gone.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You hear {thing} behind you on the sidewalk.",
+                  "act": "Step to the side and let it pass."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a bike bell",
+                  "a scooter",
+                  "a skateboard"
+                ]
+              }
+            },
+            {
+              "front": "A truck is turning in front of you.",
+              "back": "“I’ll wait for it to pass.”",
+              "act": "Stand still next to your grown-up until it’s gone.",
+              "say": true
+            },
+            {
+              "front": "A big dog is loose and barking near you.",
+              "back": "“Something feels wrong.”",
+              "act": "Stay close to your grown-up and tell them.",
+              "say": true,
+              "alts": [
+                "{thing}, and you get an uh-oh feeling."
+              ],
+              "slots": {
+                "thing": [
+                  "A person is yelling loudly near you",
+                  "You hear a loud crash",
+                  "Someone you don’t know keeps watching you"
+                ]
+              }
+            },
+            {
+              "front": "You get an uh-oh feeling in your tummy at the park.",
+              "back": "“Something feels wrong.”",
+              "act": "Go to your grown-up and tell them.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +412,110 @@
             "Being aware means noticing people, vehicles, and things around you, not just what’s right in front of you.",
             "A few seconds of attention can help you avoid a lot of trouble.",
             "Hazards can approach from any direction, not just from straight ahead."
+          ],
+          "flashcards": [
+            {
+              "front": "You are walking home from school with both earbuds in.",
+              "back": "“One earbud out so I can hear.”",
+              "act": "Keep the volume low and listen for cars and bikes.",
+              "say": true,
+              "alts": [
+                "You are {doing} with both earbuds in."
+              ],
+              "slots": {
+                "doing": [
+                  "crossing a parking lot",
+                  "waiting for the bus",
+                  "walking your dog",
+                  "riding your skateboard"
+                ]
+              }
+            },
+            {
+              "front": "You’re about to cross the street, and your music is loud.",
+              "back": "“One earbud out so I can hear.”",
+              "act": "Take one earbud out, then look and listen before you cross.",
+              "say": true
+            },
+            {
+              "front": "You keep looking at your screen and almost bump into someone.",
+              "back": "“I put my phone away while I walk.”",
+              "act": "Put the phone away and watch where you’re going.",
+              "say": true,
+              "alts": [
+                "You are {doing} while you walk {where}."
+              ],
+              "slots": {
+                "doing": [
+                  "playing a game",
+                  "watching a video",
+                  "texting a friend"
+                ],
+                "where": [
+                  "to the park",
+                  "across the parking lot",
+                  "through the store"
+                ]
+              }
+            },
+            {
+              "front": "Your friend sends you a funny video while you’re walking to the bus stop.",
+              "back": "“I put my phone away while I walk.”",
+              "act": "Watch it after you stop walking.",
+              "say": true
+            },
+            {
+              "front": "You get to a corner and want to cross the street.",
+              "back": "“Look left, right, and left again.”",
+              "act": "Cross when no cars are coming, at the crosswalk if there is one.",
+              "say": true,
+              "alts": [
+                "You need to cross {where} on your way {to}."
+              ],
+              "slots": {
+                "where": [
+                  "the street",
+                  "a parking lot",
+                  "the school driveway"
+                ],
+                "to": [
+                  "home",
+                  "to the park",
+                  "to the library"
+                ]
+              }
+            },
+            {
+              "front": "The walk sign turns on at the crosswalk.",
+              "back": "“Look left, right, and left again.”",
+              "act": "Look anyway, then cross while the sign says walk.",
+              "say": true
+            },
+            {
+              "front": "On your walk home, a car slows down next to you two times. A neighbor you know is outside.",
+              "back": "“I have an uh-oh feeling. Can I stay with you?”",
+              "act": "Stay with the neighbor, near other people, and tell your family.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "{thing}. A grown-up you know is nearby.",
+                  "act": "Stay with the grown-up you know, and tell your family later."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "A person keeps following close behind you",
+                  "Someone at the bus stop keeps staring at you",
+                  "A big dog is loose on your street"
+                ]
+              }
+            },
+            {
+              "front": "Someone at the park keeps asking you questions, and it feels wrong. Your friend’s mom is close by.",
+              "back": "“I have an uh-oh feeling. Can I stay with you?”",
+              "act": "Stay with your friend’s mom and tell her what happened.",
+              "say": true
+            }
           ]
         },
         {
@@ -476,6 +678,126 @@
             "Building this habit before anything goes wrong means you’re prepared if something does.",
             "Awareness isn’t about expecting bad things — it’s a steady habit that helps in any situation.",
             "This habit works best when built ahead of time, not only once you already feel unsafe."
+          ],
+          "flashcards": [
+            {
+              "front": "You and your friends walk into a huge mall you’ve never been to.",
+              "back": "“Let’s remember where we came in.”",
+              "act": "Notice a landmark by the entrance, like a fountain or a big sign.",
+              "say": true,
+              "alts": [
+                "You and your friends arrive at {place}."
+              ],
+              "slots": {
+                "place": [
+                  "a stadium",
+                  "an amusement park",
+                  "a big museum",
+                  "a concert"
+                ]
+              }
+            },
+            {
+              "front": "Your family parks in a giant parking garage.",
+              "back": "“Let’s remember where we came in.”",
+              "act": "Notice the floor number and a sign near the car.",
+              "say": true
+            },
+            {
+              "front": "Nobody in your group remembers which entrance you came in.",
+              "back": "“Let’s find a map or ask staff.”",
+              "act": "Find a directory map, or ask someone who works there.",
+              "say": true,
+              "alts": [
+                "Your group can’t remember the way back to {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "the entrance",
+                  "the car",
+                  "the bus stop",
+                  "the food court"
+                ]
+              }
+            },
+            {
+              "front": "Your phone is dead, and you’re not sure where you are in the building.",
+              "back": "“Let’s find a map or ask staff.”",
+              "act": "Find a directory map, or ask someone who works there.",
+              "say": true
+            },
+            {
+              "front": "You walk into a movie theater for the first time.",
+              "back": "“Where is the closest exit?”",
+              "act": "Look for the exit signs and notice where they are.",
+              "say": true,
+              "alts": [
+                "You walk into {place} for the first time."
+              ],
+              "slots": {
+                "place": [
+                  "a concert hall",
+                  "a big restaurant",
+                  "a new gym",
+                  "a hotel"
+                ]
+              }
+            },
+            {
+              "front": "Your class arrives at a big event center for a school trip.",
+              "back": "“Where is the closest exit?”",
+              "act": "Look for the exit signs and notice where they are.",
+              "say": true
+            },
+            {
+              "front": "Your phone buzzes while you’re crossing the street.",
+              "back": "“I’ll check my phone once I stop walking.”",
+              "act": "Cross first. Then step to the side, stop, and look.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Your phone buzzes while you {doing}.",
+                  "act": "Step to the side, stop, then look."
+                }
+              ],
+              "slots": {
+                "doing": [
+                  "walk through a parking garage",
+                  "walk down a busy sidewalk",
+                  "get off the bus",
+                  "walk through the train station"
+                ]
+              }
+            },
+            {
+              "front": "A friend texts you a long message while you’re walking to practice.",
+              "back": "“I’ll check my phone once I stop walking.”",
+              "act": "Reply when you get there, or stop in a safe spot first.",
+              "say": true
+            },
+            {
+              "front": "A car slows down and follows you while you walk alone.",
+              "back": "“I trust my uh-oh feeling. I’ll move toward people.”",
+              "act": "Walk to a busy, well-lit place, like a store, and tell someone.",
+              "say": true,
+              "alts": [
+                "{thing}, and you get an uh-oh feeling."
+              ],
+              "slots": {
+                "thing": [
+                  "A person keeps watching you at the bus stop",
+                  "Someone follows your group through the mall",
+                  "The street ahead is dark and empty",
+                  "Someone keeps sitting closer to you on the train"
+                ]
+              }
+            },
+            {
+              "front": "You’re in an empty parking garage, and someone is standing near your car.",
+              "back": "“I trust my uh-oh feeling. I’ll move toward people.”",
+              "act": "Go back to where people are and ask a worker for help.",
+              "say": true
+            }
           ]
         }
       ]
@@ -699,6 +1021,104 @@
             "Está bien disfrutar un juguete o un juego, pero no cuando tienes que fijarte en el tráfico.",
             "Prestar atención te ayuda a notar cosas antes de que se conviertan en un problema.",
             "El hábito de prestar atención aplica en cualquier lugar con vehículos en movimiento, no solo estacionamientos."
+          ],
+          "flashcards": [
+            {
+              "front": "Vas caminando por un estacionamiento y mirando tu juguete.",
+              "back": "“¡Levanta la vista! ¡Mira alrededor!”",
+              "act": "Guarda eso y dale la mano a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Vas caminando {place} y mirando {thing}."
+              ],
+              "slots": {
+                "place": [
+                  "por la acera",
+                  "cerca de la calle",
+                  "junto a las bombas de gasolina"
+                ],
+                "thing": [
+                  "tu juguete",
+                  "una tableta",
+                  "un libro"
+                ]
+              }
+            },
+            {
+              "front": "Te bajas del carro en la tienda y todavía estás viendo un programa.",
+              "back": "“¡Levanta la vista! ¡Mira alrededor!”",
+              "act": "Guarda eso, mira alrededor y dale la mano a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Tienes que cruzar el estacionamiento con tu mamá o tu papá.",
+              "back": "“¿Me das la mano?”",
+              "act": "Tómense de la mano y miren a los dos lados.",
+              "say": true,
+              "alts": [
+                "Tienes que cruzar {where} con tu mamá o tu papá."
+              ],
+              "slots": {
+                "where": [
+                  "la calle",
+                  "la fila de carros de la escuela",
+                  "el paso peatonal"
+                ]
+              }
+            },
+            {
+              "front": "Pasan carros rápido cerca de la acera.",
+              "back": "“¿Me das la mano?”",
+              "act": "Tómense de la mano y camina del lado más lejos de los carros.",
+              "say": true
+            },
+            {
+              "front": "En el estacionamiento, un carro va de reversa.",
+              "back": "“Espero a que pase.”",
+              "act": "No te muevas y quédate junto a tu mamá o tu papá hasta que se vaya.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Oyes {thing} detrás de ti en la acera.",
+                  "act": "Hazte a un lado y deja que pase."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "el timbre de una bicicleta",
+                  "un scooter",
+                  "una patineta"
+                ]
+              }
+            },
+            {
+              "front": "Un camión está dando vuelta frente a ti.",
+              "back": "“Espero a que pase.”",
+              "act": "No te muevas y quédate junto a tu mamá o tu papá hasta que se vaya.",
+              "say": true
+            },
+            {
+              "front": "Un perro grande anda suelto y ladrando cerca de ti.",
+              "back": "“Algo no se siente bien.”",
+              "act": "Quédate cerca de tu mamá o tu papá y cuéntale.",
+              "say": true,
+              "alts": [
+                "{thing}, y sientes que algo anda mal."
+              ],
+              "slots": {
+                "thing": [
+                  "Una persona está gritando fuerte cerca de ti",
+                  "Oyes un golpe muy fuerte",
+                  "Alguien que no conoces te sigue mirando"
+                ]
+              }
+            },
+            {
+              "front": "En el parque sientes algo raro en la pancita, como un “uh-oh”.",
+              "back": "“Algo no se siente bien.”",
+              "act": "Ve con tu mamá o tu papá y cuéntale.",
+              "say": true
+            }
           ]
         },
         {
@@ -853,6 +1273,110 @@
             "Prestar atención significa notar personas, vehículos y cosas a tu alrededor, no solo lo que está justo frente a ti.",
             "Unos segundos de atención pueden ayudarte a evitar muchos problemas.",
             "Los peligros pueden acercarse desde cualquier dirección, no solo desde adelante."
+          ],
+          "flashcards": [
+            {
+              "front": "Vas caminando a casa desde la escuela con los dos audífonos puestos.",
+              "back": "“Me quito un audífono para poder oír.”",
+              "act": "Baja el volumen y pon atención a los carros y las bicicletas.",
+              "say": true,
+              "alts": [
+                "Estás {doing} con los dos audífonos puestos."
+              ],
+              "slots": {
+                "doing": [
+                  "cruzando un estacionamiento",
+                  "esperando el autobús",
+                  "paseando a tu perro",
+                  "andando en patineta"
+                ]
+              }
+            },
+            {
+              "front": "Estás por cruzar la calle y tu música está muy fuerte.",
+              "back": "“Me quito un audífono para poder oír.”",
+              "act": "Quítate un audífono, y luego mira y escucha antes de cruzar.",
+              "say": true
+            },
+            {
+              "front": "Sigues viendo tu pantalla y casi chocas con alguien.",
+              "back": "“Guardo el teléfono mientras camino.”",
+              "act": "Guarda el teléfono y fíjate por dónde caminas.",
+              "say": true,
+              "alts": [
+                "Estás {doing} mientras caminas {where}."
+              ],
+              "slots": {
+                "doing": [
+                  "jugando un juego",
+                  "viendo un video",
+                  "mandando mensajes"
+                ],
+                "where": [
+                  "al parque",
+                  "por el estacionamiento",
+                  "por la tienda"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo te manda un video chistoso mientras caminas a la parada del autobús.",
+              "back": "“Guardo el teléfono mientras camino.”",
+              "act": "Velo cuando dejes de caminar.",
+              "say": true
+            },
+            {
+              "front": "Llegas a una esquina y quieres cruzar la calle.",
+              "back": "“Miro a la izquierda, a la derecha y otra vez a la izquierda.”",
+              "act": "Cruza cuando no venga ningún carro, por el paso peatonal si hay uno.",
+              "say": true,
+              "alts": [
+                "Tienes que cruzar {where} de camino {to}."
+              ],
+              "slots": {
+                "where": [
+                  "la calle",
+                  "un estacionamiento",
+                  "la entrada de la escuela"
+                ],
+                "to": [
+                  "a casa",
+                  "al parque",
+                  "a la biblioteca"
+                ]
+              }
+            },
+            {
+              "front": "Se prende la señal para cruzar en el paso peatonal.",
+              "back": "“Miro a la izquierda, a la derecha y otra vez a la izquierda.”",
+              "act": "Mira de todos modos y cruza mientras la señal lo permita.",
+              "say": true
+            },
+            {
+              "front": "De camino a casa, un carro pasa despacio junto a ti dos veces. Una vecina que conoces está afuera.",
+              "back": "“Tengo un mal presentimiento. ¿Me puedo quedar con usted?”",
+              "act": "Quédate con la vecina, cerca de otras personas, y cuéntale a tu familia.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "{thing}. Ves a un adulto que conoces.",
+                  "act": "Quédate con el adulto que conoces y luego cuéntale a tu familia."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "Una persona te viene siguiendo muy de cerca",
+                  "Alguien en la parada del autobús no deja de mirarte",
+                  "Un perro grande anda suelto en tu calle"
+                ]
+              }
+            },
+            {
+              "front": "Alguien en el parque te sigue haciendo preguntas y algo no te gusta. La mamá de tu amigo está cerca.",
+              "back": "“Tengo un mal presentimiento. ¿Me puedo quedar con usted?”",
+              "act": "Quédate con la mamá de tu amigo y cuéntale lo que pasó.",
+              "say": true
+            }
           ]
         },
         {
@@ -1015,6 +1539,126 @@
             "Desarrollar este hábito antes de que algo salga mal significa que estás preparado si algo pasa.",
             "Prestar atención no se trata de esperar cosas malas — es un hábito constante que ayuda en cualquier situación.",
             "Este hábito funciona mejor cuando se desarrolla con anticipación, no solo cuando ya te sientes inseguro."
+          ],
+          "flashcards": [
+            {
+              "front": "Tú y tus amigos entran a un centro comercial enorme donde nunca han estado.",
+              "back": "“Recordemos por dónde entramos.”",
+              "act": "Fíjate en algo cerca de la entrada, como una fuente o un letrero grande.",
+              "say": true,
+              "alts": [
+                "Tú y tus amigos llegan a {place}."
+              ],
+              "slots": {
+                "place": [
+                  "un estadio",
+                  "un parque de diversiones",
+                  "un museo grande",
+                  "un concierto"
+                ]
+              }
+            },
+            {
+              "front": "Tu familia se estaciona en un estacionamiento enorme de varios pisos.",
+              "back": "“Recordemos por dónde entramos.”",
+              "act": "Fíjate en el número del piso y en un letrero cerca del carro.",
+              "say": true
+            },
+            {
+              "front": "Nadie en tu grupo recuerda por cuál entrada llegaron.",
+              "back": "“Busquemos un mapa o preguntemos al personal.”",
+              "act": "Busca un mapa del lugar o pregúntale a alguien que trabaje ahí.",
+              "say": true,
+              "alts": [
+                "Tu grupo no recuerda cómo regresar {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "a la entrada",
+                  "al carro",
+                  "a la parada del autobús",
+                  "al área de comida"
+                ]
+              }
+            },
+            {
+              "front": "Tu teléfono no tiene batería y no sabes bien en qué parte del edificio estás.",
+              "back": "“Busquemos un mapa o preguntemos al personal.”",
+              "act": "Busca un mapa del lugar o pregúntale a alguien que trabaje ahí.",
+              "say": true
+            },
+            {
+              "front": "Entras a un cine por primera vez.",
+              "back": "“¿Dónde está la salida más cercana?”",
+              "act": "Busca los letreros de salida y fíjate dónde están.",
+              "say": true,
+              "alts": [
+                "Entras a {place} por primera vez."
+              ],
+              "slots": {
+                "place": [
+                  "una sala de conciertos",
+                  "un restaurante grande",
+                  "un gimnasio nuevo",
+                  "un hotel"
+                ]
+              }
+            },
+            {
+              "front": "Tu clase llega a un centro de eventos grande en una excursión.",
+              "back": "“¿Dónde está la salida más cercana?”",
+              "act": "Busca los letreros de salida y fíjate dónde están.",
+              "say": true
+            },
+            {
+              "front": "Tu teléfono vibra mientras cruzas la calle.",
+              "back": "“Veo mi teléfono cuando deje de caminar.”",
+              "act": "Primero cruza. Luego hazte a un lado, detente y míralo.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Tu teléfono vibra mientras {doing}.",
+                  "act": "Hazte a un lado, detente y luego míralo."
+                }
+              ],
+              "slots": {
+                "doing": [
+                  "caminas por un estacionamiento techado",
+                  "caminas por una acera llena de gente",
+                  "te bajas del autobús",
+                  "caminas por la estación de tren"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo te manda un mensaje largo mientras caminas al entrenamiento.",
+              "back": "“Veo mi teléfono cuando deje de caminar.”",
+              "act": "Contesta cuando llegues, o primero detente en un lugar seguro.",
+              "say": true
+            },
+            {
+              "front": "Un carro va despacio y te sigue mientras caminas sin compañía.",
+              "back": "“Confío en mi presentimiento. Voy hacia donde hay gente.”",
+              "act": "Camina a un lugar con gente y buena luz, como una tienda, y cuéntale a alguien.",
+              "say": true,
+              "alts": [
+                "{thing}, y tienes un mal presentimiento."
+              ],
+              "slots": {
+                "thing": [
+                  "Una persona no deja de mirarte en la parada del autobús",
+                  "Alguien sigue a tu grupo por el centro comercial",
+                  "La calle de adelante está oscura y vacía",
+                  "Alguien se sigue sentando más cerca de ti en el tren"
+                ]
+              }
+            },
+            {
+              "front": "Estás en un estacionamiento vacío y alguien está parado cerca de tu carro.",
+              "back": "“Confío en mi presentimiento. Voy hacia donde hay gente.”",
+              "act": "Regresa adonde hay gente y pídele ayuda a un trabajador.",
+              "say": true
+            }
           ]
         }
       ]

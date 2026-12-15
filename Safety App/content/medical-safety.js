@@ -160,6 +160,115 @@
             "A trusted grown-up being in the room is part of what makes checkup touch different from a warning sign.",
             "You can always speak up or ask for a short break if something feels uncomfortable.",
             "Bringing something comforting, like a favorite toy, is okay too."
+          ],
+          "flashcards": [
+            {
+              "front": "You are going to the doctor today. You feel nervous.",
+              "back": "“What will happen today?”",
+              "act": "Ask Mom or Dad. Bring a favorite toy.",
+              "say": true,
+              "alts": [
+                "You are in the {place} waiting room. You don’t know what will happen.",
+                "Today is your {visit}. You feel a little scared."
+              ],
+              "slots": {
+                "place": [
+                  "doctor’s",
+                  "dentist’s"
+                ],
+                "visit": [
+                  "checkup",
+                  "dentist visit",
+                  "eye checkup"
+                ]
+              }
+            },
+            {
+              "front": "The nurse calls your name. You feel unsure.",
+              "back": "“What will happen today?”",
+              "act": "Ask your grown-up. Hold their hand.",
+              "say": true
+            },
+            {
+              "front": "The doctor is checking your ears. It feels like too much.",
+              "back": "“I need a break, please.”",
+              "act": "Tell the doctor. Take a short break, then try again.",
+              "say": true,
+              "alts": [
+                "At your checkup, {what}."
+              ],
+              "slots": {
+                "what": [
+                  "the light feels too bright",
+                  "the cold stethoscope feels strange",
+                  "the room feels too loud",
+                  "you feel very wiggly"
+                ]
+              }
+            },
+            {
+              "front": "The dentist is cleaning your teeth. You need to stop for a moment.",
+              "back": "“I need a break, please.”",
+              "act": "Raise your hand, then say it.",
+              "say": true
+            },
+            {
+              "front": "The doctor asks, “Where does it hurt?”",
+              "back": "“It hurts right here.”",
+              "act": "Point to the spot that hurts.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Your {part} hurts. Mom asks, “What’s wrong?”",
+                  "act": "Point to where it hurts."
+                },
+                "The nurse asks, “Can you show me where it hurts?”"
+              ],
+              "slots": {
+                "part": [
+                  "tummy",
+                  "ear",
+                  "throat",
+                  "tooth",
+                  "head"
+                ]
+              }
+            },
+            {
+              "front": "You fell down and your arm hurts. The doctor asks you about it.",
+              "back": "“It hurts right here.”",
+              "act": "Point to the spot on your arm.",
+              "say": true
+            },
+            {
+              "front": "A friend offers you a gummy that looks like candy. It is medicine.",
+              "back": "“I need to ask Mom first.”",
+              "act": "Don’t eat it. Go ask Mom.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You find {thing}. You want to try some.",
+                  "act": "Don’t touch. Go tell Mom."
+                },
+                {
+                  "front": "A big kid at school offers you a pill.",
+                  "act": "Say no. Tell your teacher."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a bottle of pills",
+                  "cough syrup",
+                  "vitamin gummies"
+                ]
+              }
+            },
+            {
+              "front": "Your friend says, “Take one of my pills. It will make you feel better.”",
+              "back": "“I need to ask Mom first.”",
+              "act": "Don’t take it. Tell your grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +423,117 @@
             "You can usually ask to pause or slow down, like by raising your hand.",
             "Having a pause signal ahead of time can make a visit feel less scary.",
             "Feeling overwhelmed is worth saying out loud, not just pushing through quietly."
+          ],
+          "flashcards": [
+            {
+              "front": "The dentist picks up a tool you’ve never seen.",
+              "back": "“Can you tell me what you’re going to do first?”",
+              "act": "Listen as they explain. Then let them start.",
+              "say": true,
+              "alts": [
+                "The nurse picks up {thing}.",
+                "The doctor says, “Okay, let’s get started.” You don’t know what’s next."
+              ],
+              "slots": {
+                "thing": [
+                  "a blood pressure cuff",
+                  "a thermometer",
+                  "a little light",
+                  "a cotton swab"
+                ]
+              }
+            },
+            {
+              "front": "You hear a buzzing tool at the dentist and feel nervous.",
+              "back": "“Can you tell me what you’re going to do first?”",
+              "act": "Listen to the answer, then take a deep breath.",
+              "say": true
+            },
+            {
+              "front": "The dentist light is very bright in your eyes.",
+              "back": "“This feels like too much. Can we change it?”",
+              "act": "Ask for sunglasses or for the light to move.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "The buzzing sound at the dentist hurts your ears.",
+                  "act": "Ask if you can wear headphones."
+                },
+                {
+                  "front": "The paper gown at the {place} feels very scratchy.",
+                  "act": "Ask if there is something softer to wear."
+                },
+                {
+                  "front": "The waiting room is loud and crowded.",
+                  "act": "Ask if you can wait in a quieter spot."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "doctor’s office",
+                  "hospital"
+                ]
+              }
+            },
+            {
+              "front": "The dentist chair tips back fast, and it feels scary.",
+              "back": "“This feels like too much. Can we change it?”",
+              "act": "Ask them to move the chair slowly.",
+              "say": true
+            },
+            {
+              "front": "The dentist is cleaning your teeth, and you need to stop.",
+              "back": "“Wait, please. I need a short break.”",
+              "act": "Raise your hand, like you planned, and say it.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "During your {visit}, you start to feel overwhelmed.",
+                  "act": "Raise your hand or say it. Then take a deep breath."
+                }
+              ],
+              "slots": {
+                "visit": [
+                  "eye exam",
+                  "hearing test",
+                  "teeth cleaning",
+                  "checkup"
+                ]
+              }
+            },
+            {
+              "front": "The nurse is getting ready to give you a shot, and you feel very scared.",
+              "back": "“Wait, please. I need a short break.”",
+              "act": "Take three slow breaths. Then tell the nurse when you’re ready.",
+              "say": true
+            },
+            {
+              "front": "A classmate offers you a pill for your headache.",
+              "back": "“I only take medicine from a grown-up I trust.”",
+              "act": "Say no. Tell the school nurse or your parent.",
+              "say": true,
+              "alts": [
+                "{who} offers you {what}."
+              ],
+              "slots": {
+                "who": [
+                  "A friend",
+                  "A friend’s older sister",
+                  "A kid on the bus"
+                ],
+                "what": [
+                  "a pill",
+                  "some of their cough medicine",
+                  "a gummy from their medicine bottle"
+                ]
+              }
+            },
+            {
+              "front": "Your stomach hurts at a sleepover. Your friend says, “Just take my medicine.”",
+              "back": "“I only take medicine from a grown-up I trust.”",
+              "act": "Tell the grown-up in charge, or call your parent.",
+              "say": true
+            }
           ]
         },
         {
@@ -476,6 +696,133 @@
             "Having your trusted adult stay in the room is something you can ask for.",
             "Even during a checkup, it’s always okay to say if something hurts or feels wrong.",
             "Medical touch and a warning-sign touch feel different for real reasons, not just by chance."
+          ],
+          "flashcards": [
+            {
+              "front": "The doctor says they need to look at a rash under your shirt.",
+              "back": "“Why do you need to check there?”",
+              "act": "Listen to the reason. Ask for your parent to stay in the room.",
+              "say": true,
+              "alts": [
+                "The doctor says they need to check your {part}.",
+                {
+                  "front": "A nurse starts to lift your sleeve without saying why.",
+                  "act": "Ask why, and wait for them to explain."
+                }
+              ],
+              "slots": {
+                "part": [
+                  "back",
+                  "chest",
+                  "stomach",
+                  "feet"
+                ]
+              }
+            },
+            {
+              "front": "At a sports physical, the doctor says they need to check your spine.",
+              "back": "“Why do you need to check there?”",
+              "act": "Ask why. Make sure a parent or nurse is in the room.",
+              "say": true
+            },
+            {
+              "front": "The doctor needs to check under your shirt.",
+              "back": "“Can my mom or dad stay in the room?”",
+              "act": "Wait for your parent to come in before the exam starts.",
+              "say": true,
+              "alts": [
+                "The nurse says, “We’re going to {what} now.”",
+                {
+                  "front": "You feel uneasy being alone with a new doctor.",
+                  "act": "Ask for a parent or a nurse to be there too."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "check your skin",
+                  "listen to your heart and lungs",
+                  "look at your back"
+                ]
+              }
+            },
+            {
+              "front": "The doctor asks your parent to step out for part of the visit.",
+              "back": "“Can my mom or dad stay in the room?”",
+              "act": "It’s okay to ask. If your parent steps out, you can ask for a nurse to stay.",
+              "say": true
+            },
+            {
+              "front": "The nurse gives you a shot without telling you first. It pinches.",
+              "back": "“Ouch, that hurt. What was that for?”",
+              "act": "Wait for the answer. It’s always okay to speak up.",
+              "say": true,
+              "alts": [
+                "During {what}, you feel a sharp pinch nobody warned you about."
+              ],
+              "slots": {
+                "what": [
+                  "a blood test",
+                  "a shot",
+                  "a dental cleaning",
+                  "an allergy test"
+                ]
+              }
+            },
+            {
+              "front": "The dentist pokes your gum and it hurts, but they don’t say why.",
+              "back": "“Ouch, that hurt. What was that for?”",
+              "act": "Raise your hand, then say it.",
+              "say": true
+            },
+            {
+              "front": "A friend offers you one of their prescription pills to help you focus.",
+              "back": "“No. I don’t take medicine that isn’t mine.”",
+              "act": "Say no. Talk to a parent or doctor if you need help.",
+              "say": true,
+              "alts": [
+                "Someone at {place} offers you a pill to {why}."
+              ],
+              "slots": {
+                "place": [
+                  "school",
+                  "a party",
+                  "practice"
+                ],
+                "why": [
+                  "help you relax",
+                  "help you sleep",
+                  "help with pain"
+                ]
+              }
+            },
+            {
+              "front": "Your friend says, “It’s just my sleep medicine. It’s safe.”",
+              "back": "“No. I don’t take medicine that isn’t mine.”",
+              "act": "Say no, and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "You started a new medicine, and now you feel dizzy.",
+              "back": "“This medicine is making me feel strange.”",
+              "act": "Tell a parent or your doctor today.",
+              "say": true,
+              "alts": [
+                "After taking your new medicine, you {what}."
+              ],
+              "slots": {
+                "what": [
+                  "get an itchy rash",
+                  "feel sick to your stomach",
+                  "feel very sleepy at school"
+                ]
+              }
+            },
+            {
+              "front": "At a follow-up visit, the doctor asks how your new medicine is going.",
+              "back": "“This medicine is making me feel strange.”",
+              "act": "Tell the doctor what you noticed and when it started.",
+              "say": true
+            }
           ]
         }
       ]
@@ -699,6 +1046,115 @@
             "Que un adulto de confianza esté en la sala es parte de lo que hace diferente el contacto de un chequeo de una señal de advertencia.",
             "Siempre puedes hablar o pedir un descanso corto si algo te incomoda.",
             "Traer algo que dé consuelo, como un juguete favorito, también está bien."
+          ],
+          "flashcards": [
+            {
+              "front": "Hoy vas al médico. Tienes nervios.",
+              "back": "“¿Qué va a pasar hoy?”",
+              "act": "Pregúntale a mamá o a papá. Lleva tu juguete favorito.",
+              "say": true,
+              "alts": [
+                "Estás en la sala de espera {place}. No sabes qué va a pasar.",
+                "Hoy tienes {visit}. Tienes un poco de miedo."
+              ],
+              "slots": {
+                "place": [
+                  "del médico",
+                  "del dentista"
+                ],
+                "visit": [
+                  "un chequeo",
+                  "una cita con el dentista",
+                  "un examen de la vista"
+                ]
+              }
+            },
+            {
+              "front": "La enfermera dice tu nombre. No sabes qué esperar.",
+              "back": "“¿Qué va a pasar hoy?”",
+              "act": "Pregúntale a tu adulto. Tómale la mano.",
+              "say": true
+            },
+            {
+              "front": "El médico te está revisando los oídos. Es demasiado para ti.",
+              "back": "“Necesito un descanso, por favor.”",
+              "act": "Díselo al médico. Descansa un poquito y luego intenta otra vez.",
+              "say": true,
+              "alts": [
+                "En tu chequeo, {what}."
+              ],
+              "slots": {
+                "what": [
+                  "la luz es demasiado brillante",
+                  "el estetoscopio frío se siente raro",
+                  "hay demasiado ruido en el cuarto",
+                  "te cuesta estar sin moverte"
+                ]
+              }
+            },
+            {
+              "front": "El dentista te está limpiando los dientes. Necesitas parar un momento.",
+              "back": "“Necesito un descanso, por favor.”",
+              "act": "Levanta la mano y luego dilo.",
+              "say": true
+            },
+            {
+              "front": "El médico te pregunta: “¿Dónde te duele?”",
+              "back": "“Me duele aquí.”",
+              "act": "Señala el lugar que te duele.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Te duele {part}. Mamá te pregunta: “¿Qué tienes?”",
+                  "act": "Señala dónde te duele."
+                },
+                "La enfermera te pregunta: “¿Me enseñas dónde te duele?”"
+              ],
+              "slots": {
+                "part": [
+                  "la panza",
+                  "el oído",
+                  "la garganta",
+                  "una muela",
+                  "la cabeza"
+                ]
+              }
+            },
+            {
+              "front": "Te caíste y te duele el brazo. El médico te pregunta qué pasó.",
+              "back": "“Me duele aquí.”",
+              "act": "Señala el lugar en tu brazo.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te ofrece una gomita que parece dulce. Es medicina.",
+              "back": "“Primero le pregunto a mamá.”",
+              "act": "No te la comas. Ve a preguntarle a mamá.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Encuentras {thing}. Quieres probar.",
+                  "act": "No toques nada. Ve a avisarle a mamá."
+                },
+                {
+                  "front": "Un niño grande de la escuela te ofrece una pastilla.",
+                  "act": "Di que no. Avísale a tu maestra."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "un frasco de pastillas",
+                  "jarabe para la tos",
+                  "gomitas de vitaminas"
+                ]
+              }
+            },
+            {
+              "front": "Tu amiga te dice: “Tómate una de mis pastillas. Te vas a sentir mejor.”",
+              "back": "“Primero le pregunto a mamá.”",
+              "act": "No te la tomes. Avísale a tu adulto.",
+              "say": true
+            }
           ]
         },
         {
@@ -853,6 +1309,117 @@
             "Casi siempre puedes pedir una pausa o que vayan más despacio, por ejemplo levantando la mano.",
             "Tener una señal de pausa de antemano puede hacer que una visita dé menos miedo.",
             "Vale la pena decir en voz alta cuando algo te abruma, no solo aguantarlo en silencio."
+          ],
+          "flashcards": [
+            {
+              "front": "El dentista agarra una herramienta que nunca has visto.",
+              "back": "“¿Me puede decir primero qué va a hacer?”",
+              "act": "Escucha la explicación. Luego deja que empiece.",
+              "say": true,
+              "alts": [
+                "La enfermera agarra {thing}.",
+                "El médico dice: “Bueno, vamos a empezar.” No sabes qué sigue."
+              ],
+              "slots": {
+                "thing": [
+                  "el aparato para medir la presión",
+                  "un termómetro",
+                  "una lucecita",
+                  "un hisopo"
+                ]
+              }
+            },
+            {
+              "front": "Oyes una herramienta que zumba en el dentista y te dan nervios.",
+              "back": "“¿Me puede decir primero qué va a hacer?”",
+              "act": "Escucha la respuesta y luego respira hondo.",
+              "say": true
+            },
+            {
+              "front": "La luz del dentista te da muy fuerte en los ojos.",
+              "back": "“Esto es demasiado para mí. ¿Podemos cambiarlo?”",
+              "act": "Pide unos lentes oscuros o que muevan la luz.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "El zumbido en el dentista te lastima los oídos.",
+                  "act": "Pregunta si puedes usar audífonos."
+                },
+                {
+                  "front": "La bata de papel en {place} te pica mucho.",
+                  "act": "Pregunta si hay algo más suave que ponerte."
+                },
+                {
+                  "front": "La sala de espera está muy ruidosa y llena de gente.",
+                  "act": "Pregunta si puedes esperar en un lugar más tranquilo."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "el consultorio",
+                  "el hospital"
+                ]
+              }
+            },
+            {
+              "front": "El sillón del dentista se echa para atrás muy rápido, y te da miedo.",
+              "back": "“Esto es demasiado para mí. ¿Podemos cambiarlo?”",
+              "act": "Pide que muevan el sillón despacio.",
+              "say": true
+            },
+            {
+              "front": "El dentista te está limpiando los dientes y necesitas parar.",
+              "back": "“Espere, por favor. Necesito un descanso corto.”",
+              "act": "Levanta la mano, como lo planeaste, y dilo.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Durante {visit}, empiezas a sentir que es demasiado.",
+                  "act": "Levanta la mano o dilo. Luego respira hondo."
+                }
+              ],
+              "slots": {
+                "visit": [
+                  "tu examen de la vista",
+                  "tu prueba de audición",
+                  "tu limpieza dental",
+                  "tu chequeo"
+                ]
+              }
+            },
+            {
+              "front": "La enfermera se prepara para ponerte una vacuna, y tienes mucho miedo.",
+              "back": "“Espere, por favor. Necesito un descanso corto.”",
+              "act": "Respira despacio tres veces. Luego avísale a la enfermera cuando puedas seguir.",
+              "say": true
+            },
+            {
+              "front": "Un compañero de clase te ofrece una pastilla para tu dolor de cabeza.",
+              "back": "“Solo tomo medicina de un adulto de confianza.”",
+              "act": "Di que no. Avísale a la enfermera de la escuela o a tu mamá o papá.",
+              "say": true,
+              "alts": [
+                "{who} te ofrece {what}."
+              ],
+              "slots": {
+                "who": [
+                  "Un amigo",
+                  "La hermana mayor de tu amiga",
+                  "Un niño del autobús"
+                ],
+                "what": [
+                  "una pastilla",
+                  "un poco de su jarabe para la tos",
+                  "una gomita de su frasco de medicina"
+                ]
+              }
+            },
+            {
+              "front": "Te duele el estómago en una piyamada. Tu amigo te dice: “Tómate mi medicina.”",
+              "back": "“Solo tomo medicina de un adulto de confianza.”",
+              "act": "Avísale al adulto a cargo, o llama a tu mamá o papá.",
+              "say": true
+            }
           ]
         },
         {
@@ -1015,6 +1582,133 @@
             "Puedes pedir que tu adulto de confianza se quede en la sala.",
             "Incluso durante un chequeo, siempre está bien decir si algo duele o se siente mal.",
             "El contacto médico y un contacto de señal de advertencia se sienten diferentes por razones reales, no por casualidad."
+          ],
+          "flashcards": [
+            {
+              "front": "El médico dice que necesita ver un sarpullido debajo de tu camisa.",
+              "back": "“¿Por qué necesita revisar ahí?”",
+              "act": "Escucha la razón. Pide que tu mamá o papá se quede en el cuarto.",
+              "say": true,
+              "alts": [
+                "El médico dice que necesita revisarte {part}.",
+                {
+                  "front": "Una enfermera empieza a subirte la manga sin decirte por qué.",
+                  "act": "Pregunta por qué y espera a que te explique."
+                }
+              ],
+              "slots": {
+                "part": [
+                  "la espalda",
+                  "el pecho",
+                  "el estómago",
+                  "los pies"
+                ]
+              }
+            },
+            {
+              "front": "En un examen físico para deportes, el médico dice que necesita revisarte la columna.",
+              "back": "“¿Por qué necesita revisar ahí?”",
+              "act": "Pregunta por qué. Asegúrate de que tu mamá, tu papá o una enfermera esté en el cuarto.",
+              "say": true
+            },
+            {
+              "front": "El médico necesita revisarte debajo de la camisa.",
+              "back": "“¿Mi mamá o mi papá se puede quedar en el cuarto?”",
+              "act": "Espera a que entre tu mamá o papá antes de que empiece el examen.",
+              "say": true,
+              "alts": [
+                "La enfermera dice: “Ahora vamos a {what}.”",
+                {
+                  "front": "Te da incomodidad estar a solas con un médico nuevo.",
+                  "act": "Pide que tu mamá, tu papá o una enfermera también esté ahí."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "revisarte la piel",
+                  "escuchar tu corazón y tus pulmones",
+                  "revisarte la espalda"
+                ]
+              }
+            },
+            {
+              "front": "El médico le pide a tu mamá que salga durante una parte de la consulta.",
+              "back": "“¿Mi mamá o mi papá se puede quedar en el cuarto?”",
+              "act": "Está bien preguntar. Si tu mamá sale, puedes pedir que se quede una enfermera.",
+              "say": true
+            },
+            {
+              "front": "La enfermera te pone una vacuna sin avisarte antes. Sientes un pinchazo.",
+              "back": "“Ay, eso dolió. ¿Para qué era?”",
+              "act": "Espera la respuesta. Siempre está bien decir algo.",
+              "say": true,
+              "alts": [
+                "Durante {what}, sientes un pinchazo fuerte sin que nadie te avisara."
+              ],
+              "slots": {
+                "what": [
+                  "un análisis de sangre",
+                  "una vacuna",
+                  "una limpieza dental",
+                  "una prueba de alergias"
+                ]
+              }
+            },
+            {
+              "front": "El dentista te pincha la encía y te duele, pero no te dice por qué.",
+              "back": "“Ay, eso dolió. ¿Para qué era?”",
+              "act": "Levanta la mano y luego dilo.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te ofrece una de sus pastillas recetadas para concentrarte.",
+              "back": "“No. Yo no tomo medicina que no es mía.”",
+              "act": "Di que no. Habla con tu mamá, tu papá o tu médico si necesitas ayuda.",
+              "say": true,
+              "alts": [
+                "Alguien en {place} te ofrece una pastilla para {why}."
+              ],
+              "slots": {
+                "place": [
+                  "la escuela",
+                  "una fiesta",
+                  "el entrenamiento"
+                ],
+                "why": [
+                  "relajarte",
+                  "dormir",
+                  "el dolor"
+                ]
+              }
+            },
+            {
+              "front": "Tu amiga te dice: “Es solo mi medicina para dormir. No pasa nada.”",
+              "back": "“No. Yo no tomo medicina que no es mía.”",
+              "act": "Di que no y avísale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Empezaste a tomar una medicina nueva y ahora te mareas.",
+              "back": "“Creo que esta medicina me está cayendo mal.”",
+              "act": "Avísale hoy a tu mamá, tu papá o tu médico.",
+              "say": true,
+              "alts": [
+                "Después de tomar tu medicina nueva, {what}."
+              ],
+              "slots": {
+                "what": [
+                  "te sale un sarpullido que da comezón",
+                  "te duele el estómago",
+                  "tienes mucho sueño en la escuela"
+                ]
+              }
+            },
+            {
+              "front": "En una consulta de seguimiento, el médico te pregunta cómo te va con la medicina nueva.",
+              "back": "“Creo que esta medicina me está cayendo mal.”",
+              "act": "Dile al médico lo que notaste y cuándo empezó.",
+              "say": true
+            }
           ]
         }
       ]

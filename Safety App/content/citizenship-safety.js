@@ -160,6 +160,122 @@
             "Doing something small, like getting help, makes a real difference.",
             "Being a helper, not just a watcher, is kind.",
             "Getting the right kind of help is itself a genuine form of helping."
+          ],
+          "flashcards": [
+            {
+              "front": "A kid falls down at the playground and starts to cry.",
+              "back": "“Are you okay?”",
+              "act": "Stay close and be kind. Get a grown-up if they need help.",
+              "say": true,
+              "alts": [
+                "A classmate {what} and looks sad."
+              ],
+              "slots": {
+                "what": [
+                  "drops their lunch tray by accident",
+                  "trips in the hallway",
+                  "drops all their crayons by accident",
+                  "gets hit by a ball"
+                ]
+              }
+            },
+            {
+              "front": "Your friend bumps their head on the slide.",
+              "back": "“Are you okay?”",
+              "act": "Stay close and be kind. Get a grown-up if they need help.",
+              "say": true
+            },
+            {
+              "front": "A kid fell off the swing and is crying. Other kids are just watching.",
+              "back": "“Someone needs help!”",
+              "act": "Show the grown-up where the kid is.",
+              "say": true,
+              "alts": [
+                "At {place}, you see a kid who is hurt."
+              ],
+              "slots": {
+                "place": [
+                  "the playground",
+                  "the park",
+                  "recess",
+                  "the pool"
+                ]
+              }
+            },
+            {
+              "front": "A kid is stuck at the top of the climber and is scared.",
+              "back": "“Someone needs help!”",
+              "act": "Show the grown-up where the kid is.",
+              "say": true
+            },
+            {
+              "front": "A kid is sitting alone at recess, watching your game.",
+              "back": "“Do you want to play with us?”",
+              "act": "Show them the game and take turns.",
+              "say": true,
+              "alts": [
+                "A kid stands alone near the {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "sandbox",
+                  "swings",
+                  "slide",
+                  "blocks"
+                ]
+              }
+            },
+            {
+              "front": "A new kid at the park looks like they want to play.",
+              "back": "“Do you want to play with us?”",
+              "act": "Show them the game and take turns.",
+              "say": true
+            },
+            {
+              "front": "A classmate drops all their papers on the floor.",
+              "back": "“Can I help you?”",
+              "act": "Help them, then go back to what you were doing.",
+              "say": true,
+              "alts": [
+                "A friend can’t {task}."
+              ],
+              "slots": {
+                "task": [
+                  "reach the hook for their coat",
+                  "carry all their toys",
+                  "find their lost shoe",
+                  "open the heavy door"
+                ]
+              }
+            },
+            {
+              "front": "A kid’s block tower falls over.",
+              "back": "“Can I help you?”",
+              "act": "Help them, then go back to what you were doing.",
+              "say": true
+            },
+            {
+              "front": "A kid knocks over another kid’s sandcastle on purpose.",
+              "back": "“Stop! That’s not kind.”",
+              "act": "Then go and tell a grown-up.",
+              "say": true,
+              "alts": [
+                "You see a kid {action}."
+              ],
+              "slots": {
+                "action": [
+                  "push another kid",
+                  "laugh at another kid",
+                  "take a toy from another kid"
+                ]
+              }
+            },
+            {
+              "front": "A kid tells another kid, “You can’t play with us!”",
+              "back": "“Stop! That’s not kind.”",
+              "act": "Then go and tell a grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +430,130 @@
             "Don’t assume someone else will help — your own action matters.",
             "Good citizenship means noticing and helping, not just avoiding being mean yourself.",
             "If everyone assumes someone else will help, often nobody does."
+          ],
+          "flashcards": [
+            {
+              "front": "A new student sits alone at lunch every day.",
+              "back": "“Do you want to sit with us?”",
+              "act": "Make room and tell them everyone’s names.",
+              "say": true,
+              "alts": [
+                "{place}, you notice someone sitting all alone."
+              ],
+              "slots": {
+                "place": [
+                  "At the assembly",
+                  "In the library",
+                  "At the class party",
+                  "On the field trip"
+                ]
+              }
+            },
+            {
+              "front": "A kid sits by themselves on the bus every morning.",
+              "back": "“Do you want to sit with us?”",
+              "act": "Make room and tell them everyone’s names.",
+              "say": true
+            },
+            {
+              "front": "Your teacher says, “Find a group,” and one classmate is left without a group.",
+              "back": "“Do you want to be in our group?”",
+              "act": "Wave them over and make room for them.",
+              "say": true,
+              "alts": [
+                "Teams are picked for {game}, and one kid is left out."
+              ],
+              "slots": {
+                "game": [
+                  "soccer",
+                  "a board game",
+                  "a relay race",
+                  "a class quiz game"
+                ]
+              }
+            },
+            {
+              "front": "Everyone has a science partner except one student.",
+              "back": "“Do you want to be in our group?”",
+              "act": "Wave them over and make room for them.",
+              "say": true
+            },
+            {
+              "front": "A classmate is crying in the hallway, and other kids walk past.",
+              "back": "“Are you okay? Do you want me to get a teacher?”",
+              "act": "If they need help, get a teacher, even if other kids are just watching.",
+              "say": true,
+              "alts": [
+                "During {time}, you see a kid who looks {how}."
+              ],
+              "slots": {
+                "time": [
+                  "lunch",
+                  "gym class",
+                  "recess"
+                ],
+                "how": [
+                  "sick",
+                  "hurt",
+                  "very upset"
+                ]
+              }
+            },
+            {
+              "front": "A kid gets hurt during recess, and everyone just watches.",
+              "back": "“Are you okay? Do you want me to get a teacher?”",
+              "act": "If they need help, get a teacher, even if other kids are just watching.",
+              "say": true
+            },
+            {
+              "front": "You see kids leaving the same student out of every game.",
+              "back": "“I saw something. Can I tell you about it?”",
+              "act": "Tell the teacher who, what, and where.",
+              "say": true,
+              "alts": [
+                "You notice {what}, and no one has told a grown-up."
+              ],
+              "slots": {
+                "what": [
+                  "kids laughing at the same student every day",
+                  "a kid getting pushed in line",
+                  "a classmate getting mean notes",
+                  "the same kid always eating alone"
+                ]
+              }
+            },
+            {
+              "front": "You see someone take a kid’s backpack and hide it.",
+              "back": "“I saw something. Can I tell you about it?”",
+              "act": "Tell the teacher who, what, and where.",
+              "say": true
+            },
+            {
+              "front": "A new student is holding a schedule and looks confused in the hallway.",
+              "back": "“Are you lost? I can show you where to go.”",
+              "act": "Walk with them, or take them to the office.",
+              "say": true,
+              "alts": [
+                "A {who} can’t find {place}."
+              ],
+              "slots": {
+                "who": [
+                  "new student",
+                  "younger kid"
+                ],
+                "place": [
+                  "the library",
+                  "the nurse’s office",
+                  "the cafeteria"
+                ]
+              }
+            },
+            {
+              "front": "A younger kid can’t find their classroom.",
+              "back": "“Are you lost? I can show you where to go.”",
+              "act": "Walk with them, or take them to the office.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +726,124 @@
             "Quietly offering an alternative, or support, can help someone under group pressure.",
             "Telling a trusted adult afterward matters too, especially if the situation felt serious.",
             "Recognizing the bystander effect in yourself makes it easier to choose to act anyway."
+          ],
+          "flashcards": [
+            {
+              "front": "A group is pressuring a classmate to do something that could get them in trouble.",
+              "back": "“Want to come with me instead?”",
+              "act": "Walk away together. Tell a trusted adult later if it felt serious.",
+              "say": true,
+              "alts": [
+                "A group keeps pushing a classmate to {what}, and the classmate looks uncomfortable."
+              ],
+              "slots": {
+                "what": [
+                  "skip class",
+                  "take something from a store",
+                  "share answers on a test",
+                  "post a mean video"
+                ]
+              }
+            },
+            {
+              "front": "Some kids keep daring a classmate to climb onto the school roof.",
+              "back": "“Want to come with me instead?”",
+              "act": "Walk away together. Tell a trusted adult later if it felt serious.",
+              "say": true
+            },
+            {
+              "front": "You saw a group pressuring a classmate to vape behind the gym.",
+              "back": "“I need to tell you about something I saw.”",
+              "act": "Tell the adult who was there, what happened, and where.",
+              "say": true,
+              "alts": [
+                "You saw {what}, and it felt serious."
+              ],
+              "slots": {
+                "what": [
+                  "someone threatening a classmate online",
+                  "a student getting shoved into a locker",
+                  "a classmate being forced to hand over money",
+                  "kids planning to steal something"
+                ]
+              }
+            },
+            {
+              "front": "Someone in a group chat says they are going to fight a student after school.",
+              "back": "“I need to tell you about something I saw.”",
+              "act": "Tell a trusted adult today, and show them the messages.",
+              "say": true
+            },
+            {
+              "front": "Later, you see the classmate who was pressured by the group.",
+              "back": "“Are you okay? I saw what happened.”",
+              "act": "Listen. Ask if they want help talking to a trusted adult.",
+              "say": true,
+              "alts": [
+                "After {what}, you find a moment to talk with them alone."
+              ],
+              "slots": {
+                "what": [
+                  "a classmate gets mocked in the group chat",
+                  "a teammate gets yelled at by other players",
+                  "a student’s embarrassing photo gets shared"
+                ]
+              }
+            },
+            {
+              "front": "Someone tripped in the hallway, and everyone laughed.",
+              "back": "“Are you okay? I saw what happened.”",
+              "act": "Listen. Ask if they want help talking to a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "Someone collapses at the mall, and a crowd just stands and watches.",
+              "back": "“I’m calling 911.”",
+              "act": "Tell the dispatcher where you are and what you see. Stay on the phone.",
+              "say": true,
+              "alts": [
+                "At {place}, someone {what}, and no one is helping."
+              ],
+              "slots": {
+                "place": [
+                  "the park",
+                  "a bus stop",
+                  "the gym"
+                ],
+                "what": [
+                  "falls and can’t get up",
+                  "is having trouble breathing"
+                ]
+              }
+            },
+            {
+              "front": "You see a car hit a bike rider, and everyone is just staring.",
+              "back": "“I’m calling 911.”",
+              "act": "Tell the dispatcher where you are and what you see. Stay on the phone.",
+              "say": true
+            },
+            {
+              "front": "Your group chat is passing around an embarrassing photo of a classmate.",
+              "back": "“I’m not going to share that.”",
+              "act": "Don’t share it. Tell a trusted adult if it keeps going.",
+              "say": true,
+              "alts": [
+                "Someone sends you {what} and says, “Send it to everyone!”"
+              ],
+              "slots": {
+                "what": [
+                  "a video of a kid crying",
+                  "a fake post about a classmate",
+                  "a screenshot of someone’s private message"
+                ]
+              }
+            },
+            {
+              "front": "Friends ask you to forward a mean rumor about someone.",
+              "back": "“I’m not going to share that.”",
+              "act": "Don’t share it. Tell a trusted adult if it keeps going.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1067,122 @@
             "Hacer algo pequeño, como buscar ayuda, hace una diferencia real.",
             "Ser un ayudante, no solo un espectador, es amable.",
             "Buscar el tipo de ayuda correcto es en sí mismo una forma genuina de ayudar."
+          ],
+          "flashcards": [
+            {
+              "front": "Un niño se cae en el patio de juegos y empieza a llorar.",
+              "back": "“¿Estás bien?”",
+              "act": "Quédate cerca y sé amable. Busca a un adulto si necesita ayuda.",
+              "say": true,
+              "alts": [
+                "Un compañero {what}, y se ve triste."
+              ],
+              "slots": {
+                "what": [
+                  "tira su bandeja del almuerzo sin querer",
+                  "se tropieza en el pasillo",
+                  "tira todos sus crayones sin querer",
+                  "recibe un golpe con una pelota"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo se pega en la cabeza con el tobogán.",
+              "back": "“¿Estás bien?”",
+              "act": "Quédate cerca y sé amable. Busca a un adulto si necesita ayuda.",
+              "say": true
+            },
+            {
+              "front": "Un niño se cayó del columpio y está llorando. Los otros niños solo miran.",
+              "back": "“¡Alguien necesita ayuda!”",
+              "act": "Enséñale al adulto dónde está el niño.",
+              "say": true,
+              "alts": [
+                "En {place}, ves a un niño que se lastimó."
+              ],
+              "slots": {
+                "place": [
+                  "el patio de juegos",
+                  "el parque",
+                  "el recreo",
+                  "la piscina"
+                ]
+              }
+            },
+            {
+              "front": "Un niño se quedó atorado arriba de los juegos y tiene miedo.",
+              "back": "“¡Alguien necesita ayuda!”",
+              "act": "Enséñale al adulto dónde está el niño.",
+              "say": true
+            },
+            {
+              "front": "Un niño está solo en el recreo, mirando tu juego.",
+              "back": "“¿Quieres jugar con nosotros?”",
+              "act": "Enséñale el juego y túrnense.",
+              "say": true,
+              "alts": [
+                "Un niño está solo cerca {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "del arenero",
+                  "de los columpios",
+                  "del tobogán",
+                  "de los bloques"
+                ]
+              }
+            },
+            {
+              "front": "Un niño nuevo en el parque parece querer jugar.",
+              "back": "“¿Quieres jugar con nosotros?”",
+              "act": "Enséñale el juego y túrnense.",
+              "say": true
+            },
+            {
+              "front": "A un compañero se le caen todas sus hojas al piso.",
+              "back": "“¿Te ayudo?”",
+              "act": "Ayúdale, y luego vuelve a lo que estabas haciendo.",
+              "say": true,
+              "alts": [
+                "Un amigo no puede {task}."
+              ],
+              "slots": {
+                "task": [
+                  "alcanzar el gancho para su abrigo",
+                  "cargar todos sus juguetes",
+                  "encontrar su zapato perdido",
+                  "abrir la puerta pesada"
+                ]
+              }
+            },
+            {
+              "front": "La torre de bloques de un niño se cae.",
+              "back": "“¿Te ayudo?”",
+              "act": "Ayúdale, y luego vuelve a lo que estabas haciendo.",
+              "say": true
+            },
+            {
+              "front": "Un niño tumba a propósito el castillo de arena de otro niño.",
+              "back": "“¡Para! Eso no es amable.”",
+              "act": "Luego ve y cuéntale a un adulto.",
+              "say": true,
+              "alts": [
+                "Ves a un niño que {action}."
+              ],
+              "slots": {
+                "action": [
+                  "empuja a otro niño",
+                  "se burla de otro niño",
+                  "le quita un juguete a otro niño"
+                ]
+              }
+            },
+            {
+              "front": "Un niño le dice a otro: “¡Tú no puedes jugar con nosotros!”",
+              "back": "“¡Para! Eso no es amable.”",
+              "act": "Luego ve y cuéntale a un adulto.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1337,130 @@
             "No supongas que alguien más ayudará — tu propia acción importa.",
             "La buena ciudadanía significa notar y ayudar, no solo evitar ser cruel tú mismo.",
             "Si todos suponen que alguien más ayudará, a menudo nadie lo hace."
+          ],
+          "flashcards": [
+            {
+              "front": "Un estudiante nuevo se sienta solo en el almuerzo todos los días.",
+              "back": "“¿Quieres sentarte con nosotros?”",
+              "act": "Hazle espacio y dile los nombres de todos.",
+              "say": true,
+              "alts": [
+                "{place}, notas que alguien está sentado solo."
+              ],
+              "slots": {
+                "place": [
+                  "En la asamblea",
+                  "En la biblioteca",
+                  "En la fiesta del salón",
+                  "En la excursión"
+                ]
+              }
+            },
+            {
+              "front": "Un niño se sienta solo en el autobús todas las mañanas.",
+              "back": "“¿Quieres sentarte con nosotros?”",
+              "act": "Hazle espacio y dile los nombres de todos.",
+              "say": true
+            },
+            {
+              "front": "Tu maestro dice: “Formen grupos”, y un compañero se queda sin grupo.",
+              "back": "“¿Quieres estar en nuestro grupo?”",
+              "act": "Hazle una seña para que se una a ustedes.",
+              "say": true,
+              "alts": [
+                "Están formando equipos para {game}, y un niño se queda fuera."
+              ],
+              "slots": {
+                "game": [
+                  "fútbol",
+                  "un juego de mesa",
+                  "una carrera de relevos",
+                  "un concurso en clase"
+                ]
+              }
+            },
+            {
+              "front": "Todos tienen pareja para ciencias menos un estudiante.",
+              "back": "“¿Quieres estar en nuestro grupo?”",
+              "act": "Hazle una seña para que se una a ustedes.",
+              "say": true
+            },
+            {
+              "front": "Un compañero está llorando en el pasillo, y los otros niños pasan de largo.",
+              "back": "“¿Estás bien? ¿Quieres que llame a un maestro?”",
+              "act": "Si necesita ayuda, busca a un maestro, aunque los otros niños solo estén mirando.",
+              "say": true,
+              "alts": [
+                "Durante {time}, ves a un niño que se ve {how}."
+              ],
+              "slots": {
+                "time": [
+                  "el almuerzo",
+                  "la clase de educación física",
+                  "el recreo"
+                ],
+                "how": [
+                  "enfermo",
+                  "lastimado",
+                  "muy alterado"
+                ]
+              }
+            },
+            {
+              "front": "Un niño se lastima en el recreo, y todos solo miran.",
+              "back": "“¿Estás bien? ¿Quieres que llame a un maestro?”",
+              "act": "Si necesita ayuda, busca a un maestro, aunque los otros niños solo estén mirando.",
+              "say": true
+            },
+            {
+              "front": "Ves que unos niños dejan fuera al mismo estudiante en todos los juegos.",
+              "back": "“Vi algo. ¿Le puedo contar?”",
+              "act": "Cuéntale al maestro quién, qué y dónde.",
+              "say": true,
+              "alts": [
+                "Notas que {what}, y nadie le ha dicho a un adulto."
+              ],
+              "slots": {
+                "what": [
+                  "se ríen del mismo estudiante todos los días",
+                  "empujan a un niño en la fila",
+                  "una compañera recibe notas crueles",
+                  "el mismo niño siempre come solo"
+                ]
+              }
+            },
+            {
+              "front": "Ves que alguien le quita la mochila a un niño y la esconde.",
+              "back": "“Vi algo. ¿Le puedo contar?”",
+              "act": "Cuéntale al maestro quién, qué y dónde.",
+              "say": true
+            },
+            {
+              "front": "Un estudiante nuevo tiene su horario en la mano y se ve confundido en el pasillo.",
+              "back": "“¿Te perdiste? Te puedo enseñar adónde ir.”",
+              "act": "Camina con esa persona, o llévala a la dirección.",
+              "say": true,
+              "alts": [
+                "{who} no encuentra {place}."
+              ],
+              "slots": {
+                "who": [
+                  "Un estudiante nuevo",
+                  "Un niño más pequeño"
+                ],
+                "place": [
+                  "la biblioteca",
+                  "la enfermería",
+                  "la cafetería"
+                ]
+              }
+            },
+            {
+              "front": "Un niño más pequeño no encuentra su salón.",
+              "back": "“¿Te perdiste? Te puedo enseñar adónde ir.”",
+              "act": "Camina con esa persona, o llévala a la dirección.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1633,124 @@
             "Ofrecer con discreción otra opción, o apoyo, puede ayudar a alguien que está bajo presión del grupo.",
             "Contarle a un adulto de confianza después también importa, sobre todo si la situación parecía grave.",
             "Reconocer el efecto espectador en ti mismo hace más fácil elegir actuar de todos modos."
+          ],
+          "flashcards": [
+            {
+              "front": "Un grupo está presionando a un compañero para que haga algo que lo podría meter en problemas.",
+              "back": "“¿Quieres venir conmigo mejor?”",
+              "act": "Aléjense juntos. Después, cuéntale a un adulto de confianza si te pareció grave.",
+              "say": true,
+              "alts": [
+                "Un grupo sigue presionando a un compañero para que {what}, y se ve incómodo."
+              ],
+              "slots": {
+                "what": [
+                  "se salte la clase",
+                  "se robe algo de una tienda",
+                  "comparta las respuestas de un examen",
+                  "publique un video cruel"
+                ]
+              }
+            },
+            {
+              "front": "Unos chicos siguen retando a un compañero a subirse al techo de la escuela.",
+              "back": "“¿Quieres venir conmigo mejor?”",
+              "act": "Aléjense juntos. Después, cuéntale a un adulto de confianza si te pareció grave.",
+              "say": true
+            },
+            {
+              "front": "Viste a un grupo presionando a un compañero para que vapeara detrás del gimnasio.",
+              "back": "“Le tengo que contar algo que vi.”",
+              "act": "Dile al adulto quién estaba ahí, qué pasó y dónde.",
+              "say": true,
+              "alts": [
+                "Viste {what}, y te pareció grave."
+              ],
+              "slots": {
+                "what": [
+                  "que alguien amenazaba a un compañero en internet",
+                  "que empujaban a un estudiante contra un casillero",
+                  "que obligaban a un compañero a dar su dinero",
+                  "que unos chicos planeaban robar algo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien en un chat de grupo dice que se va a pelear con un estudiante después de clases.",
+              "back": "“Le tengo que contar algo que vi.”",
+              "act": "Cuéntale hoy a un adulto de confianza, y enséñale los mensajes.",
+              "say": true
+            },
+            {
+              "front": "Más tarde, ves al compañero al que presionó el grupo.",
+              "back": "“¿Estás bien? Vi lo que pasó.”",
+              "act": "Escucha. Pregúntale si quiere ayuda para hablar con un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Después de que {what}, encuentras un momento para hablar a solas con esa persona."
+              ],
+              "slots": {
+                "what": [
+                  "se burlan de un compañero en el chat de grupo",
+                  "otros jugadores le gritan a un compañero de equipo",
+                  "comparten una foto vergonzosa de un estudiante"
+                ]
+              }
+            },
+            {
+              "front": "Alguien se tropezó en el pasillo, y todos se rieron.",
+              "back": "“¿Estás bien? Vi lo que pasó.”",
+              "act": "Escucha. Pregúntale si quiere ayuda para hablar con un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Alguien se desmaya en el centro comercial, y la gente solo se queda mirando.",
+              "back": "“Voy a llamar al 911.”",
+              "act": "Dile a la persona del 911 dónde estás y qué ves. No cuelgues.",
+              "say": true,
+              "alts": [
+                "En {place}, alguien {what}, y nadie está ayudando."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "una parada de autobús",
+                  "el gimnasio"
+                ],
+                "what": [
+                  "se cae y no se puede levantar",
+                  "tiene problemas para respirar"
+                ]
+              }
+            },
+            {
+              "front": "Ves que un carro atropella a un ciclista, y todos solo se quedan mirando.",
+              "back": "“Voy a llamar al 911.”",
+              "act": "Dile a la persona del 911 dónde estás y qué ves. No cuelgues.",
+              "say": true
+            },
+            {
+              "front": "En tu chat de grupo están pasando una foto vergonzosa de un compañero.",
+              "back": "“No voy a compartir eso.”",
+              "act": "No lo compartas. Cuéntale a un adulto de confianza si sigue pasando.",
+              "say": true,
+              "alts": [
+                "Alguien te manda {what} y dice: “¡Mándaselo a todos!”"
+              ],
+              "slots": {
+                "what": [
+                  "un video de un chico llorando",
+                  "una publicación falsa sobre un compañero",
+                  "una captura de pantalla del mensaje privado de alguien"
+                ]
+              }
+            },
+            {
+              "front": "Tus amigos te piden que reenvíes un chisme cruel sobre alguien.",
+              "back": "“No voy a compartir eso.”",
+              "act": "No lo compartas. Cuéntale a un adulto de confianza si sigue pasando.",
+              "say": true
+            }
           ]
         }
       ]

@@ -160,6 +160,123 @@
             "Share who else will be there and the phone number of a grown-up at that place.",
             "This helps your grown-up know how to find or reach you.",
             "Asking permission first means your grown-up knows before you go, not after."
+          ],
+          "flashcards": [
+            {
+              "front": "Your friend says, “Come play at my house after school!”",
+              "back": "“Can I go, please?”",
+              "act": "Ask your grown-up, and wait for a yes before you go.",
+              "say": true,
+              "alts": [
+                "Your friend asks you to come to {place}."
+              ],
+              "slots": {
+                "place": [
+                  "the park",
+                  "their house",
+                  "the pool",
+                  "the playground"
+                ]
+              }
+            },
+            {
+              "front": "A kid next door asks you to play in their yard.",
+              "back": "“Can I go, please?”",
+              "act": "Ask your grown-up, and wait for a yes before you go.",
+              "say": true
+            },
+            {
+              "front": "Your friend says, “Come on, let’s go right now!”",
+              "back": "“Wait! I need to ask first.”",
+              "act": "Go find your grown-up and ask.",
+              "say": true,
+              "alts": [
+                "Your friend says, “Let’s go to {place}! You don’t need to ask.”"
+              ],
+              "slots": {
+                "place": [
+                  "my house",
+                  "the store",
+                  "the creek",
+                  "my backyard"
+                ]
+              }
+            },
+            {
+              "front": "Your friend runs toward the park and yells, “Hurry up!”",
+              "back": "“Wait! I need to ask first.”",
+              "act": "Go find your grown-up and ask.",
+              "say": true
+            },
+            {
+              "front": "Your grown-up says yes and asks, “Where will you be?”",
+              "back": "“I will be at my friend’s house.”",
+              "act": "Tell them, and don’t go to any other place.",
+              "say": true,
+              "alts": [
+                "{who} asks, “Where are you going to play?”"
+              ],
+              "slots": {
+                "who": [
+                  "Mom",
+                  "Dad",
+                  "Grandma",
+                  "Your babysitter"
+                ]
+              }
+            },
+            {
+              "front": "You are going to play at your friend’s house. Your babysitter asks where you are going.",
+              "back": "“I will be at my friend’s house.”",
+              "act": "Tell them, and don’t go to any other place.",
+              "say": true
+            },
+            {
+              "front": "At your friend’s house, their dad says, “Let’s all go to the park!”",
+              "back": "“Can we call home first?”",
+              "act": "Wait for a yes before you go.",
+              "say": true,
+              "alts": [
+                "At your friend’s house, the plan changes. Now everyone wants to go to {place}."
+              ],
+              "slots": {
+                "place": [
+                  "the store",
+                  "the pool",
+                  "the ice cream shop",
+                  "a different house"
+                ]
+              }
+            },
+            {
+              "front": "Your friend says, “Let’s go to my cousin’s house now.”",
+              "back": "“Can we call home first?”",
+              "act": "Wait for a yes before you go.",
+              "say": true
+            },
+            {
+              "front": "You come back from playing at your friend’s house.",
+              "back": "“I’m home!”",
+              "act": "Find your grown-up so they know you are back.",
+              "say": true,
+              "alts": [
+                "You come home from {place}."
+              ],
+              "slots": {
+                "place": [
+                  "the park",
+                  "next door",
+                  "the playground",
+                  "your friend’s yard"
+                ]
+              }
+            },
+            {
+              "front": "Your friend’s mom drops you off at home.",
+              "back": "“I’m home!”",
+              "act": "Find your grown-up so they know you are back.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +431,131 @@
             "A clear pickup or return time is part of a good plan too.",
             "Getting permission first is always step one, even when it feels obvious the answer will be yes.",
             "Permission comes first because it’s what lets the rest of the plan move forward."
+          ],
+          "flashcards": [
+            {
+              "front": "A new friend’s mom says, “Come to our house after school. I’ll drive you!”",
+              "back": "“Can I call my parent to ask first?”",
+              "act": "Call your parent and wait for a yes.",
+              "say": true,
+              "alts": [
+                "{who} invites you to {plan} right now."
+              ],
+              "slots": {
+                "who": [
+                  "Your friend’s family",
+                  "A neighbor",
+                  "Your classmate’s dad"
+                ],
+                "plan": [
+                  "go to the pool",
+                  "see a movie",
+                  "come over for dinner"
+                ]
+              }
+            },
+            {
+              "front": "After practice, your coach says, “Who wants to go get pizza with the team?”",
+              "back": "“Can I call my parent to ask first?”",
+              "act": "Call your parent and wait for a yes.",
+              "say": true
+            },
+            {
+              "front": "You are invited to a birthday party at a house you have never been to.",
+              "back": "“What’s the address? I need to tell my parent.”",
+              "act": "Share the address with your parent.",
+              "say": true,
+              "alts": [
+                "Your parent says yes to {event}, but first they need to know where it is."
+              ],
+              "slots": {
+                "event": [
+                  "a sleepover",
+                  "a study group",
+                  "a playdate",
+                  "a team party"
+                ]
+              }
+            },
+            {
+              "front": "A new friend asks you to come over this weekend.",
+              "back": "“What’s the address? I need to tell my parent.”",
+              "act": "Share the address with your parent.",
+              "say": true
+            },
+            {
+              "front": "Your friend says their big sister will drive you both to the movies.",
+              "back": "“Who is driving, and who else will be there?”",
+              "act": "Tell your parent the names before you go.",
+              "say": true,
+              "alts": [
+                "You are going to {place} with a friend’s family, and you don’t know the plan yet."
+              ],
+              "slots": {
+                "place": [
+                  "the zoo",
+                  "a soccer game",
+                  "the beach",
+                  "a theme park"
+                ]
+              }
+            },
+            {
+              "front": "A classmate invites you to a party, but you don’t know who will be there.",
+              "back": "“Who is driving, and who else will be there?”",
+              "act": "Tell your parent the names before you go.",
+              "say": true
+            },
+            {
+              "front": "You arrive at a new friend’s house, and your parent needs a way to reach the grown-up there.",
+              "back": "“Can I have your phone number for my parent?”",
+              "act": "Give the number to your parent, or let the two grown-ups talk.",
+              "say": true,
+              "alts": [
+                "You are going to {place} with {who}."
+              ],
+              "slots": {
+                "place": [
+                  "the library",
+                  "the pool",
+                  "a birthday party"
+                ],
+                "who": [
+                  "a friend’s grandma",
+                  "a classmate’s dad",
+                  "a new friend’s family"
+                ]
+              }
+            },
+            {
+              "front": "A teammate’s mom is driving you to a game.",
+              "back": "“Can I have your phone number for my parent?”",
+              "act": "Give the number to your parent, or let the two grown-ups talk.",
+              "say": true
+            },
+            {
+              "front": "At your friend’s house, they decide to go to the mall instead.",
+              "back": "“The plan changed. Can I still go?”",
+              "act": "Wait for your parent to say yes before you go anywhere new.",
+              "say": true,
+              "alts": [
+                "{change}. You call your parent."
+              ],
+              "slots": {
+                "change": [
+                  "Your friend’s big brother will drive instead of their mom",
+                  "The party is moving to a different house",
+                  "Everyone wants to walk to the park",
+                  "The sleepover is now at a cousin’s house"
+                ]
+              }
+            },
+            {
+              "front": "The movie is sold out, and your friend’s dad wants to take you to the arcade.",
+              "back": "“The plan changed. Can I still go?”",
+              "act": "Wait for your parent to say yes before you go anywhere new.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +728,131 @@
             "Social pressure to “just go” doesn’t make checking in less important.",
             "P.L.A.N. still matters as you get older — it just might look like a quick message instead of a long conversation.",
             "The safety value of checking in stays the same, regardless of social pressure."
+          ],
+          "flashcards": [
+            {
+              "front": "After the game, your group chat makes plans to meet at a new place.",
+              "back": "“Can I go? Here’s where, who, and when I’ll be home.”",
+              "act": "Send the details and wait for a yes before you head over.",
+              "say": true,
+              "alts": [
+                "Friends text, “Meet us at {place} in 20 minutes!”"
+              ],
+              "slots": {
+                "place": [
+                  "the diner",
+                  "the skate park",
+                  "Jordan’s house",
+                  "the mall food court"
+                ]
+              }
+            },
+            {
+              "front": "Your friends invite you to a last-minute movie downtown.",
+              "back": "“Can I go? Here’s where, who, and when I’ll be home.”",
+              "act": "Send the details and wait for a yes before you head over.",
+              "say": true
+            },
+            {
+              "front": "Everyone in the group says, “Let’s just go. No one is asking their parents.”",
+              "back": "“Give me a minute. I need to check in first.”",
+              "act": "Text a parent and wait for an answer.",
+              "say": true,
+              "alts": [
+                "A friend says, “{line}”",
+                "The group starts walking to a new place without you."
+              ],
+              "slots": {
+                "line": [
+                  "Your parents won’t care. Just come.",
+                  "Don’t make it a big deal. Let’s go.",
+                  "You can tell them later."
+                ]
+              }
+            },
+            {
+              "front": "A friend says, “Come on, we’re leaving now!”",
+              "back": "“Give me a minute. I need to check in first.”",
+              "act": "Text a parent and wait for an answer.",
+              "say": true
+            },
+            {
+              "front": "A friend says texting first is pointless because your parents always say yes.",
+              "back": "“I check in every time, even when they say yes.”",
+              "act": "Send your text anyway and wait for the reply.",
+              "say": true,
+              "alts": [
+                "{who} says, “Why do you always text your parents first?”",
+                "An older friend says checking in is only for little kids."
+              ],
+              "slots": {
+                "who": [
+                  "A teammate",
+                  "A new friend",
+                  "Your cousin"
+                ]
+              }
+            },
+            {
+              "front": "Someone laughs at you for texting your mom before you go.",
+              "back": "“I check in every time, even when they say yes.”",
+              "act": "Send your text anyway and wait for the reply.",
+              "say": true
+            },
+            {
+              "front": "You told your parent you’d be at the library, but your friends want to go to a café.",
+              "back": "“Quick update: the plan changed. Is that okay?”",
+              "act": "Send the new place and who is there, and wait for an answer before you go.",
+              "say": true,
+              "alts": [
+                "Your group decides to leave {from} and go to {to}."
+              ],
+              "slots": {
+                "from": [
+                  "the park",
+                  "the game",
+                  "the mall"
+                ],
+                "to": [
+                  "a friend’s house",
+                  "the beach",
+                  "another town"
+                ]
+              }
+            },
+            {
+              "front": "The movie you planned to see is sold out, and the group wants to go to a party instead.",
+              "back": "“Quick update: the plan changed. Is that okay?”",
+              "act": "Send the new place and who is there, and wait for an answer before you go.",
+              "say": true
+            },
+            {
+              "front": "Your phone turns off at the mall, and you need to check in. Your friend is with you.",
+              "back": "“My phone isn’t working. Can I use yours to call home?”",
+              "act": "Call home and say where you are and when you’ll be home.",
+              "say": true,
+              "alts": [
+                "Your phone {problem} while you are at {place}."
+              ],
+              "slots": {
+                "problem": [
+                  "runs out of battery",
+                  "breaks",
+                  "has no signal"
+                ],
+                "place": [
+                  "a friend’s house",
+                  "the game",
+                  "the mall"
+                ]
+              }
+            },
+            {
+              "front": "Your phone dies at a friend’s party, and your parent is waiting for a text.",
+              "back": "“My phone isn’t working. Can I use yours to call home?”",
+              "act": "Call home and say where you are and when you’ll be home.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1076,123 @@
             "Comparte quién más estará ahí y el número de teléfono de un adulto en ese lugar.",
             "Esto ayuda a tu adulto a saber cómo encontrarte o contactarte.",
             "Pedir permiso primero significa que tu adulto lo sabe antes de que vayas, no después."
+          ],
+          "flashcards": [
+            {
+              "front": "Tu amigo dice: “¡Ven a jugar a mi casa después de la escuela!”",
+              "back": "“¿Puedo ir, por favor?”",
+              "act": "Pregúntale a tu mamá o tu papá, y espera un sí antes de ir.",
+              "say": true,
+              "alts": [
+                "Tu amigo te invita a ir {place}."
+              ],
+              "slots": {
+                "place": [
+                  "al parque",
+                  "a su casa",
+                  "a la piscina",
+                  "al patio de juegos"
+                ]
+              }
+            },
+            {
+              "front": "Un niño de al lado te invita a jugar en su patio.",
+              "back": "“¿Puedo ir, por favor?”",
+              "act": "Pregúntale a tu mamá o tu papá, y espera un sí antes de ir.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo dice: “¡Ven, vámonos ya!”",
+              "back": "“¡Espera! Primero tengo que preguntar.”",
+              "act": "Busca a tu mamá o tu papá y pregúntale.",
+              "say": true,
+              "alts": [
+                "Tu amigo dice: “¡Vamos {place}! No tienes que preguntar.”"
+              ],
+              "slots": {
+                "place": [
+                  "a mi casa",
+                  "a la tienda",
+                  "al arroyo",
+                  "a mi patio"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo corre hacia el parque y grita: “¡Apúrate!”",
+              "back": "“¡Espera! Primero tengo que preguntar.”",
+              "act": "Busca a tu mamá o tu papá y pregúntale.",
+              "say": true
+            },
+            {
+              "front": "Tu mamá o tu papá dice que sí y te pregunta: “¿Dónde vas a estar?”",
+              "back": "“Voy a estar en la casa de mi amigo.”",
+              "act": "Díselo, y no vayas a ningún otro lugar.",
+              "say": true,
+              "alts": [
+                "{who} te pregunta: “¿Dónde vas a jugar?”"
+              ],
+              "slots": {
+                "who": [
+                  "Mamá",
+                  "Papá",
+                  "La abuela",
+                  "Tu niñera"
+                ]
+              }
+            },
+            {
+              "front": "Vas a jugar a la casa de tu amigo. Tu niñera te pregunta adónde vas.",
+              "back": "“Voy a estar en la casa de mi amigo.”",
+              "act": "Díselo, y no vayas a ningún otro lugar.",
+              "say": true
+            },
+            {
+              "front": "En la casa de tu amigo, su papá dice: “¡Vamos todos al parque!”",
+              "back": "“¿Podemos llamar a mi casa primero?”",
+              "act": "Espera a que te digan que sí antes de ir.",
+              "say": true,
+              "alts": [
+                "En la casa de tu amigo, cambia el plan. Ahora todos quieren ir {place}."
+              ],
+              "slots": {
+                "place": [
+                  "a la tienda",
+                  "a la piscina",
+                  "a la heladería",
+                  "a otra casa"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo dice: “Vamos ahora a la casa de mi primo.”",
+              "back": "“¿Podemos llamar a mi casa primero?”",
+              "act": "Espera a que te digan que sí antes de ir.",
+              "say": true
+            },
+            {
+              "front": "Regresas de jugar en la casa de tu amigo.",
+              "back": "“¡Ya llegué!”",
+              "act": "Busca a tu mamá o tu papá para que sepa que regresaste.",
+              "say": true,
+              "alts": [
+                "Regresas a casa desde {place}."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "la casa de al lado",
+                  "el patio de juegos",
+                  "el patio de tu amigo"
+                ]
+              }
+            },
+            {
+              "front": "La mamá de tu amigo te deja en tu casa.",
+              "back": "“¡Ya llegué!”",
+              "act": "Busca a tu mamá o tu papá para que sepa que regresaste.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1347,131 @@
             "Una hora clara de recogida o regreso también es parte de un buen plan.",
             "Pedir permiso primero siempre es el paso uno, incluso cuando parece obvio que la respuesta será sí.",
             "El permiso viene primero porque es lo que permite que el resto del plan avance."
+          ],
+          "flashcards": [
+            {
+              "front": "La mamá de un amigo nuevo dice: “Ven a nuestra casa después de la escuela. ¡Yo te llevo!”",
+              "back": "“¿Puedo llamar a mis papás para preguntarles primero?”",
+              "act": "Llama a tu mamá o tu papá y espera un sí.",
+              "say": true,
+              "alts": [
+                "{who} te invita a {plan} ahora mismo."
+              ],
+              "slots": {
+                "who": [
+                  "La familia de tu amigo",
+                  "Una vecina",
+                  "El papá de tu compañero"
+                ],
+                "plan": [
+                  "ir a la piscina",
+                  "ver una película",
+                  "cenar en su casa"
+                ]
+              }
+            },
+            {
+              "front": "Después del entrenamiento, tu entrenador dice: “¿Quién quiere ir a comer pizza con el equipo?”",
+              "back": "“¿Puedo llamar a mis papás para preguntarles primero?”",
+              "act": "Llama a tu mamá o tu papá y espera un sí.",
+              "say": true
+            },
+            {
+              "front": "Te invitan a una fiesta de cumpleaños en una casa donde nunca has estado.",
+              "back": "“¿Cuál es la dirección? Se la tengo que decir a mis papás.”",
+              "act": "Dale la dirección a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Tu mamá o tu papá dice que sí a {event}, pero primero necesita saber dónde es."
+              ],
+              "slots": {
+                "event": [
+                  "una piyamada",
+                  "un grupo de estudio",
+                  "una tarde de juegos",
+                  "una fiesta del equipo"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo nuevo te invita a su casa este fin de semana.",
+              "back": "“¿Cuál es la dirección? Se la tengo que decir a mis papás.”",
+              "act": "Dale la dirección a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo dice que su hermana mayor los va a llevar al cine.",
+              "back": "“¿Quién va a manejar, y quién más va a estar ahí?”",
+              "act": "Dile los nombres a tu mamá o tu papá antes de ir.",
+              "say": true,
+              "alts": [
+                "Vas a ir {place} con la familia de un amigo, y todavía no sabes el plan."
+              ],
+              "slots": {
+                "place": [
+                  "al zoológico",
+                  "a un partido de fútbol",
+                  "a la playa",
+                  "a un parque de diversiones"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero te invita a una fiesta, pero no sabes quién va a estar ahí.",
+              "back": "“¿Quién va a manejar, y quién más va a estar ahí?”",
+              "act": "Dile los nombres a tu mamá o tu papá antes de ir.",
+              "say": true
+            },
+            {
+              "front": "Llegas a la casa de un amigo nuevo, y tu mamá o tu papá necesita una forma de contactar al adulto de ahí.",
+              "back": "“¿Me puede dar su número de teléfono para mis papás?”",
+              "act": "Dale el número a tu mamá o tu papá, o deja que los dos adultos hablen.",
+              "say": true,
+              "alts": [
+                "Vas a ir {place} con {who}."
+              ],
+              "slots": {
+                "place": [
+                  "a la biblioteca",
+                  "a la piscina",
+                  "a una fiesta de cumpleaños"
+                ],
+                "who": [
+                  "la abuela de un amigo",
+                  "el papá de un compañero",
+                  "la familia de un amigo nuevo"
+                ]
+              }
+            },
+            {
+              "front": "La mamá de un compañero de equipo te va a llevar a un partido.",
+              "back": "“¿Me puede dar su número de teléfono para mis papás?”",
+              "act": "Dale el número a tu mamá o tu papá, o deja que los dos adultos hablen.",
+              "say": true
+            },
+            {
+              "front": "En la casa de tu amigo, cambian de idea y deciden ir al centro comercial.",
+              "back": "“Cambió el plan. ¿Todavía puedo ir?”",
+              "act": "Espera a que tu mamá o tu papá diga que sí antes de ir a un lugar nuevo.",
+              "say": true,
+              "alts": [
+                "{change}. Llamas a tu mamá o tu papá."
+              ],
+              "slots": {
+                "change": [
+                  "El hermano mayor de tu amigo va a manejar en lugar de su mamá",
+                  "La fiesta se cambia a otra casa",
+                  "Todos quieren ir caminando al parque",
+                  "La piyamada ahora es en casa de un primo"
+                ]
+              }
+            },
+            {
+              "front": "Ya no hay boletos para la película, y el papá de tu amigo los quiere llevar a las maquinitas.",
+              "back": "“Cambió el plan. ¿Todavía puedo ir?”",
+              "act": "Espera a que tu mamá o tu papá diga que sí antes de ir a un lugar nuevo.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1644,131 @@
             "La presión social para “simplemente ir” no hace que avisar sea menos importante.",
             "P.L.A.N. sigue importando a medida que creces — solo puede verse como un mensaje rápido en lugar de una conversación larga.",
             "Avisar es igual de importante para tu seguridad, sin importar la presión social."
+          ],
+          "flashcards": [
+            {
+              "front": "Después del partido, tu chat de grupo hace planes para verse en un lugar nuevo.",
+              "back": "“¿Puedo ir? Te digo dónde, con quién y a qué hora llego a casa.”",
+              "act": "Manda los detalles y espera un sí antes de ir.",
+              "say": true,
+              "alts": [
+                "Tus amigos te escriben: “¡Nos vemos en {place} en 20 minutos!”"
+              ],
+              "slots": {
+                "place": [
+                  "la cafetería",
+                  "el skatepark",
+                  "la casa de Jordan",
+                  "la zona de comida del centro comercial"
+                ]
+              }
+            },
+            {
+              "front": "Tus amigos te invitan a ver una película de último momento en el centro.",
+              "back": "“¿Puedo ir? Te digo dónde, con quién y a qué hora llego a casa.”",
+              "act": "Manda los detalles y espera un sí antes de ir.",
+              "say": true
+            },
+            {
+              "front": "Todos en el grupo dicen: “Vámonos ya. Nadie les está preguntando a sus papás.”",
+              "back": "“Dame un minuto. Primero tengo que avisar.”",
+              "act": "Mándale un mensaje a tu mamá o tu papá y espera su respuesta.",
+              "say": true,
+              "alts": [
+                "Un amigo dice: “{line}”",
+                "El grupo empieza a caminar hacia un lugar nuevo sin ti."
+              ],
+              "slots": {
+                "line": [
+                  "A tus papás no les va a importar. Solo ven.",
+                  "No es para tanto. Vámonos.",
+                  "Les dices después."
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice: “¡Apúrate, ya nos vamos!”",
+              "back": "“Dame un minuto. Primero tengo que avisar.”",
+              "act": "Mándale un mensaje a tu mamá o tu papá y espera su respuesta.",
+              "say": true
+            },
+            {
+              "front": "Un amigo dice que no tiene sentido avisar primero porque tus papás siempre dicen que sí.",
+              "back": "“Siempre aviso, aunque me digan que sí.”",
+              "act": "Manda tu mensaje de todos modos y espera la respuesta.",
+              "say": true,
+              "alts": [
+                "{who} te dice: “¿Por qué siempre les escribes a tus papás primero?”",
+                "Un amigo mayor dice que avisar es solo para niños chiquitos."
+              ],
+              "slots": {
+                "who": [
+                  "Un compañero de equipo",
+                  "Una amiga nueva",
+                  "Tu primo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien se ríe de ti porque le escribes a tu mamá antes de ir.",
+              "back": "“Siempre aviso, aunque me digan que sí.”",
+              "act": "Manda tu mensaje de todos modos y espera la respuesta.",
+              "say": true
+            },
+            {
+              "front": "Le dijiste a tu mamá que estarías en la biblioteca, pero tus amigos quieren ir a un café.",
+              "back": "“Aviso rápido: cambió el plan. ¿Está bien?”",
+              "act": "Manda el lugar nuevo y quién está ahí, y espera una respuesta antes de ir.",
+              "say": true,
+              "alts": [
+                "Tu grupo decide salir {from} e ir {to}."
+              ],
+              "slots": {
+                "from": [
+                  "del parque",
+                  "del partido",
+                  "del centro comercial"
+                ],
+                "to": [
+                  "a la casa de un amigo",
+                  "a la playa",
+                  "a otra ciudad"
+                ]
+              }
+            },
+            {
+              "front": "Ya no hay boletos para la película que iban a ver, y el grupo quiere ir a una fiesta.",
+              "back": "“Aviso rápido: cambió el plan. ¿Está bien?”",
+              "act": "Manda el lugar nuevo y quién está ahí, y espera una respuesta antes de ir.",
+              "say": true
+            },
+            {
+              "front": "Tu teléfono se apaga en el centro comercial, y tienes que avisar. Tu amigo está contigo.",
+              "back": "“Mi teléfono no funciona. ¿Me prestas el tuyo para llamar a mi casa?”",
+              "act": "Llama a tu casa y di dónde estás y a qué hora vas a llegar.",
+              "say": true,
+              "alts": [
+                "Tu teléfono {problem} mientras estás en {place}."
+              ],
+              "slots": {
+                "problem": [
+                  "se queda sin batería",
+                  "se rompe",
+                  "no tiene señal"
+                ],
+                "place": [
+                  "la casa de un amigo",
+                  "el partido",
+                  "el centro comercial"
+                ]
+              }
+            },
+            {
+              "front": "Tu teléfono se queda sin batería en la fiesta de un amigo, y tu mamá o tu papá espera tu mensaje.",
+              "back": "“Mi teléfono no funciona. ¿Me prestas el tuyo para llamar a mi casa?”",
+              "act": "Llama a tu casa y di dónde estás y a qué hora vas a llegar.",
+              "say": true
+            }
           ]
         }
       ]

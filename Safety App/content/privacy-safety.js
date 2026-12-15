@@ -160,6 +160,145 @@
             "This is true even with family members.",
             "Respecting other people’s privacy (knocking, waiting) matters too.",
             "Privacy is a two-way respect — everyone deserves it equally."
+          ],
+          "flashcards": [
+            {
+              "front": "Your cousin opens your door while you are changing clothes.",
+              "back": "“Please knock first.”",
+              "act": "Ask them to close the door and wait.",
+              "say": true,
+              "alts": [
+                "{who} walks into your room without knocking.",
+                "{who} opens the bathroom door while you are inside."
+              ],
+              "slots": {
+                "who": [
+                  "Your brother",
+                  "Your sister",
+                  "Your cousin",
+                  "A friend"
+                ]
+              }
+            },
+            {
+              "front": "Your little brother walks right into the bathroom while you are in there.",
+              "back": "“Please knock first.”",
+              "act": "Ask him to close the door and wait.",
+              "say": true
+            },
+            {
+              "front": "Someone knocks on your door while you are getting dressed.",
+              "back": "“I’m changing. Please wait.”",
+              "act": "Finish changing, then open the door.",
+              "say": true,
+              "alts": [
+                "{who} knocks and asks, “Can I come in?” You are putting on your {clothes}."
+              ],
+              "slots": {
+                "who": [
+                  "Your sister",
+                  "Your brother",
+                  "Your cousin",
+                  "Your grandma"
+                ],
+                "clothes": [
+                  "pajamas",
+                  "swimsuit",
+                  "school clothes"
+                ]
+              }
+            },
+            {
+              "front": "At a sleepover, your friend wants to come into the bathroom while you put on your pajamas.",
+              "back": "“I’m changing. Please wait.”",
+              "act": "Close the door and finish. Then come out.",
+              "say": true
+            },
+            {
+              "front": "You want to take a picture of your friend with the tablet.",
+              "back": "“Can I take your picture?”",
+              "act": "Wait for them to say yes. If they say no, put the tablet away.",
+              "say": true,
+              "alts": [
+                "You want to take a photo of {who} {when}."
+              ],
+              "slots": {
+                "who": [
+                  "your brother",
+                  "your sister",
+                  "your friend",
+                  "your cousin"
+                ],
+                "when": [
+                  "at the park",
+                  "making a silly face",
+                  "at lunch"
+                ]
+              }
+            },
+            {
+              "front": "You want to take a picture of the new kid in your class.",
+              "back": "“Can I take your picture?”",
+              "act": "Wait for them to say yes. If they say no, don’t take it.",
+              "say": true
+            },
+            {
+              "front": "Someone wants to take your picture while you are changing clothes.",
+              "back": "“No pictures, please.”",
+              "act": "Say it, then tell your grown-up.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "{who} points a camera at you when you don’t want a picture.",
+                  "act": "Tell your grown-up if they don’t stop."
+                },
+                {
+                  "front": "Someone wants to take a picture of you while you are {doing}.",
+                  "act": "Tell your grown-up if they don’t stop."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Your cousin",
+                  "A kid at school",
+                  "Your big brother"
+                ],
+                "doing": [
+                  "crying",
+                  "in the bathroom",
+                  "getting dressed"
+                ]
+              }
+            },
+            {
+              "front": "A kid at the pool tries to take a picture of you in the changing room.",
+              "back": "“No pictures, please.”",
+              "act": "Tell your grown-up right away.",
+              "say": true
+            },
+            {
+              "front": "You want to go into the bathroom, and the door is closed.",
+              "back": "“I knock and wait.”",
+              "act": "Knock on the door and wait for an answer.",
+              "say": true,
+              "alts": [
+                "You want to go into {room}, and the door is closed."
+              ],
+              "slots": {
+                "room": [
+                  "your sister’s room",
+                  "your brother’s room",
+                  "your parents’ room",
+                  "your grandma’s room"
+                ]
+              }
+            },
+            {
+              "front": "Your friend is changing in the bedroom with the door closed.",
+              "back": "“I knock and wait.”",
+              "act": "Knock and wait until they say, “Come in.”",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +453,139 @@
             "Tell a trusted adult if someone online asks for personal information.",
             "Privacy online protects you from people you don’t actually know finding you in real life.",
             "Details like your address matter more than something like a favorite color, because they can reveal where you actually are."
+          ],
+          "flashcards": [
+            {
+              "front": "A game friend asks for your home address.",
+              "back": "“That’s private information.”",
+              "act": "Don’t answer. Tell a trusted adult about the question.",
+              "say": true,
+              "alts": [
+                "Someone you only know online asks for your {info}.",
+                "A quiz online says, “Type your {info} to see your result!”"
+              ],
+              "slots": {
+                "info": [
+                  "full name",
+                  "school name",
+                  "phone number",
+                  "home address"
+                ]
+              }
+            },
+            {
+              "front": "A player asks, “What school do you go to? What grade are you in?”",
+              "back": "“That’s private information.”",
+              "act": "Don’t answer. Tell a trusted adult about the question.",
+              "say": true
+            },
+            {
+              "front": "Your friend says, “Tell me your password so I can play your game.”",
+              "back": "“My password is private.”",
+              "act": "Don’t tell. Only your parent can know your password.",
+              "say": true,
+              "alts": [
+                "{who} asks for your {account} password.",
+                "A friend says, “Best friends share passwords.”"
+              ],
+              "slots": {
+                "who": [
+                  "A classmate",
+                  "Your best friend",
+                  "An older kid",
+                  "Someone in a game"
+                ],
+                "account": [
+                  "tablet",
+                  "game",
+                  "email"
+                ]
+              }
+            },
+            {
+              "front": "A kid at school watches you type your password and asks what it is.",
+              "back": "“My password is private.”",
+              "act": "Don’t tell. Only your parent can know your password.",
+              "say": true
+            },
+            {
+              "front": "Your friend takes a picture of you and says, “I’m posting this!”",
+              "back": "“Please ask me before you post that.”",
+              "act": "Say what is okay. Tell a grown-up if they post it anyway.",
+              "say": true,
+              "alts": [
+                "{who} wants to post a video of you {doing}."
+              ],
+              "slots": {
+                "who": [
+                  "Your cousin",
+                  "A classmate",
+                  "Your teammate"
+                ],
+                "doing": [
+                  "singing",
+                  "falling off your bike",
+                  "dancing"
+                ]
+              }
+            },
+            {
+              "front": "A classmate films you at lunch and says it’s going online.",
+              "back": "“Please ask me before you post that.”",
+              "act": "Say what is okay. Tell a grown-up if they post it anyway.",
+              "say": true
+            },
+            {
+              "front": "You want to post a photo of your friend.",
+              "back": "“Is it okay if I post this?”",
+              "act": "Post it only if they say yes.",
+              "say": true,
+              "alts": [
+                "You took a funny picture of {who}, and you want to share it {where}."
+              ],
+              "slots": {
+                "who": [
+                  "your brother",
+                  "your friend",
+                  "your cousin",
+                  "your teammate"
+                ],
+                "where": [
+                  "in the family chat",
+                  "on your game profile",
+                  "with your class"
+                ]
+              }
+            },
+            {
+              "front": "You want to share a video of your friend doing a trick.",
+              "back": "“Is it okay if I post this?”",
+              "act": "Share it only if they say yes.",
+              "say": true
+            },
+            {
+              "front": "Your brother keeps reading your diary.",
+              "back": "“Please give me some privacy.”",
+              "act": "Ask them to stop. Tell a grown-up if it keeps happening.",
+              "say": true,
+              "alts": [
+                "{who} keeps coming into the bathroom while you are in there.",
+                "{who} reads the messages on your tablet over your shoulder."
+              ],
+              "slots": {
+                "who": [
+                  "Your brother",
+                  "Your sister",
+                  "Your cousin"
+                ]
+              }
+            },
+            {
+              "front": "A friend at a sleepover tries to open the bathroom door while you are changing.",
+              "back": "“Please give me some privacy.”",
+              "act": "Ask them to stop. Tell a grown-up if it keeps happening.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +758,149 @@
             "A calm conversation about privacy habits is more effective than getting upset.",
             "Privacy online includes details that show up by accident, not just information you say directly.",
             "A calm conversation is what actually helps someone change their habit for good."
+          ],
+          "flashcards": [
+            {
+              "front": "Your friend wants to post a photo of you, and your school name shows in the background.",
+              "back": "“Please crop that out before you post.”",
+              "act": "Look at the photo together before it gets posted.",
+              "say": true,
+              "alts": [
+                "A friend wants to post a public photo of you that shows {detail}."
+              ],
+              "slots": {
+                "detail": [
+                  "your house number",
+                  "your street sign",
+                  "your school logo",
+                  "your car’s license plate",
+                  "your team jersey with your town’s name"
+                ]
+              }
+            },
+            {
+              "front": "A teammate’s video shows your address on a package behind you.",
+              "back": "“Please crop that out before you post.”",
+              "act": "Look at the video together before it gets posted.",
+              "say": true
+            },
+            {
+              "front": "A friend posted a photo of you without asking.",
+              "back": "“Please take it down. I didn’t say yes.”",
+              "act": "If they won’t, use the report button and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "{who} posted {thing} without asking you first."
+              ],
+              "slots": {
+                "who": [
+                  "Your cousin",
+                  "A classmate",
+                  "A teammate",
+                  "Your friend"
+                ],
+                "thing": [
+                  "a photo of you",
+                  "a video of you",
+                  "a screenshot of your private messages"
+                ]
+              }
+            },
+            {
+              "front": "Someone tagged you in a post that shows where you live.",
+              "back": "“Please take it down. I didn’t say yes.”",
+              "act": "If they won’t, use the report button and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "You want to post a group photo from the party.",
+              "back": "“Is it okay if I post this and tag you?”",
+              "act": "Post or tag only the people who say yes.",
+              "say": true,
+              "alts": [
+                "You want to post a video of {who} {doing}."
+              ],
+              "slots": {
+                "who": [
+                  "your friend",
+                  "your teammate",
+                  "your lab partner"
+                ],
+                "doing": [
+                  "dancing",
+                  "singing in the car",
+                  "doing a skateboard trick"
+                ]
+              }
+            },
+            {
+              "front": "You took a funny photo of your friend at lunch and want to share it.",
+              "back": "“Is it okay if I post this and tag you?”",
+              "act": "Share it only if they say yes.",
+              "say": true
+            },
+            {
+              "front": "A new app asks, “Share your location with friends?”",
+              "back": "“I keep my location off.”",
+              "act": "Keep it off, or share it only with your parents.",
+              "say": true,
+              "alts": [
+                "{who} asks you to turn on location sharing so they can see where you are.",
+                {
+                  "front": "You want to post a live video from {place}.",
+                  "act": "Post it later, after you leave, without your location."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "A friend from school",
+                  "Someone you met online",
+                  "A group chat"
+                ],
+                "place": [
+                  "your house",
+                  "your bus stop",
+                  "the park you go to every day"
+                ]
+              }
+            },
+            {
+              "front": "A photo app wants to add your location to every post.",
+              "back": "“I keep my location off.”",
+              "act": "Keep it off, or share it only with your parents.",
+              "say": true
+            },
+            {
+              "front": "Your friend says, “If you trust me, you’ll give me your password.”",
+              "back": "“My password stays private.”",
+              "act": "Don’t share it. Only a parent can know it.",
+              "say": true,
+              "alts": [
+                "{who} asks for your {account} password.",
+                {
+                  "front": "You find out a friend saw your password.",
+                  "act": "Change your password today."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Someone you’re dating",
+                  "A close friend",
+                  "A teammate"
+                ],
+                "account": [
+                  "phone",
+                  "social media",
+                  "email"
+                ]
+              }
+            },
+            {
+              "front": "Someone offers to “fix” your account if you give them your password.",
+              "back": "“My password stays private.”",
+              "act": "Say no. Ask a parent for help instead.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1124,145 @@
             "Esto es cierto incluso con familiares.",
             "Respetar la privacidad de otras personas (tocar la puerta, esperar) también importa.",
             "La privacidad es un respeto de ida y vuelta — todos la merecen por igual."
+          ],
+          "flashcards": [
+            {
+              "front": "Tu primo abre tu puerta mientras te cambias de ropa.",
+              "back": "“Por favor, toca antes de entrar.”",
+              "act": "Pídele que cierre la puerta y espere.",
+              "say": true,
+              "alts": [
+                "{who} entra a tu cuarto sin tocar.",
+                "{who} abre la puerta del baño mientras estás adentro."
+              ],
+              "slots": {
+                "who": [
+                  "Tu hermano",
+                  "Tu hermana",
+                  "Tu primo",
+                  "Un amigo"
+                ]
+              }
+            },
+            {
+              "front": "Tu hermanito entra al baño mientras estás adentro.",
+              "back": "“Por favor, toca antes de entrar.”",
+              "act": "Pídele que cierre la puerta y espere.",
+              "say": true
+            },
+            {
+              "front": "Alguien toca tu puerta mientras te vistes.",
+              "back": "“Me estoy cambiando. Espera, por favor.”",
+              "act": "Termina de cambiarte y luego abre la puerta.",
+              "say": true,
+              "alts": [
+                "{who} toca y pregunta: “¿Puedo pasar?” Te estás poniendo {clothes}."
+              ],
+              "slots": {
+                "who": [
+                  "Tu hermana",
+                  "Tu hermano",
+                  "Tu primo",
+                  "Tu abuela"
+                ],
+                "clothes": [
+                  "la pijama",
+                  "el traje de baño",
+                  "la ropa de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "En una pijamada, tu amiga quiere entrar al baño mientras te pones la pijama.",
+              "back": "“Me estoy cambiando. Espera, por favor.”",
+              "act": "Cierra la puerta y termina. Después sales.",
+              "say": true
+            },
+            {
+              "front": "Quieres tomarle una foto a tu amigo con la tableta.",
+              "back": "“¿Te puedo tomar una foto?”",
+              "act": "Espera a que diga que sí. Si dice que no, guarda la tableta.",
+              "say": true,
+              "alts": [
+                "Quieres tomarle una foto a {who} {when}."
+              ],
+              "slots": {
+                "who": [
+                  "tu hermano",
+                  "tu hermana",
+                  "tu amiga",
+                  "tu primo"
+                ],
+                "when": [
+                  "en el parque",
+                  "haciendo una cara chistosa",
+                  "a la hora del almuerzo"
+                ]
+              }
+            },
+            {
+              "front": "Quieres tomarle una foto al niño nuevo de tu clase.",
+              "back": "“¿Te puedo tomar una foto?”",
+              "act": "Espera a que diga que sí. Si dice que no, no se la tomes.",
+              "say": true
+            },
+            {
+              "front": "Alguien quiere tomarte una foto mientras te cambias de ropa.",
+              "back": "“No quiero fotos, por favor.”",
+              "act": "Dilo, y luego cuéntale a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "{who} te apunta con una cámara cuando no quieres fotos.",
+                  "act": "Cuéntale a tu mamá o tu papá si no para."
+                },
+                {
+                  "front": "Alguien quiere tomarte una foto mientras estás {doing}.",
+                  "act": "Cuéntale a tu mamá o tu papá si no para."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Tu primo",
+                  "Un niño de la escuela",
+                  "Tu hermano mayor"
+                ],
+                "doing": [
+                  "llorando",
+                  "en el baño",
+                  "vistiéndote"
+                ]
+              }
+            },
+            {
+              "front": "Un niño en la piscina trata de tomarte una foto en el vestidor.",
+              "back": "“No quiero fotos, por favor.”",
+              "act": "Cuéntale a tu mamá o tu papá enseguida.",
+              "say": true
+            },
+            {
+              "front": "Quieres entrar al baño y la puerta está cerrada.",
+              "back": "“Yo toco y espero.”",
+              "act": "Toca la puerta y espera una respuesta.",
+              "say": true,
+              "alts": [
+                "Quieres entrar {room} y la puerta está cerrada."
+              ],
+              "slots": {
+                "room": [
+                  "al cuarto de tu hermana",
+                  "al cuarto de tu hermano",
+                  "al cuarto de tus papás",
+                  "al cuarto de tu abuela"
+                ]
+              }
+            },
+            {
+              "front": "Tu amiga se está cambiando en el cuarto con la puerta cerrada.",
+              "back": "“Yo toco y espero.”",
+              "act": "Toca y espera hasta que diga: “Pasa”.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1417,139 @@
             "Cuéntale a un adulto de confianza si alguien en línea pide información personal.",
             "La privacidad en línea te protege de que personas que realmente no conoces te encuentren en la vida real.",
             "Detalles como tu dirección importan más que algo como un color favorito, porque pueden revelar dónde estás en realidad."
+          ],
+          "flashcards": [
+            {
+              "front": "Un amigo de un juego te pide la dirección de tu casa.",
+              "back": "“Esa es información privada.”",
+              "act": "No contestes. Cuéntale a un adulto de confianza sobre la pregunta.",
+              "say": true,
+              "alts": [
+                "Alguien que solo conoces en internet te pide {info}.",
+                "Un juego de preguntas en internet dice: “¡Escribe {info} para ver tu resultado!”"
+              ],
+              "slots": {
+                "info": [
+                  "tu nombre completo",
+                  "el nombre de tu escuela",
+                  "tu número de teléfono",
+                  "la dirección de tu casa"
+                ]
+              }
+            },
+            {
+              "front": "Un jugador te pregunta: “¿A qué escuela vas? ¿En qué grado estás?”",
+              "back": "“Esa es información privada.”",
+              "act": "No contestes. Cuéntale a un adulto de confianza sobre la pregunta.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo te dice: “Dime tu contraseña para poder jugar tu juego.”",
+              "back": "“Mi contraseña es privada.”",
+              "act": "No se la digas. Solo tus papás pueden saber tu contraseña.",
+              "say": true,
+              "alts": [
+                "{who} te pide la contraseña de {account}.",
+                "Un amigo te dice: “Los mejores amigos comparten sus contraseñas.”"
+              ],
+              "slots": {
+                "who": [
+                  "Un compañero de clase",
+                  "Tu mejor amigo",
+                  "Un niño mayor",
+                  "Alguien en un juego"
+                ],
+                "account": [
+                  "tu tableta",
+                  "tu juego",
+                  "tu correo"
+                ]
+              }
+            },
+            {
+              "front": "Un niño de la escuela te ve escribir tu contraseña y te pregunta cuál es.",
+              "back": "“Mi contraseña es privada.”",
+              "act": "No se la digas. Solo tus papás pueden saber tu contraseña.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo te toma una foto y dice: “¡La voy a publicar!”",
+              "back": "“Por favor, pregúntame antes de publicar eso.”",
+              "act": "Di qué está bien para ti. Cuéntale a un adulto si la publica de todos modos.",
+              "say": true,
+              "alts": [
+                "{who} quiere publicar un video tuyo {doing}."
+              ],
+              "slots": {
+                "who": [
+                  "Tu primo",
+                  "Una compañera de clase",
+                  "Tu compañero de equipo"
+                ],
+                "doing": [
+                  "cantando",
+                  "cayéndote de la bici",
+                  "bailando"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero te graba en el almuerzo y dice que lo va a subir a internet.",
+              "back": "“Por favor, pregúntame antes de publicar eso.”",
+              "act": "Di qué está bien para ti. Cuéntale a un adulto si lo sube de todos modos.",
+              "say": true
+            },
+            {
+              "front": "Quieres publicar una foto de tu amiga.",
+              "back": "“¿Está bien si publico esto?”",
+              "act": "Publícala solo si dice que sí.",
+              "say": true,
+              "alts": [
+                "Tomaste una foto chistosa de {who} y quieres compartirla {where}."
+              ],
+              "slots": {
+                "who": [
+                  "tu hermano",
+                  "tu amigo",
+                  "tu prima",
+                  "tu compañero de equipo"
+                ],
+                "where": [
+                  "en el chat de la familia",
+                  "en tu perfil del juego",
+                  "con tu clase"
+                ]
+              }
+            },
+            {
+              "front": "Quieres compartir un video de tu amigo haciendo un truco.",
+              "back": "“¿Está bien si publico esto?”",
+              "act": "Compártelo solo si dice que sí.",
+              "say": true
+            },
+            {
+              "front": "Tu hermano sigue leyendo tu diario.",
+              "back": "“Por favor, dame un poco de privacidad.”",
+              "act": "Pídele que pare. Cuéntale a un adulto si sigue pasando.",
+              "say": true,
+              "alts": [
+                "{who} sigue entrando al baño mientras estás adentro.",
+                "{who} lee los mensajes de tu tableta por encima de tu hombro."
+              ],
+              "slots": {
+                "who": [
+                  "Tu hermano",
+                  "Tu hermana",
+                  "Tu primo"
+                ]
+              }
+            },
+            {
+              "front": "Una amiga en una pijamada trata de abrir la puerta del baño mientras te cambias.",
+              "back": "“Por favor, dame un poco de privacidad.”",
+              "act": "Pídele que pare. Cuéntale a un adulto si sigue pasando.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1722,149 @@
             "Una conversación calmada sobre hábitos de privacidad es más efectiva que molestarse.",
             "La privacidad en línea incluye detalles que aparecen por accidente, no solo información que dices directamente.",
             "Una conversación calmada es lo que realmente ayuda a alguien a cambiar su hábito para siempre."
+          ],
+          "flashcards": [
+            {
+              "front": "Tu amigo quiere publicar una foto tuya, y en el fondo se ve el nombre de tu escuela.",
+              "back": "“Por favor, recorta eso antes de publicar.”",
+              "act": "Revisen la foto juntos antes de publicarla.",
+              "say": true,
+              "alts": [
+                "Tu amigo quiere publicar en público una foto tuya donde se ve {detail}."
+              ],
+              "slots": {
+                "detail": [
+                  "el número de tu casa",
+                  "el letrero de tu calle",
+                  "el logo de tu escuela",
+                  "la placa de tu carro",
+                  "tu camiseta del equipo con el nombre de tu ciudad"
+                ]
+              }
+            },
+            {
+              "front": "En el video de un compañero de equipo se ve tu dirección en un paquete detrás de ti.",
+              "back": "“Por favor, recorta eso antes de publicar.”",
+              "act": "Revisen el video juntos antes de publicarlo.",
+              "say": true
+            },
+            {
+              "front": "Un amigo publicó una foto tuya sin preguntarte.",
+              "back": "“Por favor, borra eso. Yo no dije que sí.”",
+              "act": "Si no lo hace, usa el botón de reportar y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "{who} publicó {thing} sin preguntarte primero."
+              ],
+              "slots": {
+                "who": [
+                  "Tu primo",
+                  "Una compañera de clase",
+                  "Un compañero de equipo",
+                  "Tu amiga"
+                ],
+                "thing": [
+                  "una foto tuya",
+                  "un video tuyo",
+                  "una captura de tus mensajes privados"
+                ]
+              }
+            },
+            {
+              "front": "Alguien te etiquetó en una publicación que muestra dónde vives.",
+              "back": "“Por favor, borra eso. Yo no dije que sí.”",
+              "act": "Si no lo hace, usa el botón de reportar y cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Quieres publicar una foto de grupo de la fiesta.",
+              "back": "“¿Está bien si publico esto y te etiqueto?”",
+              "act": "Publica o etiqueta solo a quienes digan que sí.",
+              "say": true,
+              "alts": [
+                "Quieres publicar un video de {who} {doing}."
+              ],
+              "slots": {
+                "who": [
+                  "tu amigo",
+                  "tu compañera de equipo",
+                  "tu compañero de laboratorio"
+                ],
+                "doing": [
+                  "bailando",
+                  "cantando en el carro",
+                  "haciendo un truco en patineta"
+                ]
+              }
+            },
+            {
+              "front": "Tomaste una foto chistosa de tu amiga en el almuerzo y quieres compartirla.",
+              "back": "“¿Está bien si publico esto y te etiqueto?”",
+              "act": "Compártela solo si dice que sí.",
+              "say": true
+            },
+            {
+              "front": "Una aplicación nueva pregunta: “¿Compartir tu ubicación con amigos?”",
+              "back": "“Mantengo mi ubicación apagada.”",
+              "act": "Déjala apagada, o compártela solo con tus papás.",
+              "say": true,
+              "alts": [
+                "{who} te pide que actives tu ubicación para ver dónde estás.",
+                {
+                  "front": "Quieres hacer un video en vivo desde {place}.",
+                  "act": "Publícalo después, cuando ya te hayas ido, y sin tu ubicación."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Un amigo de la escuela",
+                  "Alguien que conociste en internet",
+                  "Un chat de grupo"
+                ],
+                "place": [
+                  "tu casa",
+                  "tu parada del autobús",
+                  "el parque al que vas todos los días"
+                ]
+              }
+            },
+            {
+              "front": "Una aplicación de fotos quiere agregar tu ubicación a cada publicación.",
+              "back": "“Mantengo mi ubicación apagada.”",
+              "act": "Déjala apagada, o compártela solo con tus papás.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo te dice: “Si confías en mí, me vas a dar tu contraseña.”",
+              "back": "“Mi contraseña no se comparte.”",
+              "act": "No la compartas. Solo tus papás pueden saberla.",
+              "say": true,
+              "alts": [
+                "{who} te pide la contraseña de {account}.",
+                {
+                  "front": "Te enteras de que un amigo vio tu contraseña.",
+                  "act": "Cambia tu contraseña hoy."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "La persona con quien sales",
+                  "Un amigo cercano",
+                  "Una compañera de equipo"
+                ],
+                "account": [
+                  "tu teléfono",
+                  "tus redes sociales",
+                  "tu correo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien se ofrece a “arreglar” tu cuenta si le das tu contraseña.",
+              "back": "“Mi contraseña no se comparte.”",
+              "act": "Di que no. Pídeles ayuda a tus papás.",
+              "say": true
+            }
           ]
         }
       ]

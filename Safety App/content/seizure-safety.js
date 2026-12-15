@@ -138,6 +138,104 @@
             "Clearing nearby objects helps keep the person safe.",
             "This isn’t something to joke about — the person needs calm help.",
             "Staying calm and getting help is the most helpful thing you can do."
+          ],
+          "flashcards": [
+            {
+              "front": "A classmate starts shaking and doesn’t answer when you say their name.",
+              "back": "“Come quick! My friend needs help!”",
+              "act": "Stay calm. Tell the teacher right away.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "At {place}, your friend falls down and starts shaking.",
+                  "act": "Stay calm and get a grown-up fast."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "the park",
+                  "lunch",
+                  "the library"
+                ]
+              }
+            },
+            {
+              "front": "Your friend is staring and won’t answer you. Then they start shaking.",
+              "back": "“Come quick! My friend needs help!”",
+              "act": "Get a grown-up right away.",
+              "say": true
+            },
+            {
+              "front": "Your classmate is shaking. A kid tries to hold them still.",
+              "back": "“Stop! Don’t hold them!”",
+              "act": "Tell the kid to stop. Get a grown-up.",
+              "say": true,
+              "alts": [
+                "Your friend is shaking. Another kid tries to {what}."
+              ],
+              "slots": {
+                "what": [
+                  "hold their arms down",
+                  "pick them up",
+                  "make the shaking stop"
+                ]
+              }
+            },
+            {
+              "front": "Your brother wants to hug your shaking friend tight to make it stop.",
+              "back": "“Stop! Don’t hold them!”",
+              "act": "Let your friend move. Get a grown-up.",
+              "say": true
+            },
+            {
+              "front": "The teacher says, “Can someone move the chairs away from Riley?”",
+              "back": "“I can help move things.”",
+              "act": "Push the chairs back, then step away.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Your friend is shaking on the floor. The grown-up says, “Please move the {thing}.”",
+                  "act": "Move them away, then step back."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "toys",
+                  "backpacks",
+                  "blocks"
+                ]
+              }
+            },
+            {
+              "front": "The coach is helping a kid who is shaking. The coach points to the balls nearby.",
+              "back": "“I can help move things.”",
+              "act": "Roll the balls away, then step back.",
+              "say": true
+            },
+            {
+              "front": "The shaking stopped. Your friend looks sleepy and confused.",
+              "back": "“You’re safe. You can rest.”",
+              "act": "Speak softly and let them rest. Stay with the grown-up.",
+              "say": true,
+              "alts": [
+                "After the shaking, your {who} doesn’t know what happened."
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "classmate",
+                  "cousin",
+                  "brother"
+                ]
+              }
+            },
+            {
+              "front": "Your friend wakes up after a seizure and looks scared.",
+              "back": "“You’re safe. You can rest.”",
+              "act": "Use a soft voice. Let the grown-up help.",
+              "say": true
+            }
           ]
         },
         {
@@ -279,6 +377,137 @@
             "Most seizures stop on their own within a couple of minutes.",
             "Afterward, the person may feel tired or confused — let them rest and be kind.",
             "Don’t tease or bring it up to embarrass someone about having a seizure."
+          ],
+          "flashcards": [
+            {
+              "front": "Casey is shaking. A kid says, “Put a pencil in her mouth so she won’t bite her tongue!”",
+              "back": "“No! Never put anything in their mouth!”",
+              "act": "Stop them. Get a grown-up and clear the space.",
+              "say": true,
+              "alts": [
+                "Your {who} is having a seizure. Someone tries to put {thing} in their mouth.",
+                {
+                  "front": "Someone wants to give your friend a drink of water during a seizure.",
+                  "act": "Say no. Nothing by mouth until they are fully awake."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "teammate",
+                  "classmate"
+                ],
+                "thing": [
+                  "a spoon",
+                  "a pencil"
+                ]
+              }
+            },
+            {
+              "front": "A friend says you should hold someone’s tongue during a seizure.",
+              "back": "“No! Never put anything in their mouth!”",
+              "act": "Tell them it’s a myth. It can hurt the person.",
+              "say": true
+            },
+            {
+              "front": "At after-school club, your friend stares, then starts shaking. Another kid is next to you.",
+              "back": "“Get a grown-up! I’ll stay with them.”",
+              "act": "Send the other kid for a grown-up. Stay and keep the space clear.",
+              "say": true,
+              "alts": [
+                "Your {who} starts having a seizure at {place}. Another kid is there with you."
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "teammate",
+                  "cousin"
+                ],
+                "place": [
+                  "the park",
+                  "a birthday party",
+                  "the bus stop"
+                ]
+              }
+            },
+            {
+              "front": "A classmate falls and starts shaking. Your friend asks, “What do we do?”",
+              "back": "“Get a grown-up! I’ll stay with them.”",
+              "act": "Send your friend for a teacher. Stay and move hard things away.",
+              "say": true
+            },
+            {
+              "front": "Your friend is having a seizure. The teacher is helping and asks, “Can you watch the clock?”",
+              "back": "“I’ll time how long it lasts.”",
+              "act": "Look at a clock and remember when it started.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A grown-up is helping {who} during a seizure. You are standing nearby.",
+                  "act": "Look at a clock and tell the grown-up how long it has been."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "your brother",
+                  "a teammate",
+                  "your friend"
+                ]
+              }
+            },
+            {
+              "front": "The coach is helping a player who is shaking. The coach asks, “Who can help?”",
+              "back": "“I’ll time how long it lasts.”",
+              "act": "Check the time and tell the coach when it stops.",
+              "say": true
+            },
+            {
+              "front": "The shaking stops. Casey seems tired and confused.",
+              "back": "“You’re safe. I’ll stay with you while you rest.”",
+              "act": "Speak gently. Don’t ask lots of questions yet.",
+              "say": true,
+              "alts": [
+                "After a seizure, your {who} is sleepy and wants to lie down."
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "teammate",
+                  "classmate"
+                ]
+              }
+            },
+            {
+              "front": "Your friend wakes up after a seizure and feels embarrassed.",
+              "back": "“You’re safe. I’ll stay with you while you rest.”",
+              "act": "Be kind. Stay nearby while they rest.",
+              "say": true
+            },
+            {
+              "front": "The next day, a kid makes fun of Casey’s seizure.",
+              "back": "“That’s not funny. Please stop.”",
+              "act": "Say it calmly. Then sit with Casey like normal.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A kid {what} about your friend’s seizure.",
+                  "act": "Say it, then tell a teacher if it keeps happening."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "makes a joke",
+                  "laughs",
+                  "starts a rumor"
+                ]
+              }
+            },
+            {
+              "front": "Kids laugh because your classmate had a seizure in gym.",
+              "back": "“That’s not funny. Please stop.”",
+              "act": "Say it calmly, and be kind to your classmate.",
+              "say": true
+            }
           ]
         },
         {
@@ -419,6 +648,143 @@
             "Call 911 if it’s a first-ever seizure, lasts more than 5 minutes, or the person has trouble breathing, is hurt, is in water, has another seizure, or doesn’t wake up.",
             "Stay with the person until they’re fully alert, and be kind and calm as they recover.",
             "Timing the seizure helps grown-ups and doctors know what happened."
+          ],
+          "flashcards": [
+            {
+              "front": "A teammate falls and starts shaking at practice.",
+              "back": "“Stay, safe, side.”",
+              "act": "Stay with them, move hard things away, and time it.",
+              "say": true,
+              "alts": [
+                "Someone {where} falls and starts to shake."
+              ],
+              "slots": {
+                "where": [
+                  "at the bus stop",
+                  "in the hallway",
+                  "at the mall",
+                  "at your job"
+                ]
+              }
+            },
+            {
+              "front": "You see a stranger having a seizure on the sidewalk.",
+              "back": "“Stay, safe, side.”",
+              "act": "Stay close, keep them safe, and turn them on their side when it stops.",
+              "say": true
+            },
+            {
+              "front": "Morgan is shaking on the hard gym floor.",
+              "back": "“I need something soft for their head.”",
+              "act": "Put a folded jacket under their head. Nothing in the mouth.",
+              "say": true,
+              "alts": [
+                "Your {who} is having a seizure on {floor}."
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "teammate",
+                  "classmate"
+                ],
+                "floor": [
+                  "the concrete",
+                  "a tile floor"
+                ]
+              }
+            },
+            {
+              "front": "A person is having a seizure, and their head is bumping the ground.",
+              "back": "“I need something soft for their head.”",
+              "act": "Slide something soft, like a folded sweatshirt, under their head.",
+              "say": true
+            },
+            {
+              "front": "The shaking stops after two minutes, but Morgan isn’t fully awake.",
+              "back": "“Let’s roll them onto their side.”",
+              "act": "Gently turn them onto their side so they can breathe.",
+              "say": true,
+              "alts": [
+                "The seizure ends, and your {who} {what}."
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "teammate",
+                  "coworker"
+                ],
+                "what": [
+                  "is breathing noisily",
+                  "isn’t awake yet",
+                  "is drooling"
+                ]
+              }
+            },
+            {
+              "front": "After a seizure, someone wants to sit the person up right away.",
+              "back": "“Let’s roll them onto their side.”",
+              "act": "Turn them onto their side instead, and stay with them.",
+              "say": true
+            },
+            {
+              "front": "It’s Morgan’s first seizure ever, and the shaking just stopped. You call 911.",
+              "back": "“Please send an ambulance. It’s a seizure.”",
+              "act": "Tell them it’s a first seizure and how long it lasted.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "The seizure has lasted more than 5 minutes. You call 911.",
+                  "act": "Say where you are. Stay with the person."
+                },
+                {
+                  "front": "After the seizure, the person {what}. You call 911.",
+                  "act": "Say where you are and what you see."
+                },
+                {
+                  "front": "Someone has a seizure in the pool. You call 911.",
+                  "act": "Get a lifeguard or adult to help them out of the water."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "is hurt from falling",
+                  "has trouble breathing",
+                  "doesn’t wake up",
+                  "has another seizure"
+                ]
+              }
+            },
+            {
+              "front": "The dispatcher asks, “What’s your emergency?” Your friend has been shaking for six minutes.",
+              "back": "“Please send an ambulance. It’s a seizure.”",
+              "act": "Say where you are and stay on the line.",
+              "say": true
+            },
+            {
+              "front": "At a party, people crowd around someone having a seizure, and one person holds their arms.",
+              "back": "“Don’t hold them. Nothing in their mouth.”",
+              "act": "Ask people to let go and step back. Clear the space.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Someone tries to {what} during a seizure.",
+                  "act": "Tell them to stop. Keep the space clear."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "hold the person down",
+                  "put a wallet in the person’s mouth",
+                  "pour water into the person’s mouth"
+                ]
+              }
+            },
+            {
+              "front": "A coach starts to hold a player still during a seizure.",
+              "back": "“Don’t hold them. Nothing in their mouth.”",
+              "act": "Say it calmly, then help move hard things away.",
+              "say": true
+            }
           ]
         }
       ]
@@ -620,6 +986,104 @@
             "Apartar los objetos cercanos ayuda a mantener segura a la persona.",
             "Esto no es para bromear — la persona necesita ayuda con calma.",
             "Mantener la calma y buscar ayuda es lo más útil que puedes hacer."
+          ],
+          "flashcards": [
+            {
+              "front": "Un compañero empieza a temblar y no contesta cuando dices su nombre.",
+              "back": "“¡Vengan rápido! ¡Alguien necesita ayuda!”",
+              "act": "Mantén la calma. Avísale a la maestra de inmediato.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "{place}, tu amigo se cae y empieza a temblar.",
+                  "act": "Mantén la calma y busca a un adulto rápido."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "En el recreo",
+                  "En el parque",
+                  "En el almuerzo",
+                  "En la biblioteca"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo se queda mirando fijo y no te contesta. Luego empieza a temblar.",
+              "back": "“¡Vengan rápido! ¡Alguien necesita ayuda!”",
+              "act": "Busca a un adulto de inmediato.",
+              "say": true
+            },
+            {
+              "front": "Tu compañero está temblando. Un niño trata de sujetarlo para que no se mueva.",
+              "back": "“¡Para! ¡No lo sujetes!”",
+              "act": "Dile al niño que pare. Busca a un adulto.",
+              "say": true,
+              "alts": [
+                "Tu amigo está temblando. Otro niño trata de {what}."
+              ],
+              "slots": {
+                "what": [
+                  "sujetarle los brazos",
+                  "cargarlo",
+                  "hacer que deje de temblar"
+                ]
+              }
+            },
+            {
+              "front": "Tu hermano quiere abrazar fuerte a tu amigo para que deje de temblar.",
+              "back": "“¡Para! ¡No lo sujetes!”",
+              "act": "Deja que tu amigo se mueva. Busca a un adulto.",
+              "say": true
+            },
+            {
+              "front": "La maestra dice: “¿Alguien puede alejar las sillas de Riley?”",
+              "back": "“Yo ayudo a mover las cosas.”",
+              "act": "Empuja las sillas hacia atrás y luego aléjate.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Tu amigo está temblando en el piso. El adulto dice: “Por favor, muevan {thing}.”",
+                  "act": "Haz lo que te pide y luego hazte para atrás."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "los juguetes",
+                  "las mochilas",
+                  "los bloques"
+                ]
+              }
+            },
+            {
+              "front": "El entrenador está ayudando a un niño que tiembla. El entrenador señala las pelotas que están cerca.",
+              "back": "“Yo ayudo a mover las cosas.”",
+              "act": "Rueda las pelotas lejos y luego hazte para atrás.",
+              "say": true
+            },
+            {
+              "front": "Ya no tiembla. Tu amigo se ve con sueño y confundido.",
+              "back": "“Estás a salvo. Puedes descansar.”",
+              "act": "Habla bajito y deja que descanse. Quédate con el adulto.",
+              "say": true,
+              "alts": [
+                "Después de temblar, {who} no sabe qué pasó."
+              ],
+              "slots": {
+                "who": [
+                  "tu amigo",
+                  "tu compañera",
+                  "tu primo",
+                  "tu hermano"
+                ]
+              }
+            },
+            {
+              "front": "Tu amiga despierta después de una convulsión y se ve asustada.",
+              "back": "“Estás a salvo. Puedes descansar.”",
+              "act": "Usa una voz suave. Deja que el adulto ayude.",
+              "say": true
+            }
           ]
         },
         {
@@ -761,6 +1225,137 @@
             "La mayoría de las convulsiones se detienen solas en un par de minutos.",
             "Después, la persona puede sentirse cansada o confundida — déjala descansar y sé amable.",
             "No te burles ni lo menciones para avergonzar a alguien por haber tenido una convulsión."
+          ],
+          "flashcards": [
+            {
+              "front": "Casey está temblando. Un niño dice: “¡Pónganle un lápiz en la boca para que no se muerda la lengua!”",
+              "back": "“¡No! ¡Nunca le pongas nada en la boca!”",
+              "act": "Detenlo. Busca a un adulto y despeja el espacio.",
+              "say": true,
+              "alts": [
+                "{who} está teniendo una convulsión. Alguien trata de ponerle {thing} en la boca.",
+                {
+                  "front": "Alguien quiere darle agua a tu amigo durante una convulsión.",
+                  "act": "Di que no. Nada por la boca hasta que esté bien despierto."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu compañera de equipo",
+                  "Tu compañero de clase"
+                ],
+                "thing": [
+                  "una cuchara",
+                  "un lápiz"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice que hay que agarrarle la lengua a alguien durante una convulsión.",
+              "back": "“¡No! ¡Nunca le pongas nada en la boca!”",
+              "act": "Dile que es un mito. Puede lastimar a la persona.",
+              "say": true
+            },
+            {
+              "front": "En el club después de clases, tu amigo se queda mirando fijo y luego empieza a temblar. Otro niño está a tu lado.",
+              "back": "“¡Ve por un adulto! Yo me quedo aquí.”",
+              "act": "Manda al otro niño por un adulto. Quédate y mantén el espacio despejado.",
+              "say": true,
+              "alts": [
+                "{who} empieza a tener una convulsión en {place}. Otro niño está contigo."
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu compañera de equipo",
+                  "Tu primo"
+                ],
+                "place": [
+                  "el parque",
+                  "una fiesta de cumpleaños",
+                  "la parada del autobús"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero se cae y empieza a temblar. Tu amiga pregunta: “¿Qué hacemos?”",
+              "back": "“¡Ve por un adulto! Yo me quedo aquí.”",
+              "act": "Manda a tu amiga por un maestro. Quédate y aleja las cosas duras.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo está teniendo una convulsión. La maestra lo está ayudando y pregunta: “¿Puedes ver el reloj?”",
+              "back": "“Yo mido cuánto tiempo dura.”",
+              "act": "Mira un reloj y recuerda a qué hora empezó.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un adulto está ayudando a {who} durante una convulsión. Tú estás cerca.",
+                  "act": "Mira un reloj y dile al adulto cuánto tiempo ha pasado."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "tu hermano",
+                  "una compañera de equipo",
+                  "tu amigo"
+                ]
+              }
+            },
+            {
+              "front": "El entrenador está ayudando a un jugador que tiembla. Pregunta: “¿Quién me ayuda?”",
+              "back": "“Yo mido cuánto tiempo dura.”",
+              "act": "Mira la hora y dile al entrenador cuándo se detiene.",
+              "say": true
+            },
+            {
+              "front": "Ya no tiembla. Casey se ve cansada y confundida.",
+              "back": "“Estás a salvo. Me quedo contigo mientras descansas.”",
+              "act": "Habla con suavidad. Todavía no le hagas muchas preguntas.",
+              "say": true,
+              "alts": [
+                "Después de una convulsión, {who} tiene sueño y quiere acostarse."
+              ],
+              "slots": {
+                "who": [
+                  "tu amigo",
+                  "tu compañera de equipo",
+                  "tu compañero de clase"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo despierta después de una convulsión y le da vergüenza.",
+              "back": "“Estás a salvo. Me quedo contigo mientras descansas.”",
+              "act": "Sé amable. Quédate cerca mientras descansa.",
+              "say": true
+            },
+            {
+              "front": "Al día siguiente, un niño se burla de la convulsión de Casey.",
+              "back": "“Eso no es gracioso. Ya para, por favor.”",
+              "act": "Dilo con calma. Luego siéntate con Casey como siempre.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un niño {what} de la convulsión de tu amigo.",
+                  "act": "Dilo, y avísale a un maestro si sigue pasando."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "hace chistes",
+                  "se ríe",
+                  "se burla"
+                ]
+              }
+            },
+            {
+              "front": "Unos niños se ríen porque tu compañero tuvo una convulsión en la clase de educación física.",
+              "back": "“Eso no es gracioso. Ya para, por favor.”",
+              "act": "Dilo con calma y sé amable con tu compañero.",
+              "say": true
+            }
           ]
         },
         {
@@ -901,6 +1496,143 @@
             "Llama al 911 si es su primera convulsión, si dura más de 5 minutos, o si la persona tiene problemas para respirar, está lastimada, está en el agua, tiene otra convulsión o no despierta.",
             "Quédate con la persona hasta que esté completamente alerta, y mantén la calma y sé amable mientras se recupera.",
             "Cronometrar la convulsión ayuda a los adultos y médicos a saber qué pasó."
+          ],
+          "flashcards": [
+            {
+              "front": "Un compañero de equipo se cae y empieza a temblar en la práctica.",
+              "back": "“Quedarme, proteger y poner de lado.”",
+              "act": "Quédate con la persona, aleja las cosas duras y mide cuánto dura.",
+              "say": true,
+              "alts": [
+                "Alguien {where} se cae y empieza a temblar."
+              ],
+              "slots": {
+                "where": [
+                  "en la parada del autobús",
+                  "en el pasillo",
+                  "en el centro comercial",
+                  "en tu trabajo"
+                ]
+              }
+            },
+            {
+              "front": "Ves a un desconocido teniendo una convulsión en la acera.",
+              "back": "“Quedarme, proteger y poner de lado.”",
+              "act": "Quédate cerca, mantén segura a la persona y ponla de lado cuando pare.",
+              "say": true
+            },
+            {
+              "front": "Morgan está temblando en el piso duro del gimnasio.",
+              "back": "“Necesito algo suave para su cabeza.”",
+              "act": "Pon una chaqueta doblada bajo su cabeza. Nada en la boca.",
+              "say": true,
+              "alts": [
+                "{who} está teniendo una convulsión sobre {floor}."
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu compañera de equipo",
+                  "Tu compañero de clase"
+                ],
+                "floor": [
+                  "el cemento",
+                  "un piso de baldosas"
+                ]
+              }
+            },
+            {
+              "front": "Una persona está teniendo una convulsión y se golpea la cabeza contra el piso.",
+              "back": "“Necesito algo suave para su cabeza.”",
+              "act": "Desliza algo suave, como una sudadera doblada, debajo de su cabeza.",
+              "say": true
+            },
+            {
+              "front": "El temblor para después de dos minutos, pero Morgan no está bien despierta.",
+              "back": "“Vamos a ponerla de lado.”",
+              "act": "Gírala con cuidado de lado para que pueda respirar.",
+              "say": true,
+              "alts": [
+                "La convulsión termina, y {who} {what}."
+              ],
+              "slots": {
+                "who": [
+                  "tu amiga",
+                  "tu compañera de equipo",
+                  "tu compañera de trabajo"
+                ],
+                "what": [
+                  "respira haciendo ruido",
+                  "todavía no despierta",
+                  "está babeando"
+                ]
+              }
+            },
+            {
+              "front": "Después de una convulsión, alguien quiere sentar a la persona de inmediato.",
+              "back": "“Vamos a ponerla de lado.”",
+              "act": "Mejor ponla de lado y quédate con ella.",
+              "say": true
+            },
+            {
+              "front": "Es la primera convulsión de Morgan, y el temblor acaba de parar. Llamas al 911.",
+              "back": "“Por favor, manden una ambulancia. Es una convulsión.”",
+              "act": "Diles que es su primera convulsión y cuánto duró.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "La convulsión ya dura más de 5 minutos. Llamas al 911.",
+                  "act": "Di dónde estás. Quédate con la persona."
+                },
+                {
+                  "front": "Después de la convulsión, la persona {what}. Llamas al 911.",
+                  "act": "Di dónde estás y lo que ves."
+                },
+                {
+                  "front": "Alguien tiene una convulsión en la piscina. Llamas al 911.",
+                  "act": "Pide a un salvavidas o a un adulto que saque a la persona del agua."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "se lastimó al caer",
+                  "tiene problemas para respirar",
+                  "no despierta",
+                  "tiene otra convulsión"
+                ]
+              }
+            },
+            {
+              "front": "El operador pregunta: “¿Cuál es su emergencia?” Tu amigo lleva seis minutos temblando.",
+              "back": "“Por favor, manden una ambulancia. Es una convulsión.”",
+              "act": "Di dónde estás y no cuelgues.",
+              "say": true
+            },
+            {
+              "front": "En una fiesta, la gente rodea a alguien que tiene una convulsión, y una persona le sujeta los brazos.",
+              "back": "“No la sujeten. Nada en la boca.”",
+              "act": "Pide que la suelten y se hagan para atrás. Despeja el espacio.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Alguien trata de {what} durante una convulsión.",
+                  "act": "Dile que pare. Mantén el espacio despejado."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "sujetar a la persona",
+                  "ponerle una billetera en la boca a la persona",
+                  "echarle agua en la boca a la persona"
+                ]
+              }
+            },
+            {
+              "front": "Un entrenador empieza a sujetar a una jugadora para que no se mueva durante una convulsión.",
+              "back": "“No la sujeten. Nada en la boca.”",
+              "act": "Dilo con calma y luego ayuda a alejar las cosas duras.",
+              "say": true
+            }
           ]
         }
       ]

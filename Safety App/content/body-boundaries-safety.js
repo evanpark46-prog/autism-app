@@ -170,6 +170,123 @@
             "You can offer something else instead, like a wave or high-five.",
             "It’s your choice, not someone else’s.",
             "This is true with everyone, including family — it’s always your choice."
+          ],
+          "flashcards": [
+            {
+              "front": "A friend keeps tickling you, and you don’t like it.",
+              "back": "“Stop. I don’t like that.”",
+              "act": "Move away. Tell a grown-up if it keeps happening.",
+              "say": true,
+              "alts": [
+                "{who} keeps {doing}, and you don’t like it.",
+                "Someone keeps patting your head, and you don’t like it."
+              ],
+              "slots": {
+                "who": [
+                  "A friend",
+                  "Your cousin",
+                  "A kid at school",
+                  "Your big brother"
+                ],
+                "doing": [
+                  "poking you",
+                  "pulling your hair",
+                  "squeezing you too tight",
+                  "leaning on you"
+                ]
+              }
+            },
+            {
+              "front": "A kid grabs your arm in line.",
+              "back": "“Stop. I don’t like that.”",
+              "act": "Pull your arm back and tell your teacher.",
+              "say": true
+            },
+            {
+              "front": "Your aunt wants a big hug and a kiss, but you don’t feel like it.",
+              "back": "“I want a high-five instead.”",
+              "act": "Give a high-five or a wave.",
+              "say": true,
+              "alts": [
+                "{who} says, “Come give me a {thing}!”"
+              ],
+              "slots": {
+                "who": [
+                  "Grandpa",
+                  "Your aunt",
+                  "Your uncle",
+                  "A family friend"
+                ],
+                "thing": [
+                  "hug",
+                  "kiss"
+                ]
+              }
+            },
+            {
+              "front": "Your uncle opens his arms for a hug, but you don’t want one.",
+              "back": "“I want a high-five instead.”",
+              "act": "Give a high-five or a wave.",
+              "say": true
+            },
+            {
+              "front": "A kid says, “You have to let me hug you.”",
+              "back": "“My body belongs to me.”",
+              "act": "Step back. Go to a grown-up if they keep going.",
+              "say": true,
+              "alts": [
+                "{who} says, “You have to let me {what}.”"
+              ],
+              "slots": {
+                "who": [
+                  "A kid",
+                  "Your cousin",
+                  "A big kid"
+                ],
+                "what": [
+                  "touch your hair",
+                  "hold your hand",
+                  "pick you up",
+                  "touch your face"
+                ]
+              }
+            },
+            {
+              "front": "Someone says, “You have to give me a kiss.”",
+              "back": "“My body belongs to me.”",
+              "act": "You get to choose. Say no and go to a grown-up.",
+              "say": true
+            },
+            {
+              "front": "A touch made your tummy feel yucky. Now you see your mom.",
+              "back": "“Something happened. I didn’t like it.”",
+              "act": "Tell your mom what happened.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A kid kept {doing} after you said stop. Now you see your teacher.",
+                  "act": "Tell your teacher what happened."
+                },
+                {
+                  "front": "Someone hugged you when you said no. Now your grown-up is here.",
+                  "act": "Tell your grown-up what happened."
+                }
+              ],
+              "slots": {
+                "doing": [
+                  "poking you",
+                  "tickling you",
+                  "pulling your hair",
+                  "pushing you"
+                ]
+              }
+            },
+            {
+              "front": "Someone touched you, and it felt wrong. Now your dad is here.",
+              "back": "“Something happened. I didn’t like it.”",
+              "act": "Tell your dad what happened.",
+              "say": true
+            }
           ]
         },
         {
@@ -334,6 +451,147 @@
             "How a touch feels to you matters, even if it seems small to someone else.",
             "You never have to just put up with an unwanted touch.",
             "Touching someone back usually makes things more confusing instead of solving the problem."
+          ],
+          "flashcards": [
+            {
+              "front": "You told a classmate to stop tickling you, but they keep going.",
+              "back": "“I said stop. Don’t touch me.”",
+              "act": "Move away and tell your teacher.",
+              "say": true,
+              "alts": [
+                "{who} keeps {doing} after you said stop."
+              ],
+              "slots": {
+                "who": [
+                  "A classmate",
+                  "Your cousin",
+                  "A kid on the bus",
+                  "A teammate"
+                ],
+                "doing": [
+                  "poking your back",
+                  "grabbing your arm",
+                  "touching your hair",
+                  "pulling on your hood"
+                ]
+              }
+            },
+            {
+              "front": "A kid in your group keeps pinching you as a joke.",
+              "back": "“I said stop. Don’t touch me.”",
+              "act": "Move away and tell an adult.",
+              "say": true
+            },
+            {
+              "front": "Grandma wants a kiss on the cheek, but you don’t feel like it.",
+              "back": "“Can we do a fist bump instead?”",
+              "act": "Give a fist bump, a wave, or a high-five.",
+              "say": true,
+              "alts": [
+                "{who} says, “Give me a {thing} before I go!”",
+                "Your coach wants a team hug, but tight hugs bother you."
+              ],
+              "slots": {
+                "who": [
+                  "Your aunt",
+                  "Your grandpa",
+                  "Your mom’s friend",
+                  "Your uncle"
+                ],
+                "thing": [
+                  "hug",
+                  "kiss"
+                ]
+              }
+            },
+            {
+              "front": "At a family party, a relative asks for a big hug hello.",
+              "back": "“Can we do a fist bump instead?”",
+              "act": "Give a fist bump. It’s your choice.",
+              "say": true
+            },
+            {
+              "front": "Your cousin says, “You’re being rude if you don’t hug me.”",
+              "back": "“It’s my body. I get to choose.”",
+              "act": "Stay calm. Offer a wave, and tell a grown-up if they push.",
+              "say": true,
+              "alts": [
+                "{who} says, “{line}”"
+              ],
+              "slots": {
+                "who": [
+                  "A relative",
+                  "Your aunt",
+                  "An older cousin"
+                ],
+                "line": [
+                  "You have to hug me. I’m family.",
+                  "Don’t be rude. Give me a kiss.",
+                  "Hugging is polite. You have to."
+                ]
+              }
+            },
+            {
+              "front": "A friend says, “Let me hold your hand, or I won’t be your friend.”",
+              "back": "“It’s my body. I get to choose.”",
+              "act": "You can still say no. Tell a grown-up if it keeps happening.",
+              "say": true
+            },
+            {
+              "front": "A kid keeps bumping into you on purpose in line. Now you see your teacher.",
+              "back": "“Someone touched me, and it didn’t feel okay.”",
+              "act": "Tell the whole story. Keep telling until someone helps.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A touch at {place} didn’t feel okay. Your mom asks about your day.",
+                  "act": "Tell your mom what happened, even if it seems small."
+                },
+                "Someone said the tickling was “just a joke,” but you still didn’t like it. Now your dad is here."
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "the bus stop",
+                  "practice",
+                  "a sleepover"
+                ]
+              }
+            },
+            {
+              "front": "A big kid kept tickling you until you cried. Now you’re home with your grown-up.",
+              "back": "“Someone touched me, and it didn’t feel okay.”",
+              "act": "Tell your grown-up. How you feel matters.",
+              "say": true
+            },
+            {
+              "front": "A classmate keeps leaning on you during story time.",
+              "back": "“I need some space, please.”",
+              "act": "Scoot away a little. Tell the teacher if it keeps happening.",
+              "say": true,
+              "alts": [
+                "{who} gets really close to you {where}."
+              ],
+              "slots": {
+                "who": [
+                  "A classmate",
+                  "A kid you don’t know well",
+                  "Your friend"
+                ],
+                "where": [
+                  "in line",
+                  "at the lunch table",
+                  "on the bus",
+                  "at the water fountain"
+                ]
+              }
+            },
+            {
+              "front": "Your cousin keeps putting an arm around you while you watch a movie.",
+              "back": "“I need some space, please.”",
+              "act": "Move over a little. Tell a grown-up if they don’t stop.",
+              "say": true
+            }
           ]
         },
         {
@@ -506,6 +764,136 @@
             "Leave the situation and tell a trusted adult as soon as you can, even if it feels awkward.",
             "Not all secrets are unsafe (like surprise parties) — the difference is secrets about your body or safety that someone insists you hide from parents.",
             "That specific kind of secret request is a warning sign no matter how familiar the person seems."
+          ],
+          "flashcards": [
+            {
+              "front": "An older kid you sort of know sits very close and puts an arm around you.",
+              "back": "“No. I’m not comfortable with that.”",
+              "act": "Get up and go where other people are.",
+              "say": true,
+              "alts": [
+                "{who} keeps {doing}, even after you moved away."
+              ],
+              "slots": {
+                "who": [
+                  "A classmate",
+                  "Someone at practice",
+                  "A friend’s older sibling",
+                  "A neighbor"
+                ],
+                "doing": [
+                  "putting an arm around you",
+                  "rubbing your shoulders",
+                  "sitting really close to you",
+                  "touching your hair"
+                ]
+              }
+            },
+            {
+              "front": "Someone at a party keeps trying to hold your hand.",
+              "back": "“No. I’m not comfortable with that.”",
+              "act": "Move away, find your friends, and tell an adult.",
+              "say": true
+            },
+            {
+              "front": "An older kid shows you something on their phone that makes you uncomfortable.",
+              "back": "“I need to leave now.”",
+              "act": "Leave and tell a trusted adult what happened.",
+              "say": true,
+              "alts": [
+                "Someone {where} starts acting differently and wants to be alone with you."
+              ],
+              "slots": {
+                "where": [
+                  "at a friend’s house",
+                  "at the park",
+                  "after practice",
+                  "at a party"
+                ]
+              }
+            },
+            {
+              "front": "You’re hanging out with someone, and suddenly something feels wrong.",
+              "back": "“I need to leave now.”",
+              "act": "Go to a safe place and call or text a parent.",
+              "say": true
+            },
+            {
+              "front": "An older kid says, “Don’t tell your parents about this. It’s our secret.”",
+              "back": "“That’s not a secret I’ll keep.”",
+              "act": "Leave, then tell a trusted adult, including the secret part.",
+              "say": true,
+              "alts": [
+                "{who} says, “What happened stays between us, okay?”"
+              ],
+              "slots": {
+                "who": [
+                  "Your cousin",
+                  "An older teen",
+                  "A neighbor",
+                  "A friend’s older sibling"
+                ]
+              }
+            },
+            {
+              "front": "Your cousin says, “It was fine last time, so this can be our secret too.”",
+              "back": "“That’s not a secret I’ll keep.”",
+              "act": "Tell a trusted adult, no matter who asks.",
+              "say": true
+            },
+            {
+              "front": "An older kid told you to keep a touch secret. Now you’re alone with your mom.",
+              "back": "“Something happened, and I was told not to tell.”",
+              "act": "Tell her everything. You are not in trouble.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Someone told you to keep a secret about how they touched you. Now you’re with {who}.",
+                  "act": "Tell them everything. You are not in trouble."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "your dad",
+                  "the school counselor",
+                  "your grandma",
+                  "a teacher you trust"
+                ]
+              }
+            },
+            {
+              "front": "It’s been a few days, and you keep thinking about the secret. Your parent asks if you’re okay.",
+              "back": "“Something happened, and I was told not to tell.”",
+              "act": "Tell them now. It’s never too late to tell.",
+              "say": true
+            },
+            {
+              "front": "A friend keeps hugging you from behind as a joke, even after you said you don’t like it.",
+              "back": "“I already said no. Please respect that.”",
+              "act": "Step away. Tell an adult if it keeps happening.",
+              "say": true,
+              "alts": [
+                "{who} says, “Come on, it’s just a {thing}.”"
+              ],
+              "slots": {
+                "who": [
+                  "A friend",
+                  "A teammate",
+                  "Your cousin",
+                  "A relative"
+                ],
+                "thing": [
+                  "hug",
+                  "joke"
+                ]
+              }
+            },
+            {
+              "front": "A relative says, “You used to give me hugs. Why not now?”",
+              "back": "“I already said no. Please respect that.”",
+              "act": "Offer a wave or a handshake. You still get to choose.",
+              "say": true
+            }
           ]
         }
       ]
@@ -753,6 +1141,123 @@
             "Puedes ofrecer otra cosa en su lugar, como un saludo o un choque de manos.",
             "Es tu decisión, no la de otra persona.",
             "Esto es cierto con todos, incluida la familia — siempre es tu decisión."
+          ],
+          "flashcards": [
+            {
+              "front": "Un amigo te sigue haciendo cosquillas y no te gusta.",
+              "back": "“¡Basta! No me gusta.”",
+              "act": "Aléjate. Si sigue, cuéntale a un adulto.",
+              "say": true,
+              "alts": [
+                "{who} sigue {doing} y no te gusta.",
+                "Alguien te sigue tocando la cabeza y no te gusta."
+              ],
+              "slots": {
+                "who": [
+                  "Un amigo",
+                  "Tu primo",
+                  "Un niño de la escuela",
+                  "Tu hermano mayor"
+                ],
+                "doing": [
+                  "picándote",
+                  "jalándote el pelo",
+                  "apretándote muy fuerte",
+                  "recargándose en ti"
+                ]
+              }
+            },
+            {
+              "front": "Un niño te agarra del brazo en la fila.",
+              "back": "“¡Basta! No me gusta.”",
+              "act": "Suéltate y cuéntale a tu maestro.",
+              "say": true
+            },
+            {
+              "front": "Tu tía quiere darte un abrazo grande y un beso, pero no tienes ganas.",
+              "back": "“Mejor chocamos los cinco.”",
+              "act": "Choca los cinco o saluda con la mano.",
+              "say": true,
+              "alts": [
+                "{who} dice: “¡Ven a darme un {thing}!”"
+              ],
+              "slots": {
+                "who": [
+                  "Tu abuelo",
+                  "Tu tía",
+                  "Tu tío",
+                  "Un amigo de la familia"
+                ],
+                "thing": [
+                  "abrazo",
+                  "beso"
+                ]
+              }
+            },
+            {
+              "front": "Tu tío abre los brazos para abrazarte, pero no quieres.",
+              "back": "“Mejor chocamos los cinco.”",
+              "act": "Choca los cinco o saluda con la mano.",
+              "say": true
+            },
+            {
+              "front": "Un niño dice: “Tienes que dejar que te abrace.”",
+              "back": "“Mi cuerpo me pertenece.”",
+              "act": "Da un paso atrás. Si sigue, ve con un adulto.",
+              "say": true,
+              "alts": [
+                "{who} dice: “Tienes que dejarme {what}.”"
+              ],
+              "slots": {
+                "who": [
+                  "Un niño",
+                  "Tu primo",
+                  "Un niño grande"
+                ],
+                "what": [
+                  "tocarte el pelo",
+                  "tomarte de la mano",
+                  "cargarte",
+                  "tocarte la cara"
+                ]
+              }
+            },
+            {
+              "front": "Alguien dice: “Tienes que darme un beso.”",
+              "back": "“Mi cuerpo me pertenece.”",
+              "act": "Tú decides. Di que no y ve con un adulto.",
+              "say": true
+            },
+            {
+              "front": "Un toque te hizo sentir feo en la pancita. Ahora ves a tu mamá.",
+              "back": "“Pasó algo que no me gustó.”",
+              "act": "Cuéntale a tu mamá lo que pasó.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un niño siguió {doing} después de que dijiste basta. Ahora ves a tu maestro.",
+                  "act": "Cuéntale a tu maestro lo que pasó."
+                },
+                {
+                  "front": "Alguien te abrazó cuando dijiste que no. Ahora está aquí tu mamá o tu papá.",
+                  "act": "Cuéntale lo que pasó."
+                }
+              ],
+              "slots": {
+                "doing": [
+                  "picándote",
+                  "haciéndote cosquillas",
+                  "jalándote el pelo",
+                  "empujándote"
+                ]
+              }
+            },
+            {
+              "front": "Alguien te tocó y se sintió mal. Ahora está aquí tu papá.",
+              "back": "“Pasó algo que no me gustó.”",
+              "act": "Cuéntale a tu papá lo que pasó.",
+              "say": true
+            }
           ]
         },
         {
@@ -917,6 +1422,147 @@
             "Cómo se siente un toque para ti importa, aunque le parezca pequeño a otra persona.",
             "Nunca tienes que simplemente aguantar un toque que no quieres.",
             "Tocar de vuelta usualmente confunde más las cosas en lugar de resolver el problema."
+          ],
+          "flashcards": [
+            {
+              "front": "Le dijiste a un compañero que dejara de hacerte cosquillas, pero sigue.",
+              "back": "“Ya dije basta. No me toques.”",
+              "act": "Aléjate y cuéntale a tu maestro.",
+              "say": true,
+              "alts": [
+                "{who} sigue {doing} después de que dijiste basta."
+              ],
+              "slots": {
+                "who": [
+                  "Un compañero",
+                  "Tu primo",
+                  "Un niño del autobús",
+                  "Un compañero de equipo"
+                ],
+                "doing": [
+                  "picándote la espalda",
+                  "agarrándote del brazo",
+                  "tocándote el pelo",
+                  "jalándote la capucha"
+                ]
+              }
+            },
+            {
+              "front": "Un niño de tu grupo te sigue pellizcando como broma.",
+              "back": "“Ya dije basta. No me toques.”",
+              "act": "Aléjate y cuéntale a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Tu abuela quiere un beso en la mejilla, pero no tienes ganas.",
+              "back": "“¿Mejor chocamos los puños?”",
+              "act": "Choca los puños, saluda con la mano o choca los cinco.",
+              "say": true,
+              "alts": [
+                "{who} dice: “¡Dame un {thing} antes de irme!”",
+                "Tu entrenador quiere un abrazo de equipo, pero los abrazos apretados te molestan."
+              ],
+              "slots": {
+                "who": [
+                  "Tu tía",
+                  "Tu abuelo",
+                  "La amiga de tu mamá",
+                  "Tu tío"
+                ],
+                "thing": [
+                  "abrazo",
+                  "beso"
+                ]
+              }
+            },
+            {
+              "front": "En una fiesta familiar, un pariente te pide un abrazo grande para saludar.",
+              "back": "“¿Mejor chocamos los puños?”",
+              "act": "Choca los puños. Tú decides.",
+              "say": true
+            },
+            {
+              "front": "Tu prima dice: “Eres de mala educación si no me abrazas.”",
+              "back": "“Es mi cuerpo. Yo decido.”",
+              "act": "Mantén la calma. Saluda con la mano y, si insiste, cuéntale a un adulto.",
+              "say": true,
+              "alts": [
+                "{who} dice: “{line}”"
+              ],
+              "slots": {
+                "who": [
+                  "Un pariente",
+                  "Tu tía",
+                  "Un primo mayor"
+                ],
+                "line": [
+                  "Tienes que abrazarme. Soy tu familia.",
+                  "Eso es de mala educación. Dame un beso.",
+                  "Abrazar es de buena educación. Tienes que hacerlo."
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice: “Déjame tomarte de la mano o ya no soy tu amigo.”",
+              "back": "“Es mi cuerpo. Yo decido.”",
+              "act": "Puedes decir que no. Si sigue pasando, cuéntale a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Un niño sigue chocando contigo a propósito en la fila. Ahora ves a tu maestro.",
+              "back": "“Alguien me tocó y no me sentí bien.”",
+              "act": "Cuenta todo lo que pasó. Sigue contando hasta que alguien te ayude.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un toque en {place} no se sintió bien. Tu mamá te pregunta cómo te fue.",
+                  "act": "Cuéntale a tu mamá lo que pasó, aunque parezca pequeño."
+                },
+                "Alguien dijo que las cosquillas eran “solo un juego”, pero a ti no te gustaron. Ahora está aquí tu papá."
+              ],
+              "slots": {
+                "place": [
+                  "el recreo",
+                  "la parada del autobús",
+                  "el entrenamiento",
+                  "una pijamada"
+                ]
+              }
+            },
+            {
+              "front": "Un niño grande te hizo cosquillas hasta que lloraste. Ahora estás en casa con tu mamá o tu papá.",
+              "back": "“Alguien me tocó y no me sentí bien.”",
+              "act": "Cuéntale. Lo que tú sientes importa.",
+              "say": true
+            },
+            {
+              "front": "Un compañero se sigue recargando en ti en la hora del cuento.",
+              "back": "“Necesito espacio, por favor.”",
+              "act": "Muévete un poco. Si sigue pasando, cuéntale a tu maestro.",
+              "say": true,
+              "alts": [
+                "{who} se te acerca demasiado {where}."
+              ],
+              "slots": {
+                "who": [
+                  "Un compañero",
+                  "Un niño que casi no conoces",
+                  "Tu amigo"
+                ],
+                "where": [
+                  "en la fila",
+                  "en la mesa del almuerzo",
+                  "en el autobús",
+                  "en el bebedero"
+                ]
+              }
+            },
+            {
+              "front": "Tu primo te sigue pasando el brazo por los hombros mientras ven una película.",
+              "back": "“Necesito espacio, por favor.”",
+              "act": "Muévete un poco. Si no para, cuéntale a un adulto.",
+              "say": true
+            }
           ]
         },
         {
@@ -1089,6 +1735,136 @@
             "Sal de la situación y cuéntale a un adulto de confianza lo antes posible, aunque se sienta incómodo.",
             "No todos los secretos son peligrosos (como las fiestas sorpresa) — la diferencia son los secretos sobre tu cuerpo o seguridad que alguien insiste en que ocultes de tus papás.",
             "Ese tipo específico de pedido de secreto es una señal de advertencia sin importar qué tan conocida sea la persona."
+          ],
+          "flashcards": [
+            {
+              "front": "Un muchacho mayor que conoces un poco se sienta muy cerca y te pasa el brazo por los hombros.",
+              "back": "“No. Eso me incomoda.”",
+              "act": "Levántate y ve adonde haya otras personas.",
+              "say": true,
+              "alts": [
+                "{who} sigue {doing}, aunque ya te alejaste."
+              ],
+              "slots": {
+                "who": [
+                  "Un compañero de clase",
+                  "Alguien del entrenamiento",
+                  "El hermano mayor de un amigo",
+                  "Un vecino"
+                ],
+                "doing": [
+                  "pasándote el brazo por los hombros",
+                  "dándote masaje en los hombros",
+                  "sentándose muy cerca de ti",
+                  "tocándote el pelo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien en una fiesta sigue intentando tomarte de la mano.",
+              "back": "“No. Eso me incomoda.”",
+              "act": "Aléjate, busca a tus amigos y cuéntale a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Un muchacho mayor te enseña algo en su teléfono que te incomoda.",
+              "back": "“Me tengo que ir ya.”",
+              "act": "Vete y cuéntale a un adulto de confianza lo que pasó.",
+              "say": true,
+              "alts": [
+                "Alguien {where} empieza a actuar diferente y quiere estar a solas contigo."
+              ],
+              "slots": {
+                "where": [
+                  "en la casa de un amigo",
+                  "en el parque",
+                  "después del entrenamiento",
+                  "en una fiesta"
+                ]
+              }
+            },
+            {
+              "front": "Estás con alguien y de repente algo se siente mal.",
+              "back": "“Me tengo que ir ya.”",
+              "act": "Ve a un lugar seguro y llama o mándale un mensaje a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Un muchacho mayor te dice: “No les cuentes a tus papás. Es nuestro secreto.”",
+              "back": "“Ese secreto no lo voy a guardar.”",
+              "act": "Vete y luego cuéntale a un adulto de confianza, también lo del secreto.",
+              "say": true,
+              "alts": [
+                "{who} te dice: “Lo que pasó queda entre nosotros, ¿sí?”"
+              ],
+              "slots": {
+                "who": [
+                  "Tu primo",
+                  "Un adolescente mayor",
+                  "Un vecino",
+                  "El hermano mayor de un amigo"
+                ]
+              }
+            },
+            {
+              "front": "Tu primo te dice: “La otra vez no pasó nada, así que esto también puede ser nuestro secreto.”",
+              "back": "“Ese secreto no lo voy a guardar.”",
+              "act": "Cuéntale a un adulto de confianza, no importa quién te lo pida.",
+              "say": true
+            },
+            {
+              "front": "Un muchacho mayor te dijo que guardaras en secreto cómo te tocó. Ahora estás a solas con tu mamá.",
+              "back": "“Pasó algo y me dijeron que no lo contara.”",
+              "act": "Cuéntale todo. No estás en problemas.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Alguien te pidió guardar un secreto sobre cómo te tocó. Ahora estás con {who}.",
+                  "act": "Cuéntale todo. No estás en problemas."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "tu papá",
+                  "el consejero de la escuela",
+                  "tu abuela",
+                  "un maestro de confianza"
+                ]
+              }
+            },
+            {
+              "front": "Ya pasaron unos días y no dejas de pensar en el secreto. Tu mamá o tu papá te pregunta si estás bien.",
+              "back": "“Pasó algo y me dijeron que no lo contara.”",
+              "act": "Cuéntale ahora. Nunca es tarde para contar.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te sigue abrazando por detrás como broma, aunque le dijiste que no te gusta.",
+              "back": "“Ya dije que no. Respétalo, por favor.”",
+              "act": "Aléjate. Si sigue pasando, cuéntale a un adulto.",
+              "say": true,
+              "alts": [
+                "{who} dice: “Ay, vamos, es solo un {thing}.”"
+              ],
+              "slots": {
+                "who": [
+                  "Un amigo",
+                  "Un compañero de equipo",
+                  "Tu primo",
+                  "Un pariente"
+                ],
+                "thing": [
+                  "abrazo",
+                  "juego"
+                ]
+              }
+            },
+            {
+              "front": "Un pariente te dice: “Antes me dabas abrazos. ¿Por qué ahora no?”",
+              "back": "“Ya dije que no. Respétalo, por favor.”",
+              "act": "Ofrece saludar con la mano o dar la mano. Tú sigues decidiendo.",
+              "say": true
+            }
           ]
         }
       ]

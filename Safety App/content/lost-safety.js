@@ -171,6 +171,130 @@
             "Say clearly: “I can’t find my parent. Can you help me?”",
             "Stay with that helper until your grown-up arrives.",
             "Staff have the job and tools, like a store speaker, to help find your grown-up."
+          ],
+          "flashcards": [
+            {
+              "front": "You look up in the store. Mom is not there.",
+              "back": "“I’m lost. Please help me.”",
+              "act": "Find a worker with a name tag. Stay inside the store.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You can’t find your grown-up in the {place}.",
+                  "act": "Find a worker with a name tag, and stay inside."
+                },
+                "You stop to look at {thing}. Now you can’t see your dad."
+              ],
+              "slots": {
+                "place": [
+                  "grocery store",
+                  "library",
+                  "toy store",
+                  "mall"
+                ],
+                "thing": [
+                  "the cereal",
+                  "the toys",
+                  "the fish tank",
+                  "the balloons"
+                ]
+              }
+            },
+            {
+              "front": "You turn around at the zoo. Your family is gone.",
+              "back": "“I’m lost. Please help me.”",
+              "act": "Find a worker in a uniform.",
+              "say": true
+            },
+            {
+              "front": "You can’t see your grown-up anywhere.",
+              "back": "“I’m lost. Please help me.”",
+              "act": "Ask a worker or a mom with kids. Don’t hide.",
+              "say": true
+            },
+            {
+              "front": "A worker asks, “Can I help you?”",
+              "back": "“Can you call my mom?”",
+              "act": "Stay next to the worker while they call.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You are lost. You find a {helper} and say you need help.",
+                  "act": "Stay with your helper while they call."
+                }
+              ],
+              "slots": {
+                "helper": [
+                  "store worker",
+                  "police officer",
+                  "librarian",
+                  "cashier"
+                ]
+              }
+            },
+            {
+              "front": "A cashier says, “I can help you. What do you need?”",
+              "back": "“Can you call my mom?”",
+              "act": "Stay next to the cashier while they call.",
+              "say": true
+            },
+            {
+              "front": "A worker says, “Wait here with me. I’ll call your mom.”",
+              "back": "“I will stay right here.”",
+              "act": "Stay next to the worker until your grown-up comes.",
+              "say": true,
+              "alts": [
+                "A worker at the help desk says, “Stay with me while we find your {who}.”",
+                {
+                  "front": "You are lost. You want to go outside to look for Mom.",
+                  "act": "Stay inside. Find a worker."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "mom",
+                  "dad",
+                  "grandma",
+                  "family"
+                ]
+              }
+            },
+            {
+              "front": "You are waiting with a worker. You want to walk away and look.",
+              "back": "“I will stay right here.”",
+              "act": "Stay with the worker. Your grown-up will come to you.",
+              "say": true
+            },
+            {
+              "front": "The cashier is calling your dad on the store speaker.",
+              "back": "“I will stay right here.”",
+              "act": "Stand by the cashier and wait.",
+              "say": true
+            },
+            {
+              "front": "You are waiting with a worker. Mom walks up to the desk.",
+              "back": "“I see my family!”",
+              "act": "Point and tell your helper. Stay with them.",
+              "say": true,
+              "alts": [
+                "You are waiting at the help desk. You hear your {who} call your name.",
+                "You are with the cashier. You see your {who} coming."
+              ],
+              "slots": {
+                "who": [
+                  "mom",
+                  "dad",
+                  "grandma",
+                  "big sister"
+                ]
+              }
+            },
+            {
+              "front": "The worker asks, “Do you see your grown-up?” You do!",
+              "back": "“I see my family!”",
+              "act": "Point to them. Stay with the worker.",
+              "say": true
+            }
           ]
         },
         {
@@ -335,6 +459,115 @@
             "Searching around on your own can take you further from where you were separated.",
             "Once a helper is contacting your adult, stay in that one spot until they arrive.",
             "This rule works everywhere big or busy, not just at one specific kind of place."
+          ],
+          "flashcards": [
+            {
+              "front": "You turn around at the amusement park. Your school group is gone.",
+              "back": "“I got separated from my group. Can you help me?”",
+              "act": "Go to a worker in a uniform or a help point.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You get separated from your {group} at the {place}.",
+                  "act": "Find a staff member or security, and tell them."
+                }
+              ],
+              "slots": {
+                "group": [
+                  "class",
+                  "scout troop",
+                  "camp group"
+                ],
+                "place": [
+                  "zoo",
+                  "museum",
+                  "aquarium"
+                ]
+              }
+            },
+            {
+              "front": "On a field trip, you stop to watch a show. When it ends, your class is gone.",
+              "back": "“I got separated from my group. Can you help me?”",
+              "act": "Find a staff member and tell them.",
+              "say": true
+            },
+            {
+              "front": "A staff member at the help point asks, “How can I help?”",
+              "back": "“Can you help me call my mom?”",
+              "act": "Say Mom’s name and phone number, if you know them.",
+              "say": true,
+              "alts": [
+                "You are lost. A {helper} asks, “Who are you here with?”",
+                {
+                  "front": "You are lost, and Mom’s phone number is on a card in your pocket.",
+                  "act": "Show the card to a worker."
+                }
+              ],
+              "slots": {
+                "helper": [
+                  "security guard",
+                  "park worker",
+                  "store manager",
+                  "police officer"
+                ]
+              }
+            },
+            {
+              "front": "You lost your family at the mall. A worker with a name tag stops to help.",
+              "back": "“Can you help me call my mom?”",
+              "act": "Say Mom’s name and phone number, if you know them.",
+              "say": true
+            },
+            {
+              "front": "The staff member says, “Your chaperone is on the way. It will take a few minutes.”",
+              "back": "“I’ll wait here with you until they come.”",
+              "act": "Stay right next to the staff member.",
+              "say": true,
+              "alts": [
+                "A worker says, “I called your {who} on the radio.”",
+                {
+                  "front": "You are waiting at the help desk. You think, “Maybe I should go look for them.”",
+                  "act": "Stay put. Moving makes you harder to find."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "teacher",
+                  "mom",
+                  "dad",
+                  "group leader"
+                ]
+              }
+            },
+            {
+              "front": "The security guard says, “Your dad is walking over now.”",
+              "back": "“I’ll wait here with you until they come.”",
+              "act": "Wait right there with the guard.",
+              "say": true
+            },
+            {
+              "front": "You are lost. A shopper says, “I’ll help you look. Come with me.”",
+              "back": "“No, thanks. I’m going to find a worker.”",
+              "act": "Go to a worker with a uniform or name tag.",
+              "say": true,
+              "alts": [
+                "You are lost. A grown-up you don’t know says, “Let’s go look for your {who} in the parking lot.”",
+                "You are lost. A teenager says, “Your group went that way. Follow me.”"
+              ],
+              "slots": {
+                "who": [
+                  "mom",
+                  "dad",
+                  "family"
+                ]
+              }
+            },
+            {
+              "front": "Someone you don’t know offers to walk you outside to find your family.",
+              "back": "“No, thanks. I’m going to find a worker.”",
+              "act": "Stay inside and go to a worker with a name tag.",
+              "say": true
+            }
           ]
         },
         {
@@ -507,6 +740,136 @@
             "Agreeing on a meeting spot before a big event is a smart backup plan.",
             "Even with a meeting-spot plan, it’s still smart to get staff or security involved.",
             "A plan and staff help work best together, not instead of each other."
+          ],
+          "flashcards": [
+            {
+              "front": "You lose your cousin in a packed concert crowd. Your phone has no signal.",
+              "back": "“I’m separated from my group. Where’s the info booth?”",
+              "act": "Move to the edge of the crowd and ask security.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You get separated from your friends at {place}, and you can’t reach them by phone.",
+                  "act": "Ask a staff member, then go to the info booth."
+                },
+                "Your phone battery dies after you lose your friends at the stadium."
+              ],
+              "slots": {
+                "place": [
+                  "a football game",
+                  "a music festival",
+                  "a theme park",
+                  "a crowded fair"
+                ]
+              }
+            },
+            {
+              "front": "You can’t find your friends after the show ends, and the crowd is pushing toward the exits.",
+              "back": "“I’m separated from my group. Where’s the info booth?”",
+              "act": "Step to the side and ask a staff member in a vest.",
+              "say": true
+            },
+            {
+              "front": "You reach the info booth. A staff member asks what you need.",
+              "back": "“Can you announce that I’m here?”",
+              "act": "Say who you came with and that you’ll wait at the booth.",
+              "say": true,
+              "alts": [
+                "A security guard at {place} asks, “Who are you looking for?”",
+                "Phones aren’t working, and the guest services desk has a speaker system."
+              ],
+              "slots": {
+                "place": [
+                  "the stadium",
+                  "the festival",
+                  "the theme park"
+                ]
+              }
+            },
+            {
+              "front": "You lost your family at the airport. You find the information desk.",
+              "back": "“Can you announce that I’m here?”",
+              "act": "Say who you are with, then wait at the desk.",
+              "say": true
+            },
+            {
+              "front": "Staff are helping you. You and your cousin picked a meeting spot before the show.",
+              "back": "“We have a meeting spot. Can you check there too?”",
+              "act": "Tell staff exactly where the meeting spot is.",
+              "say": true,
+              "alts": [
+                "A staff member asks, “Is there a place your {who} might go?”",
+                "Security asks where your group might look for you. You planned to meet by the {spot}."
+              ],
+              "slots": {
+                "who": [
+                  "cousin",
+                  "friends",
+                  "family",
+                  "group leader"
+                ],
+                "spot": [
+                  "main entrance",
+                  "flag pole",
+                  "food court"
+                ]
+              }
+            },
+            {
+              "front": "At the theme park, your family agreed to meet at the fountain if anyone got lost.",
+              "back": "“We have a meeting spot. Can you check there too?”",
+              "act": "Tell the worker, and ask them to check the fountain.",
+              "say": true
+            },
+            {
+              "front": "Staff paged your cousin. They say, “Please wait here.”",
+              "back": "“I’ll wait here where you can see me.”",
+              "act": "Stay at the booth until they arrive.",
+              "say": true,
+              "alts": [
+                "A guard says, “Your {who} is on the way. Stay by the info booth.”",
+                {
+                  "front": "You are at the info booth. The crowd is moving, and you want to go search on your own.",
+                  "act": "Stay at the staffed spot. That is where people will look for you."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "cousin",
+                  "mom",
+                  "dad",
+                  "group leader"
+                ]
+              }
+            },
+            {
+              "front": "Security says your friends know where you are and are coming.",
+              "back": "“I’ll wait here where you can see me.”",
+              "act": "Stay with security until your friends get there.",
+              "say": true
+            },
+            {
+              "front": "You’re lost at a festival. A stranger says, “I’ll drive you home.”",
+              "back": "“No, thanks. I’ll go to security.”",
+              "act": "Walk to a staff or security spot. Don’t go to the parking lot.",
+              "say": true,
+              "alts": [
+                "You’re lost at a concert. Someone you don’t know says, “Your friends left. Come with me to {where}.”"
+              ],
+              "slots": {
+                "where": [
+                  "the parking lot",
+                  "my car",
+                  "the back exit"
+                ]
+              }
+            },
+            {
+              "front": "A stranger offers to let you use their phone if you walk to their car.",
+              "back": "“No, thanks. I’ll go to security.”",
+              "act": "Stay where there are people and go to security.",
+              "say": true
+            }
           ]
         }
       ]
@@ -741,6 +1104,130 @@
             "Di claramente: “No encuentro a mi papá o mamá. ¿Me puede ayudar?”",
             "Quédate con esa persona hasta que llegue tu adulto.",
             "El personal tiene el trabajo y las herramientas, como el altavoz de la tienda, para ayudar a encontrar a tu adulto."
+          ],
+          "flashcards": [
+            {
+              "front": "Miras a tu alrededor en la tienda. Mamá no está.",
+              "back": "“Me perdí. Ayúdeme, por favor.”",
+              "act": "Busca a un trabajador con gafete. Quédate dentro de la tienda.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "No encuentras a tu adulto en {place}.",
+                  "act": "Busca a un trabajador con gafete y quédate adentro."
+                },
+                "Te detienes a ver {thing}. Ahora no ves a tu papá."
+              ],
+              "slots": {
+                "place": [
+                  "el supermercado",
+                  "la biblioteca",
+                  "la juguetería",
+                  "el centro comercial"
+                ],
+                "thing": [
+                  "los cereales",
+                  "los juguetes",
+                  "la pecera",
+                  "los globos"
+                ]
+              }
+            },
+            {
+              "front": "Te das la vuelta en el zoológico. Tu familia ya no está.",
+              "back": "“Me perdí. Ayúdeme, por favor.”",
+              "act": "Busca a un trabajador con uniforme.",
+              "say": true
+            },
+            {
+              "front": "No ves a tu adulto por ninguna parte.",
+              "back": "“Me perdí. Ayúdeme, por favor.”",
+              "act": "Pídele ayuda a un trabajador o a una mamá con niños. No te escondas.",
+              "say": true
+            },
+            {
+              "front": "Un trabajador te pregunta: “¿Te puedo ayudar?”",
+              "back": "“¿Puede llamar a mi mamá?”",
+              "act": "Quédate junto al trabajador mientras llama.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Te perdiste. Encuentras a {helper} y le dices que necesitas ayuda.",
+                  "act": "Quédate con esa persona mientras llama."
+                }
+              ],
+              "slots": {
+                "helper": [
+                  "un trabajador de la tienda",
+                  "un policía",
+                  "una bibliotecaria",
+                  "una cajera"
+                ]
+              }
+            },
+            {
+              "front": "Una cajera te dice: “Yo te ayudo. ¿Qué necesitas?”",
+              "back": "“¿Puede llamar a mi mamá?”",
+              "act": "Quédate junto a la cajera mientras llama.",
+              "say": true
+            },
+            {
+              "front": "Un trabajador te dice: “Espera aquí conmigo. Voy a llamar a tu mamá.”",
+              "back": "“Me voy a quedar aquí.”",
+              "act": "Quédate junto al trabajador hasta que llegue tu adulto.",
+              "say": true,
+              "alts": [
+                "Una trabajadora del mostrador de ayuda te dice: “Quédate conmigo mientras buscamos a tu {who}.”",
+                {
+                  "front": "Te perdiste. Quieres salir a buscar a mamá.",
+                  "act": "Quédate adentro. Busca a un trabajador."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "mamá",
+                  "papá",
+                  "abuela",
+                  "familia"
+                ]
+              }
+            },
+            {
+              "front": "Estás esperando con un trabajador. Quieres irte a buscar por tu cuenta.",
+              "back": "“Me voy a quedar aquí.”",
+              "act": "Quédate con el trabajador. Tu adulto vendrá a buscarte.",
+              "say": true
+            },
+            {
+              "front": "La cajera está llamando a tu papá por el altavoz de la tienda.",
+              "back": "“Me voy a quedar aquí.”",
+              "act": "Quédate junto a la cajera y espera.",
+              "say": true
+            },
+            {
+              "front": "Estás esperando con un trabajador. Mamá llega al mostrador.",
+              "back": "“¡Veo a mi familia!”",
+              "act": "Señala y avísale a quien te ayuda. No te muevas de ahí.",
+              "say": true,
+              "alts": [
+                "Estás esperando en el mostrador de ayuda. Oyes a tu {who} decir tu nombre.",
+                "Estás con la cajera. Ves que viene tu {who}."
+              ],
+              "slots": {
+                "who": [
+                  "mamá",
+                  "papá",
+                  "abuela",
+                  "hermana mayor"
+                ]
+              }
+            },
+            {
+              "front": "El trabajador te pregunta: “¿Ves a tu adulto?” ¡Sí lo ves!",
+              "back": "“¡Veo a mi familia!”",
+              "act": "Señálalo. Quédate con el trabajador.",
+              "say": true
+            }
           ]
         },
         {
@@ -905,6 +1392,115 @@
             "Buscar por tu cuenta puede alejarte más de donde te separaste.",
             "Una vez que alguien está contactando a tu adulto, quédate en ese lugar hasta que llegue.",
             "Esta regla funciona en cualquier lugar grande o concurrido, no solo en un tipo específico de lugar."
+          ],
+          "flashcards": [
+            {
+              "front": "Te das la vuelta en el parque de diversiones. Tu grupo de la escuela ya no está.",
+              "back": "“Me separé de mi grupo. ¿Me puede ayudar?”",
+              "act": "Ve con un trabajador con uniforme o a un punto de ayuda.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Te separas de {group} en {place}.",
+                  "act": "Busca a alguien del personal o de seguridad y cuéntale."
+                }
+              ],
+              "slots": {
+                "group": [
+                  "tu clase",
+                  "tu grupo de scouts",
+                  "tu grupo del campamento"
+                ],
+                "place": [
+                  "el zoológico",
+                  "el museo",
+                  "el acuario"
+                ]
+              }
+            },
+            {
+              "front": "En una excursión, te detienes a ver un espectáculo. Cuando termina, tu clase ya no está.",
+              "back": "“Me separé de mi grupo. ¿Me puede ayudar?”",
+              "act": "Busca a alguien del personal y cuéntale.",
+              "say": true
+            },
+            {
+              "front": "Una persona del personal en el punto de ayuda te pregunta: “¿En qué te ayudo?”",
+              "back": "“¿Me ayuda a llamar a mi mamá?”",
+              "act": "Di el nombre y el número de teléfono de mamá, si los sabes.",
+              "say": true,
+              "alts": [
+                "Te perdiste. {helper} te pregunta: “¿Con quién viniste?”",
+                {
+                  "front": "Te perdiste, y el número de mamá está en una tarjeta en tu bolsillo.",
+                  "act": "Enséñale la tarjeta a un trabajador."
+                }
+              ],
+              "slots": {
+                "helper": [
+                  "Un guardia de seguridad",
+                  "Una trabajadora del parque",
+                  "El gerente de la tienda",
+                  "Una policía"
+                ]
+              }
+            },
+            {
+              "front": "Perdiste a tu familia en el centro comercial. Un trabajador con gafete se acerca a ayudarte.",
+              "back": "“¿Me ayuda a llamar a mi mamá?”",
+              "act": "Di el nombre y el número de teléfono de mamá, si los sabes.",
+              "say": true
+            },
+            {
+              "front": "La persona del personal te dice: “Tu acompañante ya viene. Va a tardar unos minutos.”",
+              "back": "“Voy a esperar aquí con usted hasta que lleguen.”",
+              "act": "Quédate justo al lado de la persona del personal.",
+              "say": true,
+              "alts": [
+                "Un trabajador te dice: “Ya llamé a tu {who} por el radio.”",
+                {
+                  "front": "Estás esperando en el mostrador de ayuda. Piensas: “A lo mejor debería ir a buscarlos.”",
+                  "act": "No te muevas. Si te mueves, es más difícil encontrarte."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "maestra",
+                  "mamá",
+                  "papá",
+                  "líder de grupo"
+                ]
+              }
+            },
+            {
+              "front": "El guardia de seguridad te dice: “Tu papá ya viene para acá.”",
+              "back": "“Voy a esperar aquí con usted hasta que lleguen.”",
+              "act": "Espera justo ahí con el guardia.",
+              "say": true
+            },
+            {
+              "front": "Te perdiste. Una señora que está de compras te dice: “Yo te ayudo a buscar. Ven conmigo.”",
+              "back": "“No, gracias. Voy a buscar a un trabajador.”",
+              "act": "Ve con un trabajador con uniforme o gafete.",
+              "say": true,
+              "alts": [
+                "Te perdiste. Un adulto que no conoces te dice: “Vamos a buscar a tu {who} al estacionamiento.”",
+                "Te perdiste. Un muchacho te dice: “Tu grupo se fue por allá. Sígueme.”"
+              ],
+              "slots": {
+                "who": [
+                  "mamá",
+                  "papá",
+                  "familia"
+                ]
+              }
+            },
+            {
+              "front": "Alguien que no conoces te ofrece salir contigo a buscar a tu familia.",
+              "back": "“No, gracias. Voy a buscar a un trabajador.”",
+              "act": "Quédate adentro y ve con un trabajador con gafete.",
+              "say": true
+            }
           ]
         },
         {
@@ -1077,6 +1673,136 @@
             "Acordar un lugar de encuentro antes de un evento grande es un buen plan de respaldo.",
             "Incluso con un plan de lugar de encuentro, sigue siendo inteligente involucrar al personal o seguridad.",
             "Un plan y la ayuda del personal funcionan mejor juntos, no uno en lugar del otro."
+          ],
+          "flashcards": [
+            {
+              "front": "Pierdes a tu primo entre la multitud de un concierto. Tu teléfono no tiene señal.",
+              "back": "“Me separé de mi grupo. ¿Dónde está el módulo de información?”",
+              "act": "Sal hacia la orilla de la multitud y pregúntale a seguridad.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Te separas de tus amigos en {place} y no puedes comunicarte con ellos por teléfono.",
+                  "act": "Pregúntale a alguien del personal y ve al módulo de información."
+                },
+                "Se te acaba la batería del teléfono después de perder a tus amigos en el estadio."
+              ],
+              "slots": {
+                "place": [
+                  "un partido de fútbol americano",
+                  "un festival de música",
+                  "un parque de diversiones",
+                  "una feria llena de gente"
+                ]
+              }
+            },
+            {
+              "front": "No encuentras a tus amigos al terminar el espectáculo, y la multitud empuja hacia las salidas.",
+              "back": "“Me separé de mi grupo. ¿Dónde está el módulo de información?”",
+              "act": "Hazte a un lado y pregúntale a alguien del personal con chaleco.",
+              "say": true
+            },
+            {
+              "front": "Llegas al módulo de información. Una persona del personal te pregunta qué necesitas.",
+              "back": "“¿Puede anunciar que estoy aquí?”",
+              "act": "Di con quién viniste y que vas a esperar en el módulo.",
+              "say": true,
+              "alts": [
+                "Un guardia de seguridad en {place} te pregunta: “¿A quién buscas?”",
+                "Los teléfonos no funcionan, y el mostrador de atención al cliente tiene altavoces."
+              ],
+              "slots": {
+                "place": [
+                  "el estadio",
+                  "el festival",
+                  "el parque de diversiones"
+                ]
+              }
+            },
+            {
+              "front": "Perdiste a tu familia en el aeropuerto. Encuentras el mostrador de información.",
+              "back": "“¿Puede anunciar que estoy aquí?”",
+              "act": "Di con quién vienes y espera en el mostrador.",
+              "say": true
+            },
+            {
+              "front": "El personal te está ayudando. Tú y tu primo eligieron un lugar de encuentro antes del concierto.",
+              "back": "“Tenemos un lugar de encuentro. ¿Pueden buscar ahí también?”",
+              "act": "Diles exactamente dónde está el lugar de encuentro.",
+              "say": true,
+              "alts": [
+                "Una persona del personal te pregunta: “¿Hay algún lugar adonde podría ir {who}?”",
+                "Seguridad te pregunta dónde podría buscarte tu grupo. Ustedes quedaron en verse en {spot}."
+              ],
+              "slots": {
+                "who": [
+                  "tu primo",
+                  "tu amiga",
+                  "tu familia",
+                  "el líder de tu grupo"
+                ],
+                "spot": [
+                  "la entrada principal",
+                  "el asta de la bandera",
+                  "la zona de comida"
+                ]
+              }
+            },
+            {
+              "front": "En el parque de diversiones, tu familia quedó en verse en la fuente si alguien se perdía.",
+              "back": "“Tenemos un lugar de encuentro. ¿Pueden buscar ahí también?”",
+              "act": "Díselo al trabajador y pídele que busquen en la fuente.",
+              "say": true
+            },
+            {
+              "front": "El personal llamó a tu primo por los altavoces. Te dicen: “Por favor, espera aquí.”",
+              "back": "“Voy a esperar aquí, donde me puedan ver.”",
+              "act": "Quédate en el módulo hasta que lleguen por ti.",
+              "say": true,
+              "alts": [
+                "Un guardia te dice: “Tu {who} ya viene. Quédate junto al módulo de información.”",
+                {
+                  "front": "Estás en el módulo de información. La multitud se mueve y quieres ir a buscar por tu cuenta.",
+                  "act": "Quédate en el lugar con personal. Ahí es donde te van a buscar."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "primo",
+                  "mamá",
+                  "papá",
+                  "líder de grupo"
+                ]
+              }
+            },
+            {
+              "front": "Seguridad te dice que tus amigos saben dónde estás y ya vienen.",
+              "back": "“Voy a esperar aquí, donde me puedan ver.”",
+              "act": "Quédate con seguridad hasta que lleguen tus amigos.",
+              "say": true
+            },
+            {
+              "front": "Te perdiste en un festival. Un desconocido te dice: “Yo te llevo a tu casa.”",
+              "back": "“No, gracias. Voy a buscar a un guardia.”",
+              "act": "Camina hacia un punto de personal o seguridad. No vayas al estacionamiento.",
+              "say": true,
+              "alts": [
+                "Te perdiste en un concierto. Alguien que no conoces te dice: “Tus amigos ya se fueron. Ven conmigo {where}.”"
+              ],
+              "slots": {
+                "where": [
+                  "al estacionamiento",
+                  "a mi carro",
+                  "a la salida de atrás"
+                ]
+              }
+            },
+            {
+              "front": "Un desconocido te ofrece prestarte su teléfono si caminas con él hasta su carro.",
+              "back": "“No, gracias. Voy a buscar a un guardia.”",
+              "act": "Quédate donde haya gente y busca a seguridad.",
+              "say": true
+            }
           ]
         }
       ]

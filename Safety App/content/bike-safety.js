@@ -160,6 +160,138 @@
             "A helmet protects your head if you ever fall.",
             "Helmet first, then ride.",
             "Falls can happen on any ride, no matter how short or familiar it is."
+          ],
+          "flashcards": [
+            {
+              "front": "You get on your new bike to ride.",
+              "back": "“Helmet on first!”",
+              "act": "Put on your helmet and click the strap, then ride.",
+              "say": true,
+              "alts": [
+                "You get your {ride} out to ride {where}.",
+                "Your friend says, “Let’s ride bikes now!”"
+              ],
+              "slots": {
+                "ride": [
+                  "bike",
+                  "scooter",
+                  "trike"
+                ],
+                "where": [
+                  "in the driveway",
+                  "at the park",
+                  "on the sidewalk"
+                ]
+              }
+            },
+            {
+              "front": "Your helmet is on the hook, and your bike is ready.",
+              "back": "“Helmet on first!”",
+              "act": "Put on your helmet and click the strap, then ride.",
+              "say": true
+            },
+            {
+              "front": "Your friend says, “It’s a short ride. No helmet!”",
+              "back": "“Helmet for short rides too!”",
+              "act": "Put on your helmet anyway, then ride.",
+              "say": true,
+              "alts": [
+                "You only want to ride to the {spot}.",
+                "You just want to ride one time around the driveway."
+              ],
+              "slots": {
+                "spot": [
+                  "mailbox",
+                  "corner",
+                  "end of the driveway",
+                  "next house"
+                ]
+              }
+            },
+            {
+              "front": "You want to take a quick ride to your friend’s house next door.",
+              "back": "“Helmet for short rides too!”",
+              "act": "Put on your helmet before you go.",
+              "say": true
+            },
+            {
+              "front": "Your helmet strap is loose.",
+              "back": "“Can you fix my helmet?”",
+              "act": "Ask your grown-up to make it snug.",
+              "say": true,
+              "alts": [
+                "Your helmet {problem}.",
+                {
+                  "front": "You can’t click the buckle on your helmet.",
+                  "act": "Ask your grown-up to help you click it."
+                }
+              ],
+              "slots": {
+                "problem": [
+                  "slides back on your head",
+                  "wiggles when you shake your head",
+                  "falls over your eyes"
+                ]
+              }
+            },
+            {
+              "front": "Your helmet feels too big today.",
+              "back": "“Can you fix my helmet?”",
+              "act": "Ask your grown-up to make it fit snug.",
+              "say": true
+            },
+            {
+              "front": "You are riding in the driveway. A car starts to back out.",
+              "back": "“Stop! A car!”",
+              "act": "Stop and wait for your grown-up.",
+              "say": true,
+              "alts": [
+                "You are riding your {ride} and see a car coming {where}.",
+                "You hear a car engine start near you while you ride."
+              ],
+              "slots": {
+                "ride": [
+                  "bike",
+                  "scooter",
+                  "trike"
+                ],
+                "where": [
+                  "into the driveway",
+                  "down the street",
+                  "out of the garage"
+                ]
+              }
+            },
+            {
+              "front": "A car pulls into the parking lot where you are riding.",
+              "back": "“Stop! A car!”",
+              "act": "Stop and move to the side with your grown-up.",
+              "say": true
+            },
+            {
+              "front": "You want to ride to the end of the block.",
+              "back": "“Can I ride over there?”",
+              "act": "Wait for your grown-up to say yes and watch you.",
+              "say": true,
+              "alts": [
+                "You want to ride your bike {where}.",
+                "Your friend rides around the corner and calls, “Come on!”"
+              ],
+              "slots": {
+                "where": [
+                  "to your friend’s house",
+                  "to the other side of the park",
+                  "down the big hill",
+                  "past the corner"
+                ]
+              }
+            },
+            {
+              "front": "You want to ride where your grown-up can’t see you.",
+              "back": "“Can I ride over there?”",
+              "act": "Ask first. Stay where your grown-up can see you.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +446,126 @@
             "Drivers backing out are often focused on the street, not the sidewalk.",
             "A few extra seconds of caution at driveways is worth it.",
             "Being actually seen by a driver matters more than who technically has the right of way."
+          ],
+          "flashcards": [
+            {
+              "front": "You are riding on the sidewalk. A car is slowly backing out of a driveway.",
+              "back": "“I’ll stop until the driver sees me.”",
+              "act": "Stop and wait until the driver sees you or the car moves away.",
+              "say": true,
+              "alts": [
+                "A car is {move} just ahead of you on your bike.",
+                "You ride up to an alley. A car is about to pull out."
+              ],
+              "slots": {
+                "move": [
+                  "backing out of a garage",
+                  "pulling out of a parking spot",
+                  "pulling out of a driveway",
+                  "turning into a driveway"
+                ]
+              }
+            },
+            {
+              "front": "A driver at a stop sign is looking the other way as you ride up.",
+              "back": "“I’ll stop until the driver sees me.”",
+              "act": "Stop and wait. Go only when you are sure the driver sees you.",
+              "say": true
+            },
+            {
+              "front": "You ride up to a busy crosswalk.",
+              "back": "“I’ll walk my bike across.”",
+              "act": "Get off, look left-right-left, and walk your bike across.",
+              "say": true,
+              "alts": [
+                "You ride to the corner by the {place}. You need to cross the street.",
+                "The walk signal comes on while you are sitting on your bike at the curb."
+              ],
+              "slots": {
+                "place": [
+                  "school",
+                  "park",
+                  "library",
+                  "pool"
+                ]
+              }
+            },
+            {
+              "front": "Your friend wants to ride across the crosswalk fast.",
+              "back": "“I’ll walk my bike across.”",
+              "act": "Get off your bike and walk it across with your friend.",
+              "say": true
+            },
+            {
+              "front": "You are riding on a quiet street with a grown-up.",
+              "back": "“I ride with traffic, on the right.”",
+              "act": "Ride on the right side, going the same way as the cars.",
+              "say": true,
+              "alts": [
+                "You are riding in the bike lane on the way to {place}.",
+                "Your friend wants to ride on the left side of the road, facing the cars."
+              ],
+              "slots": {
+                "place": [
+                  "school",
+                  "the park",
+                  "your friend’s house"
+                ]
+              }
+            },
+            {
+              "front": "You ride out of your driveway onto the street with your family.",
+              "back": "“I ride with traffic, on the right.”",
+              "act": "Stay on the right side of the road, close to the curb.",
+              "say": true
+            },
+            {
+              "front": "Your bike brakes feel soft and don’t stop well.",
+              "back": "“Can you check my bike first?”",
+              "act": "Don’t ride until a grown-up fixes it.",
+              "say": true,
+              "alts": [
+                "{problem}",
+                "You find your old bike in the garage after the winter."
+              ],
+              "slots": {
+                "problem": [
+                  "Your bike tire looks flat.",
+                  "Your bike chain fell off.",
+                  "Your bike seat is loose and wobbles.",
+                  "Your handlebars are crooked."
+                ]
+              }
+            },
+            {
+              "front": "You hear a loud scraping sound from your bike wheel.",
+              "back": "“Can you check my bike first?”",
+              "act": "Stop riding and walk your bike home to a grown-up.",
+              "say": true
+            },
+            {
+              "front": "Your friend says, “Come on, we don’t have time for helmets!”",
+              "back": "“Wait, I need my helmet first.”",
+              "act": "Put on your helmet and click the strap before you ride.",
+              "say": true,
+              "alts": [
+                "A friend lets you borrow {ride}, but you don’t have a helmet.",
+                "You left your helmet at home, and your friends want to ride now."
+              ],
+              "slots": {
+                "ride": [
+                  "their bike",
+                  "their scooter",
+                  "their skateboard"
+                ]
+              }
+            },
+            {
+              "front": "Your cousin is already riding away and calls for you to catch up.",
+              "back": "“Wait, I need my helmet first.”",
+              "act": "Put your helmet on first, then catch up.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +738,137 @@
             "Move into proper lane position well before the intersection, not at the last second.",
             "In real traffic, drivers need advance warning — last-second moves leave little room for error.",
             "Signaling matters more in real traffic than in a quiet lot, since drivers need time to react."
+          ],
+          "flashcards": [
+            {
+              "front": "You are riding in light traffic and want to turn left at the next intersection.",
+              "back": "“Look back, signal, then turn.”",
+              "act": "Look over your shoulder, give a hand signal, and move over early.",
+              "say": true,
+              "alts": [
+                "You are riding with friends and need to turn {dir} onto {street}.",
+                {
+                  "front": "A parked car blocks the bike lane ahead of you.",
+                  "act": "Look over your shoulder, signal, and move out only when it is clear."
+                }
+              ],
+              "slots": {
+                "dir": [
+                  "left",
+                  "right"
+                ],
+                "street": [
+                  "your street",
+                  "a busy road",
+                  "the street by school"
+                ]
+              }
+            },
+            {
+              "front": "A friend says signaling doesn’t matter because drivers don’t pay attention.",
+              "back": "“Look back, signal, then turn.”",
+              "act": "Keep signaling early. Drivers need time to react to you.",
+              "say": true
+            },
+            {
+              "front": "It’s getting dark, and you still have a mile to ride home.",
+              "back": "“Lights on. I need to be seen.”",
+              "act": "Turn on your front and back lights and wear something bright.",
+              "say": true,
+              "alts": [
+                "You are riding to {place} on a {weather} morning.",
+                "You are leaving a friend’s house after sunset on your bike."
+              ],
+              "slots": {
+                "place": [
+                  "school",
+                  "work",
+                  "practice"
+                ],
+                "weather": [
+                  "foggy",
+                  "rainy",
+                  "dark winter"
+                ]
+              }
+            },
+            {
+              "front": "You ride into a long, dim tunnel on the bike path.",
+              "back": "“Lights on. I need to be seen.”",
+              "act": "Turn on your lights and ride slowly.",
+              "say": true
+            },
+            {
+              "front": "You and your friends are riding side by side, and a car comes up behind you.",
+              "back": "“Car back! Single file!”",
+              "act": "Move into one line on the right and let it pass.",
+              "say": true,
+              "alts": [
+                "Your group rides onto a {road}, and you hear a car behind you.",
+                "A truck is waiting behind your group of riders."
+              ],
+              "slots": {
+                "road": [
+                  "narrow road",
+                  "road with no bike lane",
+                  "curvy road",
+                  "bridge"
+                ]
+              }
+            },
+            {
+              "front": "You are in the back of your group, and you see a car coming up behind.",
+              "back": "“Car back! Single file!”",
+              "act": "Call it out loud so everyone moves into one line.",
+              "say": true
+            },
+            {
+              "front": "You are riding past a long row of parked cars.",
+              "back": "“Watch for car doors!”",
+              "act": "Ride a car door’s width away from the parked cars.",
+              "say": true,
+              "alts": [
+                "You see {sign} in a parked car up ahead.",
+                "Your friend is riding very close to the parked cars."
+              ],
+              "slots": {
+                "sign": [
+                  "a person sitting",
+                  "a driver looking at their phone",
+                  "someone moving"
+                ]
+              }
+            },
+            {
+              "front": "A car just parked in front of you on the street.",
+              "back": "“Watch for car doors!”",
+              "act": "Slow down and move away from the car before you pass it.",
+              "say": true
+            },
+            {
+              "front": "Your phone buzzes with a text while you are riding.",
+              "back": "“I’ll check it when I stop.”",
+              "act": "Keep both hands on the handlebars. Pull over safely to check it.",
+              "say": true,
+              "alts": [
+                "You want to {task} while you ride.",
+                "Your friend sends you a funny video while you ride."
+              ],
+              "slots": {
+                "task": [
+                  "change your song",
+                  "check the map",
+                  "answer a call",
+                  "read a message"
+                ]
+              }
+            },
+            {
+              "front": "Your phone rings while you are riding down a hill.",
+              "back": "“I’ll check it when I stop.”",
+              "act": "Let it ring. Stop at a safe spot off the road, then call back.",
+              "say": true
+            }
           ]
         }
       ]
@@ -779,6 +1162,138 @@
             "Un casco te protege la cabeza si alguna vez te caes.",
             "Casco primero, luego a andar.",
             "Las caídas pueden pasar en cualquier paseo, sin importar qué tan corto o conocido sea."
+          ],
+          "flashcards": [
+            {
+              "front": "Te subes a tu bicicleta nueva para andar.",
+              "back": "“¡Primero el casco!”",
+              "act": "Ponte el casco y abrocha la correa. Luego anda en tu bici.",
+              "say": true,
+              "alts": [
+                "Sacas tu {ride} para andar {where}.",
+                "Tu amigo dice: “¡Vamos a andar en bici!”"
+              ],
+              "slots": {
+                "ride": [
+                  "bicicleta",
+                  "scooter",
+                  "triciclo"
+                ],
+                "where": [
+                  "en la entrada de la casa",
+                  "en el parque",
+                  "en la acera"
+                ]
+              }
+            },
+            {
+              "front": "Tu casco está colgado y tu bicicleta está lista.",
+              "back": "“¡Primero el casco!”",
+              "act": "Ponte el casco y abrocha la correa. Luego anda en tu bici.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo dice: “Es un paseo corto. ¡No necesitas casco!”",
+              "back": "“¡Casco también en paseos cortos!”",
+              "act": "Ponte el casco de todos modos y luego anda en tu bici.",
+              "say": true,
+              "alts": [
+                "Solo quieres ir en bici hasta {spot}.",
+                "Solo quieres dar una vuelta en la entrada de la casa."
+              ],
+              "slots": {
+                "spot": [
+                  "el buzón",
+                  "la esquina",
+                  "el final de la entrada",
+                  "la casa de al lado"
+                ]
+              }
+            },
+            {
+              "front": "Quieres ir rápido en bici a la casa de tu amigo, que vive al lado.",
+              "back": "“¡Casco también en paseos cortos!”",
+              "act": "Ponte el casco antes de ir.",
+              "say": true
+            },
+            {
+              "front": "La correa de tu casco está floja.",
+              "back": "“¿Me ajustas el casco?”",
+              "act": "Pídele a tu mamá o tu papá que te lo ajuste bien.",
+              "say": true,
+              "alts": [
+                "Tu casco {problem}.",
+                {
+                  "front": "No puedes abrochar la hebilla de tu casco.",
+                  "act": "Pídele a tu mamá o tu papá que te ayude a abrocharla."
+                }
+              ],
+              "slots": {
+                "problem": [
+                  "se te resbala hacia atrás",
+                  "se mueve cuando mueves la cabeza",
+                  "se te cae sobre los ojos"
+                ]
+              }
+            },
+            {
+              "front": "Hoy sientes que el casco te queda muy grande.",
+              "back": "“¿Me ajustas el casco?”",
+              "act": "Pídele a tu mamá o tu papá que te lo ajuste bien.",
+              "say": true
+            },
+            {
+              "front": "Estás andando en bici en la entrada de la casa. Un carro empieza a salir en reversa.",
+              "back": "“¡Alto! ¡Un carro!”",
+              "act": "Detente y espera a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Vas en tu {ride} y ves un carro que viene {where}.",
+                "Oyes que se prende el motor de un carro cerca de ti mientras andas en bici."
+              ],
+              "slots": {
+                "ride": [
+                  "bicicleta",
+                  "scooter",
+                  "triciclo"
+                ],
+                "where": [
+                  "hacia la entrada",
+                  "por la calle",
+                  "saliendo de la cochera"
+                ]
+              }
+            },
+            {
+              "front": "Un carro entra al estacionamiento donde estás andando en bici.",
+              "back": "“¡Alto! ¡Un carro!”",
+              "act": "Detente y hazte a un lado con tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Quieres ir en bici hasta el final de la cuadra.",
+              "back": "“¿Puedo ir en bici hasta allá?”",
+              "act": "Espera a que tu mamá o tu papá diga que sí y te esté mirando.",
+              "say": true,
+              "alts": [
+                "Quieres ir en bici {where}.",
+                "Tu amigo da la vuelta a la esquina en bici y te grita: “¡Ven!”"
+              ],
+              "slots": {
+                "where": [
+                  "a la casa de tu amigo",
+                  "al otro lado del parque",
+                  "por la loma grande",
+                  "más allá de la esquina"
+                ]
+              }
+            },
+            {
+              "front": "Quieres andar en bici donde tu mamá o tu papá no te puede ver.",
+              "back": "“¿Puedo ir en bici hasta allá?”",
+              "act": "Pregunta primero. Quédate donde te puedan ver.",
+              "say": true
+            }
           ]
         },
         {
@@ -933,6 +1448,126 @@
             "Los conductores que salen en reversa a menudo están concentrados en la calle, no en la acera.",
             "Unos segundos extra de precaución en las entradas de autos valen la pena.",
             "Que un conductor realmente te vea importa más que quién técnicamente tiene el derecho de paso."
+          ],
+          "flashcards": [
+            {
+              "front": "Vas en bici por la acera. Un carro está saliendo despacio en reversa de una entrada.",
+              "back": "“Me detengo hasta que el conductor me vea.”",
+              "act": "Detente y espera hasta que el conductor te vea o el carro se aleje.",
+              "say": true,
+              "alts": [
+                "Un carro está {move} justo delante de ti mientras vas en bici.",
+                "Llegas en bici a un callejón. Un carro está por salir."
+              ],
+              "slots": {
+                "move": [
+                  "saliendo en reversa de una cochera",
+                  "saliendo de un lugar de estacionamiento",
+                  "saliendo de una entrada",
+                  "entrando a la cochera de una casa"
+                ]
+              }
+            },
+            {
+              "front": "Llegas en bici a una señal de alto, y el conductor que está ahí mira hacia el otro lado.",
+              "back": "“Me detengo hasta que el conductor me vea.”",
+              "act": "Detente y espera. Avanza solo cuando sepas que el conductor te vio.",
+              "say": true
+            },
+            {
+              "front": "Llegas en bici a un cruce peatonal con mucho tráfico.",
+              "back": "“Voy a cruzar caminando con mi bici.”",
+              "act": "Bájate, mira a la izquierda, a la derecha y otra vez a la izquierda, y cruza caminando con tu bici.",
+              "say": true,
+              "alts": [
+                "Llegas en bici a la esquina {place}. Tienes que cruzar la calle.",
+                "Se enciende la señal para cruzar mientras esperas en tu bici en la orilla de la acera."
+              ],
+              "slots": {
+                "place": [
+                  "de la escuela",
+                  "del parque",
+                  "de la biblioteca",
+                  "de la piscina"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo quiere cruzar rápido en bici por el cruce peatonal.",
+              "back": "“Voy a cruzar caminando con mi bici.”",
+              "act": "Bájate de la bici y crucen caminando juntos.",
+              "say": true
+            },
+            {
+              "front": "Vas en bici por una calle tranquila con un adulto.",
+              "back": "“Voy por la derecha, en la misma dirección que los carros.”",
+              "act": "Anda por el lado derecho, en la misma dirección que los carros.",
+              "say": true,
+              "alts": [
+                "Vas en el carril para bicicletas camino {place}.",
+                "Tu amigo quiere andar por el lado izquierdo de la calle, de frente a los carros."
+              ],
+              "slots": {
+                "place": [
+                  "a la escuela",
+                  "al parque",
+                  "a la casa de tu amigo"
+                ]
+              }
+            },
+            {
+              "front": "Sales en bici de la entrada de tu casa a la calle con tu familia.",
+              "back": "“Voy por la derecha, en la misma dirección que los carros.”",
+              "act": "Quédate en el lado derecho de la calle, cerca de la acera.",
+              "say": true
+            },
+            {
+              "front": "Los frenos de tu bici se sienten flojos y no frenan bien.",
+              "back": "“¿Me puedes revisar la bici primero?”",
+              "act": "No andes en ella hasta que un adulto la arregle.",
+              "say": true,
+              "alts": [
+                "{problem}",
+                "Encuentras tu bici vieja en la cochera después del invierno."
+              ],
+              "slots": {
+                "problem": [
+                  "La llanta de tu bici se ve desinflada.",
+                  "Se le salió la cadena a tu bici.",
+                  "El asiento de tu bici está flojo y se mueve.",
+                  "El manubrio de tu bici está chueco."
+                ]
+              }
+            },
+            {
+              "front": "Oyes un ruido fuerte, como si algo raspara la llanta de tu bici.",
+              "back": "“¿Me puedes revisar la bici primero?”",
+              "act": "Deja de andar y regresa caminando con tu bici para que la vea un adulto.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo dice: “¡Ándale, no hay tiempo para cascos!”",
+              "back": "“Espera, primero necesito mi casco.”",
+              "act": "Ponte el casco y abrocha la correa antes de andar.",
+              "say": true,
+              "alts": [
+                "Un amigo te presta {ride}, pero no tienes casco.",
+                "Dejaste tu casco en casa, y tus amigos quieren salir en bici ya."
+              ],
+              "slots": {
+                "ride": [
+                  "su bici",
+                  "su scooter",
+                  "su patineta"
+                ]
+              }
+            },
+            {
+              "front": "Tu primo ya se va en bici y te grita que lo alcances.",
+              "back": "“Espera, primero necesito mi casco.”",
+              "act": "Primero ponte el casco y luego alcánzalo.",
+              "say": true
+            }
           ]
         },
         {
@@ -1105,6 +1740,137 @@
             "Muévete a la posición correcta del carril bien antes de la intersección, no en el último segundo.",
             "En tráfico real, los conductores necesitan aviso anticipado — los movimientos de último segundo dejan poco margen de error.",
             "Señalizar importa más en tráfico real que en un lote tranquilo, ya que los conductores necesitan tiempo para reaccionar."
+          ],
+          "flashcards": [
+            {
+              "front": "Vas en bici por una calle con poco tráfico y quieres dar vuelta a la izquierda en el próximo cruce.",
+              "back": "“Miro atrás, hago la señal y doy la vuelta.”",
+              "act": "Mira sobre tu hombro, haz la señal con la mano y muévete con tiempo.",
+              "say": true,
+              "alts": [
+                "Vas en bici con tus amigos y tienen que dar vuelta a la {dir} en {street}.",
+                {
+                  "front": "Un carro estacionado bloquea el carril para bicicletas delante de ti.",
+                  "act": "Mira sobre tu hombro, haz la señal y sal del carril solo cuando no venga nadie."
+                }
+              ],
+              "slots": {
+                "dir": [
+                  "izquierda",
+                  "derecha"
+                ],
+                "street": [
+                  "tu calle",
+                  "una avenida con mucho tráfico",
+                  "la calle de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice que hacer señales no sirve porque los conductores no ponen atención.",
+              "back": "“Miro atrás, hago la señal y doy la vuelta.”",
+              "act": "Sigue haciendo la señal con tiempo. Los conductores necesitan tiempo para reaccionar.",
+              "say": true
+            },
+            {
+              "front": "Está oscureciendo, y todavía te falta como un kilómetro y medio para llegar a casa.",
+              "back": "“Luces encendidas. Necesito que me vean.”",
+              "act": "Enciende la luz de adelante y la de atrás, y usa algo de color brillante.",
+              "say": true,
+              "alts": [
+                "Vas en bici {place} en una mañana {weather}.",
+                "Sales en bici de la casa de un amigo después de que se puso el sol."
+              ],
+              "slots": {
+                "place": [
+                  "a la escuela",
+                  "al trabajo",
+                  "al entrenamiento"
+                ],
+                "weather": [
+                  "con neblina",
+                  "lluviosa",
+                  "oscura de invierno"
+                ]
+              }
+            },
+            {
+              "front": "Entras en bici a un túnel largo y oscuro en la ciclovía.",
+              "back": "“Luces encendidas. Necesito que me vean.”",
+              "act": "Enciende tus luces y ve despacio.",
+              "say": true
+            },
+            {
+              "front": "Tú y tus amigos van en bici uno al lado del otro, y viene un carro detrás.",
+              "back": "“¡Carro atrás! ¡En fila!”",
+              "act": "Pónganse en una sola fila a la derecha y déjenlo pasar.",
+              "say": true,
+              "alts": [
+                "Tu grupo entra a {road}, y oyes un carro detrás.",
+                "Una camioneta está esperando detrás de tu grupo de ciclistas."
+              ],
+              "slots": {
+                "road": [
+                  "un camino angosto",
+                  "una calle sin carril para bicicletas",
+                  "un camino con muchas curvas",
+                  "un puente"
+                ]
+              }
+            },
+            {
+              "front": "Vas al final de tu grupo y ves que viene un carro por detrás.",
+              "back": "“¡Carro atrás! ¡En fila!”",
+              "act": "Dilo en voz alta para que todos se pongan en una sola fila.",
+              "say": true
+            },
+            {
+              "front": "Vas en bici junto a una fila larga de carros estacionados.",
+              "back": "“¡Cuidado con las puertas!”",
+              "act": "Deja entre tú y los carros estacionados el espacio de una puerta abierta.",
+              "say": true,
+              "alts": [
+                "Más adelante ves {sign} en un carro estacionado.",
+                "Tu amigo va en bici muy pegado a los carros estacionados."
+              ],
+              "slots": {
+                "sign": [
+                  "a una persona sentada",
+                  "a un conductor mirando su teléfono",
+                  "a alguien moviéndose"
+                ]
+              }
+            },
+            {
+              "front": "Un carro se acaba de estacionar delante de ti en la calle.",
+              "back": "“¡Cuidado con las puertas!”",
+              "act": "Ve más despacio y aléjate del carro antes de pasarlo.",
+              "say": true
+            },
+            {
+              "front": "Tu teléfono vibra con un mensaje mientras vas en bici.",
+              "back": "“Lo reviso cuando me detenga.”",
+              "act": "Mantén las dos manos en el manubrio. Oríllate en un lugar seguro para revisarlo.",
+              "say": true,
+              "alts": [
+                "Quieres {task} mientras vas en bici.",
+                "Tu amigo te manda un video chistoso mientras vas en bici."
+              ],
+              "slots": {
+                "task": [
+                  "cambiar la canción",
+                  "ver el mapa",
+                  "contestar una llamada",
+                  "leer un mensaje"
+                ]
+              }
+            },
+            {
+              "front": "Te suena el teléfono mientras bajas una loma en bici.",
+              "back": "“Lo reviso cuando me detenga.”",
+              "act": "Déjalo sonar. Detente en un lugar seguro fuera del camino y luego devuelve la llamada.",
+              "say": true
+            }
           ]
         }
       ]

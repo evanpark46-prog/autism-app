@@ -170,6 +170,133 @@
             "Don’t run during shaking — you’re safer staying low and covered.",
             "After shaking stops, calmly follow the adult in charge.",
             "Running during shaking increases the chance of falling or being hit by falling objects."
+          ],
+          "flashcards": [
+            {
+              "front": "You are at school, and the ground starts to shake.",
+              "back": "“Drop, cover, hold on!”",
+              "act": "Get under your desk and hold on to a leg.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You are at the {place}, and the ground starts to shake.",
+                  "act": "Get under a table and hold on."
+                },
+                "The things on the shelves start to rattle and shake."
+              ],
+              "slots": {
+                "place": [
+                  "kitchen table",
+                  "library",
+                  "lunch table",
+                  "art table"
+                ]
+              }
+            },
+            {
+              "front": "You are at home eating dinner, and the floor shakes.",
+              "back": "“Drop, cover, hold on!”",
+              "act": "Get under the table and hold on.",
+              "say": true
+            },
+            {
+              "front": "The ground shakes, and there is no table near you.",
+              "back": "“Cover my head and neck!”",
+              "act": "Get down low and put your arms over your head and neck.",
+              "say": true,
+              "alts": [
+                "You are {where} when the shaking starts. There is no table.",
+                {
+                  "front": "You are in bed, and your bed starts to shake.",
+                  "act": "Stay in bed and cover your head with your pillow."
+                }
+              ],
+              "slots": {
+                "where": [
+                  "in the hallway",
+                  "sitting on the rug",
+                  "in the bathroom",
+                  "in the gym"
+                ]
+              }
+            },
+            {
+              "front": "You are on the carpet for story time, and the room shakes.",
+              "back": "“Cover my head and neck!”",
+              "act": "Get down low and cover your head and neck with your arms.",
+              "say": true
+            },
+            {
+              "front": "You are under the table. The shaking is still going.",
+              "back": "“I stay until it stops.”",
+              "act": "Keep holding on until the shaking stops.",
+              "say": true,
+              "alts": [
+                "You are under your desk, and you want to {want}.",
+                "Things are falling off the shelves while you hold on."
+              ],
+              "slots": {
+                "want": [
+                  "run outside",
+                  "find your friend",
+                  "look at what fell",
+                  "run to the door"
+                ]
+              }
+            },
+            {
+              "front": "The shaking is very loud, and you feel scared under the desk.",
+              "back": "“I stay until it stops.”",
+              "act": "Hold on tight and wait. Your teacher is close by.",
+              "say": true
+            },
+            {
+              "front": "The shaking stops. Your teacher says, “Everyone, line up.”",
+              "back": "“I’ll listen to my teacher.”",
+              "act": "Walk with your class and watch for things that fell.",
+              "say": true,
+              "alts": [
+                "The shaking stops, and your teacher says, “{say}”",
+                "The shaking stops. Your friend wants to go look around without the teacher."
+              ],
+              "slots": {
+                "say": [
+                  "Line up at the door.",
+                  "Come with me outside.",
+                  "Hold hands with your buddy."
+                ]
+              }
+            },
+            {
+              "front": "The shaking stops, and some kids are running around.",
+              "back": "“I’ll listen to my teacher.”",
+              "act": "Stay with your teacher and do what they say.",
+              "say": true
+            },
+            {
+              "front": "After the shaking, you see a broken cup on the floor.",
+              "back": "“Broken glass! Don’t touch!”",
+              "act": "Stay back and tell a grown-up.",
+              "say": true,
+              "alts": [
+                "After the shaking, you see {thing} on the floor.",
+                "Your friend reaches for a broken picture frame."
+              ],
+              "slots": {
+                "thing": [
+                  "glass from a window",
+                  "a broken jar",
+                  "a broken lamp",
+                  "pieces of a mirror"
+                ]
+              }
+            },
+            {
+              "front": "After the shaking, there is glass by the door.",
+              "back": "“Broken glass! Don’t touch!”",
+              "act": "Walk around it and tell a grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -334,6 +461,130 @@
             "Don’t try to hold furniture still — protecting yourself comes first.",
             "If you smell gas afterward, tell a grown-up right away and avoid light switches or anything electric.",
             "Protecting yourself always matters more than protecting objects."
+          ],
+          "flashcards": [
+            {
+              "front": "You are in the kitchen near tall cabinets when shaking starts.",
+              "back": "“Get away from things that can fall!”",
+              "act": "Take a few steps away, then drop, cover, and hold on.",
+              "say": true,
+              "alts": [
+                "The shaking starts while you are next to {thing}.",
+                "You are on the couch under a big picture hanging on the wall when the room starts to shake."
+              ],
+              "slots": {
+                "thing": [
+                  "a tall bookcase",
+                  "the TV",
+                  "a heavy mirror",
+                  "a shelf of jars"
+                ]
+              }
+            },
+            {
+              "front": "You are in the library aisle between tall shelves when the floor shakes.",
+              "back": "“Get away from things that can fall!”",
+              "act": "Move out of the aisle if you can, then drop, cover, and hold on.",
+              "say": true
+            },
+            {
+              "front": "The shaking stops, and you smell gas in the kitchen.",
+              "back": "“I smell gas! Let’s go outside.”",
+              "act": "Tell a grown-up and go outside. Don’t touch light switches.",
+              "say": true,
+              "alts": [
+                "After the earthquake, you smell something like rotten eggs in the {room}.",
+                "After the shaking, you hear a hissing sound by the stove."
+              ],
+              "slots": {
+                "room": [
+                  "kitchen",
+                  "garage",
+                  "basement",
+                  "laundry room"
+                ]
+              }
+            },
+            {
+              "front": "Your brother wants to turn on the light in a room that smells like gas.",
+              "back": "“I smell gas! Let’s go outside.”",
+              "act": "Stop him, leave the light off, and go outside with a grown-up.",
+              "say": true
+            },
+            {
+              "front": "The shaking stops in the night, and you have bare feet.",
+              "back": "“I need my shoes on first.”",
+              "act": "Put on shoes before you walk anywhere.",
+              "say": true,
+              "alts": [
+                "After the shaking, there is {thing} on the floor.",
+                "Your family is leaving the house after the earthquake, and you are wearing socks."
+              ],
+              "slots": {
+                "thing": [
+                  "broken glass",
+                  "a broken plate",
+                  "a broken lamp"
+                ]
+              }
+            },
+            {
+              "front": "Your shoes are by the bed, and the earthquake just stopped.",
+              "back": "“I need my shoes on first.”",
+              "act": "Put your shoes on, then walk carefully.",
+              "say": true
+            },
+            {
+              "front": "The shaking stops, and your mom calls your name from the other room.",
+              "back": "“I’m okay. Is everyone okay?”",
+              "act": "Answer loudly so they know where you are, and stay with them.",
+              "say": true,
+              "alts": [
+                "The earthquake stops, and {who} asks if you are hurt.",
+                {
+                  "front": "After the shaking, your teacher counts the class at the meeting spot.",
+                  "act": "Answer when your name is called, and stay with your class."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "your dad",
+                  "your teacher",
+                  "your grandma",
+                  "your coach"
+                ]
+              }
+            },
+            {
+              "front": "The shaking stops, and you can’t see your little sister.",
+              "back": "“I’m okay. Is everyone okay?”",
+              "act": "Call out and wait for a grown-up to help find her.",
+              "say": true
+            },
+            {
+              "front": "After the earthquake, your dad says the house is not safe right now.",
+              "back": "“I’ll go to our meeting spot.”",
+              "act": "Walk carefully to the meeting spot your family picked.",
+              "say": true,
+              "alts": [
+                "After the earthquake, your family plan says to meet at {spot}.",
+                "You are outside after the shaking and can’t find your family."
+              ],
+              "slots": {
+                "spot": [
+                  "the big tree in the front yard",
+                  "the neighbor’s driveway",
+                  "the corner mailbox",
+                  "the park across the street"
+                ]
+              }
+            },
+            {
+              "front": "At school, the earthquake drill is over and your class goes outside.",
+              "back": "“I’ll go to our meeting spot.”",
+              "act": "Walk with your class to the meeting spot on the field.",
+              "say": true
+            }
           ]
         },
         {
@@ -506,6 +757,138 @@
             "Brick walls and other structures can fall during strong shaking — don’t stand close to them.",
             "Aftershocks can happen after the first shake — stay ready to drop and cover again.",
             "Treat any new shaking, even after the first quake, the same way: drop, cover, hold on."
+          ],
+          "flashcards": [
+            {
+              "front": "You are on the playground near a brick wall and tall trees when strong shaking starts.",
+              "back": "“Get to an open space, away from walls and wires.”",
+              "act": "Move to an open spot, then drop and cover your head and neck.",
+              "say": true,
+              "alts": [
+                "You are {where} when the ground starts shaking.",
+                "Strong shaking starts while you are walking past a tall building downtown."
+              ],
+              "slots": {
+                "where": [
+                  "at the bus stop",
+                  "walking by power lines",
+                  "near the school building",
+                  "at the park under some trees"
+                ]
+              }
+            },
+            {
+              "front": "Your friend wants to run inside the building during the shaking.",
+              "back": "“Get to an open space, away from walls and wires.”",
+              "act": "Stay outside. Move to an open space and drop.",
+              "say": true
+            },
+            {
+              "front": "The first earthquake stopped, and now the ground starts shaking again.",
+              "back": "“Aftershock! Drop, cover, hold on!”",
+              "act": "Drop, cover, and hold on again right away.",
+              "say": true,
+              "alts": [
+                "An hour after the earthquake, you are {where} when the ground shakes again.",
+                "The day after the earthquake, your phone buzzes and then the floor shakes."
+              ],
+              "slots": {
+                "where": [
+                  "cleaning up the kitchen",
+                  "outside with your neighbors",
+                  "in the school hallway",
+                  "in your room"
+                ]
+              }
+            },
+            {
+              "front": "A friend says, “The big one already happened, so we don’t need to worry.” Then the ground shakes.",
+              "back": "“Aftershock! Drop, cover, hold on!”",
+              "act": "Drop and cover right away. Aftershocks can come with no warning.",
+              "say": true
+            },
+            {
+              "front": "You are in a car with a friend driving when the road starts to shake.",
+              "back": "“Pull over and stop the car!”",
+              "act": "Stay in the car with your seat belt on until the shaking stops.",
+              "say": true,
+              "alts": [
+                "Your {who} is driving {where} when the earthquake starts.",
+                {
+                  "front": "You are riding a city bus when the shaking starts.",
+                  "act": "Stay seated, hold on, and let the bus driver pull over."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "mom",
+                  "dad",
+                  "older cousin"
+                ],
+                "where": [
+                  "on the highway",
+                  "through town",
+                  "near a bridge"
+                ]
+              }
+            },
+            {
+              "front": "Your friend is driving under an overpass when the shaking starts.",
+              "back": "“Pull over and stop the car!”",
+              "act": "Ask them to drive out from under it, then pull over and wait with seat belts on.",
+              "say": true
+            },
+            {
+              "front": "After the earthquake, your calls to your family won’t go through.",
+              "back": "“I’ll text my family: I’m okay.”",
+              "act": "Send a short text. Save phone calls for emergencies.",
+              "say": true,
+              "alts": [
+                "After the earthquake, you are {where} and your family doesn’t know where you are.",
+                "Your phone battery is low after the earthquake, and your family is not with you."
+              ],
+              "slots": {
+                "where": [
+                  "at a friend’s house",
+                  "at practice",
+                  "at the mall",
+                  "walking home from school"
+                ]
+              }
+            },
+            {
+              "front": "Your friend keeps trying to call home after the earthquake, but the lines are busy.",
+              "back": "“I’ll text my family: I’m okay.”",
+              "act": "Text instead. Texts often get through when calls don’t.",
+              "say": true
+            },
+            {
+              "front": "After the earthquake, a friend wants to go back into the damaged school to get their backpack.",
+              "back": "“Not going in until it’s checked.”",
+              "act": "Wait outside with your group until an adult says it’s safe.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "After the earthquake, you notice {sign} at your home.",
+                  "act": "Stay outside with your family until an adult says it’s safe."
+                },
+                "Your friend says, “The shaking is over. Let’s go inside and look around.”"
+              ],
+              "slots": {
+                "sign": [
+                  "big cracks in the walls",
+                  "a broken window",
+                  "a leaning porch",
+                  "a smell of gas"
+                ]
+              }
+            },
+            {
+              "front": "Your phone is still inside the house, and the earthquake just stopped.",
+              "back": "“Not going in until it’s checked.”",
+              "act": "Leave it. Stay outside until an adult says the building is safe.",
+              "say": true
+            }
           ]
         }
       ]
@@ -739,6 +1122,133 @@
             "No corras durante el temblor — es más seguro quedarte agachado y cubierto.",
             "Después de que el temblor se detiene, sigue con calma al adulto a cargo.",
             "Correr durante un temblor aumenta la posibilidad de caerte o de que algo te golpee."
+          ],
+          "flashcards": [
+            {
+              "front": "Estás en la escuela, y el piso empieza a temblar.",
+              "back": "“¡Agáchate, cúbrete y sujétate!”",
+              "act": "Métete debajo de tu escritorio y agárrate de una pata.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Estás en {place}, y el piso empieza a temblar.",
+                  "act": "Métete debajo de una mesa y sujétate."
+                },
+                "Las cosas de los estantes empiezan a moverse y a sonar."
+              ],
+              "slots": {
+                "place": [
+                  "la mesa de la cocina",
+                  "la biblioteca",
+                  "la mesa del comedor de la escuela",
+                  "la mesa de arte"
+                ]
+              }
+            },
+            {
+              "front": "Estás en casa cenando, y el piso tiembla.",
+              "back": "“¡Agáchate, cúbrete y sujétate!”",
+              "act": "Métete debajo de la mesa y sujétate.",
+              "say": true
+            },
+            {
+              "front": "El piso tiembla, y no hay ninguna mesa cerca de ti.",
+              "back": "“¡Me cubro la cabeza y el cuello!”",
+              "act": "Agáchate y ponte los brazos sobre la cabeza y el cuello.",
+              "say": true,
+              "alts": [
+                "Estás {where} cuando empieza a temblar. No hay ninguna mesa.",
+                {
+                  "front": "Estás en la cama, y tu cama empieza a temblar.",
+                  "act": "Quédate en la cama y tápate la cabeza con la almohada."
+                }
+              ],
+              "slots": {
+                "where": [
+                  "en el pasillo",
+                  "en la alfombra del salón",
+                  "en el baño",
+                  "en el gimnasio"
+                ]
+              }
+            },
+            {
+              "front": "Estás en la alfombra a la hora del cuento, y el salón tiembla.",
+              "back": "“¡Me cubro la cabeza y el cuello!”",
+              "act": "Agáchate y cúbrete la cabeza y el cuello con los brazos.",
+              "say": true
+            },
+            {
+              "front": "Estás debajo de la mesa. Todavía sigue temblando.",
+              "back": "“Me quedo hasta que pare.”",
+              "act": "Sigue sujetándote hasta que deje de temblar.",
+              "say": true,
+              "alts": [
+                "Estás debajo de tu escritorio, y quieres {want}.",
+                "Se están cayendo cosas de los estantes mientras te sujetas."
+              ],
+              "slots": {
+                "want": [
+                  "salir corriendo",
+                  "buscar a tu amigo",
+                  "ver qué se cayó",
+                  "correr a la puerta"
+                ]
+              }
+            },
+            {
+              "front": "El temblor hace mucho ruido, y sientes miedo debajo del escritorio.",
+              "back": "“Me quedo hasta que pare.”",
+              "act": "Sujétate fuerte y espera. Tu maestro está cerca.",
+              "say": true
+            },
+            {
+              "front": "Deja de temblar. Tu maestro dice: “Todos, hagan una fila.”",
+              "back": "“Escucho a mi maestro.”",
+              "act": "Camina con tu clase y fíjate en las cosas que se cayeron.",
+              "say": true,
+              "alts": [
+                "Deja de temblar, y tu maestro dice: “{say}”",
+                "Deja de temblar. Tu amigo quiere ir a ver todo sin el maestro."
+              ],
+              "slots": {
+                "say": [
+                  "Hagan una fila en la puerta.",
+                  "Vengan conmigo afuera.",
+                  "Tómense de la mano con su compañero."
+                ]
+              }
+            },
+            {
+              "front": "Deja de temblar, y algunos niños están corriendo por todos lados.",
+              "back": "“Escucho a mi maestro.”",
+              "act": "Quédate con tu maestro y haz lo que te diga.",
+              "say": true
+            },
+            {
+              "front": "Después del temblor, ves un vaso roto en el piso.",
+              "back": "“¡Vidrio roto! ¡No se toca!”",
+              "act": "No te acerques y avísale a un adulto.",
+              "say": true,
+              "alts": [
+                "Después del temblor, ves {thing} en el piso.",
+                "Tu amigo quiere agarrar un portarretratos roto."
+              ],
+              "slots": {
+                "thing": [
+                  "vidrios de una ventana rota",
+                  "un frasco roto",
+                  "una lámpara rota",
+                  "pedazos de un espejo"
+                ]
+              }
+            },
+            {
+              "front": "Después del temblor, hay vidrios junto a la puerta.",
+              "back": "“¡Vidrio roto! ¡No se toca!”",
+              "act": "Pasa lejos de los vidrios y avísale a un adulto.",
+              "say": true
+            }
           ]
         },
         {
@@ -903,6 +1413,130 @@
             "No intentes sujetar los muebles — protegerte a ti mismo va primero.",
             "Si después huele a gas, avísale a un adulto de inmediato y evita interruptores de luz o cualquier cosa eléctrica.",
             "Protegerte a ti mismo siempre importa más que proteger objetos."
+          ],
+          "flashcards": [
+            {
+              "front": "Estás en la cocina cerca de unos gabinetes altos cuando empieza a temblar.",
+              "back": "“¡Lejos de las cosas que se pueden caer!”",
+              "act": "Aléjate unos pasos y luego agáchate, cúbrete y sujétate.",
+              "say": true,
+              "alts": [
+                "Empieza a temblar mientras estás junto a {thing}.",
+                "Estás en el sillón, debajo de un cuadro grande colgado en la pared, cuando el cuarto empieza a temblar."
+              ],
+              "slots": {
+                "thing": [
+                  "un librero alto",
+                  "la tele",
+                  "un espejo pesado",
+                  "un estante con frascos"
+                ]
+              }
+            },
+            {
+              "front": "Estás en un pasillo de la biblioteca, entre estantes altos, cuando el piso tiembla.",
+              "back": "“¡Lejos de las cosas que se pueden caer!”",
+              "act": "Sal del pasillo si puedes, y luego agáchate, cúbrete y sujétate.",
+              "say": true
+            },
+            {
+              "front": "Deja de temblar, y hueles gas en la cocina.",
+              "back": "“¡Huele a gas! Vamos afuera.”",
+              "act": "Avísale a un adulto y salgan. No toques los apagadores de luz.",
+              "say": true,
+              "alts": [
+                "Después del terremoto, hueles algo como huevo podrido en {room}.",
+                "Después del temblor, oyes un silbido cerca de la estufa."
+              ],
+              "slots": {
+                "room": [
+                  "la cocina",
+                  "la cochera",
+                  "el sótano",
+                  "el cuarto de lavado"
+                ]
+              }
+            },
+            {
+              "front": "Tu hermano quiere prender la luz en un cuarto que huele a gas.",
+              "back": "“¡Huele a gas! Vamos afuera.”",
+              "act": "Detenlo, deja la luz apagada y salgan con un adulto.",
+              "say": true
+            },
+            {
+              "front": "Deja de temblar en la noche, y no traes zapatos.",
+              "back": "“Primero necesito ponerme los zapatos.”",
+              "act": "Ponte zapatos antes de caminar a cualquier lado.",
+              "say": true,
+              "alts": [
+                "Después del temblor, hay {thing} en el piso.",
+                "Tu familia va a salir de la casa después del terremoto, y tú traes puestos solo los calcetines."
+              ],
+              "slots": {
+                "thing": [
+                  "vidrios rotos",
+                  "un plato roto",
+                  "una lámpara rota"
+                ]
+              }
+            },
+            {
+              "front": "Tus zapatos están junto a la cama, y el terremoto acaba de terminar.",
+              "back": "“Primero necesito ponerme los zapatos.”",
+              "act": "Ponte los zapatos y luego camina con cuidado.",
+              "say": true
+            },
+            {
+              "front": "Deja de temblar, y tu mamá dice tu nombre desde el otro cuarto.",
+              "back": "“Estoy bien. ¿Todos están bien?”",
+              "act": "Contesta fuerte para que sepan dónde estás, y quédate con ellos.",
+              "say": true,
+              "alts": [
+                "Termina el terremoto, y {who} te pregunta si te lastimaste.",
+                {
+                  "front": "Después del temblor, tu maestro cuenta a la clase en el punto de reunión.",
+                  "act": "Contesta cuando digan tu nombre, y quédate con tu clase."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "tu papá",
+                  "tu maestro",
+                  "tu abuela",
+                  "tu entrenador"
+                ]
+              }
+            },
+            {
+              "front": "Deja de temblar, y no ves a tu hermanita.",
+              "back": "“Estoy bien. ¿Todos están bien?”",
+              "act": "Llámala en voz alta y espera a que un adulto te ayude a buscarla.",
+              "say": true
+            },
+            {
+              "front": "Después del terremoto, tu papá dice que la casa no es segura ahora.",
+              "back": "“Voy a nuestro punto de reunión.”",
+              "act": "Camina con cuidado al punto de reunión que escogió tu familia.",
+              "say": true,
+              "alts": [
+                "Después del terremoto, el plan de tu familia dice que se reúnan en {spot}.",
+                "Estás afuera después del temblor y no encuentras a tu familia."
+              ],
+              "slots": {
+                "spot": [
+                  "el árbol grande del jardín",
+                  "la entrada de la casa del vecino",
+                  "el buzón de la esquina",
+                  "el parque de enfrente"
+                ]
+              }
+            },
+            {
+              "front": "En la escuela, termina el simulacro de terremoto y tu clase sale.",
+              "back": "“Voy a nuestro punto de reunión.”",
+              "act": "Camina con tu clase al punto de reunión en el campo.",
+              "say": true
+            }
           ]
         },
         {
@@ -1075,6 +1709,138 @@
             "Las paredes de ladrillos y otras estructuras pueden caerse durante un temblor fuerte — no te quedes cerca de ellas.",
             "Las réplicas pueden ocurrir después del primer temblor — mantente listo para agacharte y cubrirte otra vez.",
             "Trata cualquier temblor nuevo, incluso después del primero, igual: agáchate, cúbrete, sujétate."
+          ],
+          "flashcards": [
+            {
+              "front": "Estás en el patio de la escuela cerca de una pared de ladrillo y unos árboles altos cuando empieza un temblor fuerte.",
+              "back": "“A un lugar abierto, lejos de paredes y cables.”",
+              "act": "Muévete a un lugar abierto y luego agáchate y cúbrete la cabeza y el cuello.",
+              "say": true,
+              "alts": [
+                "Estás {where} cuando el suelo empieza a temblar.",
+                "Empieza un temblor fuerte mientras caminas junto a un edificio alto en el centro."
+              ],
+              "slots": {
+                "where": [
+                  "en la parada del autobús",
+                  "caminando junto a unos cables de luz",
+                  "cerca del edificio de la escuela",
+                  "en el parque, debajo de unos árboles,"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo quiere entrar corriendo al edificio mientras tiembla.",
+              "back": "“A un lugar abierto, lejos de paredes y cables.”",
+              "act": "Quédate afuera. Muévete a un lugar abierto y agáchate.",
+              "say": true
+            },
+            {
+              "front": "El primer terremoto ya paró, y ahora el suelo empieza a temblar otra vez.",
+              "back": "“¡Réplica! ¡Agáchate, cúbrete y sujétate!”",
+              "act": "Agáchate, cúbrete y sujétate otra vez de inmediato.",
+              "say": true,
+              "alts": [
+                "Una hora después del terremoto, estás {where} cuando el suelo vuelve a temblar.",
+                "Al día siguiente del terremoto, tu teléfono vibra y luego el piso tiembla."
+              ],
+              "slots": {
+                "where": [
+                  "limpiando la cocina",
+                  "afuera con tus vecinos",
+                  "en el pasillo de la escuela",
+                  "en tu cuarto"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice: “El grande ya pasó, no hay de qué preocuparse.” Luego el suelo tiembla.",
+              "back": "“¡Réplica! ¡Agáchate, cúbrete y sujétate!”",
+              "act": "Agáchate y cúbrete de inmediato. Las réplicas pueden llegar sin aviso.",
+              "say": true
+            },
+            {
+              "front": "Vas en un carro que maneja un amigo cuando la calle empieza a temblar.",
+              "back": "“¡Oríllate y detén el carro!”",
+              "act": "Quédate en el carro con el cinturón puesto hasta que deje de temblar.",
+              "say": true,
+              "alts": [
+                "{who} va manejando {where} cuando empieza el terremoto.",
+                {
+                  "front": "Vas en un autobús de la ciudad cuando empieza a temblar.",
+                  "act": "No te levantes del asiento, agárrate y deja que el chofer se orille."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Tu mamá",
+                  "Tu papá",
+                  "Tu primo mayor"
+                ],
+                "where": [
+                  "por la autopista",
+                  "por el centro",
+                  "cerca de un puente"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo va manejando debajo de un paso a desnivel cuando empieza a temblar.",
+              "back": "“¡Oríllate y detén el carro!”",
+              "act": "Pídele que salga de debajo del puente, que se orille y que esperen con el cinturón puesto.",
+              "say": true
+            },
+            {
+              "front": "Después del terremoto, tus llamadas a tu familia no entran.",
+              "back": "“Le escribo a mi familia: estoy bien.”",
+              "act": "Manda un mensaje corto. Deja las llamadas para emergencias.",
+              "say": true,
+              "alts": [
+                "Después del terremoto, estás {where} y tu familia no sabe dónde estás.",
+                "Después del terremoto, a tu teléfono le queda poca batería, y tu familia no está contigo."
+              ],
+              "slots": {
+                "where": [
+                  "en casa de un amigo",
+                  "en el entrenamiento",
+                  "en el centro comercial",
+                  "caminando de regreso de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo sigue tratando de llamar a su casa después del terremoto, pero las líneas están ocupadas.",
+              "back": "“Le escribo a mi familia: estoy bien.”",
+              "act": "Mejor manda un mensaje de texto. Los mensajes muchas veces llegan cuando las llamadas no.",
+              "say": true
+            },
+            {
+              "front": "Después del terremoto, un amigo quiere volver a entrar a la escuela dañada por su mochila.",
+              "back": "“No entro hasta que lo revisen.”",
+              "act": "Espera afuera con tu grupo hasta que un adulto diga que es seguro.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Después del terremoto, en tu casa notas {sign}.",
+                  "act": "Quédate afuera con tu familia hasta que un adulto diga que es seguro."
+                },
+                "Tu amigo dice: “Ya pasó el temblor. Vamos a entrar a ver.”"
+              ],
+              "slots": {
+                "sign": [
+                  "grietas grandes en las paredes",
+                  "una ventana rota",
+                  "el porche inclinado",
+                  "olor a gas"
+                ]
+              }
+            },
+            {
+              "front": "Tu teléfono sigue adentro de la casa, y el terremoto acaba de terminar.",
+              "back": "“No entro hasta que lo revisen.”",
+              "act": "Déjalo. Quédate afuera hasta que un adulto diga que el edificio es seguro.",
+              "say": true
+            }
           ]
         }
       ]

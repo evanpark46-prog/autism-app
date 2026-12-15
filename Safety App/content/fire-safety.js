@@ -170,6 +170,140 @@
             "Go to your class’s assigned meeting spot outside so you can be counted.",
             "If there’s smoke, get down low and cover your mouth and nose.",
             "A known meeting spot helps a teacher check that everyone is safe."
+          ],
+          "flashcards": [
+            {
+              "front": "The smoke alarm at home starts beeping loudly.",
+              "back": "“Get out and stay out!”",
+              "act": "Leave right away and go to your family’s meeting spot.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "The fire alarm rings {place}.",
+                  "act": "Line up and walk outside with your teacher."
+                },
+                {
+                  "front": "You are outside after the alarm. Your {thing} is still inside.",
+                  "act": "Leave it inside. Never go back in."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "at school",
+                  "at the library",
+                  "in your classroom"
+                ],
+                "thing": [
+                  "teddy bear",
+                  "tablet",
+                  "backpack",
+                  "blanket"
+                ]
+              }
+            },
+            {
+              "front": "The fire alarm rings while you are playing with toys.",
+              "back": "“Get out and stay out!”",
+              "act": "Leave the toys and go outside right away.",
+              "say": true
+            },
+            {
+              "front": "There is smoke in the hallway as you leave.",
+              "back": "“Smoke! Get low and go!”",
+              "act": "Crawl on your hands and knees to the way out.",
+              "say": true,
+              "alts": [
+                "You see smoke near the {spot} on your way out.",
+                "Gray smoke is coming into your room, up high near the ceiling."
+              ],
+              "slots": {
+                "spot": [
+                  "stairs",
+                  "door",
+                  "ceiling",
+                  "kitchen"
+                ]
+              }
+            },
+            {
+              "front": "The alarm is beeping, and it’s hard to see because of smoke.",
+              "back": "“Smoke! Get low and go!”",
+              "act": "Get down low under the smoke and crawl out.",
+              "say": true
+            },
+            {
+              "front": "Your clothes catch on fire.",
+              "back": "“Stop, drop, and roll!”",
+              "act": "Stop, drop to the ground, cover your face, and roll until it’s out.",
+              "say": true,
+              "alts": [
+                "A spark lands on your {part} and it starts to burn.",
+                {
+                  "front": "Your friend’s shirt catches on fire.",
+                  "act": "Yell it to your friend, then get a grown-up fast."
+                }
+              ],
+              "slots": {
+                "part": [
+                  "sleeve",
+                  "pants",
+                  "shirt"
+                ]
+              }
+            },
+            {
+              "front": "Your sleeve gets too close to a candle and catches fire.",
+              "back": "“Stop, drop, and roll!”",
+              "act": "Don’t run. Stop, drop, cover your face, and roll.",
+              "say": true
+            },
+            {
+              "front": "You find matches on the table.",
+              "back": "“Matches are for grown-ups.”",
+              "act": "Don’t touch. Tell a grown-up right away.",
+              "say": true,
+              "alts": [
+                "You find a lighter {where}.",
+                "Your friend wants to play with matches."
+              ],
+              "slots": {
+                "where": [
+                  "on the floor",
+                  "in a drawer",
+                  "in the couch",
+                  "at the park"
+                ]
+              }
+            },
+            {
+              "front": "Your big cousin says, “Want to light this candle?”",
+              "back": "“Matches are for grown-ups.”",
+              "act": "Say no and tell a grown-up.",
+              "say": true
+            },
+            {
+              "front": "A firefighter in a big mask comes into the smoky room.",
+              "back": "“I’m here! Help me!”",
+              "act": "Go toward the firefighter. Don’t hide.",
+              "say": true,
+              "alts": [
+                "You hear a firefighter call out, “{call}”",
+                "A firefighter with a mask and loud breathing sounds walks toward you."
+              ],
+              "slots": {
+                "call": [
+                  "Is anyone here?",
+                  "Fire department! Call out!",
+                  "Can anyone hear me?"
+                ]
+              }
+            },
+            {
+              "front": "You hear a firefighter at your window.",
+              "back": "“I’m here! Help me!”",
+              "act": "Go to the window and wave so they can see you.",
+              "say": true
+            }
           ]
         },
         {
@@ -334,6 +468,130 @@
             "Before opening a closed door during a fire, check if it feels hot or has smoke coming through the edges.",
             "If a door feels hot or has smoke, keep it closed and find another way out or call for help.",
             "Investigating a fire is always a grown-up’s job, not yours."
+          ],
+          "flashcards": [
+            {
+              "front": "You smell something burning in the kitchen and see a little smoke.",
+              "back": "“I smell smoke! Please come now!”",
+              "act": "Get a grown-up right away. Don’t check it yourself.",
+              "say": true,
+              "alts": [
+                "You smell smoke coming from the {place}, but the alarm hasn’t gone off.",
+                "You see smoke coming out of the toaster."
+              ],
+              "slots": {
+                "place": [
+                  "garage",
+                  "basement",
+                  "laundry room",
+                  "back yard"
+                ]
+              }
+            },
+            {
+              "front": "The smoke alarm is quiet, but you smell something burning.",
+              "back": "“I smell smoke! Please come now!”",
+              "act": "Tell a grown-up right away. You don’t need to wait for an alarm.",
+              "say": true
+            },
+            {
+              "front": "The smoke alarm wakes you up. Your bedroom door is closed.",
+              "back": "“Feel the door before I open it.”",
+              "act": "Touch the door with the back of your hand. If it’s hot, use another way out.",
+              "say": true,
+              "alts": [
+                "You hear the fire alarm at {place}, and the door is closed.",
+                "The alarm is going off, and you want to open the door to the hallway."
+              ],
+              "slots": {
+                "place": [
+                  "a sleepover",
+                  "grandma’s house",
+                  "a hotel",
+                  "home"
+                ]
+              }
+            },
+            {
+              "front": "You see a little smoke coming under a closed door.",
+              "back": "“Feel the door before I open it.”",
+              "act": "Keep it closed and use another way out.",
+              "say": true
+            },
+            {
+              "front": "The alarm is ringing. Your sister wants to grab her tablet first.",
+              "back": "“Leave it! We need to get out.”",
+              "act": "Leave everything and go to the meeting spot together.",
+              "say": true,
+              "alts": [
+                "The alarm is ringing. Your friend wants to go back for {thing}.",
+                {
+                  "front": "You are outside after the alarm, and your cat is still inside.",
+                  "act": "Don’t go back in. Tell a firefighter your cat is inside."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "their shoes",
+                  "their backpack",
+                  "the video game",
+                  "their phone"
+                ]
+              }
+            },
+            {
+              "front": "You are getting out, and your favorite toy is on your bed.",
+              "back": "“Leave it! We need to get out.”",
+              "act": "Keep going. Toys can be replaced, and you can’t.",
+              "say": true
+            },
+            {
+              "front": "Your family is safe outside, and your parent asks you to call for help.",
+              "back": "“911? There’s a fire at my house.”",
+              "act": "Tell them your address and stay on the phone.",
+              "say": true,
+              "alts": [
+                "You are at the neighbor’s house after getting out of a fire at {where}.",
+                "Your family got out, and your grown-up is helping your little brother. They say, “Call 911!”"
+              ],
+              "slots": {
+                "where": [
+                  "your house",
+                  "your apartment",
+                  "your grandma’s house"
+                ]
+              }
+            },
+            {
+              "front": "You are at your meeting spot, and no grown-up has called for help yet.",
+              "back": "“911? There’s a fire at my house.”",
+              "act": "Call from outside. Say your address and answer their questions.",
+              "say": true
+            },
+            {
+              "front": "Your family is making a fire escape plan.",
+              "back": "“What’s our second way out?”",
+              "act": "Walk both ways out with your grown-up.",
+              "say": true,
+              "alts": [
+                "You are sleeping over at {place} for the first time.",
+                "During a fire drill at home, the hallway is pretend-blocked."
+              ],
+              "slots": {
+                "place": [
+                  "your grandparents’ house",
+                  "your friend’s house",
+                  "a cabin",
+                  "a new apartment"
+                ]
+              }
+            },
+            {
+              "front": "Your family just moved into a new home.",
+              "back": "“What’s our second way out?”",
+              "act": "Find two ways out of every room with your family.",
+              "say": true
+            }
           ]
         },
         {
@@ -506,6 +764,132 @@
             "Hiding makes it harder for firefighters to find you — signaling for help is safer.",
             "Know at least two ways out of your home in case one path is blocked.",
             "Being visible or reachable is what actually helps firefighters find you."
+          ],
+          "flashcards": [
+            {
+              "front": "The smoke alarm wakes you at night. Your bedroom door feels hot.",
+              "back": "“I’m trapped inside. Please send help.”",
+              "act": "Call 911, give your address and room, and stay on the phone.",
+              "say": true,
+              "alts": [
+                "You are in {place}, and smoke is blocking the only way out.",
+                {
+                  "front": "You call 911 because you can’t get out, and they ask where you are.",
+                  "act": "Give your address, floor, and room. Put a towel under the door."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "an upstairs bedroom",
+                  "a hotel room",
+                  "your friend’s apartment",
+                  "the basement"
+                ]
+              }
+            },
+            {
+              "front": "The hallway is full of smoke, and you have your phone with you in your room.",
+              "back": "“I’m trapped inside. Please send help.”",
+              "act": "Close the door, call 911, and stuff clothes under the door.",
+              "say": true
+            },
+            {
+              "front": "The alarm is going off, and the door to the hallway is hot.",
+              "back": "“Hot door. I’ll use my second way out.”",
+              "act": "Keep the door closed and use your window or other exit.",
+              "say": true,
+              "alts": [
+                "The alarm is going off. At your bedroom door, {sign}.",
+                "You touch your bedroom door with the back of your hand, and it feels hot."
+              ],
+              "slots": {
+                "sign": [
+                  "smoke is coming in around the edges",
+                  "the doorknob feels hot",
+                  "you see an orange glow underneath"
+                ]
+              }
+            },
+            {
+              "front": "At a friend’s house, the fire alarm goes off and the door to the hallway feels hot.",
+              "back": "“Hot door. I’ll use my second way out.”",
+              "act": "Use the backup exit and go to the meeting spot.",
+              "say": true
+            },
+            {
+              "front": "You are stuck in your room and hear fire trucks outside.",
+              "back": "“Up here! I’m at the window!”",
+              "act": "Wave something bright and keep calling out.",
+              "say": true,
+              "alts": [
+                "You are waiting for help in {place}, and you see firefighters below.",
+                "A friend says you should hide quietly until firefighters find you."
+              ],
+              "slots": {
+                "place": [
+                  "an upstairs bedroom",
+                  "a hotel room",
+                  "an apartment",
+                  "an office"
+                ]
+              }
+            },
+            {
+              "front": "You see a firefighter’s flashlight outside your window at night.",
+              "back": "“Up here! I’m at the window!”",
+              "act": "Turn on a light or flashlight and wave it.",
+              "say": true
+            },
+            {
+              "front": "You are cooking, and the oil in the pan catches fire.",
+              "back": "“Lid on, heat off!”",
+              "act": "Slide a lid over the pan and turn off the burner. Never use water.",
+              "say": true,
+              "alts": [
+                "You are {cooking}, and small flames start in the pan.",
+                {
+                  "front": "Your little brother is cooking with you, and the oil in the pan starts to flame.",
+                  "act": "Keep him back, slide a lid on the pan, and turn off the burner."
+                }
+              ],
+              "slots": {
+                "cooking": [
+                  "frying eggs",
+                  "making grilled cheese",
+                  "cooking bacon",
+                  "making a stir fry"
+                ]
+              }
+            },
+            {
+              "front": "A friend grabs a cup of water to throw on a grease fire.",
+              "back": "“Lid on, heat off!”",
+              "act": "Stop them. Cover the pan, turn off the heat, and get out and call 911 if it spreads.",
+              "say": true
+            },
+            {
+              "front": "The smoke alarm keeps chirping every minute.",
+              "back": "“The smoke alarm needs a new battery.”",
+              "act": "Tell an adult today so they can change it.",
+              "say": true,
+              "alts": [
+                "At home, you notice {sign}.",
+                "The smoke alarm makes a short chirp in the middle of the night."
+              ],
+              "slots": {
+                "sign": [
+                  "a smoke alarm with the battery taken out",
+                  "the smoke alarm light is off",
+                  "the test button doesn’t make a sound"
+                ]
+              }
+            },
+            {
+              "front": "Your family tests the smoke alarms, and one doesn’t beep.",
+              "back": "“The smoke alarm needs a new battery.”",
+              "act": "Help an adult put in a new battery and test it again.",
+              "say": true
+            }
           ]
         }
       ]
@@ -767,6 +1151,140 @@
             "Ve al punto de encuentro asignado de tu clase afuera para que el maestro sepa que estás ahí.",
             "Si hay humo, agáchate y cúbrete la boca y la nariz.",
             "Un punto de encuentro conocido ayuda al maestro a revisar que todos estén a salvo."
+          ],
+          "flashcards": [
+            {
+              "front": "La alarma de humo de tu casa empieza a sonar fuerte.",
+              "back": "“¡Salgo y no vuelvo a entrar!”",
+              "act": "Sal de inmediato y ve al punto de reunión de tu familia.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Suena la alarma de incendios en {place}.",
+                  "act": "Haz la fila y sal caminando con tu maestro."
+                },
+                {
+                  "front": "Estás afuera después de la alarma. {thing} se quedó adentro.",
+                  "act": "No regreses por eso. Nunca vuelvas a entrar."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "la escuela",
+                  "la biblioteca",
+                  "tu salón"
+                ],
+                "thing": [
+                  "Tu osito de peluche",
+                  "Tu tableta",
+                  "Tu mochila",
+                  "Tu cobija"
+                ]
+              }
+            },
+            {
+              "front": "Suena la alarma de incendios mientras juegas con tus juguetes.",
+              "back": "“¡Salgo y no vuelvo a entrar!”",
+              "act": "Deja los juguetes y sal de inmediato.",
+              "say": true
+            },
+            {
+              "front": "Hay humo en el pasillo mientras sales.",
+              "back": "“¡Humo! Me agacho y gateo.”",
+              "act": "Gatea con las manos y las rodillas hasta la salida.",
+              "say": true,
+              "alts": [
+                "Ves humo cerca {spot} mientras sales.",
+                "Está entrando humo gris a tu cuarto, arriba, cerca del techo."
+              ],
+              "slots": {
+                "spot": [
+                  "de las escaleras",
+                  "de la puerta",
+                  "del techo",
+                  "de la cocina"
+                ]
+              }
+            },
+            {
+              "front": "La alarma está sonando, y cuesta trabajo ver por el humo.",
+              "back": "“¡Humo! Me agacho y gateo.”",
+              "act": "Agáchate debajo del humo y sal gateando.",
+              "say": true
+            },
+            {
+              "front": "Se te prende fuego la ropa.",
+              "back": "“¡Detente, tírate y rueda!”",
+              "act": "Detente, tírate al suelo, tápate la cara y rueda hasta que se apague.",
+              "say": true,
+              "alts": [
+                "Una chispa cae en {part} y empieza a quemarse.",
+                {
+                  "front": "A tu amigo se le prende fuego la camisa.",
+                  "act": "Grítaselo a tu amigo y luego busca rápido a un adulto."
+                }
+              ],
+              "slots": {
+                "part": [
+                  "tu manga",
+                  "tu pantalón",
+                  "tu camisa"
+                ]
+              }
+            },
+            {
+              "front": "Tu manga se acerca mucho a una vela y se prende.",
+              "back": "“¡Detente, tírate y rueda!”",
+              "act": "No corras. Detente, tírate al suelo, tápate la cara y rueda.",
+              "say": true
+            },
+            {
+              "front": "Encuentras unos cerillos en la mesa.",
+              "back": "“Los cerillos son para adultos.”",
+              "act": "No toques nada. Avísale a un adulto de inmediato.",
+              "say": true,
+              "alts": [
+                "Encuentras un encendedor {where}.",
+                "Tu amigo quiere jugar con cerillos."
+              ],
+              "slots": {
+                "where": [
+                  "en el piso",
+                  "en un cajón",
+                  "en el sillón",
+                  "en el parque"
+                ]
+              }
+            },
+            {
+              "front": "Tu primo mayor te dice: “¿Quieres prender esta vela?”",
+              "back": "“Los cerillos son para adultos.”",
+              "act": "Dile que no y avísale a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Un bombero con una máscara grande entra al cuarto lleno de humo.",
+              "back": "“¡Aquí estoy! ¡Ayúdeme!”",
+              "act": "Ve hacia el bombero. No te escondas.",
+              "say": true,
+              "alts": [
+                "Oyes a un bombero que grita: “{call}”",
+                "Un bombero con máscara, que respira haciendo mucho ruido, camina hacia ti."
+              ],
+              "slots": {
+                "call": [
+                  "¿Hay alguien aquí?",
+                  "¡Bomberos! ¡Contesten!",
+                  "¿Alguien me oye?"
+                ]
+              }
+            },
+            {
+              "front": "Oyes a un bombero en tu ventana.",
+              "back": "“¡Aquí estoy! ¡Ayúdeme!”",
+              "act": "Ve a la ventana y mueve los brazos para que te vea.",
+              "say": true
+            }
           ]
         },
         {
@@ -931,6 +1449,130 @@
             "Antes de abrir una puerta cerrada durante un incendio, revisa si está caliente o si sale humo por los bordes.",
             "Si una puerta está caliente o tiene humo, mantenla cerrada y busca otra salida o llama al 911.",
             "Investigar un incendio siempre es trabajo de un adulto, no tuyo."
+          ],
+          "flashcards": [
+            {
+              "front": "Hueles algo quemándose en la cocina y ves un poco de humo.",
+              "back": "“¡Huele a humo! ¡Ven ahora, por favor!”",
+              "act": "Busca a un adulto de inmediato. No lo revises tú.",
+              "say": true,
+              "alts": [
+                "Hueles humo que viene {place}, pero la alarma no ha sonado.",
+                "Ves humo saliendo del tostador."
+              ],
+              "slots": {
+                "place": [
+                  "de la cochera",
+                  "del sótano",
+                  "del cuarto de lavado",
+                  "del patio de atrás"
+                ]
+              }
+            },
+            {
+              "front": "La alarma de humo no suena, pero hueles algo quemándose.",
+              "back": "“¡Huele a humo! ¡Ven ahora, por favor!”",
+              "act": "Avísale a un adulto de inmediato. No tienes que esperar a que suene la alarma.",
+              "say": true
+            },
+            {
+              "front": "La alarma de humo te despierta. La puerta de tu cuarto está cerrada.",
+              "back": "“Toco la puerta antes de abrirla.”",
+              "act": "Toca la puerta con el dorso de la mano. Si está caliente, usa otra salida.",
+              "say": true,
+              "alts": [
+                "Oyes la alarma de incendios en {place}, y la puerta está cerrada.",
+                "La alarma está sonando, y quieres abrir la puerta del pasillo."
+              ],
+              "slots": {
+                "place": [
+                  "una pijamada",
+                  "la casa de tu abuela",
+                  "un hotel",
+                  "tu casa"
+                ]
+              }
+            },
+            {
+              "front": "Ves que entra un poco de humo por debajo de una puerta cerrada.",
+              "back": "“Toco la puerta antes de abrirla.”",
+              "act": "Déjala cerrada y usa otra salida.",
+              "say": true
+            },
+            {
+              "front": "Suena la alarma. Tu hermana quiere agarrar su tableta primero.",
+              "back": "“¡Déjalo! Tenemos que salir.”",
+              "act": "Dejen todo y vayan juntos al punto de reunión.",
+              "say": true,
+              "alts": [
+                "Suena la alarma. Tu amigo quiere regresar por {thing}.",
+                {
+                  "front": "Estás afuera después de la alarma, y tu gato sigue adentro.",
+                  "act": "No vuelvas a entrar. Dile a un bombero que tu gato está adentro."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "sus zapatos",
+                  "su mochila",
+                  "el videojuego",
+                  "su teléfono"
+                ]
+              }
+            },
+            {
+              "front": "Vas saliendo, y tu juguete favorito está en tu cama.",
+              "back": "“¡Déjalo! Tenemos que salir.”",
+              "act": "Sigue caminando. Un juguete se puede reemplazar, y tú no.",
+              "say": true
+            },
+            {
+              "front": "Tu familia ya está a salvo afuera, y tu mamá te pide que llames para pedir ayuda.",
+              "back": "“¿911? Hay un incendio en mi casa.”",
+              "act": "Diles tu dirección y no cuelgues.",
+              "say": true,
+              "alts": [
+                "Estás en la casa del vecino después de salir de un incendio en {where}.",
+                "Tu familia ya salió, y tu papá está ayudando a tu hermanito. Te dice: “¡Llama al 911!”"
+              ],
+              "slots": {
+                "where": [
+                  "tu casa",
+                  "tu departamento",
+                  "la casa de tu abuela"
+                ]
+              }
+            },
+            {
+              "front": "Estás en el punto de reunión, y ningún adulto ha llamado para pedir ayuda.",
+              "back": "“¿911? Hay un incendio en mi casa.”",
+              "act": "Llama desde afuera. Di tu dirección y contesta sus preguntas.",
+              "say": true
+            },
+            {
+              "front": "Tu familia está haciendo un plan para escapar de un incendio.",
+              "back": "“¿Cuál es nuestra segunda salida?”",
+              "act": "Recorre las dos salidas con tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Te vas a quedar a dormir en {place} por primera vez.",
+                "En un simulacro de incendio en casa, hacen como que el pasillo está bloqueado."
+              ],
+              "slots": {
+                "place": [
+                  "la casa de tus abuelos",
+                  "la casa de tu amigo",
+                  "una cabaña",
+                  "un departamento nuevo"
+                ]
+              }
+            },
+            {
+              "front": "Tu familia se acaba de mudar a una casa nueva.",
+              "back": "“¿Cuál es nuestra segunda salida?”",
+              "act": "Busquen en familia dos salidas de cada cuarto.",
+              "say": true
+            }
           ]
         },
         {
@@ -1103,6 +1745,132 @@
             "Esconderse hace más difícil que los bomberos te encuentren — pedir ayuda es más seguro.",
             "Conoce al menos dos salidas de tu casa en caso de que un camino esté bloqueado.",
             "Que te vean o puedan comunicarse contigo es lo que realmente ayuda a los bomberos a encontrarte."
+          ],
+          "flashcards": [
+            {
+              "front": "La alarma de humo te despierta en la noche. La puerta de tu cuarto se siente caliente.",
+              "back": "“No puedo salir. Manden ayuda, por favor.”",
+              "act": "Llama al 911, da tu dirección y en qué cuarto estás, y no cuelgues.",
+              "say": true,
+              "alts": [
+                "Estás en {place}, y el humo bloquea la única salida.",
+                {
+                  "front": "Llamas al 911 porque no puedes salir, y te preguntan dónde estás.",
+                  "act": "Da tu dirección, el piso y el cuarto. Pon una toalla debajo de la puerta."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "un cuarto del segundo piso",
+                  "un cuarto de hotel",
+                  "el departamento de tu amigo",
+                  "el sótano"
+                ]
+              }
+            },
+            {
+              "front": "El pasillo está lleno de humo, y tienes tu teléfono contigo en tu cuarto.",
+              "back": "“No puedo salir. Manden ayuda, por favor.”",
+              "act": "Cierra la puerta, llama al 911 y tapa la rendija de abajo con ropa.",
+              "say": true
+            },
+            {
+              "front": "La alarma está sonando, y la puerta del pasillo está caliente.",
+              "back": "“Puerta caliente. Uso mi segunda salida.”",
+              "act": "Deja la puerta cerrada y usa la ventana u otra salida.",
+              "say": true,
+              "alts": [
+                "Suena la alarma. En la puerta de tu cuarto, {sign}.",
+                "Tocas la puerta de tu cuarto con el dorso de la mano, y se siente caliente."
+              ],
+              "slots": {
+                "sign": [
+                  "entra humo por las orillas",
+                  "la perilla se siente caliente",
+                  "ves un brillo anaranjado por debajo"
+                ]
+              }
+            },
+            {
+              "front": "En casa de un amigo, suena la alarma y la puerta del pasillo se siente caliente.",
+              "back": "“Puerta caliente. Uso mi segunda salida.”",
+              "act": "Usa la salida de respaldo y ve al punto de reunión.",
+              "say": true
+            },
+            {
+              "front": "No puedes salir de tu cuarto y oyes los camiones de bomberos afuera.",
+              "back": "“¡Aquí arriba! ¡Estoy en la ventana!”",
+              "act": "Mueve algo de color brillante y sigue gritando.",
+              "say": true,
+              "alts": [
+                "Estás esperando ayuda en {place}, y ves bomberos abajo.",
+                "Un amigo dice que deberías esconderte sin hacer ruido hasta que te encuentren los bomberos."
+              ],
+              "slots": {
+                "place": [
+                  "un cuarto del segundo piso",
+                  "un cuarto de hotel",
+                  "un departamento",
+                  "una oficina"
+                ]
+              }
+            },
+            {
+              "front": "Ves la linterna de un bombero afuera de tu ventana en la noche.",
+              "back": "“¡Aquí arriba! ¡Estoy en la ventana!”",
+              "act": "Prende una luz o una linterna y muévela.",
+              "say": true
+            },
+            {
+              "front": "Estás cocinando, y el aceite del sartén se prende.",
+              "back": "“¡Le pongo la tapa y apago la estufa!”",
+              "act": "Pon una tapa sobre el sartén y apaga la estufa. Nunca uses agua.",
+              "say": true,
+              "alts": [
+                "Estás {cooking}, y salen llamas pequeñas del sartén.",
+                {
+                  "front": "Tu hermanito está cocinando contigo, y el aceite del sartén empieza a echar llamas.",
+                  "act": "Mantenlo lejos, pon una tapa sobre el sartén y apaga la estufa."
+                }
+              ],
+              "slots": {
+                "cooking": [
+                  "friendo huevos",
+                  "haciendo un sándwich de queso",
+                  "cocinando tocino",
+                  "salteando verduras"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo agarra un vaso de agua para echárselo a un sartén con aceite en llamas.",
+              "back": "“¡Le pongo la tapa y apago la estufa!”",
+              "act": "Detenlo. Tapa el sartén, apaga la estufa, y si el fuego crece, salgan y llamen al 911.",
+              "say": true
+            },
+            {
+              "front": "La alarma de humo sigue pitando cada minuto.",
+              "back": "“La alarma de humo necesita pila nueva.”",
+              "act": "Avísale hoy a un adulto para que la cambie.",
+              "say": true,
+              "alts": [
+                "En tu casa notas que {sign}.",
+                "La alarma de humo hace un pitido corto a media noche."
+              ],
+              "slots": {
+                "sign": [
+                  "a una alarma de humo le quitaron la pila",
+                  "la luz de la alarma de humo está apagada",
+                  "el botón de prueba no hace ningún sonido"
+                ]
+              }
+            },
+            {
+              "front": "Tu familia prueba las alarmas de humo, y una no suena.",
+              "back": "“La alarma de humo necesita pila nueva.”",
+              "act": "Ayuda a un adulto a ponerle una pila nueva y vuelvan a probarla.",
+              "say": true
+            }
           ]
         }
       ]

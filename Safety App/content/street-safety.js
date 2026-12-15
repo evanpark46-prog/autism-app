@@ -171,6 +171,148 @@
             "Wait for the walk signal — and keep checking for cars even when it’s on.",
             "Walk, don’t run, so you can keep watching and listening for traffic.",
             "Young kids should always cross with a grown-up or where a crossing guard can help."
+          ],
+          "flashcards": [
+            {
+              "front": "You walk up to the edge of the street.",
+              "back": "“Stop at the curb.”",
+              "act": "Stop and wait for your grown-up.",
+              "say": true,
+              "alts": [
+                "You are walking to the {place}. You come to a street.",
+                {
+                  "front": "You get to the corner before your grown-up.",
+                  "act": "Stop and wait for your grown-up to catch up."
+                },
+                {
+                  "front": "You come to the corner. The sign shows a red hand.",
+                  "act": "Stay on the curb and wait with your grown-up."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "library",
+                  "playground",
+                  "store"
+                ]
+              }
+            },
+            {
+              "front": "You see cars driving by on the street ahead.",
+              "back": "“Stop at the curb.”",
+              "act": "Stop at the edge and wait for your grown-up.",
+              "say": true
+            },
+            {
+              "front": "You and your grown-up get to a busy street.",
+              "back": "“Hold my hand, please.”",
+              "act": "Hold hands and cross together.",
+              "say": true,
+              "alts": [
+                "You and your {who} need to cross the street to get to the {place}.",
+                {
+                  "front": "You get out of the car in a big parking lot.",
+                  "act": "Hold your grown-up’s hand the whole way."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "mom",
+                  "dad",
+                  "grandma",
+                  "teacher"
+                ],
+                "place": [
+                  "park",
+                  "store",
+                  "library"
+                ]
+              }
+            },
+            {
+              "front": "Your grown-up says, “Time to cross the street.”",
+              "back": "“Hold my hand, please.”",
+              "act": "Hold hands and cross together.",
+              "say": true
+            },
+            {
+              "front": "You are at the crosswalk with your grown-up.",
+              "back": "“Look left, right, left.”",
+              "act": "Look left, then right, then left again.",
+              "say": true,
+              "alts": [
+                "You and your grown-up are at the corner by the {place}.",
+                {
+                  "front": "The walking person lights up. It is your turn to cross.",
+                  "act": "Look left, right, and left again before you step."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "school",
+                  "library",
+                  "store"
+                ]
+              }
+            },
+            {
+              "front": "You are about to step off the curb.",
+              "back": "“Look left, right, left.”",
+              "act": "Look left, right, and left again for cars.",
+              "say": true
+            },
+            {
+              "front": "The light shows the walking person. It is time to cross.",
+              "back": "“Walk, don’t run.”",
+              "act": "Walk across with your grown-up.",
+              "say": true,
+              "alts": [
+                "You are crossing the street to get to the {place}.",
+                {
+                  "front": "You are in the middle of the crosswalk and want to hurry.",
+                  "act": "Keep walking calmly with your grown-up."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "playground",
+                  "library",
+                  "ice cream shop"
+                ]
+              }
+            },
+            {
+              "front": "You see your friend across the street.",
+              "back": "“Walk, don’t run.”",
+              "act": "Wait with your grown-up, then walk across together.",
+              "say": true
+            },
+            {
+              "front": "Your ball rolls into the street.",
+              "back": "“Can you get it, please?”",
+              "act": "Stay on the sidewalk. Let your grown-up get it.",
+              "say": true,
+              "alts": [
+                "Your {thing} falls into the street."
+              ],
+              "slots": {
+                "thing": [
+                  "hat",
+                  "toy",
+                  "mitten",
+                  "crayon"
+                ]
+              }
+            },
+            {
+              "front": "The wind blows your drawing into the street.",
+              "back": "“Can you get it, please?”",
+              "act": "Stay on the sidewalk. Let your grown-up get it.",
+              "say": true
+            }
           ]
         },
         {
@@ -335,6 +477,140 @@
             "If you hear a siren while crossing, get all the way to a curb first, then watch.",
             "Taking a longer, clearer path is worth it — there’s no rush that matters more than being seen.",
             "Emergency vehicles need extra room to move fast and unexpectedly."
+          ],
+          "flashcards": [
+            {
+              "front": "You and your friend want to cross, but there is no crosswalk on this part of the street.",
+              "back": "“Let’s walk to the crosswalk.”",
+              "act": "Walk to the crosswalk or corner, then look both ways.",
+              "say": true,
+              "alts": [
+                "Your {who} wants to cross in the middle of the block.",
+                "Your friend says, “Let’s just cut between these parked cars.”"
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "cousin",
+                  "little brother",
+                  "little sister"
+                ]
+              }
+            },
+            {
+              "front": "Your friend’s house is right across the street, but the crosswalk is down the block.",
+              "back": "“Let’s walk to the crosswalk.”",
+              "act": "Walk to the crosswalk, even if it takes longer.",
+              "say": true
+            },
+            {
+              "front": "A big truck is parked by the curb. You can’t see the cars coming.",
+              "back": "“I can’t see. I’ll move to a clear spot.”",
+              "act": "Walk to a spot where you can see both ways, then look again.",
+              "say": true,
+              "alts": [
+                "{thing} blocks your view of the road.",
+                {
+                  "front": "You are standing between two parked cars and want to cross.",
+                  "act": "Walk to the corner, where drivers can see you and you can see them."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "A parked van",
+                  "A tall bush",
+                  "A bus at the stop",
+                  "A big trash bin"
+                ]
+              }
+            },
+            {
+              "front": "The road curves, and you can’t see around the bend.",
+              "back": "“I can’t see. I’ll move to a clear spot.”",
+              "act": "Walk to a straight part of the road with a clear view both ways.",
+              "say": true
+            },
+            {
+              "front": "You are crossing the street and hear a siren getting louder.",
+              "back": "“Siren! I’ll get out of the way.”",
+              "act": "Finish crossing to the nearest curb, then watch where it goes.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You are about to cross when you hear {sound}.",
+                  "act": "Stay on the sidewalk until the emergency vehicle has passed."
+                },
+                {
+                  "front": "You see flashing lights coming down the street while you wait at the corner.",
+                  "act": "Stay on the sidewalk and wait until it has passed."
+                }
+              ],
+              "slots": {
+                "sound": [
+                  "a fire truck siren",
+                  "an ambulance siren",
+                  "a police siren"
+                ]
+              }
+            },
+            {
+              "front": "The walk light is on, but you hear a siren coming closer.",
+              "back": "“Siren! I’ll get out of the way.”",
+              "act": "Wait on the curb. Cross after the emergency vehicle passes.",
+              "say": true
+            },
+            {
+              "front": "A car is turning at the corner while you are about to cross.",
+              "back": "“I’ll wait until the driver stops.”",
+              "act": "Look at the driver. Cross only when the car has stopped.",
+              "say": true,
+              "alts": [
+                "A car is {move} near the crosswalk.",
+                "The walk light is on, but a car is still rolling toward the crosswalk."
+              ],
+              "slots": {
+                "move": [
+                  "turning right",
+                  "turning left",
+                  "pulling out of a driveway",
+                  "backing out of a parking spot"
+                ]
+              }
+            },
+            {
+              "front": "A car slows down near the crosswalk, but it hasn’t fully stopped.",
+              "back": "“I’ll wait until the driver stops.”",
+              "act": "Wait on the curb until the car is stopped and the driver sees you.",
+              "say": true
+            },
+            {
+              "front": "You get to the corner just as the red hand starts flashing.",
+              "back": "“The hand is flashing. I’ll wait.”",
+              "act": "Stay on the curb and wait for the next walk signal.",
+              "say": true,
+              "alts": [
+                "You get to the crosswalk on your way to {place}. The countdown says {num}.",
+                "Your friend says, “Hurry, we can make it!” but the red hand is flashing."
+              ],
+              "slots": {
+                "place": [
+                  "school",
+                  "the park",
+                  "the library"
+                ],
+                "num": [
+                  "5",
+                  "3",
+                  "2"
+                ]
+              }
+            },
+            {
+              "front": "The walk signal just changed to a flashing red hand before you stepped off the curb.",
+              "back": "“The hand is flashing. I’ll wait.”",
+              "act": "Stay on the curb. Cross when the walking person comes back.",
+              "say": true
+            }
           ]
         },
         {
@@ -506,6 +782,133 @@
             "When walking with a younger sibling or friend, cross together, not one at a time running ahead.",
             "Checking again right before you step off the curb is always worth it, even if you already checked once.",
             "A situation can change in just a few seconds — stay alert the whole way across."
+          ],
+          "flashcards": [
+            {
+              "front": "You have the walk signal, but the driver waiting to turn right is looking at their phone.",
+              "back": "“Hold on, that driver hasn’t seen us.”",
+              "act": "Wave and wait. Cross once the driver looks at you and stays stopped.",
+              "say": true,
+              "alts": [
+                "You and a friend are at a crosswalk. A driver turning {dir} is {doing}.",
+                "A car creeps into the crosswalk while you and your friend wait to cross."
+              ],
+              "slots": {
+                "dir": [
+                  "right",
+                  "left"
+                ],
+                "doing": [
+                  "looking the other way",
+                  "talking on the phone",
+                  "looking for a parking spot"
+                ]
+              }
+            },
+            {
+              "front": "You and a friend start to cross, but a delivery truck at the corner hasn’t stopped moving.",
+              "back": "“Hold on, that driver hasn’t seen us.”",
+              "act": "Step back to the curb. Cross after the driver sees you and stops.",
+              "say": true
+            },
+            {
+              "front": "You are walking your younger sibling home, and they want to run ahead into the street.",
+              "back": "“Hold my hand. We cross together.”",
+              "act": "Hold their hand, check the street again, and cross together.",
+              "say": true,
+              "alts": [
+                "You are watching {kid}. You come to a busy street.",
+                "The little kid you are babysitting sees the ice cream truck across the street and starts to run."
+              ],
+              "slots": {
+                "kid": [
+                  "your little cousin",
+                  "your younger brother",
+                  "your younger sister",
+                  "a neighbor’s child"
+                ]
+              }
+            },
+            {
+              "front": "Your little cousin lets go of your hand at the curb.",
+              "back": "“Hold my hand. We cross together.”",
+              "act": "Take their hand again and wait for a safe time to cross.",
+              "say": true
+            },
+            {
+              "front": "You are texting as you walk up to a crosswalk.",
+              "back": "“Phone away. Eyes up.”",
+              "act": "Put your phone in your pocket. Look and listen for cars.",
+              "say": true,
+              "alts": [
+                "You are {doing} as you reach the corner.",
+                {
+                  "front": "Your earbuds are playing loud music as you get to the street.",
+                  "act": "Turn the music off or take one earbud out so you can hear traffic."
+                }
+              ],
+              "slots": {
+                "doing": [
+                  "watching a video",
+                  "playing a game on your phone",
+                  "reading a message",
+                  "choosing a song"
+                ]
+              }
+            },
+            {
+              "front": "A message pops up on your phone in the middle of the crosswalk.",
+              "back": "“Phone away. Eyes up.”",
+              "act": "Keep the phone down and finish crossing. Read it on the sidewalk.",
+              "say": true
+            },
+            {
+              "front": "You looked both ways, but then you waited at the curb for a while.",
+              "back": "“Let me check again.”",
+              "act": "Look left, right, and left again right before you step.",
+              "say": true,
+              "alts": [
+                "Your {who} says, “You already looked. Just go.”",
+                "You stopped to tie your shoe at the curb. Now you are ready to cross."
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "younger sibling",
+                  "cousin"
+                ]
+              }
+            },
+            {
+              "front": "You hear an engine, but you don’t see the car yet.",
+              "back": "“Let me check again.”",
+              "act": "Wait, look and listen until you know where the car is.",
+              "say": true
+            },
+            {
+              "front": "Your friends want to run across a busy road in the middle of the block.",
+              "back": "“I’m going to use the crosswalk.”",
+              "act": "Walk to the crosswalk. Meet your friends on the other side.",
+              "say": true,
+              "alts": [
+                "A friend says, “Come on, {reason}. Just cross here.”",
+                "Your friends jump over a low fence to cross the road."
+              ],
+              "slots": {
+                "reason": [
+                  "the bus is coming",
+                  "it’s faster",
+                  "no cars are coming",
+                  "the light takes forever"
+                ]
+              }
+            },
+            {
+              "front": "Your group is late for the movie, and everyone starts to cross between moving cars.",
+              "back": "“I’m going to use the crosswalk.”",
+              "act": "Stay on the sidewalk and walk to the corner. Being a little late is okay.",
+              "say": true
+            }
           ]
         }
       ]
@@ -740,6 +1143,148 @@
             "Espera la señal de cruzar, y sigue revisando si hay carros aunque esté encendida.",
             "Camina, no corras, para poder seguir viendo y escuchando el tráfico.",
             "Los niños pequeños siempre deben cruzar con un adulto o donde un guardia de cruce pueda ayudar."
+          ],
+          "flashcards": [
+            {
+              "front": "Llegas a la orilla de la calle.",
+              "back": "“Me detengo en la orilla.”",
+              "act": "Detente y espera a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Vas caminando {place}. Llegas a una calle.",
+                {
+                  "front": "Llegas a la esquina antes que tu mamá o tu papá.",
+                  "act": "Detente y espera a que te alcancen."
+                },
+                {
+                  "front": "Llegas a la esquina. El semáforo muestra una mano roja.",
+                  "act": "Quédate en la acera y espera con tu mamá o tu papá."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "al parque",
+                  "a la biblioteca",
+                  "a los juegos",
+                  "a la tienda"
+                ]
+              }
+            },
+            {
+              "front": "Ves carros pasando por la calle de enfrente.",
+              "back": "“Me detengo en la orilla.”",
+              "act": "Detente en la orilla de la acera y espera a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Tú y tu mamá llegan a una calle con muchos carros.",
+              "back": "“Dame la mano, por favor.”",
+              "act": "Tómense de la mano y crucen juntos.",
+              "say": true,
+              "alts": [
+                "Tú y {who} tienen que cruzar la calle para ir {place}.",
+                {
+                  "front": "Te bajas del carro en un estacionamiento grande.",
+                  "act": "Tómate de la mano de tu mamá o tu papá todo el camino."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "tu mamá",
+                  "tu papá",
+                  "tu abuela",
+                  "tu maestra"
+                ],
+                "place": [
+                  "al parque",
+                  "a la tienda",
+                  "a la biblioteca"
+                ]
+              }
+            },
+            {
+              "front": "Tu papá dice: “Es hora de cruzar la calle.”",
+              "back": "“Dame la mano, por favor.”",
+              "act": "Tómense de la mano y crucen juntos.",
+              "say": true
+            },
+            {
+              "front": "Estás en el cruce peatonal con tu mamá o tu papá.",
+              "back": "“Miro izquierda, derecha, izquierda.”",
+              "act": "Mira a la izquierda, luego a la derecha y otra vez a la izquierda.",
+              "say": true,
+              "alts": [
+                "Tú y tu mamá están en la esquina junto {place}.",
+                {
+                  "front": "Se enciende el muñequito que camina. Te toca cruzar.",
+                  "act": "Mira a la izquierda, a la derecha y otra vez a la izquierda antes de dar un paso."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "al parque",
+                  "a la escuela",
+                  "a la biblioteca",
+                  "a la tienda"
+                ]
+              }
+            },
+            {
+              "front": "Estás por bajar de la acera.",
+              "back": "“Miro izquierda, derecha, izquierda.”",
+              "act": "Mira a la izquierda, a la derecha y otra vez a la izquierda por si vienen carros.",
+              "say": true
+            },
+            {
+              "front": "El semáforo muestra el muñequito que camina. Es hora de cruzar.",
+              "back": "“Camino, no corro.”",
+              "act": "Cruza caminando con tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Estás cruzando la calle para ir {place}.",
+                {
+                  "front": "Estás a la mitad del cruce peatonal y quieres apurarte.",
+                  "act": "Sigue caminando con calma junto a tu mamá o tu papá."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "al parque",
+                  "a los juegos",
+                  "a la biblioteca",
+                  "a la heladería"
+                ]
+              }
+            },
+            {
+              "front": "Ves a tu amigo al otro lado de la calle.",
+              "back": "“Camino, no corro.”",
+              "act": "Espera con tu mamá o tu papá y luego crucen caminando juntos.",
+              "say": true
+            },
+            {
+              "front": "Tu balón rueda hasta la calle.",
+              "back": "“¿Me ayudas, por favor?”",
+              "act": "Quédate en la acera. Deja que un adulto lo recoja.",
+              "say": true,
+              "alts": [
+                "Tu {thing} se cae a la calle."
+              ],
+              "slots": {
+                "thing": [
+                  "gorro",
+                  "juguete",
+                  "guante",
+                  "crayón"
+                ]
+              }
+            },
+            {
+              "front": "El viento se lleva tu dibujo hasta la calle.",
+              "back": "“¿Me ayudas, por favor?”",
+              "act": "Quédate en la acera. Deja que un adulto lo recoja.",
+              "say": true
+            }
           ]
         },
         {
@@ -904,6 +1449,140 @@
             "Si escuchas una sirena mientras cruzas, llega completamente a una acera primero, y luego observa.",
             "Tomar un camino más largo pero más despejado vale la pena — nada es más urgente que ser visto.",
             "Los vehículos de emergencia necesitan espacio extra para moverse rápido e inesperadamente."
+          ],
+          "flashcards": [
+            {
+              "front": "Tú y tu amigo quieren cruzar, pero en esta parte de la calle no hay cruce peatonal.",
+              "back": "“Vamos a caminar hasta el cruce peatonal.”",
+              "act": "Camina hasta el cruce peatonal o la esquina y luego mira a los dos lados.",
+              "say": true,
+              "alts": [
+                "{who} quiere cruzar a la mitad de la cuadra.",
+                "Tu amigo dice: “Crucemos por aquí, entre estos carros estacionados.”"
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu primo",
+                  "Tu hermanito",
+                  "Tu hermanita"
+                ]
+              }
+            },
+            {
+              "front": "La casa de tu amigo está justo enfrente, pero el cruce peatonal está más abajo en la cuadra.",
+              "back": "“Vamos a caminar hasta el cruce peatonal.”",
+              "act": "Camina hasta el cruce peatonal, aunque tardes un poco más.",
+              "say": true
+            },
+            {
+              "front": "Hay un camión grande estacionado junto a la acera. No puedes ver los carros que vienen.",
+              "back": "“No veo bien. Voy a buscar un lugar despejado.”",
+              "act": "Camina a un lugar donde puedas ver hacia los dos lados y vuelve a mirar.",
+              "say": true,
+              "alts": [
+                "{thing} no te deja ver la calle.",
+                {
+                  "front": "Estás entre dos carros estacionados y quieres cruzar.",
+                  "act": "Camina hasta la esquina, donde los conductores te pueden ver y tú los puedes ver a ellos."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "Una camioneta estacionada",
+                  "Un arbusto alto",
+                  "Un autobús en la parada",
+                  "Un bote de basura grande"
+                ]
+              }
+            },
+            {
+              "front": "La calle hace una curva y no puedes ver lo que viene.",
+              "back": "“No veo bien. Voy a buscar un lugar despejado.”",
+              "act": "Camina a una parte recta de la calle donde veas bien hacia los dos lados.",
+              "say": true
+            },
+            {
+              "front": "Estás cruzando la calle y oyes una sirena cada vez más fuerte.",
+              "back": "“¡Una sirena! Me quito del camino.”",
+              "act": "Termina de cruzar hasta la acera más cercana y mira hacia dónde va.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Estás por cruzar cuando oyes {sound}.",
+                  "act": "Quédate en la acera hasta que pase el vehículo de emergencia."
+                },
+                {
+                  "front": "Mientras esperas en la esquina, ves luces que parpadean y vienen por la calle.",
+                  "act": "Quédate en la acera y espera a que pase."
+                }
+              ],
+              "slots": {
+                "sound": [
+                  "la sirena de un camión de bomberos",
+                  "la sirena de una ambulancia",
+                  "la sirena de una patrulla"
+                ]
+              }
+            },
+            {
+              "front": "La señal para cruzar está encendida, pero oyes una sirena que se acerca.",
+              "back": "“¡Una sirena! Me quito del camino.”",
+              "act": "Espera en la acera. Cruza después de que pase el vehículo de emergencia.",
+              "say": true
+            },
+            {
+              "front": "Un carro está dando la vuelta en la esquina justo cuando vas a cruzar.",
+              "back": "“Voy a esperar a que el carro se detenga.”",
+              "act": "Mira al conductor. Cruza solo cuando el carro esté detenido.",
+              "say": true,
+              "alts": [
+                "Un carro está {move} cerca del cruce peatonal.",
+                "La señal para cruzar está encendida, pero un carro sigue avanzando hacia el cruce."
+              ],
+              "slots": {
+                "move": [
+                  "dando vuelta a la derecha",
+                  "dando vuelta a la izquierda",
+                  "saliendo de una cochera",
+                  "saliendo en reversa de un estacionamiento"
+                ]
+              }
+            },
+            {
+              "front": "Un carro va más despacio cerca del cruce peatonal, pero no se ha detenido del todo.",
+              "back": "“Voy a esperar a que el carro se detenga.”",
+              "act": "Espera en la acera hasta que el carro esté detenido y el conductor te vea.",
+              "say": true
+            },
+            {
+              "front": "Llegas a la esquina justo cuando la mano roja empieza a parpadear.",
+              "back": "“La mano está parpadeando. Voy a esperar.”",
+              "act": "Quédate en la acera y espera la siguiente señal para cruzar.",
+              "say": true,
+              "alts": [
+                "Llegas al cruce peatonal camino {place}. La cuenta regresiva marca {num}.",
+                "Tu amigo dice: “¡Apúrate, sí nos da tiempo!”, pero la mano roja está parpadeando."
+              ],
+              "slots": {
+                "place": [
+                  "a la escuela",
+                  "al parque",
+                  "a la biblioteca"
+                ],
+                "num": [
+                  "5",
+                  "3",
+                  "2"
+                ]
+              }
+            },
+            {
+              "front": "La señal cambió a una mano roja que parpadea antes de que bajaras de la acera.",
+              "back": "“La mano está parpadeando. Voy a esperar.”",
+              "act": "Quédate en la acera. Cruza cuando vuelva a salir el muñequito que camina.",
+              "say": true
+            }
           ]
         },
         {
@@ -1075,6 +1754,133 @@
             "Cuando camines con un hermano menor o un amigo, crucen juntos, no uno corriendo antes que el otro.",
             "Revisar de nuevo justo antes de bajar de la acera siempre vale la pena, aunque ya hayas revisado una vez.",
             "Una situación puede cambiar en solo unos segundos — mantente alerta todo el camino."
+          ],
+          "flashcards": [
+            {
+              "front": "Tienes la señal para cruzar, pero el conductor que va a dar vuelta a la derecha está mirando su teléfono.",
+              "back": "“Espera, ese conductor no nos ha visto.”",
+              "act": "Saluda con la mano y espera. Cruza cuando el conductor te mire y se quede detenido.",
+              "say": true,
+              "alts": [
+                "Tú y un amigo están en un cruce peatonal. Un conductor que da vuelta a la {dir} está {doing}.",
+                "Un carro se mete poco a poco en el cruce peatonal mientras tú y tu amigo esperan para cruzar."
+              ],
+              "slots": {
+                "dir": [
+                  "derecha",
+                  "izquierda"
+                ],
+                "doing": [
+                  "mirando hacia el otro lado",
+                  "hablando por teléfono",
+                  "buscando dónde estacionarse"
+                ]
+              }
+            },
+            {
+              "front": "Tú y un amigo empiezan a cruzar, pero un camión de reparto en la esquina no ha dejado de moverse.",
+              "back": "“Espera, ese conductor no nos ha visto.”",
+              "act": "Regresa a la acera. Cruza cuando el conductor te vea y se detenga.",
+              "say": true
+            },
+            {
+              "front": "Vas caminando a casa con tu hermano menor, y quiere correr hacia la calle.",
+              "back": "“Dame la mano. Cruzamos juntos.”",
+              "act": "Tómale la mano, vuelve a revisar la calle y crucen juntos.",
+              "say": true,
+              "alts": [
+                "Estás cuidando a {kid}. Llegan a una calle con mucho tráfico.",
+                "El niño que estás cuidando ve el camión de helados al otro lado de la calle y empieza a correr."
+              ],
+              "slots": {
+                "kid": [
+                  "tu primito",
+                  "tu hermano menor",
+                  "tu hermana menor",
+                  "la niña de tus vecinos"
+                ]
+              }
+            },
+            {
+              "front": "Tu primita se suelta de tu mano en la orilla de la acera.",
+              "back": "“Dame la mano. Cruzamos juntos.”",
+              "act": "Vuelve a tomarle la mano y espera un momento seguro para cruzar.",
+              "say": true
+            },
+            {
+              "front": "Vas escribiendo un mensaje mientras llegas a un cruce peatonal.",
+              "back": "“Guardo el teléfono. Miro al frente.”",
+              "act": "Guarda el teléfono en el bolsillo. Mira y escucha si vienen carros.",
+              "say": true,
+              "alts": [
+                "Vas {doing} cuando llegas a la esquina.",
+                {
+                  "front": "Tus audífonos tienen la música muy fuerte cuando llegas a la calle.",
+                  "act": "Apaga la música o quítate un audífono para poder oír el tráfico."
+                }
+              ],
+              "slots": {
+                "doing": [
+                  "viendo un video",
+                  "jugando en tu teléfono",
+                  "leyendo un mensaje",
+                  "escogiendo una canción"
+                ]
+              }
+            },
+            {
+              "front": "Te llega un mensaje a la mitad del cruce peatonal.",
+              "back": "“Guardo el teléfono. Miro al frente.”",
+              "act": "No mires el teléfono y termina de cruzar. Léelo en la acera.",
+              "say": true
+            },
+            {
+              "front": "Miraste a los dos lados, pero luego esperaste un buen rato en la orilla.",
+              "back": "“Voy a revisar otra vez.”",
+              "act": "Mira a la izquierda, a la derecha y otra vez a la izquierda justo antes de cruzar.",
+              "say": true,
+              "alts": [
+                "{who} dice: “Ya miraste. Nada más cruza.”",
+                "Te detuviste en la orilla para amarrarte el zapato. Ahora ya puedes cruzar."
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu hermano menor",
+                  "Tu prima"
+                ]
+              }
+            },
+            {
+              "front": "Oyes un motor, pero todavía no ves el carro.",
+              "back": "“Voy a revisar otra vez.”",
+              "act": "Espera, mira y escucha hasta saber dónde está el carro.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos quieren cruzar corriendo una calle con mucho tráfico a la mitad de la cuadra.",
+              "back": "“Yo voy a usar el cruce peatonal.”",
+              "act": "Camina hasta el cruce peatonal. Encuéntrate con tus amigos del otro lado.",
+              "say": true,
+              "alts": [
+                "Un amigo dice: “Ándale, {reason}. Cruza aquí.”",
+                "Tus amigos saltan una cerca baja para cruzar la calle."
+              ],
+              "slots": {
+                "reason": [
+                  "ya viene el autobús",
+                  "es más rápido",
+                  "no viene ningún carro",
+                  "el semáforo tarda muchísimo"
+                ]
+              }
+            },
+            {
+              "front": "Tu grupo va tarde al cine, y todos empiezan a cruzar entre los carros que se mueven.",
+              "back": "“Yo voy a usar el cruce peatonal.”",
+              "act": "Quédate en la acera y camina hasta la esquina. Llegar un poco tarde está bien.",
+              "say": true
+            }
           ]
         }
       ]

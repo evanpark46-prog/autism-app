@@ -160,6 +160,124 @@
             "You can always make your own choice about what’s safe.",
             "Getting a teacher or trusted adult involved is always okay.",
             "Everyone always gets to choose their own safe behavior, regardless of what others do."
+          ],
+          "flashcards": [
+            {
+              "front": "Kids say, “Climb up high with us!” It’s higher than allowed.",
+              "back": "“No, that’s not safe.”",
+              "act": "Stay down. Tell a teacher.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A friend says, “Let’s {thing}!”",
+                  "act": "Stay where it’s safe. Tell a grown-up."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "jump off the top of the slide",
+                  "climb over the fence",
+                  "run into the street to get the ball",
+                  "stand up on the swing"
+                ]
+              }
+            },
+            {
+              "front": "A friend wants you to play with a lighter you found.",
+              "back": "“No, that’s not safe.”",
+              "act": "Don’t touch it. Tell a grown-up right away.",
+              "say": true
+            },
+            {
+              "front": "Kids say, “Everyone is doing it! Come on!”",
+              "back": "“I make my own choice.”",
+              "act": "Do the safe thing, even if you do it alone.",
+              "say": true,
+              "alts": [
+                "Kids say, “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "You’re a baby if you don’t!",
+                  "Don’t be a scaredy-cat!",
+                  "We won’t be your friends if you don’t!"
+                ]
+              }
+            },
+            {
+              "front": "All your friends are climbing on the table, and they wave for you to come.",
+              "back": "“I make my own choice.”",
+              "act": "Stay on the floor. You can choose the safe thing.",
+              "say": true
+            },
+            {
+              "front": "Your friends want to throw rocks at the wall.",
+              "back": "“Let’s play something else!”",
+              "act": "Pick a safe game, like tag or the swings.",
+              "say": true,
+              "alts": [
+                "Your friends want to {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "throw sand",
+                  "splash paint on the floor",
+                  "climb on the bookshelf",
+                  "jump on the bed"
+                ]
+              }
+            },
+            {
+              "front": "A friend wants to sneak cookies from the high shelf.",
+              "back": "“Let’s play something else!”",
+              "act": "Pick a fun game instead, like blocks or tag.",
+              "say": true
+            },
+            {
+              "front": "You said no, but the kids keep saying, “Come on, do it!”",
+              "back": "“Teacher, can you help?”",
+              "act": "Go to the teacher and tell what happened.",
+              "say": true,
+              "alts": [
+                "Kids at {place} keep pulling your arm to make you do something unsafe."
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "the playground",
+                  "gym class"
+                ]
+              }
+            },
+            {
+              "front": "A friend won’t stop asking you to break a rule.",
+              "back": "“Teacher, can you help?”",
+              "act": "Go to the teacher and tell what happened.",
+              "say": true
+            },
+            {
+              "front": "Kids say, “Go knock down her tower!”",
+              "back": "“No. That’s not kind.”",
+              "act": "Walk away and play something else.",
+              "say": true,
+              "alts": [
+                "A friend dares you to {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "say a mean word to a kid",
+                  "pull someone’s hair",
+                  "take a kid’s snack",
+                  "laugh at a kid who fell"
+                ]
+              }
+            },
+            {
+              "front": "A friend says, “Let’s hide his shoes so he can’t find them.”",
+              "back": "“No. That’s not kind.”",
+              "act": "Walk away and play something else.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +432,129 @@
             "Sticking with your values, even when it’s unpopular in the moment, shows real independence.",
             "It’s okay for your choice to be different from the group’s.",
             "What other people choose doesn’t determine what’s the right choice for you."
+          ],
+          "flashcards": [
+            {
+              "front": "Your friends dare you to skip the class assignment.",
+              "back": "“No thanks, I don’t want to.”",
+              "act": "Do the assignment anyway.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Friends dare you to {thing}.",
+                  "act": "Say no and do something safe instead."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "ride your bike without a helmet",
+                  "make a prank call",
+                  "take candy from the store without paying",
+                  "jump off the high wall"
+                ]
+              }
+            },
+            {
+              "front": "A friend says, “Just copy my homework. Nobody will know.”",
+              "back": "“No thanks, I don’t want to.”",
+              "act": "Do your own work.",
+              "say": true
+            },
+            {
+              "front": "Friends say, “Everyone already skipped the assignment. It’s not a big deal.”",
+              "back": "“Even if everyone does it, I don’t have to.”",
+              "act": "Make your own choice and do the right thing.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Kids say, “Everyone in our class {thing}.”",
+                  "act": "Make your own choice. Talk to your parent if you have questions."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "watches that scary show",
+                  "has that app",
+                  "stays up past midnight",
+                  "says that bad word"
+                ]
+              }
+            },
+            {
+              "front": "A classmate says everyone is going to sneak out of the assembly.",
+              "back": "“Even if everyone does it, I don’t have to.”",
+              "act": "Stay with your class and your teacher.",
+              "say": true
+            },
+            {
+              "front": "Your friends want to throw water balloons at cars.",
+              "back": "“Let’s do something else instead.”",
+              "act": "Suggest a safe idea, like a game or a bike ride.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "At a sleepover, friends want to {thing}.",
+                  "act": "Suggest something safe, like a board game. Call your parent if they won’t stop."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "watch a movie your parents said no to",
+                  "make prank calls",
+                  "sneak outside at night"
+                ]
+              }
+            },
+            {
+              "front": "Kids want to go to the creek without a grown-up.",
+              "back": "“Let’s do something else instead.”",
+              "act": "Suggest something safe, like playing in the yard.",
+              "say": true
+            },
+            {
+              "front": "You said no, but your friends keep asking you again and again.",
+              "back": "“I’m going to go now. See you later.”",
+              "act": "Leave and tell your parent what happened.",
+              "say": true,
+              "alts": [
+                "Your friends keep teasing you because you won’t {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "climb on the roof",
+                  "take money from the jar",
+                  "go into the empty house"
+                ]
+              }
+            },
+            {
+              "front": "Your friends start doing something you know is not safe.",
+              "back": "“I’m going to go now. See you later.”",
+              "act": "Leave and tell your parent what happened.",
+              "say": true
+            },
+            {
+              "front": "A friend says, “If you were really my friend, you would do it.”",
+              "back": "“Real friends listen when I say no.”",
+              "act": "Keep your answer. Spend time with friends who listen.",
+              "say": true,
+              "alts": [
+                "A friend says, “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "I won’t invite you to my party if you don’t.",
+                  "Prove we’re friends.",
+                  "Best friends do everything together."
+                ]
+              }
+            },
+            {
+              "front": "A friend says they will stop talking to you unless you break a rule.",
+              "back": "“Real friends listen when I say no.”",
+              "act": "Keep your answer. Spend time with friends who listen.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +727,135 @@
             "A calm, firm “no” — and being willing to walk away — is more effective than arguing.",
             "Finding another trusted person nearby can help if a group is pressuring you.",
             "Seeing a pressure phrase as a tactic, not a real reason, makes it easier to hold your ground."
+          ],
+          "flashcards": [
+            {
+              "front": "At a party, someone hands you a vape and says, “Just try it.”",
+              "back": "“No. I’m not doing that.”",
+              "act": "Say it once, calmly. Then walk away.",
+              "say": true,
+              "alts": [
+                "Someone at {place} offers you {thing}."
+              ],
+              "slots": {
+                "place": [
+                  "a party",
+                  "a friend’s house",
+                  "the skate park"
+                ],
+                "thing": [
+                  "a drink you don’t know",
+                  "a pill they say is fun",
+                  "a vape"
+                ]
+              }
+            },
+            {
+              "front": "Friends want you to jump off the bridge into the river.",
+              "back": "“No. I’m not doing that.”",
+              "act": "Stay back. Find a safe person nearby.",
+              "say": true
+            },
+            {
+              "front": "After you say no, someone says, “Don’t be a baby.”",
+              "back": "“My answer is still no.”",
+              "act": "Don’t argue. Walk away or find a friend.",
+              "say": true,
+              "alts": [
+                "After you say no, a friend says, “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "It’s just this once.",
+                  "Everyone is waiting for you.",
+                  "Don’t be so boring.",
+                  "Nobody will find out."
+                ]
+              }
+            },
+            {
+              "front": "The group keeps teasing you after you said no.",
+              "back": "“My answer is still no.”",
+              "act": "Don’t argue. Walk away or find a friend.",
+              "say": true
+            },
+            {
+              "front": "The party is getting out of control, and people are drinking.",
+              "back": "“I’m leaving now. See you later.”",
+              "act": "Go somewhere safe and text your ride or a trusted adult.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Your friends start planning to {thing}.",
+                  "act": "Leave before it happens. Go somewhere safe."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "break into the closed pool",
+                  "spray paint the school wall",
+                  "sneak into a concert"
+                ]
+              }
+            },
+            {
+              "front": "They keep asking you, even after you calmly said no.",
+              "back": "“I’m leaving now. See you later.”",
+              "act": "Go somewhere safe and text your ride or a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "Your ride home has been drinking.",
+              "back": "“Can you pick me up now?”",
+              "act": "Don’t get in. Wait somewhere safe for your parent.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "At {place}, things start to feel unsafe.",
+                  "act": "Wait near safe people. Use your code word if you have one."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "a party",
+                  "a friend’s house",
+                  "the mall at night"
+                ]
+              }
+            },
+            {
+              "front": "Friends want to drive somewhere you didn’t agree to go.",
+              "back": "“Can you pick me up now?”",
+              "act": "Stay where you are. Text a parent your location.",
+              "say": true
+            },
+            {
+              "front": "A group is pressuring you, and you see a friend from class nearby.",
+              "back": "“Can I stay with you for a while?”",
+              "act": "Go stand with them. Stay away from the group.",
+              "say": true,
+              "alts": [
+                "At {place}, a group keeps teasing you. Then you see {who}."
+              ],
+              "slots": {
+                "place": [
+                  "a party",
+                  "the school dance",
+                  "a football game"
+                ],
+                "who": [
+                  "a friend",
+                  "your cousin",
+                  "a teammate"
+                ]
+              }
+            },
+            {
+              "front": "You leave a group that was doing risky things, and you see a teammate you trust.",
+              "back": "“Can I stay with you for a while?”",
+              "act": "Stay with them. Text a trusted adult if you need a ride.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1079,124 @@
             "Siempre puedes tomar tu propia decisión sobre qué es seguro.",
             "Involucrar a un maestro o adulto de confianza siempre está bien.",
             "Todos siempre pueden elegir su propio comportamiento seguro, sin importar lo que hagan los demás."
+          ],
+          "flashcards": [
+            {
+              "front": "Unos niños dicen: “¡Sube alto con nosotros!” Está más alto de lo permitido.",
+              "back": "“No, eso es peligroso.”",
+              "act": "Quédate abajo. Cuéntale a un maestro.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un amigo dice: “¡Vamos a {thing}!”",
+                  "act": "Quédate donde es seguro. Cuéntale a un adulto."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "saltar desde arriba del tobogán",
+                  "trepar la cerca",
+                  "correr a la calle por la pelota",
+                  "pararnos en el columpio"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo quiere que jueguen con un encendedor que encontró.",
+              "back": "“No, eso es peligroso.”",
+              "act": "No lo toques. Cuéntale a un adulto enseguida.",
+              "say": true
+            },
+            {
+              "front": "Unos niños dicen: “¡Todos lo están haciendo! ¡Anda!”",
+              "back": "“Yo tomo mi propia decisión.”",
+              "act": "Haz lo seguro, aunque nadie más lo haga.",
+              "say": true,
+              "alts": [
+                "Unos niños dicen: “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "¡Si no lo haces, eres un bebé!",
+                  "¡No seas gallina!",
+                  "¡Si no lo haces, ya no somos tus amigos!"
+                ]
+              }
+            },
+            {
+              "front": "Todos tus amigos se están subiendo a la mesa y te hacen señas para que vengas.",
+              "back": "“Yo tomo mi propia decisión.”",
+              "act": "Quédate en el piso. Puedes elegir lo seguro.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos quieren tirar piedras a la pared.",
+              "back": "“¡Juguemos a otra cosa!”",
+              "act": "Escoge un juego seguro, como la pelota o los columpios.",
+              "say": true,
+              "alts": [
+                "Tus amigos quieren {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "tirar arena",
+                  "echar pintura en el piso",
+                  "trepar al librero",
+                  "brincar en la cama"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo quiere agarrar galletas a escondidas de la repisa alta.",
+              "back": "“¡Juguemos a otra cosa!”",
+              "act": "Escoge un juego divertido, como los bloques o la pelota.",
+              "say": true
+            },
+            {
+              "front": "Dijiste que no, pero los niños siguen diciendo: “¡Anda, hazlo!”",
+              "back": "“Necesito su ayuda, por favor.”",
+              "act": "Ve con el maestro y cuéntale lo que pasó.",
+              "say": true,
+              "alts": [
+                "En {place}, unos niños te jalan del brazo para que hagas algo peligroso."
+              ],
+              "slots": {
+                "place": [
+                  "el recreo",
+                  "el patio de juegos",
+                  "la clase de educación física"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo no deja de pedirte que rompas una regla.",
+              "back": "“Necesito su ayuda, por favor.”",
+              "act": "Ve con el maestro y cuéntale lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "Unos niños dicen: “¡Ve y tumba su torre!”",
+              "back": "“No. Eso no es amable.”",
+              "act": "Aléjate y juega a otra cosa.",
+              "say": true,
+              "alts": [
+                "Un amigo te reta a {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "decirle una grosería a un niño",
+                  "jalarle el pelo a alguien",
+                  "quitarle la merienda a un niño",
+                  "reírte de un niño que se cayó"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice: “Escondamos sus zapatos para que no los encuentre.”",
+              "back": "“No. Eso no es amable.”",
+              "act": "Aléjate y juega a otra cosa.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1351,129 @@
             "Mantener tus valores, aunque sea impopular en el momento, muestra independencia real.",
             "Está bien que tu decisión sea diferente a la del grupo.",
             "Lo que otras personas elijan hacer no determina lo que es correcto para ti."
+          ],
+          "flashcards": [
+            {
+              "front": "Tus amigos te retan a no hacer la tarea de la clase.",
+              "back": "“No, gracias. No quiero.”",
+              "act": "Haz la tarea de todos modos.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Unos amigos te retan a {thing}.",
+                  "act": "Di que no y haz algo seguro."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "andar en bici sin casco",
+                  "hacer una llamada de broma",
+                  "sacar dulces de la tienda sin pagar",
+                  "saltar desde la pared alta"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo te dice: “Copia mi tarea. Nadie se va a enterar.”",
+              "back": "“No, gracias. No quiero.”",
+              "act": "Haz tu propio trabajo.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos dicen: “Todos ya se saltaron la tarea. No es para tanto.”",
+              "back": "“Aunque todos lo hagan, yo no tengo que hacerlo.”",
+              "act": "Toma tu propia decisión y haz lo correcto.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Unos niños dicen: “Todos en nuestra clase {thing}.”",
+                  "act": "Toma tu propia decisión. Habla con tus papás si tienes preguntas."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "ven ese programa de miedo",
+                  "tienen esa aplicación",
+                  "se duermen después de medianoche",
+                  "dicen esa grosería"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero dice que todos se van a escapar de la asamblea.",
+              "back": "“Aunque todos lo hagan, yo no tengo que hacerlo.”",
+              "act": "Quédate con tu clase y tu maestro.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos quieren tirarles globos de agua a los carros.",
+              "back": "“Mejor hagamos otra cosa.”",
+              "act": "Propón una idea segura, como un juego o andar en bici.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "En una pijamada, tus amigos quieren {thing}.",
+                  "act": "Propón algo seguro, como un juego de mesa. Llama a tus papás si no paran."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "ver una película que tus papás no te dejan ver",
+                  "hacer llamadas de broma",
+                  "salir a escondidas en la noche"
+                ]
+              }
+            },
+            {
+              "front": "Unos niños quieren ir al arroyo sin un adulto.",
+              "back": "“Mejor hagamos otra cosa.”",
+              "act": "Propón algo seguro, como jugar en el patio.",
+              "say": true
+            },
+            {
+              "front": "Dijiste que no, pero tus amigos te lo siguen pidiendo una y otra vez.",
+              "back": "“Ya me voy. Nos vemos.”",
+              "act": "Vete y cuéntales a tus papás lo que pasó.",
+              "say": true,
+              "alts": [
+                "Tus amigos se burlan de ti porque no quieres {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "subirte al techo",
+                  "sacar dinero del frasco",
+                  "entrar a la casa abandonada"
+                ]
+              }
+            },
+            {
+              "front": "Tus amigos empiezan a hacer algo que sabes que no es seguro.",
+              "back": "“Ya me voy. Nos vemos.”",
+              "act": "Vete y cuéntales a tus papás lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "Un amigo dice: “Si de verdad fuéramos amigos, lo harías.”",
+              "back": "“Los amigos de verdad me escuchan cuando digo que no.”",
+              "act": "Mantén tu respuesta. Pasa tiempo con amigos que te escuchan.",
+              "say": true,
+              "alts": [
+                "Un amigo dice: “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Si no lo haces, no te invito a mi fiesta.",
+                  "Demuestra que somos amigos.",
+                  "Los mejores amigos hacen todo juntos."
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice que va a dejar de hablarte si no rompes una regla.",
+              "back": "“Los amigos de verdad me escuchan cuando digo que no.”",
+              "act": "Mantén tu respuesta. Pasa tiempo con amigos que te escuchan.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1646,135 @@
             "Un “no” calmado y firme —y alejarte si hace falta— es más efectivo que discutir.",
             "Encontrar a otra persona de confianza cerca puede ayudar si un grupo te está presionando.",
             "Ver una frase de presión como una táctica, no como una razón real, hace más fácil mantenerte firme."
+          ],
+          "flashcards": [
+            {
+              "front": "En una fiesta, alguien te da un vape y te dice: “Solo pruébalo.”",
+              "back": "“No. Eso no lo hago.”",
+              "act": "Dilo una vez, con calma. Luego aléjate.",
+              "say": true,
+              "alts": [
+                "En {place}, alguien te ofrece {thing}."
+              ],
+              "slots": {
+                "place": [
+                  "una fiesta",
+                  "la casa de un amigo",
+                  "el parque de patinetas"
+                ],
+                "thing": [
+                  "una bebida que no conoces",
+                  "una pastilla que dice que es divertida",
+                  "un vape"
+                ]
+              }
+            },
+            {
+              "front": "Tus amigos quieren que saltes del puente al río.",
+              "back": "“No. Eso no lo hago.”",
+              "act": "Quédate atrás. Busca a una persona segura cerca.",
+              "say": true
+            },
+            {
+              "front": "Después de que dices que no, alguien te dice: “No seas bebé.”",
+              "back": "“Mi respuesta sigue siendo no.”",
+              "act": "No discutas. Aléjate o busca a un amigo.",
+              "say": true,
+              "alts": [
+                "Después de que dices que no, un amigo te dice: “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Es solo esta vez.",
+                  "Todos te están esperando.",
+                  "No seas aguafiestas.",
+                  "Nadie se va a enterar."
+                ]
+              }
+            },
+            {
+              "front": "El grupo sigue burlándose de ti después de que dijiste que no.",
+              "back": "“Mi respuesta sigue siendo no.”",
+              "act": "No discutas. Aléjate o busca a un amigo.",
+              "say": true
+            },
+            {
+              "front": "La fiesta se está saliendo de control y la gente está tomando alcohol.",
+              "back": "“Me voy ahora. Nos vemos luego.”",
+              "act": "Ve a un lugar seguro y mándale un mensaje a quien te va a llevar a casa o a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Tus amigos empiezan a planear {thing}.",
+                  "act": "Vete antes de que pase. Ve a un lugar seguro."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "meterse a la piscina cerrada",
+                  "pintar la pared de la escuela con aerosol",
+                  "colarse a un concierto"
+                ]
+              }
+            },
+            {
+              "front": "Te siguen insistiendo, aunque ya dijiste que no con calma.",
+              "back": "“Me voy ahora. Nos vemos luego.”",
+              "act": "Ve a un lugar seguro y mándale un mensaje a quien te va a llevar a casa o a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "La persona que te iba a llevar a casa estuvo tomando alcohol.",
+              "back": "“¿Me puedes recoger ahora?”",
+              "act": "No te subas. Espera a tu mamá o tu papá en un lugar seguro.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "En {place}, las cosas empiezan a sentirse inseguras.",
+                  "act": "Espera cerca de personas seguras. Usa tu palabra clave si tienes una."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "una fiesta",
+                  "la casa de un amigo",
+                  "el centro comercial de noche"
+                ]
+              }
+            },
+            {
+              "front": "Tus amigos quieren manejar a un lugar al que no aceptaste ir.",
+              "back": "“¿Me puedes recoger ahora?”",
+              "act": "Quédate donde estás. Mándales tu ubicación a tus papás.",
+              "say": true
+            },
+            {
+              "front": "Un grupo te está presionando y ves a un amigo de tu clase cerca.",
+              "back": "“¿Me puedo quedar contigo un rato?”",
+              "act": "Ve a pararte junto a esa persona. Aléjate del grupo.",
+              "say": true,
+              "alts": [
+                "En {place}, un grupo sigue burlándose de ti. Entonces ves a {who}."
+              ],
+              "slots": {
+                "place": [
+                  "una fiesta",
+                  "el baile de la escuela",
+                  "un partido de fútbol americano"
+                ],
+                "who": [
+                  "un amigo",
+                  "tu prima",
+                  "alguien de tu equipo"
+                ]
+              }
+            },
+            {
+              "front": "Te alejas de un grupo que estaba haciendo cosas peligrosas y ves a una compañera de equipo de confianza.",
+              "back": "“¿Me puedo quedar contigo un rato?”",
+              "act": "Quédate con ella. Mándale un mensaje a un adulto de confianza si necesitas que te lleven.",
+              "say": true
+            }
           ]
         }
       ]

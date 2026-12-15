@@ -160,6 +160,111 @@
             "Even a “quick” trip alone can lead to getting separated.",
             "Telling your safe adult where you’re going is always the right choice.",
             "A safe adult is someone in charge of keeping you safe."
+          ],
+          "flashcards": [
+            {
+              "front": "You see big balloons across the store. You want to run over.",
+              "back": "“Can we go see that?”",
+              "act": "Wait for a yes, then walk there together.",
+              "say": true,
+              "alts": [
+                "You see {thing} across the {place} and want to run there."
+              ],
+              "slots": {
+                "thing": [
+                  "toys",
+                  "a fish tank",
+                  "a giant teddy bear",
+                  "a toy train"
+                ],
+                "place": [
+                  "store",
+                  "mall"
+                ]
+              }
+            },
+            {
+              "front": "At the park, you see an ice cream truck far away.",
+              "back": "“Can we go see that?”",
+              "act": "Wait for a yes, then go together.",
+              "say": true
+            },
+            {
+              "front": "Your dad starts walking to the next aisle while you are still looking at toys.",
+              "back": "“Wait for me!”",
+              "act": "Walk fast to catch up, and stay close.",
+              "say": true,
+              "alts": [
+                "At the {place}, your grown-up starts walking away while you are still looking."
+              ],
+              "slots": {
+                "place": [
+                  "store",
+                  "park",
+                  "library",
+                  "zoo"
+                ]
+              }
+            },
+            {
+              "front": "Your mom starts walking to the car while you finish tying your shoe.",
+              "back": "“Wait for me!”",
+              "act": "Hurry to your mom and hold her hand.",
+              "say": true
+            },
+            {
+              "front": "You are running in the parking lot. Your mom yells, “Stop!”",
+              "back": "“Okay, I stopped!”",
+              "act": "Freeze. Wait for your grown-up to come to you.",
+              "say": true,
+              "alts": [
+                "You are running toward the {place}. Your grown-up says, “Stop!”"
+              ],
+              "slots": {
+                "place": [
+                  "street",
+                  "pool",
+                  "pond",
+                  "store doors"
+                ]
+              }
+            },
+            {
+              "front": "You are chasing a bubble, and your teacher says, “Stop!”",
+              "back": "“Okay, I stopped!”",
+              "act": "Freeze and wait for your teacher.",
+              "say": true
+            },
+            {
+              "front": "A friend says, “Let’s go splash in the pond!”",
+              "back": "“Not without my grown-up!”",
+              "act": "Stay away from the water and tell your grown-up.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A kid says, “Let’s go to the {water}!”",
+                  "act": "Stay away from the water. Go get your grown-up."
+                },
+                {
+                  "front": "Your ball rolls into the street.",
+                  "act": "Let it go. Ask your grown-up to get it."
+                }
+              ],
+              "slots": {
+                "water": [
+                  "pool",
+                  "lake",
+                  "creek",
+                  "fountain"
+                ]
+              }
+            },
+            {
+              "front": "You want to cross the street to pet a dog.",
+              "back": "“Not without my grown-up!”",
+              "act": "Stay on the sidewalk. Ask your grown-up to come with you.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +419,126 @@
             "Staying in one spot makes it much easier to be found.",
             "Always check with your safe adult before exploring somewhere new.",
             "Exciting things are still worth checking in about first."
+          ],
+          "flashcards": [
+            {
+              "front": "At the park, you see a cool trail going into the trees.",
+              "back": "“I want to go there. Can you come with me?”",
+              "act": "Wait until your grown-up is ready, then go together.",
+              "say": true,
+              "alts": [
+                "You see {thing} and want to explore right now."
+              ],
+              "slots": {
+                "thing": [
+                  "a playground across the field",
+                  "big rocks by the creek",
+                  "a food truck",
+                  "a new store at the mall"
+                ]
+              }
+            },
+            {
+              "front": "At the museum, you hear music coming from another room.",
+              "back": "“I want to go there. Can you come with me?”",
+              "act": "Wait until your grown-up is ready, then go together.",
+              "say": true
+            },
+            {
+              "front": "The trail looks fun, but you don’t see your dad.",
+              "back": "“Stop, look, and find my grown-up first.”",
+              "act": "Look around for your grown-up before you take a step.",
+              "say": true,
+              "alts": [
+                "You want to {doing}, but you can’t see your grown-up."
+              ],
+              "slots": {
+                "doing": [
+                  "run to the swings",
+                  "go look at the ducks",
+                  "follow your friend to the field",
+                  "go into the gift shop"
+                ]
+              }
+            },
+            {
+              "front": "Your friend runs to the other side of the park and calls you to come.",
+              "back": "“Stop, look, and find my grown-up first.”",
+              "act": "Look around for your grown-up before you take a step.",
+              "say": true
+            },
+            {
+              "front": "You look up and can’t find your dad.",
+              "back": "“I’ll stay right here.”",
+              "act": "Stay in that spot. Your grown-up will come back to find you.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "At the {place}, you look up and can’t see your family.",
+                  "act": "Stop and stay. Look for a safe helper near you."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "store",
+                  "beach",
+                  "museum"
+                ]
+              }
+            },
+            {
+              "front": "You can’t see your mom, and you want to go look for her in the crowd.",
+              "back": "“I’ll stay right here.”",
+              "act": "Don’t go looking. Stay where you are and look for a helper near you.",
+              "say": true
+            },
+            {
+              "front": "You want to walk to the next aisle without your grown-up.",
+              "back": "“I’m going over there. Is that okay?”",
+              "act": "Wait for a yes. Stay where your grown-up can see you.",
+              "say": true,
+              "alts": [
+                "You want to go to {where} for a minute without your grown-up."
+              ],
+              "slots": {
+                "where": [
+                  "the bathroom",
+                  "the swings",
+                  "the water fountain",
+                  "the bench"
+                ]
+              }
+            },
+            {
+              "front": "At a friend’s house, you want to go play in the backyard.",
+              "back": "“I’m going over there. Is that okay?”",
+              "act": "Tell the grown-up there and wait for a yes.",
+              "say": true
+            },
+            {
+              "front": "Your family gets to a busy fair.",
+              "back": "“If we get separated, where do we meet?”",
+              "act": "Look at the meeting spot together and remember it.",
+              "say": true,
+              "alts": [
+                "Your family arrives at {place}."
+              ],
+              "slots": {
+                "place": [
+                  "the zoo",
+                  "a big store",
+                  "a baseball game",
+                  "the beach"
+                ]
+              }
+            },
+            {
+              "front": "Your class gets off the bus for a field trip to the museum.",
+              "back": "“If we get separated, where do we meet?”",
+              "act": "Ask your teacher and remember the meeting spot.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +711,128 @@
             "If separated in a crowd, stop, stay, and look for a safe helper.",
             "Workers in uniforms or parents with kids nearby are good safe helpers to ask.",
             "Staying with a safe helper until your family is found is the safest choice."
+          ],
+          "flashcards": [
+            {
+              "front": "At a crowded fair, you feel a strong urge to run toward the music stage.",
+              "back": "“Take a breath. Don’t run. Ask first.”",
+              "act": "Then ask your adult to walk there with you.",
+              "say": true,
+              "alts": [
+                "You feel a strong urge to {doing}."
+              ],
+              "slots": {
+                "doing": [
+                  "rush to the front of the crowd",
+                  "go to the arcade without saying anything",
+                  "run to see the fireworks",
+                  "walk down to the river by yourself"
+                ]
+              }
+            },
+            {
+              "front": "Your friends wave at you from across a busy parking lot.",
+              "back": "“Take a breath. Don’t run. Ask first.”",
+              "act": "Wait, tell your adult, and cross together carefully.",
+              "say": true
+            },
+            {
+              "front": "The crowd at the fair is getting thick, and Grandma is a step ahead.",
+              "back": "“Can I hold your arm in this crowd?”",
+              "act": "Hold on and walk together.",
+              "say": true,
+              "alts": [
+                "You’re walking through {place} with your family, and it’s packed with people."
+              ],
+              "slots": {
+                "place": [
+                  "a busy train station",
+                  "a concert exit",
+                  "a parade crowd",
+                  "a stadium hallway"
+                ]
+              }
+            },
+            {
+              "front": "Everyone is leaving the fireworks show at the same time.",
+              "back": "“Can I hold your arm in this crowd?”",
+              "act": "Hold on and walk together.",
+              "say": true
+            },
+            {
+              "front": "You get separated from Grandma near a food stand.",
+              "back": "“Stop. Stay. Find a helper.”",
+              "act": "Look for a worker with a name tag or a parent with kids nearby.",
+              "say": true,
+              "alts": [
+                "You get separated from {who} at {place}."
+              ],
+              "slots": {
+                "who": [
+                  "your family",
+                  "your group",
+                  "your grandma"
+                ],
+                "place": [
+                  "a concert",
+                  "a stadium",
+                  "a festival",
+                  "the mall"
+                ]
+              }
+            },
+            {
+              "front": "You turn around, and your group is gone.",
+              "back": "“Stop. Stay. Find a helper.”",
+              "act": "Look for a worker with a name tag or a parent with kids nearby.",
+              "say": true
+            },
+            {
+              "front": "A worker in a uniform asks, “Are you okay?”",
+              "back": "“I’m separated from my family. I’ll stay with you.”",
+              "act": "Answer their questions and stay right there until your family comes.",
+              "say": true,
+              "alts": [
+                "{helper} is helping you look for your family."
+              ],
+              "slots": {
+                "helper": [
+                  "A security guard",
+                  "A worker with a name tag",
+                  "A mom with her kids",
+                  "A police officer"
+                ]
+              }
+            },
+            {
+              "front": "The worker says, “Let’s wait at the help desk together.”",
+              "back": "“I’m separated from my family. I’ll stay with you.”",
+              "act": "Walk with the worker and stay there.",
+              "say": true
+            },
+            {
+              "front": "At the mall, you want to check out a store your family isn’t interested in.",
+              "back": "“I’m heading over there. I’ll be back here in five minutes.”",
+              "act": "Wait for an okay. Then come back on time.",
+              "say": true,
+              "alts": [
+                "You want to go to {where} while your family waits here."
+              ],
+              "slots": {
+                "where": [
+                  "the restroom",
+                  "the snack stand",
+                  "the game store",
+                  "the souvenir shop"
+                ]
+              }
+            },
+            {
+              "front": "At the beach, you want to walk to the snack bar while your family sets up.",
+              "back": "“I’m heading over there. I’ll be back here in five minutes.”",
+              "act": "Wait for an okay. Stay away from the water, and come back on time.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1056,117 @@
             "Incluso alejarte “un momentito” a solas puede hacer que te separes.",
             "Decirle a tu adulto de confianza adónde vas siempre es la decisión correcta.",
             "Un adulto de confianza es alguien a cargo de mantenerte seguro."
+          ],
+          "flashcards": [
+            {
+              "front": "Ves unos globos grandes al otro lado de la tienda. Quieres ir corriendo.",
+              "back": "“¿Podemos ir a ver eso?”",
+              "act": "Espera a que te digan que sí y caminen juntos.",
+              "say": true,
+              "alts": [
+                "Ves {thing} al otro lado {place} y quieres ir corriendo."
+              ],
+              "slots": {
+                "thing": [
+                  "unos juguetes",
+                  "una pecera",
+                  "un oso de peluche gigante",
+                  "un tren de juguete"
+                ],
+                "place": [
+                  "de la tienda",
+                  "del centro comercial"
+                ]
+              }
+            },
+            {
+              "front": "En el parque, ves un carrito de helados a lo lejos.",
+              "back": "“¿Podemos ir a ver eso?”",
+              "act": "Espera a que te digan que sí y vayan juntos.",
+              "say": true
+            },
+            {
+              "front": "Tu papá empieza a caminar al siguiente pasillo y tú todavía estás viendo juguetes.",
+              "back": "“¡Espérame!”",
+              "act": "Camina rápido para alcanzarlo y quédate cerca.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "En {place}, tu mamá o tu papá empieza a caminar y tú todavía estás mirando.",
+                  "act": "Camina rápido para alcanzar a tu mamá o tu papá, y quédate cerca."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "la tienda",
+                  "el parque",
+                  "la biblioteca",
+                  "el zoológico"
+                ]
+              }
+            },
+            {
+              "front": "Tu mamá empieza a caminar al carro mientras terminas de amarrarte el zapato.",
+              "back": "“¡Espérame!”",
+              "act": "Apúrate para alcanzar a tu mamá y dale la mano.",
+              "say": true
+            },
+            {
+              "front": "Vas corriendo en el estacionamiento. Tu mamá grita: “¡Alto!”",
+              "back": "“¡Ya me detuve!”",
+              "act": "No te muevas. Espera a que tu mamá llegue contigo.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Vas corriendo hacia {place}. Tu mamá o tu papá dice: “¡Alto!”",
+                  "act": "No te muevas. Espera a que llegue contigo."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "la calle",
+                  "la piscina",
+                  "el estanque",
+                  "las puertas de la tienda"
+                ]
+              }
+            },
+            {
+              "front": "Vas persiguiendo una burbuja y tu maestra dice: “¡Alto!”",
+              "back": "“¡Ya me detuve!”",
+              "act": "No te muevas y espera a tu maestra.",
+              "say": true
+            },
+            {
+              "front": "Un amigo dice: “¡Vamos a chapotear al estanque!”",
+              "back": "“¡Sin un adulto, no!”",
+              "act": "Aléjate del agua y avísale a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un niño dice: “¡Vamos {water}!”",
+                  "act": "Aléjate del agua. Ve por tu mamá o tu papá."
+                },
+                {
+                  "front": "Tu pelota se va rodando a la calle.",
+                  "act": "Déjala. Pídele a tu mamá o tu papá que vaya por ella."
+                }
+              ],
+              "slots": {
+                "water": [
+                  "a la piscina",
+                  "al lago",
+                  "al arroyo",
+                  "a la fuente"
+                ]
+              }
+            },
+            {
+              "front": "Quieres cruzar la calle para acariciar a un perro.",
+              "back": "“¡Sin un adulto, no!”",
+              "act": "Quédate en la acera. Pídele a tu mamá o tu papá que vaya contigo.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1321,126 @@
             "Quedarte en un solo lugar hace mucho más fácil que te encuentren.",
             "Siempre consulta con tu adulto de confianza antes de explorar algo nuevo.",
             "Aunque algo sea emocionante, vale la pena consultarlo primero."
+          ],
+          "flashcards": [
+            {
+              "front": "En el parque, ves un sendero bonito que entra entre los árboles.",
+              "back": "“Quiero ir allá. ¿Me acompañas?”",
+              "act": "Espera hasta que tu mamá o tu papá pueda ir contigo, y vayan juntos.",
+              "say": true,
+              "alts": [
+                "Ves {thing} y quieres ir a explorar ahora mismo."
+              ],
+              "slots": {
+                "thing": [
+                  "unos juegos al otro lado del campo",
+                  "unas piedras grandes junto al arroyo",
+                  "un camión de comida",
+                  "una tienda nueva en el centro comercial"
+                ]
+              }
+            },
+            {
+              "front": "En el museo, oyes música que viene de otra sala.",
+              "back": "“Quiero ir allá. ¿Me acompañas?”",
+              "act": "Espera hasta que tu mamá o tu papá pueda ir contigo, y vayan juntos.",
+              "say": true
+            },
+            {
+              "front": "El sendero se ve divertido, pero no ves a tu papá.",
+              "back": "“Me detengo, miro y primero busco a mi familia.”",
+              "act": "Mira a tu alrededor y busca a tu mamá o tu papá antes de dar un paso.",
+              "say": true,
+              "alts": [
+                "Quieres {doing}, pero no ves a tu mamá o tu papá."
+              ],
+              "slots": {
+                "doing": [
+                  "correr a los columpios",
+                  "ir a ver los patos",
+                  "seguir a tu amigo a la cancha",
+                  "entrar a la tienda de regalos"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo corre al otro lado del parque y te llama para que vayas.",
+              "back": "“Me detengo, miro y primero busco a mi familia.”",
+              "act": "Mira a tu alrededor y busca a tu mamá o tu papá antes de dar un paso.",
+              "say": true
+            },
+            {
+              "front": "Levantas la vista y no encuentras a tu papá.",
+              "back": "“Me quedo aquí mismo.”",
+              "act": "Quédate en ese lugar. Tu familia va a regresar a buscarte.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "En {place}, levantas la vista y no ves a tu familia.",
+                  "act": "Detente y quédate ahí. Busca a un ayudante seguro cerca de ti."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "la tienda",
+                  "la playa",
+                  "el museo"
+                ]
+              }
+            },
+            {
+              "front": "No ves a tu mamá y quieres ir a buscarla entre la gente.",
+              "back": "“Me quedo aquí mismo.”",
+              "act": "No te vayas a buscarla. Quédate donde estás y busca a un ayudante cerca.",
+              "say": true
+            },
+            {
+              "front": "Quieres ir al siguiente pasillo sin tu mamá o tu papá.",
+              "back": "“Voy para allá. ¿Está bien?”",
+              "act": "Espera a que te digan que sí. Quédate donde te puedan ver.",
+              "say": true,
+              "alts": [
+                "Quieres ir {where} un minuto sin tu mamá o tu papá."
+              ],
+              "slots": {
+                "where": [
+                  "al baño",
+                  "a los columpios",
+                  "al bebedero",
+                  "a la banca"
+                ]
+              }
+            },
+            {
+              "front": "En casa de un amigo, quieres ir a jugar al patio de atrás.",
+              "back": "“Voy para allá. ¿Está bien?”",
+              "act": "Avísale al adulto de esa casa y espera a que te diga que sí.",
+              "say": true
+            },
+            {
+              "front": "Tu familia llega a una feria llena de gente.",
+              "back": "“Si nos separamos, ¿dónde nos vemos?”",
+              "act": "Miren juntos el punto de encuentro y recuérdalo.",
+              "say": true,
+              "alts": [
+                "Tu familia llega {place}."
+              ],
+              "slots": {
+                "place": [
+                  "al zoológico",
+                  "a una tienda grande",
+                  "a un partido de béisbol",
+                  "a la playa"
+                ]
+              }
+            },
+            {
+              "front": "Tu clase se baja del autobús para una excursión al museo.",
+              "back": "“Si nos separamos, ¿dónde nos vemos?”",
+              "act": "Pregúntale a tu maestra y recuerda el punto de encuentro.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1613,128 @@
             "Si te separas en una multitud, detente, quédate y busca un ayudante seguro.",
             "Los trabajadores con uniforme o los padres con hijos cerca son buenos ayudantes seguros para pedir ayuda.",
             "Quedarte con un ayudante seguro hasta encontrar a tu familia es la decisión más segura."
+          ],
+          "flashcards": [
+            {
+              "front": "En una feria llena de gente, sientes muchas ganas de correr hacia el escenario de la música.",
+              "back": "“Respira. No corras. Pregunta primero.”",
+              "act": "Luego pídele a tu adulto de confianza que vayan juntos.",
+              "say": true,
+              "alts": [
+                "Sientes muchas ganas de {doing}."
+              ],
+              "slots": {
+                "doing": [
+                  "correr al frente de la multitud",
+                  "ir a los videojuegos sin avisar",
+                  "correr a ver los fuegos artificiales",
+                  "bajar al río a solas"
+                ]
+              }
+            },
+            {
+              "front": "Tus amigos te saludan desde el otro lado de un estacionamiento lleno de carros.",
+              "back": "“Respira. No corras. Pregunta primero.”",
+              "act": "Espera, avísale a tu adulto de confianza y crucen juntos con cuidado.",
+              "say": true
+            },
+            {
+              "front": "Hay cada vez más gente en la feria y tu abuela va un paso adelante.",
+              "back": "“¿Me puedo agarrar de tu brazo con tanta gente?”",
+              "act": "Agárrate y caminen juntos.",
+              "say": true,
+              "alts": [
+                "Vas caminando con tu familia por {place} y hay muchísima gente."
+              ],
+              "slots": {
+                "place": [
+                  "una estación de tren",
+                  "la salida de un concierto",
+                  "la multitud de un desfile",
+                  "un pasillo del estadio"
+                ]
+              }
+            },
+            {
+              "front": "Todos están saliendo del espectáculo de fuegos artificiales al mismo tiempo.",
+              "back": "“¿Me puedo agarrar de tu brazo con tanta gente?”",
+              "act": "Agárrate y caminen juntos.",
+              "say": true
+            },
+            {
+              "front": "Te separas de tu abuela cerca de un puesto de comida.",
+              "back": "“Me detengo, me quedo y busco ayuda.”",
+              "act": "Busca a un trabajador con gafete o a una mamá o un papá con sus hijos.",
+              "say": true,
+              "alts": [
+                "Te separas de {who} en {place}."
+              ],
+              "slots": {
+                "who": [
+                  "tu familia",
+                  "tu grupo",
+                  "tu abuela"
+                ],
+                "place": [
+                  "un concierto",
+                  "un estadio",
+                  "un festival",
+                  "el centro comercial"
+                ]
+              }
+            },
+            {
+              "front": "Te das la vuelta y tu grupo ya no está.",
+              "back": "“Me detengo, me quedo y busco ayuda.”",
+              "act": "Busca a un trabajador con gafete o a una mamá o un papá con sus hijos.",
+              "say": true
+            },
+            {
+              "front": "Una trabajadora con uniforme te pregunta: “¿Estás bien?”",
+              "back": "“Me separé de mi familia. Me quedo con usted.”",
+              "act": "Contesta sus preguntas y quédate ahí hasta que llegue tu familia.",
+              "say": true,
+              "alts": [
+                "{helper} te está ayudando a buscar a tu familia."
+              ],
+              "slots": {
+                "helper": [
+                  "Un guardia de seguridad",
+                  "Una trabajadora con gafete",
+                  "Una mamá con sus hijos",
+                  "Un policía"
+                ]
+              }
+            },
+            {
+              "front": "La trabajadora dice: “Vamos a esperar juntos en el punto de información.”",
+              "back": "“Me separé de mi familia. Me quedo con usted.”",
+              "act": "Camina con la trabajadora y quédate ahí.",
+              "say": true
+            },
+            {
+              "front": "En el centro comercial, quieres ver una tienda que a tu familia no le interesa.",
+              "back": "“Voy para allá. Regreso aquí en cinco minutos.”",
+              "act": "Espera a que te digan que sí. Luego regresa a tiempo.",
+              "say": true,
+              "alts": [
+                "Quieres ir {where} mientras tu familia te espera aquí."
+              ],
+              "slots": {
+                "where": [
+                  "al baño",
+                  "al puesto de botanas",
+                  "a la tienda de videojuegos",
+                  "a la tienda de recuerdos"
+                ]
+              }
+            },
+            {
+              "front": "En la playa, quieres caminar al puesto de comida mientras tu familia se acomoda.",
+              "back": "“Voy para allá. Regreso aquí en cinco minutos.”",
+              "act": "Espera a que te digan que sí. Aléjate del agua y regresa a tiempo.",
+              "say": true
+            }
           ]
         }
       ]

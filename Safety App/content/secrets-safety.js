@@ -159,6 +159,116 @@
             "Safe secrets make people happy; unsafe secrets make you feel scared or worried.",
             "Always tell a trusted adult about an unsafe secret, right away.",
             "A scary threat attached to a secret is a clear sign to tell a trusted adult."
+          ],
+          "flashcards": [
+            {
+              "front": "Your big sister whispers, “Shh! We got Mom a birthday present.”",
+              "back": "“That’s a fun surprise!”",
+              "act": "Keep it until the surprise day. Then everyone knows!",
+              "say": true,
+              "alts": [
+                "{who} whispers, “We’re making {gift} for Mom. It’s a surprise!”"
+              ],
+              "slots": {
+                "who": [
+                  "Your brother",
+                  "Your dad",
+                  "Your grandma",
+                  "Your sister"
+                ],
+                "gift": [
+                  "a card",
+                  "a cake",
+                  "a picture"
+                ]
+              }
+            },
+            {
+              "front": "Your class is planning a surprise party for your teacher.",
+              "back": "“That’s a fun surprise!”",
+              "act": "Keep it quiet until the party.",
+              "say": true
+            },
+            {
+              "front": "Someone says, “Don’t ever tell your mom, or something bad will happen.”",
+              "back": "“No! No yucky secrets!”",
+              "act": "Go tell your grown-up right away.",
+              "say": true,
+              "alts": [
+                "{who} says, “This is our secret. Don’t tell {grownup}.”"
+              ],
+              "slots": {
+                "who": [
+                  "A big kid",
+                  "A neighbor",
+                  "A grown-up at the park"
+                ],
+                "grownup": [
+                  "your mom",
+                  "your dad",
+                  "anyone"
+                ]
+              }
+            },
+            {
+              "front": "A kid says, “If you tell, I won’t be your friend.”",
+              "back": "“No! No yucky secrets!”",
+              "act": "Go tell your grown-up right away.",
+              "say": true
+            },
+            {
+              "front": "A secret makes your tummy hurt. Now you see your mom.",
+              "back": "“I have a yucky secret.”",
+              "act": "Tell your mom the whole secret. You are not in trouble.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Someone said, “Don’t tell, or you’ll be in trouble.” Now you see {who}.",
+                  "act": "Tell the secret. You are not in trouble."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "your dad",
+                  "your teacher",
+                  "your mom",
+                  "your grandpa"
+                ]
+              }
+            },
+            {
+              "front": "A secret makes you feel scared at bedtime. Your dad comes to say good night.",
+              "back": "“I have a yucky secret.”",
+              "act": "Tell your dad the secret.",
+              "say": true
+            },
+            {
+              "front": "A kid says, “Can you keep a secret?”",
+              "back": "“Is it a surprise?”",
+              "act": "A surprise gets told soon. If not, tell your grown-up.",
+              "say": true,
+              "alts": [
+                "{who} at {place} says, “Promise you won’t tell?”"
+              ],
+              "slots": {
+                "who": [
+                  "A kid",
+                  "A big kid",
+                  "Your friend"
+                ],
+                "place": [
+                  "school",
+                  "the park",
+                  "the pool"
+                ]
+              }
+            },
+            {
+              "front": "Your cousin whispers, “I have a secret. Don’t tell anyone.”",
+              "back": "“Is it a surprise?”",
+              "act": "A surprise gets told soon. If not, tell your grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -323,6 +433,135 @@
             "Gently encouraging a friend to be honest is often a kind first step.",
             "Ask yourself: is this secret about something scary, hurtful, or someone in trouble?",
             "Encouraging honesty helps fix the real problem instead of hiding it."
+          ],
+          "flashcards": [
+            {
+              "front": "A friend says, “I broke my mom’s favorite mug and hid the pieces. Don’t tell anyone, promise?”",
+              "back": "“I think you should tell the truth.”",
+              "act": "Help them tell. If it still bothers you, tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "A friend says, “I {mistake}. Don’t tell anyone, promise?”"
+              ],
+              "slots": {
+                "mistake": [
+                  "broke my sister’s toy",
+                  "lost my library book",
+                  "spilled juice on the couch",
+                  "broke a window with my ball"
+                ]
+              }
+            },
+            {
+              "front": "Your brother hid a bad grade and asks you not to tell your parents.",
+              "back": "“I think you should tell the truth.”",
+              "act": "Ask him to tell the truth. If he won’t, tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "A friend asks you to keep a secret, and you’re not sure what to do.",
+              "back": "“Is someone hurt, scared, or in trouble?”",
+              "act": "If yes, tell a trusted adult. If it’s a fun surprise, keep it.",
+              "say": true,
+              "alts": [
+                "{who} tells you a secret and says, “Don’t tell anyone.”"
+              ],
+              "slots": {
+                "who": [
+                  "A classmate",
+                  "Your cousin",
+                  "A kid on your team",
+                  "An older kid"
+                ]
+              }
+            },
+            {
+              "front": "You can’t stop thinking about something a friend told you.",
+              "back": "“Is someone hurt, scared, or in trouble?”",
+              "act": "If yes, tell a trusted adult. If it’s a fun surprise, keep it.",
+              "say": true
+            },
+            {
+              "front": "A kid says, “If you tell, I won’t be your friend anymore.”",
+              "back": "“That secret makes me feel bad. I’m going to tell.”",
+              "act": "Tell a trusted adult anyway.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A friend shows you {thing} and says, “Don’t tell anyone.”",
+                  "act": "Tell a trusted adult right away."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a lighter",
+                  "a mean video about a classmate",
+                  "medicine they took from home"
+                ]
+              }
+            },
+            {
+              "front": "An older kid says, “Don’t tell, or you’ll be in big trouble.”",
+              "back": "“That secret makes me feel bad. I’m going to tell.”",
+              "act": "You won’t be in trouble. Tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "After school, you keep thinking about a secret that scares you. Your mom asks what’s wrong.",
+              "back": "“I was told to keep a secret, but it feels wrong.”",
+              "act": "Tell the whole secret. You are never in trouble for telling.",
+              "say": true,
+              "alts": [
+                "You keep thinking about a secret {place}. Now you are with {who}."
+              ],
+              "slots": {
+                "place": [
+                  "from recess",
+                  "from the bus",
+                  "from a sleepover",
+                  "from camp"
+                ],
+                "who": [
+                  "your teacher",
+                  "your dad",
+                  "the school counselor"
+                ]
+              }
+            },
+            {
+              "front": "Someone gave you a toy and said, “Don’t tell your parents.” Now your dad is here.",
+              "back": "“I was told to keep a secret, but it feels wrong.”",
+              "act": "Tell your dad about the toy and the secret.",
+              "say": true
+            },
+            {
+              "front": "Your dad asks what you made him at school for Father’s Day.",
+              "back": "“It’s a surprise. You’ll see soon!”",
+              "act": "Keep the surprise until the day, then give it.",
+              "say": true,
+              "alts": [
+                "A few days before {day}, {who} asks, “What did you make for me?”"
+              ],
+              "slots": {
+                "day": [
+                  "the party",
+                  "the holiday",
+                  "the big day"
+                ],
+                "who": [
+                  "your mom",
+                  "your grandma",
+                  "your dad",
+                  "your aunt"
+                ]
+              }
+            },
+            {
+              "front": "Your friend keeps guessing what you got them for their birthday.",
+              "back": "“It’s a surprise. You’ll see soon!”",
+              "act": "Keep the surprise until the party.",
+              "say": true
+            }
           ]
         },
         {
@@ -495,6 +734,137 @@
             "Tell a trusted adult about the offer and the request for secrecy as soon as possible.",
             "You are never in trouble for telling a trusted adult about something like this.",
             "That specific pattern — a reward plus secrecy from parents — is a well-known warning sign."
+          ],
+          "flashcards": [
+            {
+              "front": "An adult you know a little says, “I’ll get you that game you want, but don’t tell your parents about our visits.”",
+              "back": "“I don’t want anything that comes with a secret.”",
+              "act": "Say no, and tell a trusted adult about the offer.",
+              "say": true,
+              "alts": [
+                "{who} offers you {gift} if you keep it between the two of you."
+              ],
+              "slots": {
+                "who": [
+                  "A family friend",
+                  "A coach",
+                  "An adult in your neighborhood",
+                  "Someone you met online"
+                ],
+                "gift": [
+                  "a new game",
+                  "gift cards",
+                  "concert tickets",
+                  "a phone"
+                ]
+              }
+            },
+            {
+              "front": "A family friend says, “This gift is different. I’m almost family, so keep it quiet.”",
+              "back": "“I don’t want anything that comes with a secret.”",
+              "act": "Say no, thank you, and tell a parent.",
+              "say": true
+            },
+            {
+              "front": "A coach offered you new shoes if you kept your private chats secret. Now you’re home with your dad.",
+              "back": "“Someone offered me something to keep a secret.”",
+              "act": "Tell your dad the details. He will help you.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Someone online sent you {gift} and said, “Don’t tell your parents.”",
+                  "act": "Show a parent the messages. Don’t delete them."
+                }
+              ],
+              "slots": {
+                "gift": [
+                  "game credits",
+                  "a gift card",
+                  "money"
+                ]
+              }
+            },
+            {
+              "front": "A neighbor gave you money and said, “Keep it quiet.” Your mom asks where the money came from.",
+              "back": "“Someone offered me something to keep a secret.”",
+              "act": "Tell her the truth. You are not in trouble.",
+              "say": true
+            },
+            {
+              "front": "An adult says, “It’s different with me. I’m a family friend.”",
+              "back": "“I’m not keeping this secret.”",
+              "act": "Leave, then tell a trusted adult. You are not in trouble.",
+              "say": true,
+              "alts": [
+                "Someone who wants you to keep a secret says, “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "You’ll get in trouble too if you tell.",
+                  "Nobody will believe you.",
+                  "Your parents won’t understand."
+                ]
+              }
+            },
+            {
+              "front": "An older teen says, “If you tell, everyone will be mad at you.”",
+              "back": "“I’m not keeping this secret.”",
+              "act": "Leave, then tell a trusted adult. You are not in trouble.",
+              "say": true
+            },
+            {
+              "front": "A friend shows you bruises and says, “Promise you won’t tell.”",
+              "back": "“I care about you, so I have to tell someone.”",
+              "act": "Tell a trusted adult today, like a parent or the school counselor.",
+              "say": true,
+              "alts": [
+                "A friend texts you, “{line} Don’t tell anyone.”"
+              ],
+              "slots": {
+                "line": [
+                  "Someone at home is hurting me.",
+                  "I’m scared to go home.",
+                  "I’m going to run away tonight."
+                ]
+              }
+            },
+            {
+              "front": "A friend says an adult they met online wants to meet up, and asks you to keep it secret.",
+              "back": "“I care about you, so I have to tell someone.”",
+              "act": "Tell a trusted adult today, like a parent or the school counselor.",
+              "say": true
+            },
+            {
+              "front": "Your friends are planning a surprise party for a teammate on Friday.",
+              "back": "“Okay. I’ll keep the surprise until then.”",
+              "act": "Keep it quiet until then. Surprises get told soon.",
+              "say": true,
+              "alts": [
+                "{who} is planning a surprise {event} and asks you to keep it quiet until {day}."
+              ],
+              "slots": {
+                "who": [
+                  "Your dad",
+                  "Your best friend",
+                  "Your aunt"
+                ],
+                "event": [
+                  "party",
+                  "gift"
+                ],
+                "day": [
+                  "the weekend",
+                  "Friday",
+                  "the birthday"
+                ]
+              }
+            },
+            {
+              "front": "Your mom asks you not to tell your sister about the beach trip until her birthday.",
+              "back": "“Okay. I’ll keep the surprise until then.”",
+              "act": "Keep it until her birthday, then celebrate together.",
+              "say": true
+            }
           ]
         }
       ]
@@ -717,6 +1087,116 @@
             "Los secretos seguros hacen feliz a la gente; los secretos no seguros te hacen sentir asustado o preocupado.",
             "Siempre cuéntale a un adulto de confianza sobre un secreto no seguro, de inmediato.",
             "Una amenaza que da miedo unida a un secreto es una señal clara de que hay que contarle a un adulto de confianza."
+          ],
+          "flashcards": [
+            {
+              "front": "Tu hermana mayor te dice en voz baja: “¡Shh! Le compramos un regalo de cumpleaños a mamá.”",
+              "back": "“¡Qué sorpresa tan divertida!”",
+              "act": "Guárdalo hasta el día de la sorpresa. ¡Luego todos lo saben!",
+              "say": true,
+              "alts": [
+                "{who} te dice en voz baja: “Estamos haciendo {gift} para mamá. ¡Es sorpresa!”"
+              ],
+              "slots": {
+                "who": [
+                  "Tu hermano",
+                  "Tu papá",
+                  "Tu abuela",
+                  "Tu hermana"
+                ],
+                "gift": [
+                  "una tarjeta",
+                  "un pastel",
+                  "un dibujo"
+                ]
+              }
+            },
+            {
+              "front": "Tu clase está preparando una fiesta sorpresa para tu maestra.",
+              "back": "“¡Qué sorpresa tan divertida!”",
+              "act": "No digas nada hasta la fiesta.",
+              "say": true
+            },
+            {
+              "front": "Alguien dice: “Nunca le cuentes a tu mamá o algo malo va a pasar.”",
+              "back": "“¡No! Nada de secretos feos.”",
+              "act": "Ve a contarle a tu mamá o tu papá ahora mismo.",
+              "say": true,
+              "alts": [
+                "{who} dice: “Es nuestro secreto. No le cuentes a {grownup}.”"
+              ],
+              "slots": {
+                "who": [
+                  "Un niño grande",
+                  "Un vecino",
+                  "Un adulto en el parque"
+                ],
+                "grownup": [
+                  "tu mamá",
+                  "tu papá",
+                  "nadie"
+                ]
+              }
+            },
+            {
+              "front": "Un niño dice: “Si cuentas, ya no soy tu amigo.”",
+              "back": "“¡No! Nada de secretos feos.”",
+              "act": "Ve a contarle a tu mamá o tu papá ahora mismo.",
+              "say": true
+            },
+            {
+              "front": "Un secreto te hace doler la pancita. Ahora ves a tu mamá.",
+              "back": "“Tengo un secreto feo.”",
+              "act": "Cuéntale todo el secreto. No estás en problemas.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Alguien te dijo: “No digas nada o te vas a meter en problemas.” Ahora ves a {who}.",
+                  "act": "Cuéntale el secreto. No estás en problemas."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "tu papá",
+                  "tu maestra",
+                  "tu mamá",
+                  "tu abuelo"
+                ]
+              }
+            },
+            {
+              "front": "Un secreto te da miedo a la hora de dormir. Tu papá viene a darte las buenas noches.",
+              "back": "“Tengo un secreto feo.”",
+              "act": "Cuéntale el secreto a tu papá.",
+              "say": true
+            },
+            {
+              "front": "Un niño dice: “¿Me guardas un secreto?”",
+              "back": "“¿Es una sorpresa?”",
+              "act": "Una sorpresa se cuenta pronto. Si no, cuéntale a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "{who} en {place} dice: “¿Prometes que no vas a contar?”"
+              ],
+              "slots": {
+                "who": [
+                  "Un niño",
+                  "Un niño grande",
+                  "Tu amigo"
+                ],
+                "place": [
+                  "la escuela",
+                  "el parque",
+                  "la piscina"
+                ]
+              }
+            },
+            {
+              "front": "Tu primo te dice en voz baja: “Tengo un secreto. No le digas a nadie.”",
+              "back": "“¿Es una sorpresa?”",
+              "act": "Una sorpresa se cuenta pronto. Si no, cuéntale a tu mamá o tu papá.",
+              "say": true
+            }
           ]
         },
         {
@@ -881,6 +1361,135 @@
             "Animar suavemente a un amigo a ser honesto suele ser un primer paso amable.",
             "Pregúntate: ¿este secreto es sobre algo que da miedo, algo que hace daño o alguien en problemas?",
             "Animar a la honestidad ayuda a arreglar el problema real en lugar de ocultarlo."
+          ],
+          "flashcards": [
+            {
+              "front": "Un amigo te dice: “Rompí la taza favorita de mi mamá y escondí los pedazos. No le digas a nadie, ¿lo prometes?”",
+              "back": "“Creo que deberías decir la verdad.”",
+              "act": "Ayúdalo a contarlo. Si te sigue molestando, cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Un amigo te dice: “{mistake}. No le digas a nadie, ¿lo prometes?”"
+              ],
+              "slots": {
+                "mistake": [
+                  "Rompí el juguete de mi hermana",
+                  "Perdí mi libro de la biblioteca",
+                  "Tiré jugo en el sillón",
+                  "Rompí una ventana con mi pelota"
+                ]
+              }
+            },
+            {
+              "front": "Tu hermano escondió una mala calificación y te pide que no les digas a tus papás.",
+              "back": "“Creo que deberías decir la verdad.”",
+              "act": "Pídele que diga la verdad. Si no lo hace, cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te pide que le guardes un secreto y no sabes qué hacer.",
+              "back": "“¿Alguien está lastimado, asustado o en problemas?”",
+              "act": "Si es así, cuéntale a un adulto de confianza. Si es una sorpresa divertida, guárdala.",
+              "say": true,
+              "alts": [
+                "{who} te cuenta un secreto y te dice: “No le digas a nadie.”"
+              ],
+              "slots": {
+                "who": [
+                  "Un compañero",
+                  "Tu primo",
+                  "Un niño de tu equipo",
+                  "Un niño mayor"
+                ]
+              }
+            },
+            {
+              "front": "No puedes dejar de pensar en algo que te contó un amigo.",
+              "back": "“¿Alguien está lastimado, asustado o en problemas?”",
+              "act": "Si es así, cuéntale a un adulto de confianza. Si es una sorpresa divertida, guárdala.",
+              "say": true
+            },
+            {
+              "front": "Un niño dice: “Si cuentas, ya no voy a ser tu amigo.”",
+              "back": "“Ese secreto me hace sentir mal. Lo voy a contar.”",
+              "act": "Cuéntale a un adulto de confianza de todos modos.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un amigo te enseña {thing} y te dice: “No le digas a nadie.”",
+                  "act": "Cuéntale a un adulto de confianza ahora mismo."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "un encendedor",
+                  "un video burlándose de un compañero",
+                  "medicinas que sacó de su casa"
+                ]
+              }
+            },
+            {
+              "front": "Un niño mayor dice: “No cuentes o te vas a meter en un gran problema.”",
+              "back": "“Ese secreto me hace sentir mal. Lo voy a contar.”",
+              "act": "No vas a estar en problemas. Cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Después de la escuela sigues pensando en un secreto que te da miedo. Tu mamá te pregunta qué te pasa.",
+              "back": "“Me pidieron guardar un secreto, pero se siente mal.”",
+              "act": "Cuenta todo el secreto. Nunca estás en problemas por contar.",
+              "say": true,
+              "alts": [
+                "Sigues pensando en un secreto {place}. Ahora estás con {who}."
+              ],
+              "slots": {
+                "place": [
+                  "del recreo",
+                  "del autobús",
+                  "de una pijamada",
+                  "del campamento"
+                ],
+                "who": [
+                  "tu maestra",
+                  "tu papá",
+                  "el consejero de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "Alguien te regaló un juguete y te dijo: “No les cuentes a tus papás.” Ahora está aquí tu papá.",
+              "back": "“Me pidieron guardar un secreto, pero se siente mal.”",
+              "act": "Cuéntale a tu papá del juguete y del secreto.",
+              "say": true
+            },
+            {
+              "front": "Tu papá te pregunta qué le hiciste en la escuela para el Día del Padre.",
+              "back": "“Es sorpresa. ¡Falta poquito!”",
+              "act": "Guarda la sorpresa hasta ese día y luego dásela.",
+              "say": true,
+              "alts": [
+                "Unos días antes {day}, {who} te pregunta: “¿Qué me hiciste?”"
+              ],
+              "slots": {
+                "day": [
+                  "de la fiesta",
+                  "del día festivo",
+                  "del gran día"
+                ],
+                "who": [
+                  "tu mamá",
+                  "tu abuela",
+                  "tu papá",
+                  "tu tía"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo sigue adivinando qué le vas a regalar de cumpleaños.",
+              "back": "“Es sorpresa. ¡Falta poquito!”",
+              "act": "Guarda la sorpresa hasta la fiesta.",
+              "say": true
+            }
           ]
         },
         {
@@ -1053,6 +1662,137 @@
             "Cuéntale a un adulto de confianza sobre la oferta y la petición de secreto lo antes posible.",
             "Nunca estás en problemas por contarle a un adulto de confianza algo como esto.",
             "Ese patrón específico — una recompensa a cambio de ocultarles algo a los papás — es una señal de advertencia bien conocida."
+          ],
+          "flashcards": [
+            {
+              "front": "Un adulto que conoces un poco te dice: “Te compro ese juego que quieres, pero no les cuentes a tus papás de nuestras visitas.”",
+              "back": "“No quiero nada que venga con un secreto.”",
+              "act": "Di que no y cuéntale a un adulto de confianza sobre la oferta.",
+              "say": true,
+              "alts": [
+                "{who} te ofrece {gift} si lo mantienes entre ustedes dos."
+              ],
+              "slots": {
+                "who": [
+                  "Un amigo de la familia",
+                  "Un entrenador",
+                  "Un adulto de tu vecindario",
+                  "Alguien que conociste en internet"
+                ],
+                "gift": [
+                  "un juego nuevo",
+                  "tarjetas de regalo",
+                  "boletos para un concierto",
+                  "un teléfono"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo de la familia te dice: “Este regalo es diferente. Soy casi de la familia, así que no digas nada.”",
+              "back": "“No quiero nada que venga con un secreto.”",
+              "act": "Di “no, gracias” y cuéntale a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Un entrenador te ofreció tenis nuevos si guardabas en secreto sus conversaciones privadas. Ahora estás en casa con tu papá.",
+              "back": "“Alguien me ofreció algo a cambio de guardar un secreto.”",
+              "act": "Cuéntale los detalles a tu papá. Él te va a ayudar.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Alguien en internet te mandó {gift} y te dijo: “No les cuentes a tus papás.”",
+                  "act": "Enséñale los mensajes a tu mamá o tu papá. No los borres."
+                }
+              ],
+              "slots": {
+                "gift": [
+                  "créditos para un juego",
+                  "una tarjeta de regalo",
+                  "dinero"
+                ]
+              }
+            },
+            {
+              "front": "Un vecino te dio dinero y te dijo: “No digas nada.” Tu mamá te pregunta de dónde salió el dinero.",
+              "back": "“Alguien me ofreció algo a cambio de guardar un secreto.”",
+              "act": "Dile la verdad. No estás en problemas.",
+              "say": true
+            },
+            {
+              "front": "Un adulto te dice: “Conmigo es diferente. Soy amigo de la familia.”",
+              "back": "“No voy a guardar este secreto.”",
+              "act": "Vete y luego cuéntale a un adulto de confianza. No estás en problemas.",
+              "say": true,
+              "alts": [
+                "Alguien que quiere que guardes un secreto te dice: “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Si cuentas, tú también te vas a meter en problemas.",
+                  "Nadie te va a creer.",
+                  "Tus papás no lo van a entender."
+                ]
+              }
+            },
+            {
+              "front": "Un adolescente mayor te dice: “Si cuentas, todos se van a enojar contigo.”",
+              "back": "“No voy a guardar este secreto.”",
+              "act": "Vete y luego cuéntale a un adulto de confianza. No estás en problemas.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te enseña unos moretones y te dice: “Prométeme que no vas a contar.”",
+              "back": "“Me importas, por eso tengo que contarle a alguien.”",
+              "act": "Cuéntale hoy a un adulto de confianza, como tu mamá, tu papá o el consejero de la escuela.",
+              "say": true,
+              "alts": [
+                "Un amigo te manda un mensaje: “{line} No le digas a nadie.”"
+              ],
+              "slots": {
+                "line": [
+                  "Alguien en mi casa me está lastimando.",
+                  "Me da miedo ir a mi casa.",
+                  "Esta noche me voy a escapar de mi casa."
+                ]
+              }
+            },
+            {
+              "front": "Una amiga te cuenta que un adulto que conoció en internet quiere verla en persona, y te pide que lo guardes en secreto.",
+              "back": "“Me importas, por eso tengo que contarle a alguien.”",
+              "act": "Cuéntale hoy a un adulto de confianza, como tu mamá, tu papá o el consejero de la escuela.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos están planeando una fiesta sorpresa para un compañero de equipo el viernes.",
+              "back": "“Está bien. Guardo la sorpresa hasta ese día.”",
+              "act": "No digas nada hasta ese día. Las sorpresas se cuentan pronto.",
+              "say": true,
+              "alts": [
+                "{who} está planeando {event} sorpresa y te pide que no digas nada hasta {day}."
+              ],
+              "slots": {
+                "who": [
+                  "Tu papá",
+                  "Tu mejor amigo",
+                  "Tu tía"
+                ],
+                "event": [
+                  "una fiesta",
+                  "un regalo"
+                ],
+                "day": [
+                  "el fin de semana",
+                  "el viernes",
+                  "el cumpleaños"
+                ]
+              }
+            },
+            {
+              "front": "Tu mamá te pide que no le cuentes a tu hermana del viaje a la playa hasta su cumpleaños.",
+              "back": "“Está bien. Guardo la sorpresa hasta ese día.”",
+              "act": "Guárdalo hasta su cumpleaños y luego celebren juntos.",
+              "say": true
+            }
           ]
         }
       ]

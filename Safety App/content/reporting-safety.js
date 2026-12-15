@@ -160,6 +160,105 @@
             "Tattling usually means trying to get someone in trouble for something small.",
             "Telling (or “reporting”) means keeping someone safe.",
             "The purpose behind speaking up — trouble vs. safety — is what separates tattling from telling."
+          ],
+          "flashcards": [
+            {
+              "front": "A kid has been on the swing for a long time.",
+              "back": "“Can I have my turn now?”",
+              "act": "Wait a moment. If they don’t share, ask a grown-up for help.",
+              "say": true,
+              "alts": [
+                "A kid keeps {thing} for a long time."
+              ],
+              "slots": {
+                "thing": [
+                  "the red crayon",
+                  "the ball",
+                  "the tablet",
+                  "the toy truck"
+                ]
+              }
+            },
+            {
+              "front": "Your friend keeps going down the slide and won’t let you have a turn.",
+              "back": "“Can I have my turn now?”",
+              "act": "Wait a moment. If they don’t share, ask a grown-up for help.",
+              "say": true
+            },
+            {
+              "front": "Your friend falls off the slide and is crying.",
+              "back": "“Help! Someone is hurt!”",
+              "act": "Get a grown-up fast.",
+              "say": true,
+              "alts": [
+                "{who} falls {where} and is crying.",
+                "You see a kid with a bloody nose at recess."
+              ],
+              "slots": {
+                "who": [
+                  "A kid",
+                  "Your friend",
+                  "Your classmate"
+                ],
+                "where": [
+                  "off the swing",
+                  "on the playground",
+                  "down the steps"
+                ]
+              }
+            },
+            {
+              "front": "A kid gets hit by a ball and holds their head.",
+              "back": "“Help! Someone is hurt!”",
+              "act": "Get a grown-up fast.",
+              "say": true
+            },
+            {
+              "front": "A kid is standing on top of the slide railing.",
+              "back": "“Someone might get hurt!”",
+              "act": "Tell a grown-up right away and point to where.",
+              "say": true,
+              "alts": [
+                "You see a kid {doing}."
+              ],
+              "slots": {
+                "doing": [
+                  "throwing rocks on the playground",
+                  "running toward the street",
+                  "climbing the fence",
+                  "running with scissors"
+                ]
+              }
+            },
+            {
+              "front": "A big kid is pushing little kids off the swings.",
+              "back": "“Someone might get hurt!”",
+              "act": "Tell a grown-up right away and point to where.",
+              "say": true
+            },
+            {
+              "front": "You asked for a turn two times, but the kid still won’t share the swing.",
+              "back": "“Can you help us take turns?”",
+              "act": "Let the grown-up help you share.",
+              "say": true,
+              "alts": [
+                "You asked nicely for {thing}, but your friend still won’t share."
+              ],
+              "slots": {
+                "thing": [
+                  "the ball",
+                  "the blocks",
+                  "the tablet",
+                  "the markers"
+                ]
+              }
+            },
+            {
+              "front": "You and your brother both want the same toy, and you can’t agree.",
+              "back": "“Can you help us take turns?”",
+              "act": "Let the grown-up help you take turns.",
+              "say": true
+            }
           ]
         },
         {
@@ -324,6 +423,135 @@
             "Spreading news around to other kids doesn’t actually help the person.",
             "Ask: is this about safety/helping, or about getting someone in trouble for something small?",
             "Spreading a story around doesn’t solve anything — telling a trusted adult privately does."
+          ],
+          "flashcards": [
+            {
+              "front": "A classmate is crying alone after another kid said something mean.",
+              "back": "“Are you okay? I can get help.”",
+              "act": "Be kind, then tell a trusted adult what happened.",
+              "say": true,
+              "alts": [
+                "A classmate sits alone after kids laughed at {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "their glasses",
+                  "their lunch",
+                  "their drawing",
+                  "their shoes"
+                ]
+              }
+            },
+            {
+              "front": "A kid on your team gets left out of every game at recess and looks sad.",
+              "back": "“Are you okay? I can get help.”",
+              "act": "Be kind, then tell a trusted adult what happened.",
+              "say": true
+            },
+            {
+              "front": "Some kids keep tripping a classmate in the hallway.",
+              "back": "“A kid is being bullied. Can you help?”",
+              "act": "Tell the adult who, what, and where.",
+              "say": true,
+              "alts": [
+                "At {place}, a group keeps {doing} a classmate."
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "lunch",
+                  "the bus stop"
+                ],
+                "doing": [
+                  "pushing",
+                  "teasing",
+                  "taking things from"
+                ]
+              }
+            },
+            {
+              "front": "A big kid grabs a little kid’s backpack and won’t give it back.",
+              "back": "“A kid is being bullied. Can you help?”",
+              "act": "Tell the adult who, what, and where.",
+              "say": true
+            },
+            {
+              "front": "A friend says, “Don’t be a tattletale,” when you go to tell about a kid who got hurt.",
+              "back": "“Telling keeps people safe. It’s not tattling.”",
+              "act": "Go tell the teacher anyway.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You worry that telling about {thing} is tattling.",
+                  "act": "It’s telling. Go tell a trusted adult."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a kid who got hurt",
+                  "kids being mean to a classmate",
+                  "a kid who is scared",
+                  "someone getting pushed"
+                ]
+              }
+            },
+            {
+              "front": "A classmate says, “You’ll get them in trouble,” when you go to tell about someone getting pushed.",
+              "back": "“Telling keeps people safe. It’s not tattling.”",
+              "act": "Tell the teacher anyway.",
+              "say": true
+            },
+            {
+              "front": "A classmate takes your pencil without asking.",
+              "back": "“Please give it back. It’s mine.”",
+              "act": "If they don’t give it back, ask your teacher for help.",
+              "say": true,
+              "alts": [
+                "{who} takes your {thing} without asking."
+              ],
+              "slots": {
+                "who": [
+                  "A classmate",
+                  "Your friend",
+                  "A kid at your table"
+                ],
+                "thing": [
+                  "eraser",
+                  "marker",
+                  "snack",
+                  "ball"
+                ]
+              }
+            },
+            {
+              "front": "Your sister grabs your book while you’re reading.",
+              "back": "“Please give it back. It’s mine.”",
+              "act": "If she doesn’t give it back, ask a grown-up for help.",
+              "say": true
+            },
+            {
+              "front": "You told the lunch helper that a kid keeps kicking your chair, but it’s still happening.",
+              "back": "“I told before, and it’s still happening.”",
+              "act": "Tell another trusted adult too, like your teacher or your family.",
+              "say": true,
+              "alts": [
+                "You told an adult about {problem}, but it is still happening."
+              ],
+              "slots": {
+                "problem": [
+                  "a kid kicking your chair",
+                  "kids pushing you in line",
+                  "mean notes in your desk",
+                  "a kid taking your snack"
+                ]
+              }
+            },
+            {
+              "front": "A grown-up said, “Just ignore it,” but the teasing hasn’t stopped.",
+              "back": "“I told before, and it’s still happening.”",
+              "act": "Keep telling grown-ups until someone helps.",
+              "say": true
+            }
           ]
         },
         {
@@ -496,6 +724,131 @@
             "You don’t need proof — trusted adults are trained to look into concerns carefully.",
             "Staying silent about a real worry helps no one; telling a trusted adult does.",
             "A trusted adult can only help with a concern they actually know about."
+          ],
+          "flashcards": [
+            {
+              "front": "A classmate often has new bruises and says they’re afraid to go home some days.",
+              "back": "“Can I talk to you in private? I’m worried about someone.”",
+              "act": "Tell the counselor what you noticed. They will look into it carefully.",
+              "say": true,
+              "alts": [
+                "A classmate {sign}, and it has been going on for weeks."
+              ],
+              "slots": {
+                "sign": [
+                  "seems scared to go home",
+                  "has new bruises often",
+                  "has stopped talking to anyone",
+                  "says there isn’t enough food at home"
+                ]
+              }
+            },
+            {
+              "front": "A friend has been skipping lunch and seems very quiet and alone lately.",
+              "back": "“Can I talk to you in private? I’m worried about someone.”",
+              "act": "Find the school counselor and share what you noticed.",
+              "say": true
+            },
+            {
+              "front": "You’re not sure if something serious is happening to a friend.",
+              "back": "“I don’t need proof to tell.”",
+              "act": "Tell a trusted adult what you noticed. They will check.",
+              "say": true,
+              "alts": [
+                "You saw {thing}, and you’re not sure it’s a big deal."
+              ],
+              "slots": {
+                "thing": [
+                  "a classmate get shoved hard in the hallway",
+                  "a threatening message in a group chat",
+                  "an adult yelling at a kid and grabbing their arm"
+                ]
+              }
+            },
+            {
+              "front": "A friend says you shouldn’t say anything unless you’re totally sure.",
+              "back": "“I don’t need proof to tell.”",
+              "act": "Tell a trusted adult anyway. Checking is their job.",
+              "say": true
+            },
+            {
+              "front": "A post says some students plan to fight a classmate after school.",
+              "back": "“Can you look at this? It worries me.”",
+              "act": "Show a trusted adult the post or a screenshot.",
+              "say": true,
+              "alts": [
+                "A group chat keeps {doing}."
+              ],
+              "slots": {
+                "doing": [
+                  "making fun of one student",
+                  "posting threats against a classmate",
+                  "sharing someone’s address to scare them"
+                ]
+              }
+            },
+            {
+              "front": "Someone posted an embarrassing photo of a classmate to make fun of them.",
+              "back": "“Can you look at this? It worries me.”",
+              "act": "Show a trusted adult the post or a screenshot.",
+              "say": true
+            },
+            {
+              "front": "You told a teacher that a classmate seems unsafe at home, but nothing has changed.",
+              "back": "“I already told someone, and nothing changed. I need help.”",
+              "act": "Tell the school counselor or another trusted adult.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You told {who} about {problem}, and it’s still happening.",
+                  "act": "Tell another trusted adult. Keep going until someone helps."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "a teacher",
+                  "your coach",
+                  "the bus driver"
+                ],
+                "problem": [
+                  "the bullying",
+                  "the threats in the group chat",
+                  "someone taking your things"
+                ]
+              }
+            },
+            {
+              "front": "You reported a problem on an app, but the mean posts keep coming.",
+              "back": "“I already told someone, and nothing changed. I need help.”",
+              "act": "Tell a parent or the counselor, and show them the posts.",
+              "say": true
+            },
+            {
+              "front": "A friend says, “You shouldn’t have said anything without proof.”",
+              "back": "“Telling was the right thing to do.”",
+              "act": "Stay calm. You did the right thing by telling.",
+              "say": true,
+              "alts": [
+                "{who} says, “{line}”"
+              ],
+              "slots": {
+                "who": [
+                  "A friend",
+                  "A classmate",
+                  "Someone in your group chat"
+                ],
+                "line": [
+                  "You should have stayed out of it.",
+                  "Now everyone’s in trouble because of you."
+                ]
+              }
+            },
+            {
+              "front": "A classmate rolls their eyes at you after you told a teacher about the threats.",
+              "back": "“Telling was the right thing to do.”",
+              "act": "Remember why you told. Keeping people safe matters.",
+              "say": true
+            }
           ]
         }
       ]
@@ -733,6 +1086,105 @@
             "Acusar usualmente significa intentar meter a alguien en problemas por algo pequeño.",
             "Contar (o “reportar”) significa mantener a alguien seguro.",
             "El propósito detrás de hablar — problemas vs. seguridad — es lo que separa acusar de contar."
+          ],
+          "flashcards": [
+            {
+              "front": "Un niño lleva mucho rato en el columpio.",
+              "back": "“¿Ya me toca a mí?”",
+              "act": "Espera un momento. Si no comparte, pídele ayuda a un adulto.",
+              "say": true,
+              "alts": [
+                "Un niño lleva mucho rato usando {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "el crayón rojo",
+                  "la pelota",
+                  "la tableta",
+                  "el camión de juguete"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo se sigue tirando por la resbaladilla y no te deja tener tu turno.",
+              "back": "“¿Ya me toca a mí?”",
+              "act": "Espera un momento. Si no comparte, pídele ayuda a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo se cae de la resbaladilla y está llorando.",
+              "back": "“¡Ayuda! ¡Alguien se lastimó!”",
+              "act": "Busca a un adulto rápido.",
+              "say": true,
+              "alts": [
+                "{who} se cae {where} y está llorando.",
+                "Ves a un niño con sangre en la nariz en el recreo."
+              ],
+              "slots": {
+                "who": [
+                  "Un niño",
+                  "Tu amigo",
+                  "Tu compañero"
+                ],
+                "where": [
+                  "del columpio",
+                  "en el patio de juegos",
+                  "de las escaleras"
+                ]
+              }
+            },
+            {
+              "front": "A un niño le pega una pelota y se agarra la cabeza.",
+              "back": "“¡Ayuda! ¡Alguien se lastimó!”",
+              "act": "Busca a un adulto rápido.",
+              "say": true
+            },
+            {
+              "front": "Un niño está parado arriba del barandal de la resbaladilla.",
+              "back": "“¡Alguien se puede lastimar!”",
+              "act": "Dile a un adulto ahora mismo y señala dónde.",
+              "say": true,
+              "alts": [
+                "Ves a un niño {doing}."
+              ],
+              "slots": {
+                "doing": [
+                  "tirando piedras en el patio de juegos",
+                  "corriendo hacia la calle",
+                  "trepando la cerca",
+                  "corriendo con unas tijeras"
+                ]
+              }
+            },
+            {
+              "front": "Un niño grande está empujando a los niños pequeños de los columpios.",
+              "back": "“¡Alguien se puede lastimar!”",
+              "act": "Dile a un adulto ahora mismo y señala dónde.",
+              "say": true
+            },
+            {
+              "front": "Pediste tu turno dos veces, pero el niño sigue sin compartir el columpio.",
+              "back": "“¿Nos ayuda a tomar turnos?”",
+              "act": "Deja que el adulto les ayude a compartir.",
+              "say": true,
+              "alts": [
+                "Pediste {thing} con amabilidad, pero tu amigo sigue sin compartir."
+              ],
+              "slots": {
+                "thing": [
+                  "la pelota",
+                  "los bloques",
+                  "la tableta",
+                  "los marcadores"
+                ]
+              }
+            },
+            {
+              "front": "Tú y tu hermano quieren el mismo juguete y no se ponen de acuerdo.",
+              "back": "“¿Nos ayuda a tomar turnos?”",
+              "act": "Deja que el adulto les ayude a tomar turnos.",
+              "say": true
+            }
           ]
         },
         {
@@ -897,6 +1349,135 @@
             "Contarles lo que pasó a otros niños no ayuda realmente a la persona.",
             "Pregúntate: ¿esto se trata de seguridad o de ayudar, o de meter a alguien en problemas por algo pequeño?",
             "Difundir una historia no resuelve nada — contarle a un adulto de confianza en privado sí."
+          ],
+          "flashcards": [
+            {
+              "front": "Un compañero está llorando a solas porque otro niño le dijo algo feo.",
+              "back": "“¿Estás bien? Puedo buscar ayuda.”",
+              "act": "Sé amable y luego cuéntale a un adulto de confianza lo que pasó.",
+              "say": true,
+              "alts": [
+                "Un compañero está a solas después de que otros niños se burlaron de {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "sus lentes",
+                  "su almuerzo",
+                  "su dibujo",
+                  "sus zapatos"
+                ]
+              }
+            },
+            {
+              "front": "A un niño de tu equipo lo dejan fuera de todos los juegos en el recreo y se ve triste.",
+              "back": "“¿Estás bien? Puedo buscar ayuda.”",
+              "act": "Sé amable y luego cuéntale a un adulto de confianza lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "Unos niños le siguen poniendo el pie a un compañero en el pasillo.",
+              "back": "“Están molestando a un niño. ¿Puede ayudar?”",
+              "act": "Dile al adulto quién, qué y dónde.",
+              "say": true,
+              "alts": [
+                "En {place}, un grupo sigue {doing} a un compañero."
+              ],
+              "slots": {
+                "place": [
+                  "el recreo",
+                  "el almuerzo",
+                  "la parada del autobús"
+                ],
+                "doing": [
+                  "empujando",
+                  "molestando",
+                  "quitándole cosas"
+                ]
+              }
+            },
+            {
+              "front": "Un niño grande le quita la mochila a un niño pequeño y no se la regresa.",
+              "back": "“Están molestando a un niño. ¿Puede ayudar?”",
+              "act": "Dile al adulto quién, qué y dónde.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te dice: “Eso es acusar”, cuando vas a contar que un niño se lastimó.",
+              "back": "“Contar ayuda a cuidar a otros. No es acusar.”",
+              "act": "Ve a contarle al maestro de todos modos.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Te preocupa que contar sobre {thing} sea acusar.",
+                  "act": "Es contar. Ve con un adulto de confianza."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "un niño que se lastimó",
+                  "unos niños que molestan a un compañero",
+                  "un niño que tiene miedo",
+                  "alguien a quien empujaron"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero dice: “Los vas a meter en problemas”, cuando vas a contar que empujaron a alguien.",
+              "back": "“Contar ayuda a cuidar a otros. No es acusar.”",
+              "act": "Cuéntale al maestro de todos modos.",
+              "say": true
+            },
+            {
+              "front": "Un compañero toma tu lápiz sin pedirlo.",
+              "back": "“Devuélvemelo, por favor. Es mío.”",
+              "act": "Si no te lo devuelve, pídele ayuda a tu maestro.",
+              "say": true,
+              "alts": [
+                "{who} toma tu {thing} sin pedirlo."
+              ],
+              "slots": {
+                "who": [
+                  "Un compañero",
+                  "Tu amigo",
+                  "Un niño de tu mesa"
+                ],
+                "thing": [
+                  "borrador",
+                  "marcador",
+                  "refrigerio",
+                  "balón"
+                ]
+              }
+            },
+            {
+              "front": "Tu hermana te quita tu libro mientras lees.",
+              "back": "“Devuélvemelo, por favor. Es mío.”",
+              "act": "Si no te lo devuelve, pídele ayuda a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Le contaste a la encargada del comedor que un niño sigue pateando tu silla, pero sigue pasando.",
+              "back": "“Ya lo conté antes y sigue pasando.”",
+              "act": "Cuéntale también a otro adulto de confianza, como tu maestro o tu familia.",
+              "say": true,
+              "alts": [
+                "Le contaste a un adulto sobre {problem}, pero sigue pasando."
+              ],
+              "slots": {
+                "problem": [
+                  "un niño que patea tu silla",
+                  "unos niños que te empujan en la fila",
+                  "notas feas en tu escritorio",
+                  "un niño que te quita tu refrigerio"
+                ]
+              }
+            },
+            {
+              "front": "Un adulto te dijo: “Solo ignóralo”, pero las burlas no han parado.",
+              "back": "“Ya lo conté antes y sigue pasando.”",
+              "act": "Sigue contándoles a los adultos hasta que alguien te ayude.",
+              "say": true
+            }
           ]
         },
         {
@@ -1069,6 +1650,131 @@
             "No necesitas pruebas — los adultos de confianza están entrenados para investigar preocupaciones con cuidado.",
             "Guardar silencio sobre una preocupación real no ayuda a nadie; contarle a un adulto de confianza sí.",
             "Un adulto de confianza solo puede ayudar con una preocupación que realmente conoce."
+          ],
+          "flashcards": [
+            {
+              "front": "Un compañero tiene moretones nuevos seguido y dice que algunos días le da miedo ir a su casa.",
+              "back": "“¿Puedo hablar con usted en privado? Me preocupa alguien.”",
+              "act": "Cuéntale al consejero lo que notaste. Lo va a revisar con cuidado.",
+              "say": true,
+              "alts": [
+                "Un compañero {sign}, y ya lleva semanas así."
+              ],
+              "slots": {
+                "sign": [
+                  "parece tener miedo de ir a su casa",
+                  "tiene moretones nuevos seguido",
+                  "ya no habla con nadie",
+                  "dice que en su casa no hay suficiente comida"
+                ]
+              }
+            },
+            {
+              "front": "Una amiga ya no come en el almuerzo y se ve muy callada y sola últimamente.",
+              "back": "“¿Puedo hablar con usted en privado? Me preocupa alguien.”",
+              "act": "Busca al consejero de la escuela y cuéntale lo que notaste.",
+              "say": true
+            },
+            {
+              "front": "No sabes si algo serio le está pasando a un amigo.",
+              "back": "“No necesito pruebas para contar.”",
+              "act": "Cuéntale a un adulto de confianza lo que notaste. Esa persona lo va a revisar.",
+              "say": true,
+              "alts": [
+                "Viste {thing} y no sabes si es algo grave."
+              ],
+              "slots": {
+                "thing": [
+                  "que empujaron fuerte a un compañero en el pasillo",
+                  "un mensaje amenazante en un chat de grupo",
+                  "a un adulto gritándole a un niño y jalándolo del brazo"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice que no deberías decir nada a menos que tengas total certeza.",
+              "back": "“No necesito pruebas para contar.”",
+              "act": "Cuéntale a un adulto de confianza de todos modos. Revisar es su trabajo.",
+              "say": true
+            },
+            {
+              "front": "Una publicación dice que unos estudiantes planean pelearse con un compañero después de clases.",
+              "back": "“¿Puede ver esto? Me preocupa.”",
+              "act": "Enséñale la publicación o una captura de pantalla a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Un chat de grupo sigue {doing}."
+              ],
+              "slots": {
+                "doing": [
+                  "burlándose de un estudiante",
+                  "publicando amenazas contra un compañero",
+                  "compartiendo la dirección de alguien para asustarlo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien publicó una foto vergonzosa de un compañero para burlarse de él.",
+              "back": "“¿Puede ver esto? Me preocupa.”",
+              "act": "Enséñale la publicación o una captura de pantalla a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Le contaste a un maestro que un compañero parece no estar a salvo en su casa, pero nada ha cambiado.",
+              "back": "“Ya le conté a alguien y nada cambió. Necesito ayuda.”",
+              "act": "Cuéntale al consejero de la escuela o a otro adulto de confianza.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Le contaste {who} sobre {problem}, y sigue pasando.",
+                  "act": "Cuéntale a otro adulto de confianza. Sigue hasta que alguien te ayude."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "a un maestro",
+                  "a tu entrenador",
+                  "al chofer del autobús"
+                ],
+                "problem": [
+                  "el acoso",
+                  "las amenazas en el chat de grupo",
+                  "alguien que te quita tus cosas"
+                ]
+              }
+            },
+            {
+              "front": "Reportaste un problema en una aplicación, pero las publicaciones feas siguen apareciendo.",
+              "back": "“Ya le conté a alguien y nada cambió. Necesito ayuda.”",
+              "act": "Cuéntale a tu mamá, tu papá o al consejero, y enséñales las publicaciones.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te dice: “No debiste decir nada sin tener pruebas.”",
+              "back": "“Contar fue lo correcto.”",
+              "act": "Mantén la calma. Hiciste lo correcto al contar.",
+              "say": true,
+              "alts": [
+                "{who} te dice: “{line}”"
+              ],
+              "slots": {
+                "who": [
+                  "Un amigo",
+                  "Un compañero",
+                  "Alguien de tu chat de grupo"
+                ],
+                "line": [
+                  "No te debiste meter.",
+                  "Por tu culpa todos están en problemas."
+                ]
+              }
+            },
+            {
+              "front": "Un compañero te pone mala cara después de que le contaste a un maestro sobre las amenazas.",
+              "back": "“Contar fue lo correcto.”",
+              "act": "Recuerda por qué contaste. Cuidar a los demás es importante.",
+              "say": true
+            }
           ]
         }
       ]

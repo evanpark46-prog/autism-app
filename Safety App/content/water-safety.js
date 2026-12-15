@@ -160,6 +160,138 @@
             "This rule is the same every time, at a pool, lake, or beach.",
             "Water can be fun and safe when a grown-up is watching.",
             "Emergencies can happen to any swimmer, regardless of skill — that’s why the rule never changes."
+          ],
+          "flashcards": [
+            {
+              "front": "You want to swim in the pool, but no grown-up is watching.",
+              "back": "“Can you watch me swim?”",
+              "act": "Wait by the side until a grown-up is watching.",
+              "say": true,
+              "alts": [
+                "You are at the {place} and want to get in the water.",
+                {
+                  "front": "Your grown-up is looking at their phone, and you want to swim.",
+                  "act": "Wait until your grown-up puts the phone down and watches you."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "pool",
+                  "beach",
+                  "lake",
+                  "splash park"
+                ]
+              }
+            },
+            {
+              "front": "You are at a friend’s house with a pool, and you have your swimsuit on.",
+              "back": "“Can you watch me swim?”",
+              "act": "Ask a grown-up. Stay out until they say yes and watch you.",
+              "say": true
+            },
+            {
+              "front": "Your friend runs to the pool and says, “Let’s jump in!”",
+              "back": "“Wait! No grown-up yet.”",
+              "act": "Stay out of the water and go get a grown-up.",
+              "say": true,
+              "alts": [
+                "Your {who} wants to jump into the {water} right now.",
+                "Your friend says, “Nobody is looking. Let’s swim!”"
+              ],
+              "slots": {
+                "who": [
+                  "friend",
+                  "cousin",
+                  "brother",
+                  "sister"
+                ],
+                "water": [
+                  "pool",
+                  "lake",
+                  "pond"
+                ]
+              }
+            },
+            {
+              "front": "Your friend sits at the edge of the pool and puts their feet in.",
+              "back": "“Wait! No grown-up yet.”",
+              "act": "Move back from the edge and call a grown-up.",
+              "say": true
+            },
+            {
+              "front": "You get on a boat with your family.",
+              "back": "“Life jacket first!”",
+              "act": "Put on your life jacket and have a grown-up click it.",
+              "say": true,
+              "alts": [
+                "You are going to {activity}.",
+                "Your grown-up says, “Time to go in the lake!”"
+              ],
+              "slots": {
+                "activity": [
+                  "ride in a canoe",
+                  "play at the lake",
+                  "swim at the beach",
+                  "go fishing on the dock"
+                ]
+              }
+            },
+            {
+              "front": "You are still learning to swim, and you want to go in the big pool.",
+              "back": "“Life jacket first!”",
+              "act": "Put on your life jacket and have a grown-up check it.",
+              "say": true
+            },
+            {
+              "front": "You want to get to the slide fast, but the ground by the pool is wet.",
+              "back": "“Walking feet by the pool.”",
+              "act": "Walk slowly on the wet ground.",
+              "say": true,
+              "alts": [
+                "You see {thing} on the other side of the pool.",
+                {
+                  "front": "Your friend starts running around the pool.",
+                  "act": "Keep walking, and tell a grown-up if your friend keeps running."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "your towel",
+                  "your snack",
+                  "your friend",
+                  "the ice cream cart"
+                ]
+              }
+            },
+            {
+              "front": "The lifeguard blows the whistle for break. You want to get your towel fast.",
+              "back": "“Walking feet by the pool.”",
+              "act": "Walk slowly to your towel.",
+              "say": true
+            },
+            {
+              "front": "Your friend in the pool can’t touch the bottom and looks scared.",
+              "back": "“Help! Come quick!”",
+              "act": "Yell for a grown-up. Don’t jump in.",
+              "say": true,
+              "alts": [
+                "You see {who} splashing and trying to keep their head up in the water.",
+                "Your little brother falls into the pool."
+              ],
+              "slots": {
+                "who": [
+                  "a kid",
+                  "your friend",
+                  "your cousin"
+                ]
+              }
+            },
+            {
+              "front": "A kid at the lake is far from shore and calling for help.",
+              "back": "“Help! Come quick!”",
+              "act": "Yell for a lifeguard or grown-up. Stay out of the water.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +446,142 @@
             "It might feel like less space, but it’s the safer space.",
             "Always follow lifeguard instructions and posted water safety signs.",
             "The buoy-marked area is where help can actually reach you quickly."
+          ],
+          "flashcards": [
+            {
+              "front": "At the lake, your friends want to swim past the buoys.",
+              "back": "“I’ll stay inside the buoys.”",
+              "act": "Stay where the lifeguard can see you.",
+              "say": true,
+              "alts": [
+                "Your friend says, “Let’s swim out to the {spot}!”",
+                "You float on a tube, and the wind pushes you toward the rope line."
+              ],
+              "slots": {
+                "spot": [
+                  "big rock",
+                  "boats",
+                  "deep water",
+                  "far dock"
+                ]
+              }
+            },
+            {
+              "front": "The water past the buoys looks calm and empty.",
+              "back": "“I’ll stay inside the buoys.”",
+              "act": "Stay inside the marked area where the lifeguard is watching.",
+              "say": true
+            },
+            {
+              "front": "You are at the lake with a friend, and you each want to swim different ways.",
+              "back": "“Let’s stay together, buddy.”",
+              "act": "Swim near your buddy and check on each other.",
+              "say": true,
+              "alts": [
+                "At {place}, your swim buddy starts to swim far away from you.",
+                "Your buddy wants to go to the deep end while you stay in the shallow end."
+              ],
+              "slots": {
+                "place": [
+                  "camp",
+                  "the beach",
+                  "the pool party",
+                  "the lake"
+                ]
+              }
+            },
+            {
+              "front": "The lifeguard calls, “Buddy check!” and you can’t see your buddy.",
+              "back": "“Let’s stay together, buddy.”",
+              "act": "Tell the lifeguard right away, then hold hands when you find your buddy.",
+              "say": true
+            },
+            {
+              "front": "Your friend is struggling in the deep end and can’t swim to the side.",
+              "back": "“Reach or throw, don’t go!”",
+              "act": "Yell for a lifeguard and throw something that floats.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A kid near the dock is splashing and can’t get to the ladder.",
+                  "act": "Lie down on the dock and reach out a pole or noodle. Yell for help."
+                },
+                "You see {who} struggling in the water at the {place}."
+              ],
+              "slots": {
+                "who": [
+                  "a kid",
+                  "your cousin",
+                  "your friend"
+                ],
+                "place": [
+                  "lake",
+                  "pool",
+                  "beach"
+                ]
+              }
+            },
+            {
+              "front": "Your dog jumps into the lake and is having trouble getting back.",
+              "back": "“Reach or throw, don’t go!”",
+              "act": "Stay on shore. Call a grown-up and throw something that floats.",
+              "say": true
+            },
+            {
+              "front": "You want to jump into a pool, but you don’t know how deep it is.",
+              "back": "“Feet first. I don’t know how deep it is.”",
+              "act": "Get in feet first, or ask a grown-up how deep it is.",
+              "say": true,
+              "alts": [
+                "You are at a {place} for the first time and want to jump in.",
+                "Your friend says, “Dive in headfirst!” but there is no depth sign."
+              ],
+              "slots": {
+                "place": [
+                  "lake",
+                  "river",
+                  "hotel pool",
+                  "pond"
+                ]
+              }
+            },
+            {
+              "front": "The water is too cloudy to see the bottom.",
+              "back": "“Feet first. I don’t know how deep it is.”",
+              "act": "Go in slowly, feet first, with a grown-up watching.",
+              "say": true
+            },
+            {
+              "front": "You have been swimming a long time and your arms feel tired.",
+              "back": "“I’m getting out of the water now.”",
+              "act": "Swim to the side and rest out of the water.",
+              "say": true,
+              "alts": [
+                "You feel {feeling} while you swim.",
+                {
+                  "front": "You hear thunder while you are swimming.",
+                  "act": "Get out right away and go inside."
+                },
+                {
+                  "front": "The lifeguard blows the whistle and points to the shore.",
+                  "act": "Get out and listen to the lifeguard."
+                }
+              ],
+              "slots": {
+                "feeling": [
+                  "very cold",
+                  "shivery",
+                  "dizzy",
+                  "very tired"
+                ]
+              }
+            },
+            {
+              "front": "Your lips are turning blue and you can’t stop shaking.",
+              "back": "“I’m getting out of the water now.”",
+              "act": "Get out, wrap up in a towel, and tell a grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -485,6 +753,137 @@
             "Call and wave for help, especially from a lifeguard, right away.",
             "Fighting straight against a strong current can tire you out fast — it’s not the most effective response.",
             "Staying calm preserves the energy and clear thinking you need to respond effectively."
+          ],
+          "flashcards": [
+            {
+              "front": "Swimming in a lake, you feel a strong current pulling you away from shore.",
+              "back": "“Help! I’m caught in a current!”",
+              "act": "Stay calm, wave one arm, and keep calling while you float.",
+              "say": true,
+              "alts": [
+                "At the {place}, the water starts pulling you away from shore.",
+                {
+                  "front": "Swimming in a river, you feel the water pulling you downstream fast.",
+                  "act": "Float on your back with your feet pointing downstream, and wave and call for help."
+                },
+                "You are farther from shore than you thought, and you can’t swim back."
+              ],
+              "slots": {
+                "place": [
+                  "beach",
+                  "lake",
+                  "ocean"
+                ]
+              }
+            },
+            {
+              "front": "You feel the water dragging you out, and you are starting to feel tired.",
+              "back": "“Help! I’m caught in a current!”",
+              "act": "Float on your back to rest, wave, and keep calling.",
+              "say": true
+            },
+            {
+              "front": "You are being pulled out from the beach. You want to swim straight back.",
+              "back": "“Stay calm. Swim parallel to shore.”",
+              "act": "Swim sideways along the beach until the pull stops, then head in.",
+              "say": true,
+              "alts": [
+                "You notice a strong pull while swimming {where}.",
+                {
+                  "front": "Your friend is caught in a current and is swimming hard straight at the shore.",
+                  "act": "Yell it to your friend from the shore, and call a lifeguard."
+                }
+              ],
+              "slots": {
+                "where": [
+                  "near a pier",
+                  "between two sandbars",
+                  "at a beach with no lifeguard",
+                  "in choppy water"
+                ]
+              }
+            },
+            {
+              "front": "You start to panic in a rip current.",
+              "back": "“Stay calm. Swim parallel to shore.”",
+              "act": "Take slow breaths, float if you need to, then swim sideways.",
+              "say": true
+            },
+            {
+              "front": "Your friend is panicking in deep water, and you want to swim out to them.",
+              "back": "“Don’t go in. Throw them something!”",
+              "act": "Throw a float or cooler, and yell for a lifeguard or call 911.",
+              "say": true,
+              "alts": [
+                "A {who} falls off the {place} and is struggling.",
+                "Someone is struggling in the river, and your friends want to jump in."
+              ],
+              "slots": {
+                "who": [
+                  "kid",
+                  "teen",
+                  "friend"
+                ],
+                "place": [
+                  "dock",
+                  "boat",
+                  "pier"
+                ]
+              }
+            },
+            {
+              "front": "Someone at the pool party is struggling, and no lifeguard is there.",
+              "back": "“Don’t go in. Throw them something!”",
+              "act": "Throw a float or reach with a pole. Have someone call 911.",
+              "say": true
+            },
+            {
+              "front": "Your friends invite you to go kayaking on the lake.",
+              "back": "“I’m wearing a life jacket.”",
+              "act": "Put it on and buckle every strap before you go.",
+              "say": true,
+              "alts": [
+                "You are going {activity} with friends.",
+                "A friend says, “Life jackets are for little kids.”"
+              ],
+              "slots": {
+                "activity": [
+                  "tubing",
+                  "paddleboarding",
+                  "fishing on a boat",
+                  "canoeing on the river"
+                ]
+              }
+            },
+            {
+              "front": "The life jackets are in a pile on the boat, and everyone else left theirs off.",
+              "back": "“I’m wearing a life jacket.”",
+              "act": "Pick one that fits snug and buckle it.",
+              "say": true
+            },
+            {
+              "front": "You want to swim at the apartment pool, but no one else is there.",
+              "back": "“I don’t swim alone. Who’s coming?”",
+              "act": "Wait for a buddy or a lifeguard before you get in.",
+              "say": true,
+              "alts": [
+                "A sign at the {place} says “No lifeguard on duty.”",
+                "Your friends leave the lake, and you want to swim a little longer."
+              ],
+              "slots": {
+                "place": [
+                  "beach",
+                  "pool",
+                  "lake"
+                ]
+              }
+            },
+            {
+              "front": "It’s late at night, and a friend says you should go swim in the lake alone.",
+              "back": "“I don’t swim alone. Who’s coming?”",
+              "act": "Stay out of the water until a buddy and an adult can be there.",
+              "say": true
+            }
           ]
         }
       ]
@@ -708,6 +1107,138 @@
             "Esta regla es la misma siempre, en una piscina, lago, o playa.",
             "El agua puede ser divertida y segura cuando un adulto está mirando.",
             "Las emergencias le pueden pasar a cualquier nadador, sin importar su habilidad — por eso la regla nunca cambia."
+          ],
+          "flashcards": [
+            {
+              "front": "Quieres nadar en la piscina, pero ningún adulto te está mirando.",
+              "back": "“¿Me miras mientras nado?”",
+              "act": "Espera en la orilla hasta que un adulto te esté mirando.",
+              "say": true,
+              "alts": [
+                "Estás en {place} y quieres meterte al agua.",
+                {
+                  "front": "Tu mamá está mirando su teléfono, y tú quieres nadar.",
+                  "act": "Espera a que deje el teléfono y te mire."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "la piscina",
+                  "la playa",
+                  "el lago",
+                  "el parque de agua"
+                ]
+              }
+            },
+            {
+              "front": "Estás en la casa de un amigo que tiene piscina, y ya tienes puesto tu traje de baño.",
+              "back": "“¿Me miras mientras nado?”",
+              "act": "Pregúntale a un adulto. No te metas hasta que diga que sí y te mire.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo corre a la piscina y dice: “¡Vamos a brincar!”",
+              "back": "“¡Espera! No hay un adulto.”",
+              "act": "No te metas al agua y ve a buscar a un adulto.",
+              "say": true,
+              "alts": [
+                "{who} quiere brincar {water} ahora mismo.",
+                "Tu amigo dice: “Nadie nos ve. ¡Vamos a nadar!”"
+              ],
+              "slots": {
+                "who": [
+                  "Tu amigo",
+                  "Tu primo",
+                  "Tu hermano",
+                  "Tu hermana"
+                ],
+                "water": [
+                  "a la piscina",
+                  "al lago",
+                  "al estanque"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo se sienta en la orilla de la piscina y mete los pies.",
+              "back": "“¡Espera! No hay un adulto.”",
+              "act": "Aléjate de la orilla y llama a un adulto.",
+              "say": true
+            },
+            {
+              "front": "Te subes a un bote con tu familia.",
+              "back": "“¡Primero el chaleco salvavidas!”",
+              "act": "Ponte el chaleco salvavidas y pídele a un adulto que lo abroche.",
+              "say": true,
+              "alts": [
+                "Vas a {activity}.",
+                "Tu papá dice: “¡Hora de meternos al lago!”"
+              ],
+              "slots": {
+                "activity": [
+                  "pasear en canoa",
+                  "jugar en el lago",
+                  "nadar en la playa",
+                  "pescar en el muelle"
+                ]
+              }
+            },
+            {
+              "front": "Todavía estás aprendiendo a nadar, y quieres meterte a la piscina grande.",
+              "back": "“¡Primero el chaleco salvavidas!”",
+              "act": "Ponte el chaleco salvavidas y pídele a un adulto que lo revise.",
+              "say": true
+            },
+            {
+              "front": "Quieres llegar rápido al tobogán, pero el piso junto a la piscina está mojado.",
+              "back": "“En la piscina, camino despacio.”",
+              "act": "Camina despacio sobre el piso mojado.",
+              "say": true,
+              "alts": [
+                "Ves {thing} al otro lado de la piscina.",
+                {
+                  "front": "Tu amigo empieza a correr alrededor de la piscina.",
+                  "act": "Sigue caminando, y avísale a un adulto si tu amigo sigue corriendo."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "tu toalla",
+                  "tu merienda",
+                  "a tu amigo",
+                  "el carrito de helados"
+                ]
+              }
+            },
+            {
+              "front": "El salvavidas toca el silbato para descansar. Quieres ir rápido por tu toalla.",
+              "back": "“En la piscina, camino despacio.”",
+              "act": "Camina despacio hasta tu toalla.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo en la piscina no alcanza el fondo y se ve asustado.",
+              "back": "“¡Ayuda! ¡Vengan rápido!”",
+              "act": "Grita para llamar a un adulto. No te metas.",
+              "say": true,
+              "alts": [
+                "Ves a {who} chapoteando y tratando de mantener la cabeza fuera del agua.",
+                "Tu hermanito se cae a la piscina."
+              ],
+              "slots": {
+                "who": [
+                  "un niño",
+                  "tu amigo",
+                  "tu prima"
+                ]
+              }
+            },
+            {
+              "front": "Un niño en el lago está lejos de la orilla y pide ayuda.",
+              "back": "“¡Ayuda! ¡Vengan rápido!”",
+              "act": "Grita para llamar a un salvavidas o a un adulto. No te metas al agua.",
+              "say": true
+            }
           ]
         },
         {
@@ -862,6 +1393,142 @@
             "Puede parecer que hay menos espacio, pero es el espacio más seguro.",
             "Siempre sigue las instrucciones del salvavidas y las señales de seguridad en el agua.",
             "El área marcada con boyas es donde la ayuda realmente puede alcanzarte rápidamente."
+          ],
+          "flashcards": [
+            {
+              "front": "En el lago, tus amigos quieren nadar más allá de las boyas.",
+              "back": "“Me quedo dentro de las boyas.”",
+              "act": "Quédate donde el salvavidas te pueda ver.",
+              "say": true,
+              "alts": [
+                "Tu amigo dice: “¡Vamos a nadar hasta {spot}!”",
+                "Vas flotando en una llanta, y el viento te empuja hacia la cuerda de las boyas."
+              ],
+              "slots": {
+                "spot": [
+                  "la roca grande",
+                  "los botes",
+                  "la parte honda",
+                  "el muelle de allá"
+                ]
+              }
+            },
+            {
+              "front": "El agua más allá de las boyas se ve tranquila y vacía.",
+              "back": "“Me quedo dentro de las boyas.”",
+              "act": "Quédate dentro del área marcada, donde el salvavidas está vigilando.",
+              "say": true
+            },
+            {
+              "front": "Estás en el lago con un amigo, y cada uno quiere nadar hacia un lado diferente.",
+              "back": "“No nos separemos, ¿sí?”",
+              "act": "Naden cerca uno del otro y fíjense cómo está el otro.",
+              "say": true,
+              "alts": [
+                "En {place}, tu compañero de natación empieza a nadar lejos de ti.",
+                "Tu compañero quiere ir a la parte honda mientras tú te quedas en la parte baja."
+              ],
+              "slots": {
+                "place": [
+                  "el campamento",
+                  "la playa",
+                  "la fiesta en la piscina",
+                  "el lago"
+                ]
+              }
+            },
+            {
+              "front": "El salvavidas grita: “¡Revisen a su compañero!” y no ves al tuyo.",
+              "back": "“No nos separemos, ¿sí?”",
+              "act": "Avísale al salvavidas de inmediato, y cuando encuentres a tu compañero, tómense de la mano.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo tiene problemas en la parte honda y no puede nadar a la orilla.",
+              "back": "“¡Alcanza o lanza, pero no entres!”",
+              "act": "Grita para llamar al salvavidas y lánzale algo que flote.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un niño cerca del muelle está chapoteando y no llega a la escalera.",
+                  "act": "Acuéstate en el muelle y extiéndele un palo o un fideo de piscina. Grita pidiendo ayuda."
+                },
+                "En {place}, ves a {who} con problemas en el agua."
+              ],
+              "slots": {
+                "who": [
+                  "un niño",
+                  "tu primo",
+                  "tu amiga"
+                ],
+                "place": [
+                  "el lago",
+                  "la piscina",
+                  "la playa"
+                ]
+              }
+            },
+            {
+              "front": "Tu perro brinca al lago y le cuesta trabajo regresar.",
+              "back": "“¡Alcanza o lanza, pero no entres!”",
+              "act": "Quédate en la orilla. Llama a un adulto y lánzale algo que flote.",
+              "say": true
+            },
+            {
+              "front": "Quieres brincar a una piscina, pero no sabes qué tan honda es.",
+              "back": "“Entro con los pies. No sé qué tan hondo está.”",
+              "act": "Entra con los pies primero, o pregúntale a un adulto qué tan honda está el agua.",
+              "say": true,
+              "alts": [
+                "Estás en {place} por primera vez y quieres brincar.",
+                "Tu amigo dice: “¡Échate de clavado!”, pero no hay ningún letrero de profundidad."
+              ],
+              "slots": {
+                "place": [
+                  "un lago",
+                  "un río",
+                  "la piscina del hotel",
+                  "un estanque"
+                ]
+              }
+            },
+            {
+              "front": "El agua está tan turbia que no se ve el fondo.",
+              "back": "“Entro con los pies. No sé qué tan hondo está.”",
+              "act": "Entra despacio, con los pies primero, y con un adulto mirando.",
+              "say": true
+            },
+            {
+              "front": "Llevas mucho tiempo nadando y sientes los brazos cansados.",
+              "back": "“Ya me voy a salir del agua.”",
+              "act": "Nada hasta la orilla y descansa fuera del agua.",
+              "say": true,
+              "alts": [
+                "Mientras nadas, sientes {feeling}.",
+                {
+                  "front": "Oyes un trueno mientras estás nadando.",
+                  "act": "Sal de inmediato y entra a un edificio."
+                },
+                {
+                  "front": "El salvavidas toca el silbato y señala hacia la orilla.",
+                  "act": "Sal del agua y hazle caso al salvavidas."
+                }
+              ],
+              "slots": {
+                "feeling": [
+                  "mucho frío",
+                  "escalofríos",
+                  "mareo",
+                  "mucho cansancio"
+                ]
+              }
+            },
+            {
+              "front": "Se te están poniendo los labios morados y no puedes dejar de temblar.",
+              "back": "“Ya me voy a salir del agua.”",
+              "act": "Sal, envuélvete en una toalla y avísale a un adulto.",
+              "say": true
+            }
           ]
         },
         {
@@ -1033,6 +1700,137 @@
             "Pide ayuda y haz señas de inmediato, especialmente a un salvavidas.",
             "Luchar directamente contra una corriente fuerte puede cansarte rápido — no es la respuesta más efectiva.",
             "Mantener la calma conserva la energía y el pensamiento claro que necesitas para responder de forma efectiva."
+          ],
+          "flashcards": [
+            {
+              "front": "Mientras nadas en un lago, sientes una corriente fuerte que te aleja de la orilla.",
+              "back": "“¡Ayuda! ¡Me está llevando la corriente!”",
+              "act": "Mantén la calma, mueve un brazo en el aire y sigue pidiendo ayuda mientras flotas.",
+              "say": true,
+              "alts": [
+                "En {place}, el agua empieza a jalarte lejos de la orilla.",
+                {
+                  "front": "Mientras nadas en un río, sientes que el agua te jala río abajo muy rápido.",
+                  "act": "Flota boca arriba con los pies apuntando río abajo, y mueve el brazo y pide ayuda."
+                },
+                "Estás más lejos de la orilla de lo que pensabas, y no puedes regresar nadando."
+              ],
+              "slots": {
+                "place": [
+                  "la playa",
+                  "el lago",
+                  "el mar"
+                ]
+              }
+            },
+            {
+              "front": "Sientes que el agua te arrastra hacia adentro, y te estás empezando a cansar.",
+              "back": "“¡Ayuda! ¡Me está llevando la corriente!”",
+              "act": "Flota boca arriba para descansar, mueve el brazo y sigue pidiendo ayuda.",
+              "say": true
+            },
+            {
+              "front": "La corriente te está alejando de la playa. Quieres nadar derecho de regreso.",
+              "back": "“Calma. Nada paralelo a la orilla.”",
+              "act": "Nada de lado, a lo largo de la playa, hasta que deje de jalarte. Luego nada hacia la orilla.",
+              "say": true,
+              "alts": [
+                "Sientes un jalón fuerte mientras nadas {where}.",
+                {
+                  "front": "Tu amigo está atrapado en una corriente y nada con fuerza directo hacia la orilla.",
+                  "act": "Grítale a tu amigo desde la orilla que nade paralelo, y llama a un salvavidas."
+                }
+              ],
+              "slots": {
+                "where": [
+                  "cerca de un muelle",
+                  "entre dos bancos de arena",
+                  "en una playa sin salvavidas",
+                  "en agua con muchas olas"
+                ]
+              }
+            },
+            {
+              "front": "Empiezas a sentir pánico en una corriente de resaca.",
+              "back": "“Calma. Nada paralelo a la orilla.”",
+              "act": "Respira despacio, flota si lo necesitas y luego nada de lado.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo tiene pánico en el agua honda, y tú quieres nadar hasta donde está.",
+              "back": "“No te metas. ¡Lánzale algo!”",
+              "act": "Lánzale algo que flote, como una hielera, y llama al salvavidas o al 911.",
+              "say": true,
+              "alts": [
+                "{who} se cae {place} y tiene problemas para mantenerse a flote.",
+                "Alguien tiene problemas en el río, y tus amigos quieren meterse a sacarlo."
+              ],
+              "slots": {
+                "who": [
+                  "Un niño",
+                  "Un adolescente",
+                  "Un amigo"
+                ],
+                "place": [
+                  "del muelle",
+                  "del bote",
+                  "del embarcadero"
+                ]
+              }
+            },
+            {
+              "front": "Alguien en la fiesta de la piscina tiene problemas en el agua, y no hay salvavidas.",
+              "back": "“No te metas. ¡Lánzale algo!”",
+              "act": "Lánzale algo que flote o extiéndele un palo. Que alguien llame al 911.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos te invitan a pasear en kayak en el lago.",
+              "back": "“Yo me pongo el chaleco salvavidas.”",
+              "act": "Póntelo y abrocha todas las correas antes de salir.",
+              "say": true,
+              "alts": [
+                "Vas a {activity} con tus amigos.",
+                "Un amigo dice: “Los chalecos salvavidas son para niños chiquitos.”"
+              ],
+              "slots": {
+                "activity": [
+                  "flotar en llantas por el río",
+                  "andar en tabla de remo",
+                  "pescar en un bote",
+                  "pasear en canoa por el río"
+                ]
+              }
+            },
+            {
+              "front": "Los chalecos salvavidas están amontonados en el bote, y nadie más se puso el suyo.",
+              "back": "“Yo me pongo el chaleco salvavidas.”",
+              "act": "Escoge uno que te quede ajustado y abróchalo.",
+              "say": true
+            },
+            {
+              "front": "Quieres nadar en la piscina de los departamentos, pero no hay nadie más.",
+              "back": "“Yo no nado sin compañía. ¿Quién viene?”",
+              "act": "Espera a un compañero o a un salvavidas antes de meterte.",
+              "say": true,
+              "alts": [
+                "Un letrero en {place} dice: “No hay salvavidas de turno.”",
+                "Tus amigos se van del lago, y tú quieres nadar un rato más."
+              ],
+              "slots": {
+                "place": [
+                  "la playa",
+                  "la piscina",
+                  "el lago"
+                ]
+              }
+            },
+            {
+              "front": "Es muy tarde en la noche, y un amigo te dice que vayas a nadar al lago sin nadie más.",
+              "back": "“Yo no nado sin compañía. ¿Quién viene?”",
+              "act": "No te metas al agua hasta que haya un compañero y un adulto contigo.",
+              "say": true
+            }
           ]
         }
       ]

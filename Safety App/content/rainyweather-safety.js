@@ -170,6 +170,137 @@
             "Wait 30 minutes after the last thunder before going back outside.",
             "Watching a storm from inside, through a window, is a safe way to see it.",
             "Seeing lightning, even without hearing thunder yet, is also a reason to go inside."
+          ],
+          "flashcards": [
+            {
+              "front": "You are playing outside and hear thunder.",
+              "back": "“When thunder roars, go indoors!”",
+              "act": "Go inside with your grown-up right away.",
+              "say": true,
+              "alts": [
+                "You are at the {place} and hear thunder.",
+                "You see a flash of lightning in the sky while you play outside."
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "playground",
+                  "pool",
+                  "beach",
+                  "soccer field"
+                ]
+              }
+            },
+            {
+              "front": "Dark clouds come, and you hear a loud rumble in the sky.",
+              "back": "“When thunder roars, go indoors!”",
+              "act": "Go inside right away and stay away from windows.",
+              "say": true
+            },
+            {
+              "front": "It starts to storm. Your friend says, “Let’s hide under the big tree!”",
+              "back": "“Not under a tree!”",
+              "act": "Go inside a building or a car with your grown-up.",
+              "say": true,
+              "alts": [
+                "There is thunder at the {place}. Your {who} runs to stand under a tall tree.",
+                "Your friend wants to wait out the storm under a tall tree."
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "playground",
+                  "campground"
+                ],
+                "who": [
+                  "friend",
+                  "cousin",
+                  "brother",
+                  "sister"
+                ]
+              }
+            },
+            {
+              "front": "It’s raining hard with thunder, and the only shade nearby is a tall tree.",
+              "back": "“Not under a tree!”",
+              "act": "Go inside a building or a car instead.",
+              "say": true
+            },
+            {
+              "front": "The sidewalk is wet from the rain.",
+              "back": "“Slow feet. It’s slippery.”",
+              "act": "Walk slowly with small steps.",
+              "say": true,
+              "alts": [
+                "The {place} is wet from the rain.",
+                {
+                  "front": "The slide at the playground is wet after the rain.",
+                  "act": "Wait until it’s dry, or ask your grown-up to wipe it."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "floor by the door",
+                  "school hallway",
+                  "driveway",
+                  "parking lot"
+                ]
+              }
+            },
+            {
+              "front": "You step off the bus, and the ground is covered with puddles.",
+              "back": "“Slow feet. It’s slippery.”",
+              "act": "Walk slowly and go around the puddles.",
+              "say": true
+            },
+            {
+              "front": "You look outside. It’s raining, and it’s time to go to school.",
+              "back": "“I need my raincoat.”",
+              "act": "Put on your raincoat and rain boots.",
+              "say": true,
+              "alts": [
+                "It’s raining, and you are going to the {place}.",
+                "Your grown-up says, “It’s raining. Let’s go to the car.”"
+              ],
+              "slots": {
+                "place": [
+                  "store",
+                  "bus stop",
+                  "library",
+                  "doctor"
+                ]
+              }
+            },
+            {
+              "front": "You hear rain on the roof, and you want to go outside to play.",
+              "back": "“I need my raincoat.”",
+              "act": "Put on your raincoat and boots. Only play outside if there is no thunder.",
+              "say": true
+            },
+            {
+              "front": "The thunder is very loud at night, and you feel scared.",
+              "back": "“I’m scared of the storm.”",
+              "act": "Go to your grown-up. You are safe inside.",
+              "say": true,
+              "alts": [
+                "{thing} during the storm, and you feel scared.",
+                "The storm is so loud you can’t fall asleep."
+              ],
+              "slots": {
+                "thing": [
+                  "The lights flicker",
+                  "The wind howls",
+                  "The rain is very loud",
+                  "The windows rattle"
+                ]
+              }
+            },
+            {
+              "front": "A big flash of lightning lights up your room.",
+              "back": "“I’m scared of the storm.”",
+              "act": "Tell your grown-up. Stay inside, away from the window.",
+              "say": true
+            }
           ]
         },
         {
@@ -334,6 +465,128 @@
             "Be extra careful near streets — drivers have a harder time seeing in the rain.",
             "It’s okay to get a little wet if it means getting home safely.",
             "Running on wet sidewalks increases the chance of slipping and falling."
+          ],
+          "flashcards": [
+            {
+              "front": "You are walking home from a friend’s house, and the sidewalk is wet and slippery.",
+              "back": "“I’ll walk, not run, on wet ground.”",
+              "act": "Walk carefully and watch for slippery spots.",
+              "say": true,
+              "alts": [
+                "It starts raining hard, and you want to run to the {place}.",
+                "Your friend says, “Race you home in the rain!”"
+              ],
+              "slots": {
+                "place": [
+                  "bus",
+                  "car",
+                  "front door",
+                  "school door"
+                ]
+              }
+            },
+            {
+              "front": "The steps outside school are wet from the rain.",
+              "back": "“I’ll walk, not run, on wet ground.”",
+              "act": "Hold the railing and walk down one step at a time.",
+              "say": true
+            },
+            {
+              "front": "You need to cross the street on a gray, rainy day.",
+              "back": "“Rain makes it hard for drivers to see me.”",
+              "act": "Wear something bright, and wait until cars have stopped before you cross.",
+              "say": true,
+              "alts": [
+                "You are walking {road} in the rain.",
+                "Your friend wants to dash across the street in the rain to get out of it faster."
+              ],
+              "slots": {
+                "road": [
+                  "along a busy street",
+                  "on a road with no sidewalk",
+                  "through the parking lot",
+                  "up the school driveway"
+                ]
+              }
+            },
+            {
+              "front": "It’s raining hard, and the car windshields are foggy.",
+              "back": "“Rain makes it hard for drivers to see me.”",
+              "act": "Stay on the sidewalk and make sure drivers see you before you cross.",
+              "say": true
+            },
+            {
+              "front": "On your walk home, a big puddle covers the whole sidewalk.",
+              "back": "“Too deep. I’ll go around.”",
+              "act": "Go around it or take another way.",
+              "say": true,
+              "alts": [
+                "{water} after the storm.",
+                "Your friend wants to splash through a deep puddle by the storm drain."
+              ],
+              "slots": {
+                "water": [
+                  "Water covers the path in the park",
+                  "Rainwater fills the low spot on your street",
+                  "The bike path is under water",
+                  "Water covers the sidewalk by the creek"
+                ]
+              }
+            },
+            {
+              "front": "You can’t see the bottom of a muddy puddle on the path.",
+              "back": "“Too deep. I’ll go around.”",
+              "act": "Go around it. You can’t tell how deep it is.",
+              "say": true
+            },
+            {
+              "front": "You are at soccer practice and hear thunder.",
+              "back": "“Thunder means lightning. Let’s go in.”",
+              "act": "Go inside a building or a hard-top car and wait.",
+              "say": true,
+              "alts": [
+                "You are {activity} when you hear thunder far away.",
+                "Your friend says, “It’s just a little thunder. Let’s finish the game!”"
+              ],
+              "slots": {
+                "activity": [
+                  "swimming at the pool",
+                  "riding bikes",
+                  "playing at the park",
+                  "walking the dog"
+                ]
+              }
+            },
+            {
+              "front": "The sky is getting dark, and you see lightning far away.",
+              "back": "“Thunder means lightning. Let’s go in.”",
+              "act": "Go inside now. Don’t wait for it to get closer.",
+              "say": true
+            },
+            {
+              "front": "After the storm, the creek near your house is full of fast, muddy water.",
+              "back": "“Stay back from the fast water.”",
+              "act": "Keep far from the edge and tell a grown-up.",
+              "say": true,
+              "alts": [
+                "Your friend wants to {plan} after the rain.",
+                "Water is rushing into the storm drain at the end of your street."
+              ],
+              "slots": {
+                "plan": [
+                  "throw sticks in the creek",
+                  "look over the edge of the ditch",
+                  "float a toy boat in the rushing water",
+                  "walk along the river bank"
+                ]
+              }
+            },
+            {
+              "front": "The ditch by the road is full of rushing water.",
+              "back": "“Stay back from the fast water.”",
+              "act": "Walk on the far side of the path, away from the water.",
+              "say": true
+            }
           ]
         },
         {
@@ -506,6 +759,128 @@
             "Floodwater can be deeper, faster, or more dangerous than it looks — never go check it yourself.",
             "Stay updated on warnings until a trusted adult says it’s safe.",
             "Even after a warning lifts, wait for a trusted adult to confirm it’s truly safe."
+          ],
+          "flashcards": [
+            {
+              "front": "You are walking home, and water is covering the road ahead.",
+              "back": "“Turn around, don’t drown.”",
+              "act": "Turn back and find another way. Never walk or ride through flood water.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A friend is driving you home and wants to drive through {water}.",
+                  "act": "Ask them to turn around and find another road."
+                },
+                "You are riding your bike, and {water} is blocking the path."
+              ],
+              "slots": {
+                "water": [
+                  "a flooded underpass",
+                  "water covering the road",
+                  "a flooded low bridge"
+                ]
+              }
+            },
+            {
+              "front": "A friend says, “The water on the road is only a few inches. Let’s walk through it.”",
+              "back": "“Turn around, don’t drown.”",
+              "act": "Find another way. Moving water can knock you down, and it can be deeper than it looks.",
+              "say": true
+            },
+            {
+              "front": "A weather alert on your phone says there is a flood warning for your area.",
+              "back": "“There’s a flood warning. Did you see it?”",
+              "act": "Show an adult the alert, and stay away from the water.",
+              "say": true,
+              "alts": [
+                "The TV news says there is a flood warning, and {sign}.",
+                "You are home with your older cousin when a flood warning alarm sounds on both your phones."
+              ],
+              "slots": {
+                "sign": [
+                  "water is pooling by the front door",
+                  "the street outside is filling with water",
+                  "water is coming into the basement"
+                ]
+              }
+            },
+            {
+              "front": "You hear a weather alarm on the radio while your parent is busy in another room.",
+              "back": "“There’s a flood warning. Did you see it?”",
+              "act": "Go tell your parent right away and listen to the plan together.",
+              "say": true
+            },
+            {
+              "front": "The rain stops, and your friends want to go right back into the pool.",
+              "back": "“Let’s wait 30 minutes after the thunder.”",
+              "act": "Stay inside until 30 minutes pass with no thunder.",
+              "say": true,
+              "alts": [
+                "The storm moves on, and your friends want to {plan} right away.",
+                "The sun comes out, but you just heard thunder a few minutes ago."
+              ],
+              "slots": {
+                "plan": [
+                  "finish the soccer game",
+                  "go back to the lake",
+                  "go hiking",
+                  "get back on the bikes"
+                ]
+              }
+            },
+            {
+              "front": "Your coach is about to restart practice, but you heard thunder five minutes ago.",
+              "back": "“Let’s wait 30 minutes after the thunder.”",
+              "act": "Tell the coach. Stay inside until 30 minutes pass with no thunder.",
+              "say": true
+            },
+            {
+              "front": "After the storm, you see a power line lying on the sidewalk.",
+              "back": "“Power line down! Stay back!”",
+              "act": "Stay far away and tell an adult to call 911.",
+              "say": true,
+              "alts": [
+                "After the storm, a power line is {where}.",
+                "Your friend wants to walk closer to look at a fallen wire."
+              ],
+              "slots": {
+                "where": [
+                  "hanging low over the street",
+                  "touching a puddle",
+                  "lying across a fence",
+                  "tangled in a fallen tree"
+                ]
+              }
+            },
+            {
+              "front": "A tree fell in the storm and pulled a wire down into your yard.",
+              "back": "“Power line down! Stay back!”",
+              "act": "Stay inside or far away, and have an adult call 911.",
+              "say": true
+            },
+            {
+              "front": "The flood warning is lifted, and your friend wants to check out the flooded yard.",
+              "back": "“I’ll wait until an adult says it’s safe.”",
+              "act": "Stay inside and away from the water until an adult checks.",
+              "say": true,
+              "alts": [
+                "After the storm, {thing}.",
+                "The rain stopped, and a friend texts, “Come see how high the river is!”"
+              ],
+              "slots": {
+                "thing": [
+                  "there is water in the basement",
+                  "the garage floor is flooded",
+                  "the back yard is full of standing water"
+                ]
+              }
+            },
+            {
+              "front": "The power is back on after the storm, but there is still water on the floor.",
+              "back": "“I’ll wait until an adult says it’s safe.”",
+              "act": "Stay out of the water and don’t touch anything electric.",
+              "say": true
+            }
           ]
         }
       ]
@@ -739,6 +1114,137 @@
             "Espera 30 minutos después del último trueno antes de volver a salir.",
             "Observar una tormenta desde adentro, por una ventana, es una forma segura de verla.",
             "Ver un rayo, incluso sin escuchar un trueno todavía, también es razón para entrar."
+          ],
+          "flashcards": [
+            {
+              "front": "Estás jugando afuera y oyes un trueno.",
+              "back": "“¡Si hay truenos, adentro!”",
+              "act": "Entra con tu mamá o tu papá de inmediato.",
+              "say": true,
+              "alts": [
+                "Estás en {place} y oyes un trueno.",
+                "Ves un relámpago en el cielo mientras juegas afuera."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "los juegos",
+                  "la piscina",
+                  "la playa",
+                  "la cancha de fútbol"
+                ]
+              }
+            },
+            {
+              "front": "Llegan nubes oscuras, y oyes un ruido fuerte en el cielo.",
+              "back": "“¡Si hay truenos, adentro!”",
+              "act": "Entra de inmediato y aléjate de las ventanas.",
+              "say": true
+            },
+            {
+              "front": "Empieza una tormenta. Tu amigo dice: “¡Vamos a escondernos debajo del árbol grande!”",
+              "back": "“¡Debajo de un árbol no!”",
+              "act": "Entra a un edificio o a un carro con tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Hay truenos en {place}. {who} corre a pararse debajo de un árbol alto.",
+                "Tu amigo quiere esperar a que pase la tormenta debajo de un árbol alto."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "los juegos",
+                  "el campamento"
+                ],
+                "who": [
+                  "Tu amigo",
+                  "Tu primo",
+                  "Tu hermano",
+                  "Tu hermana"
+                ]
+              }
+            },
+            {
+              "front": "Está lloviendo fuerte con truenos, y lo único que da sombra cerca es un árbol alto.",
+              "back": "“¡Debajo de un árbol no!”",
+              "act": "Mejor entra a un edificio o a un carro.",
+              "say": true
+            },
+            {
+              "front": "La acera está mojada por la lluvia.",
+              "back": "“Despacito. Está resbaloso.”",
+              "act": "Camina despacio, con pasos cortos.",
+              "say": true,
+              "alts": [
+                "{place} está mojado por la lluvia.",
+                {
+                  "front": "El tobogán del parque está mojado después de la lluvia.",
+                  "act": "Espera a que se seque, o pídele a tu mamá o tu papá que lo seque."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "El piso junto a la puerta",
+                  "El pasillo de la escuela",
+                  "El camino de la entrada",
+                  "El estacionamiento"
+                ]
+              }
+            },
+            {
+              "front": "Te bajas del autobús, y el piso está lleno de charcos.",
+              "back": "“Despacito. Está resbaloso.”",
+              "act": "Camina despacio y rodea los charcos.",
+              "say": true
+            },
+            {
+              "front": "Miras afuera. Está lloviendo, y es hora de ir a la escuela.",
+              "back": "“Necesito mi impermeable.”",
+              "act": "Ponte el impermeable y las botas de lluvia.",
+              "say": true,
+              "alts": [
+                "Está lloviendo, y vas a ir {place}.",
+                "Tu mamá dice: “Está lloviendo. Vamos al carro.”"
+              ],
+              "slots": {
+                "place": [
+                  "a la tienda",
+                  "a la parada del autobús",
+                  "a la biblioteca",
+                  "al doctor"
+                ]
+              }
+            },
+            {
+              "front": "Oyes la lluvia en el techo, y quieres salir a jugar.",
+              "back": "“Necesito mi impermeable.”",
+              "act": "Ponte el impermeable y las botas. Juega afuera solo si no hay truenos.",
+              "say": true
+            },
+            {
+              "front": "En la noche los truenos suenan muy fuerte, y sientes miedo.",
+              "back": "“Me da miedo la tormenta.”",
+              "act": "Ve con tu mamá o tu papá. Adentro estás a salvo.",
+              "say": true,
+              "alts": [
+                "{thing} durante la tormenta, y sientes miedo.",
+                "La tormenta hace tanto ruido que no te puedes dormir."
+              ],
+              "slots": {
+                "thing": [
+                  "Las luces parpadean",
+                  "El viento sopla muy fuerte",
+                  "La lluvia suena muy fuerte",
+                  "Las ventanas vibran"
+                ]
+              }
+            },
+            {
+              "front": "Un relámpago grande ilumina tu cuarto.",
+              "back": "“Me da miedo la tormenta.”",
+              "act": "Avísale a tu mamá o tu papá. Quédate adentro, lejos de la ventana.",
+              "say": true
+            }
           ]
         },
         {
@@ -903,6 +1409,128 @@
             "Ten mucho cuidado cerca de las calles — a los conductores les cuesta más ver con la lluvia.",
             "Está bien mojarte un poco si eso significa llegar a casa con seguridad.",
             "Correr en aceras mojadas aumenta la posibilidad de resbalar y caer."
+          ],
+          "flashcards": [
+            {
+              "front": "Vas caminando a casa desde la casa de un amigo, y la acera está mojada y resbalosa.",
+              "back": "“En el piso mojado, camino y no corro.”",
+              "act": "Camina con cuidado y fíjate en los lugares resbalosos.",
+              "say": true,
+              "alts": [
+                "Empieza a llover fuerte, y quieres correr hasta {place}.",
+                "Tu amigo dice: “¡Te echo una carrera hasta la casa bajo la lluvia!”"
+              ],
+              "slots": {
+                "place": [
+                  "el autobús",
+                  "el carro",
+                  "la puerta de la casa",
+                  "la escuela"
+                ]
+              }
+            },
+            {
+              "front": "Los escalones afuera de la escuela están mojados por la lluvia.",
+              "back": "“En el piso mojado, camino y no corro.”",
+              "act": "Agárrate del barandal y baja un escalón a la vez.",
+              "say": true
+            },
+            {
+              "front": "Tienes que cruzar la calle en un día gris y lluvioso.",
+              "back": "“Con la lluvia, a los conductores les cuesta verme.”",
+              "act": "Usa algo de color brillante, y espera a que los carros se detengan antes de cruzar.",
+              "say": true,
+              "alts": [
+                "Vas caminando por {road} bajo la lluvia.",
+                "Tu amigo quiere cruzar corriendo la calle para salir rápido de la lluvia."
+              ],
+              "slots": {
+                "road": [
+                  "una calle con mucho tráfico",
+                  "un camino sin acera",
+                  "el estacionamiento",
+                  "la entrada de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "Está lloviendo fuerte, y los parabrisas de los carros están empañados.",
+              "back": "“Con la lluvia, a los conductores les cuesta verme.”",
+              "act": "Quédate en la acera y asegúrate de que los conductores te vean antes de cruzar.",
+              "say": true
+            },
+            {
+              "front": "De camino a casa, un charco grande cubre toda la acera.",
+              "back": "“Está muy hondo. Le doy la vuelta.”",
+              "act": "Rodéalo o toma otro camino.",
+              "say": true,
+              "alts": [
+                "{water} después de la tormenta.",
+                "Tu amigo quiere chapotear en un charco hondo junto a la coladera."
+              ],
+              "slots": {
+                "water": [
+                  "El agua cubre el camino del parque",
+                  "El agua de lluvia llena la parte baja de tu calle",
+                  "La ciclovía está bajo el agua",
+                  "El agua cubre la acera junto al arroyo"
+                ]
+              }
+            },
+            {
+              "front": "No puedes ver el fondo de un charco de lodo en el camino.",
+              "back": "“Está muy hondo. Le doy la vuelta.”",
+              "act": "Rodéalo. No sabes qué tan hondo es.",
+              "say": true
+            },
+            {
+              "front": "Estás en el entrenamiento de fútbol y oyes un trueno.",
+              "back": "“Si hay truenos, hay rayos. Vamos adentro.”",
+              "act": "Entra a un edificio o a un carro con techo de metal y espera.",
+              "say": true,
+              "alts": [
+                "Estás {activity} cuando oyes un trueno a lo lejos.",
+                "Tu amigo dice: “Es solo un truenito. ¡Terminemos el partido!”"
+              ],
+              "slots": {
+                "activity": [
+                  "nadando en la piscina",
+                  "andando en bici",
+                  "jugando en el parque",
+                  "paseando al perro"
+                ]
+              }
+            },
+            {
+              "front": "El cielo se está poniendo oscuro, y ves rayos a lo lejos.",
+              "back": "“Si hay truenos, hay rayos. Vamos adentro.”",
+              "act": "Entra ahora. No esperes a que se acerquen.",
+              "say": true
+            },
+            {
+              "front": "Después de la tormenta, el arroyo cerca de tu casa está lleno de agua rápida y lodosa.",
+              "back": "“Lejos del agua que corre rápido.”",
+              "act": "Mantente lejos de la orilla y avísale a un adulto.",
+              "say": true,
+              "alts": [
+                "Tu amigo quiere {plan} después de la lluvia.",
+                "El agua entra con fuerza a la coladera al final de tu calle."
+              ],
+              "slots": {
+                "plan": [
+                  "tirar palitos al arroyo",
+                  "asomarse a la orilla de la zanja",
+                  "echar un barquito en el agua que corre",
+                  "caminar por la orilla del río"
+                ]
+              }
+            },
+            {
+              "front": "La zanja junto a la calle está llena de agua que corre rápido.",
+              "back": "“Lejos del agua que corre rápido.”",
+              "act": "Camina por el lado del camino que está más lejos del agua.",
+              "say": true
+            }
           ]
         },
         {
@@ -1075,6 +1703,128 @@
             "El agua de una inundación puede ser más profunda, más rápida, o más peligrosa de lo que parece — nunca vayas a revisarla tú mismo.",
             "Mantente informado sobre las alertas hasta que un adulto de confianza diga que es seguro.",
             "Incluso después de que se levante una alerta, espera a que un adulto de confianza confirme que es realmente seguro."
+          ],
+          "flashcards": [
+            {
+              "front": "Vas caminando a casa, y el agua cubre la calle de enfrente.",
+              "back": "“Date la vuelta, no te ahogues.”",
+              "act": "Regresa y busca otro camino. Nunca camines ni pases en bici por agua de inundación.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un amigo te lleva a casa en su carro y quiere pasar por {water}.",
+                  "act": "Pídele que se dé la vuelta y busque otra calle."
+                },
+                "Vas en bici, y {water} bloquea el camino."
+              ],
+              "slots": {
+                "water": [
+                  "un paso a desnivel inundado",
+                  "el agua que cubre la calle",
+                  "un puente bajo inundado"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo dice: “El agua en la calle solo tiene unos centímetros. Vamos a cruzarla.”",
+              "back": "“Date la vuelta, no te ahogues.”",
+              "act": "Busca otro camino. El agua que corre te puede tumbar y puede estar más honda de lo que parece.",
+              "say": true
+            },
+            {
+              "front": "Una alerta del clima en tu teléfono dice que hay aviso de inundación en tu zona.",
+              "back": "“Hay un aviso de inundación. ¿Ya lo viste?”",
+              "act": "Enséñale la alerta a un adulto y mantente lejos del agua.",
+              "say": true,
+              "alts": [
+                "En las noticias dicen que hay aviso de inundación, y {sign}.",
+                "Estás en casa con tu primo mayor cuando suena una alerta de inundación en los teléfonos de los dos."
+              ],
+              "slots": {
+                "sign": [
+                  "se está juntando agua junto a la puerta",
+                  "la calle de afuera se está llenando de agua",
+                  "está entrando agua al sótano"
+                ]
+              }
+            },
+            {
+              "front": "Oyes una alarma del clima en el radio mientras tu mamá está ocupada en otro cuarto.",
+              "back": "“Hay un aviso de inundación. ¿Ya lo viste?”",
+              "act": "Ve a avisarle de inmediato y escuchen juntos el plan.",
+              "say": true
+            },
+            {
+              "front": "Deja de llover, y tus amigos quieren volver a meterse a la piscina enseguida.",
+              "back": "“Esperemos 30 minutos después del último trueno.”",
+              "act": "Quédate adentro hasta que pasen 30 minutos sin truenos.",
+              "say": true,
+              "alts": [
+                "La tormenta se aleja, y tus amigos quieren {plan} enseguida.",
+                "Sale el sol, pero oíste un trueno hace unos minutos."
+              ],
+              "slots": {
+                "plan": [
+                  "terminar el partido de fútbol",
+                  "volver al lago",
+                  "ir de excursión",
+                  "volver a andar en bici"
+                ]
+              }
+            },
+            {
+              "front": "Tu entrenador va a empezar otra vez la práctica, pero oíste un trueno hace cinco minutos.",
+              "back": "“Esperemos 30 minutos después del último trueno.”",
+              "act": "Díselo al entrenador. Quédate adentro hasta que pasen 30 minutos sin truenos.",
+              "say": true
+            },
+            {
+              "front": "Después de la tormenta, ves un cable de luz tirado en la acera.",
+              "back": "“¡Un cable caído! ¡No te acerques!”",
+              "act": "Mantente muy lejos y pídele a un adulto que llame al 911.",
+              "say": true,
+              "alts": [
+                "Después de la tormenta, hay un cable de luz {where}.",
+                "Tu amigo quiere acercarse a ver un cable que se cayó."
+              ],
+              "slots": {
+                "where": [
+                  "colgando bajito sobre la calle",
+                  "tocando un charco",
+                  "tirado sobre una cerca",
+                  "enredado en un árbol caído"
+                ]
+              }
+            },
+            {
+              "front": "Un árbol se cayó en la tormenta y tiró un cable a tu patio.",
+              "back": "“¡Un cable caído! ¡No te acerques!”",
+              "act": "Quédate adentro o muy lejos, y pide que un adulto llame al 911.",
+              "say": true
+            },
+            {
+              "front": "Ya quitaron el aviso de inundación, y tu amigo quiere ir a ver el patio inundado.",
+              "back": "“Voy a esperar a que un adulto diga que es seguro.”",
+              "act": "Quédate adentro y lejos del agua hasta que un adulto revise.",
+              "say": true,
+              "alts": [
+                "Después de la tormenta, {thing}.",
+                "Dejó de llover, y un amigo te escribe: “¡Ven a ver qué tan alto está el río!”"
+              ],
+              "slots": {
+                "thing": [
+                  "hay agua en el sótano",
+                  "el piso de la cochera está inundado",
+                  "el patio de atrás está lleno de agua estancada"
+                ]
+              }
+            },
+            {
+              "front": "Ya regresó la luz después de la tormenta, pero todavía hay agua en el piso.",
+              "back": "“Voy a esperar a que un adulto diga que es seguro.”",
+              "act": "No te metas al agua y no toques nada eléctrico.",
+              "say": true
+            }
           ]
         }
       ]

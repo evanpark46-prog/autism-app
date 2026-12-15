@@ -160,6 +160,140 @@
             "Tell a trusted adult, like a teacher or parent.",
             "You deserve to feel safe at school and everywhere else.",
             "Trusted adults can actually step in and change a bullying situation."
+          ],
+          "flashcards": [
+            {
+              "front": "A kid calls you a mean name on the playground.",
+              "back": "“Stop! I don’t like that.”",
+              "act": "Walk away and tell a teacher.",
+              "say": true,
+              "alts": [
+                "A kid at {place} {does}."
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "lunch",
+                  "art time"
+                ],
+                "does": [
+                  "pushes you",
+                  "grabs your toy",
+                  "laughs at you",
+                  "calls you a mean name"
+                ]
+              }
+            },
+            {
+              "front": "A bigger kid keeps poking you in line.",
+              "back": "“Stop! I don’t like that.”",
+              "act": "Walk away and tell a teacher.",
+              "say": true
+            },
+            {
+              "front": "A bigger kid calls you a mean name every day.",
+              "back": "“Teacher, I need help.”",
+              "act": "Tell the teacher what happened.",
+              "say": true,
+              "alts": [
+                "A kid {does} again today.",
+                {
+                  "front": "A kid won’t let you {thing}.",
+                  "act": "Tell the teacher what is happening."
+                }
+              ],
+              "slots": {
+                "does": [
+                  "pushed you",
+                  "took your snack",
+                  "called you a mean name"
+                ],
+                "thing": [
+                  "have a turn on the swing",
+                  "sit at the table",
+                  "use the crayons"
+                ]
+              }
+            },
+            {
+              "front": "You told a kid to stop, but they keep being mean.",
+              "back": "“Teacher, I need help.”",
+              "act": "Tell the teacher what happened.",
+              "say": true
+            },
+            {
+              "front": "A kid says, “Nobody wants to play with you.”",
+              "back": "“It’s not my fault.”",
+              "act": "Tell a grown-up who loves you how you feel.",
+              "say": true,
+              "alts": [
+                "A kid was mean to you, and you feel {feel}.",
+                "A kid says, “{line}”"
+              ],
+              "slots": {
+                "feel": [
+                  "sad",
+                  "bad",
+                  "like you did something wrong"
+                ],
+                "line": [
+                  "You made me do it.",
+                  "It’s your fault I pushed you.",
+                  "You play too slow, so I can be mean."
+                ]
+              }
+            },
+            {
+              "front": "You feel sad because a kid laughed at you.",
+              "back": "“It’s not my fault.”",
+              "act": "Tell a grown-up who loves you how you feel.",
+              "say": true
+            },
+            {
+              "front": "A kid calls you a name, and you want to hit them.",
+              "back": "“I will walk away.”",
+              "act": "Don’t hit. Walk to a grown-up.",
+              "say": true,
+              "alts": [
+                "A kid {does}, and you feel very mad."
+              ],
+              "slots": {
+                "does": [
+                  "takes your ball",
+                  "knocks over your blocks",
+                  "sticks out their tongue at you",
+                  "laughs at your drawing"
+                ]
+              }
+            },
+            {
+              "front": "A kid pushes you, and you want to push back.",
+              "back": "“I will walk away.”",
+              "act": "Don’t push. Walk to a grown-up.",
+              "say": true
+            },
+            {
+              "front": "A kid is sitting alone at recess after being teased.",
+              "back": "“Come play with us!”",
+              "act": "Play together. Tell a teacher if someone was mean.",
+              "say": true,
+              "alts": [
+                "You see a kid {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "sitting alone at lunch",
+                  "crying after kids laughed at them",
+                  "standing alone by the fence"
+                ]
+              }
+            },
+            {
+              "front": "Some kids told a new kid, “You can’t play with us.”",
+              "back": "“Come play with us!”",
+              "act": "Invite the new kid. Tell a teacher what you heard.",
+              "say": true
+            }
           ]
         },
         {
@@ -324,6 +458,128 @@
             "Finding kind friends who include you matters, alongside telling an adult.",
             "Excluding someone back doesn’t solve the problem — it just continues an unkind cycle.",
             "A school counselor can step in and help when kids leave you out on purpose."
+          ],
+          "flashcards": [
+            {
+              "front": "A group of kids leaves you out of games on purpose every day.",
+              "back": "“This keeps happening. I need help.”",
+              "act": "Tell the counselor what happens, when, and who does it.",
+              "say": true,
+              "alts": [
+                "Every day, kids {does}.",
+                {
+                  "front": "A kid has been taking your lunch money for a week.",
+                  "act": "Tell a trusted adult today."
+                }
+              ],
+              "slots": {
+                "does": [
+                  "whisper about you where you can see",
+                  "trip you in the lunch line",
+                  "hide your backpack",
+                  "laugh when you answer in class"
+                ]
+              }
+            },
+            {
+              "front": "The same kid calls you names on the bus every morning.",
+              "back": "“This keeps happening. I need help.”",
+              "act": "Tell your parent and the bus driver.",
+              "say": true
+            },
+            {
+              "front": "A kid keeps grabbing your backpack in the hallway.",
+              "back": "“Stop. Leave me alone.”",
+              "act": "Walk away to an adult.",
+              "say": true,
+              "alts": [
+                "A kid {does}."
+              ],
+              "slots": {
+                "does": [
+                  "copies your voice to make fun of you",
+                  "keeps kicking your chair",
+                  "follows you around saying mean things",
+                  "takes your pencil and won’t give it back"
+                ]
+              }
+            },
+            {
+              "front": "A classmate keeps poking you during reading time.",
+              "back": "“Stop. Leave me alone.”",
+              "act": "Walk away to an adult.",
+              "say": true
+            },
+            {
+              "front": "A group left you out again, but other kids are playing a game you like.",
+              "back": "“Can I join you?”",
+              "act": "Spend time with kids who include you.",
+              "say": true,
+              "alts": [
+                "At {place}, you see kids who are kind to you."
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "lunch",
+                  "the library",
+                  "art club"
+                ]
+              }
+            },
+            {
+              "front": "You see some kind classmates eating lunch together.",
+              "back": "“Can I join you?”",
+              "act": "Ask to sit with them. Find friends who include you.",
+              "say": true
+            },
+            {
+              "front": "A friend says, “Don’t let Sam play with us.”",
+              "back": "“Everyone can play.”",
+              "act": "Invite Sam in. Tell a teacher if kids keep leaving someone out.",
+              "say": true,
+              "alts": [
+                "Kids at {place} say a classmate can’t join the game."
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "gym class",
+                  "the after-school program"
+                ]
+              }
+            },
+            {
+              "front": "Your friends start whispering about a kid who wants to join.",
+              "back": "“Everyone can play.”",
+              "act": "Say it, then invite the kid. Tell a teacher if it keeps happening.",
+              "say": true
+            },
+            {
+              "front": "A kid knocks your books down on purpose, and you want to knock theirs down too.",
+              "back": "“I won’t be mean back.”",
+              "act": "Walk away and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Kids left you out, and you want to {thing}.",
+                  "act": "Don’t. Spend time with kind friends and tell a trusted adult."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "leave them out too",
+                  "say something mean back",
+                  "make up a rumor about them"
+                ]
+              }
+            },
+            {
+              "front": "A kid laughs at you, and you want to laugh at them in front of everyone.",
+              "back": "“I won’t be mean back.”",
+              "act": "Walk away and tell a trusted adult.",
+              "say": true
+            }
           ]
         },
         {
@@ -496,6 +752,136 @@
             "Quiet support for the person being bullied (like including them, or checking in) can help too.",
             "Joining in to avoid becoming a target only makes things worse for everyone.",
             "Silence from bystanders can make bullying seem more accepted, even without meaning to."
+          ],
+          "flashcards": [
+            {
+              "front": "You keep seeing a group block a classmate’s locker and laugh at him.",
+              "back": "“I saw something you should know about.”",
+              "act": "Tell the counselor what you saw: who, when, and where.",
+              "say": true,
+              "alts": [
+                "You saw {thing} more than once this week."
+              ],
+              "slots": {
+                "thing": [
+                  "kids taking a classmate’s lunch",
+                  "a group shoving a student in the hallway",
+                  "teammates calling a new player names",
+                  "kids mocking a student who stutters"
+                ]
+              }
+            },
+            {
+              "front": "A group chat at your school keeps posting mean photos of one student.",
+              "back": "“I saw something you should know about.”",
+              "act": "Tell a trusted adult and show them, if you can.",
+              "say": true
+            },
+            {
+              "front": "A group is teasing a classmate by the lockers.",
+              "back": "“Hey, want to walk with me?”",
+              "act": "Walk away together toward a teacher or a safe place.",
+              "say": true,
+              "alts": [
+                "You see a group crowding around {who} {where}."
+              ],
+              "slots": {
+                "who": [
+                  "a younger student",
+                  "a classmate",
+                  "a new student"
+                ],
+                "where": [
+                  "at the bus stop",
+                  "in the hallway",
+                  "outside the cafeteria"
+                ]
+              }
+            },
+            {
+              "front": "A classmate is standing alone after kids laughed at them in the cafeteria.",
+              "back": "“Hey, want to walk with me?”",
+              "act": "Walk together to your next class or to an adult.",
+              "say": true
+            },
+            {
+              "front": "Your friends tell you to laugh at a kid they are teasing.",
+              "back": "“I’m not joining in.”",
+              "act": "Walk away and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "A group says, “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Trip him when he walks by.",
+                  "Help us hide her backpack.",
+                  "Join in, or you’re next.",
+                  "Post this picture of him so everyone sees."
+                ]
+              }
+            },
+            {
+              "front": "A teammate wants everyone to ignore one player during practice.",
+              "back": "“I’m not joining in.”",
+              "act": "Keep being kind to that player. Tell the coach.",
+              "say": true
+            },
+            {
+              "front": "Kids just made fun of a classmate in front of everyone.",
+              "back": "“Are you okay? That wasn’t fair.”",
+              "act": "Offer to go with them to a trusted adult.",
+              "say": true,
+              "alts": [
+                "After class, you find {who} upset because {why}."
+              ],
+              "slots": {
+                "who": [
+                  "a classmate",
+                  "your lab partner",
+                  "a teammate"
+                ],
+                "why": [
+                  "kids called them names",
+                  "a group shoved them",
+                  "everyone made fun of them"
+                ]
+              }
+            },
+            {
+              "front": "A student got shoved in the hallway, and nobody helped.",
+              "back": "“Are you okay? That wasn’t fair.”",
+              "act": "Check on them and tell a teacher what you saw.",
+              "say": true
+            },
+            {
+              "front": "A group in the hallway blocks your way and makes fun of you.",
+              "back": "“Leave me alone. I’m walking away.”",
+              "act": "Walk to a teacher or counselor and report it.",
+              "say": true,
+              "alts": [
+                "{who} keeps {does}."
+              ],
+              "slots": {
+                "who": [
+                  "An older student",
+                  "A classmate",
+                  "A group of teens"
+                ],
+                "does": [
+                  "shoving you at your locker",
+                  "taking your things",
+                  "making fun of how you talk",
+                  "waiting for you after school"
+                ]
+              }
+            },
+            {
+              "front": "A student says, “Fight me after school.”",
+              "back": "“Leave me alone. I’m walking away.”",
+              "act": "Don’t go. Walk away and tell a trusted adult today.",
+              "say": true
+            }
           ]
         }
       ]
@@ -719,6 +1105,140 @@
             "Cuéntale a un adulto de confianza, como tu maestra, tu mamá o tu papá.",
             "Mereces sentirte a salvo en la escuela y en todos lados.",
             "Los adultos de confianza pueden intervenir de verdad y cambiar una situación de acoso."
+          ],
+          "flashcards": [
+            {
+              "front": "Un niño te pone un apodo feo en el patio de juegos.",
+              "back": "“¡Basta! No me gusta.”",
+              "act": "Aléjate y cuéntale a un maestro.",
+              "say": true,
+              "alts": [
+                "En {place}, un niño {does}."
+              ],
+              "slots": {
+                "place": [
+                  "el recreo",
+                  "el almuerzo",
+                  "la clase de arte"
+                ],
+                "does": [
+                  "te empuja",
+                  "te quita tu juguete",
+                  "se ríe de ti",
+                  "te pone un apodo feo"
+                ]
+              }
+            },
+            {
+              "front": "Un niño más grande te sigue picando con el dedo en la fila.",
+              "back": "“¡Basta! No me gusta.”",
+              "act": "Aléjate y cuéntale a un maestro.",
+              "say": true
+            },
+            {
+              "front": "Un niño más grande te pone un apodo feo todos los días.",
+              "back": "“¿Me puede ayudar, por favor?”",
+              "act": "Cuéntale al maestro lo que pasó.",
+              "say": true,
+              "alts": [
+                "Hoy un niño {does} otra vez.",
+                {
+                  "front": "Un niño no te deja {thing}.",
+                  "act": "Cuéntale al maestro lo que está pasando."
+                }
+              ],
+              "slots": {
+                "does": [
+                  "te empujó",
+                  "te quitó tu merienda",
+                  "te puso un apodo feo"
+                ],
+                "thing": [
+                  "usar el columpio",
+                  "sentarte en la mesa",
+                  "usar los crayones"
+                ]
+              }
+            },
+            {
+              "front": "Le dijiste a un niño que parara, pero te sigue molestando.",
+              "back": "“¿Me puede ayudar, por favor?”",
+              "act": "Cuéntale al maestro lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "Un niño te dice: “Nadie quiere jugar contigo.”",
+              "back": "“No es mi culpa.”",
+              "act": "Cuéntale a un adulto que te quiere cómo te sientes.",
+              "say": true,
+              "alts": [
+                "Un niño te trató mal y te sientes {feel}.",
+                "Un niño te dice: “{line}”"
+              ],
+              "slots": {
+                "feel": [
+                  "triste",
+                  "mal",
+                  "como si hubieras hecho algo malo"
+                ],
+                "line": [
+                  "Tú me hiciste hacerlo.",
+                  "Es tu culpa que te haya empujado.",
+                  "Juegas muy lento, por eso te molesto."
+                ]
+              }
+            },
+            {
+              "front": "Te sientes triste porque un niño se rio de ti.",
+              "back": "“No es mi culpa.”",
+              "act": "Cuéntale a un adulto que te quiere cómo te sientes.",
+              "say": true
+            },
+            {
+              "front": "Un niño te pone un apodo y tienes ganas de pegarle.",
+              "back": "“Mejor me alejo.”",
+              "act": "No le pegues. Camina hacia un adulto.",
+              "say": true,
+              "alts": [
+                "Un niño {does} y te enojas mucho."
+              ],
+              "slots": {
+                "does": [
+                  "te quita la pelota",
+                  "tumba tus bloques",
+                  "te saca la lengua",
+                  "se ríe de tu dibujo"
+                ]
+              }
+            },
+            {
+              "front": "Un niño te empuja y tienes ganas de empujarlo también.",
+              "back": "“Mejor me alejo.”",
+              "act": "No empujes. Camina hacia un adulto.",
+              "say": true
+            },
+            {
+              "front": "Un niño está sentado solo en el recreo después de que se burlaron de él.",
+              "back": "“¡Ven a jugar con nosotros!”",
+              "act": "Jueguen juntos. Cuéntale a un maestro si alguien fue malo.",
+              "say": true,
+              "alts": [
+                "Ves a un niño {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "sentado solo en el almuerzo",
+                  "llorando porque se rieron de él",
+                  "parado solo junto a la cerca"
+                ]
+              }
+            },
+            {
+              "front": "Unos niños le dijeron a una niña nueva: “Tú no puedes jugar con nosotros.”",
+              "back": "“¡Ven a jugar con nosotros!”",
+              "act": "Invita a la niña nueva. Cuéntale a un maestro lo que oíste.",
+              "say": true
+            }
           ]
         },
         {
@@ -883,6 +1403,128 @@
             "Encontrar amigos amables que te incluyan importa, junto con contarle a un adulto.",
             "Excluir a alguien para desquitarse no resuelve el problema — solo continúa un ciclo poco amable.",
             "Un consejero escolar puede intervenir y ayudar cuando te dejan fuera a propósito."
+          ],
+          "flashcards": [
+            {
+              "front": "Un grupo de niños te deja fuera de los juegos a propósito todos los días.",
+              "back": "“Esto sigue pasando. Necesito ayuda.”",
+              "act": "Cuéntale al consejero qué pasa, cuándo y quién lo hace.",
+              "say": true,
+              "alts": [
+                "Todos los días, unos niños {does}.",
+                {
+                  "front": "Desde hace una semana, un niño te quita el dinero del almuerzo.",
+                  "act": "Cuéntale hoy a un adulto de confianza."
+                }
+              ],
+              "slots": {
+                "does": [
+                  "cuchichean sobre ti donde puedes verlos",
+                  "te ponen el pie en la fila del almuerzo",
+                  "esconden tu mochila",
+                  "se ríen cuando contestas en clase"
+                ]
+              }
+            },
+            {
+              "front": "El mismo niño te pone apodos en el autobús todas las mañanas.",
+              "back": "“Esto sigue pasando. Necesito ayuda.”",
+              "act": "Cuéntales a tus papás y al chofer del autobús.",
+              "say": true
+            },
+            {
+              "front": "Un niño te sigue jalando la mochila en el pasillo.",
+              "back": "“Basta. Déjame en paz.”",
+              "act": "Aléjate y ve con un adulto.",
+              "say": true,
+              "alts": [
+                "Un niño {does}."
+              ],
+              "slots": {
+                "does": [
+                  "imita tu voz para burlarse de ti",
+                  "sigue pateando tu silla",
+                  "te sigue a todas partes diciéndote cosas feas",
+                  "te quita el lápiz y no te lo devuelve"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero te sigue picando con el dedo durante la lectura.",
+              "back": "“Basta. Déjame en paz.”",
+              "act": "Aléjate y ve con un adulto.",
+              "say": true
+            },
+            {
+              "front": "Un grupo te dejó fuera otra vez, pero otros niños están jugando algo que te gusta.",
+              "back": "“¿Me puedo juntar con ustedes?”",
+              "act": "Pasa tiempo con niños que te incluyen.",
+              "say": true,
+              "alts": [
+                "En {place}, ves a unos niños que son amables contigo."
+              ],
+              "slots": {
+                "place": [
+                  "el recreo",
+                  "el almuerzo",
+                  "la biblioteca",
+                  "el club de arte"
+                ]
+              }
+            },
+            {
+              "front": "Ves a unos compañeros amables almorzando juntos.",
+              "back": "“¿Me puedo juntar con ustedes?”",
+              "act": "Pide sentarte con ellos. Busca amigos que te incluyan.",
+              "say": true
+            },
+            {
+              "front": "Un amigo dice: “No dejemos que Sam juegue con nosotros.”",
+              "back": "“Todos pueden jugar.”",
+              "act": "Invita a Sam. Cuéntale a un maestro si siguen dejando a alguien fuera.",
+              "say": true,
+              "alts": [
+                "En {place}, unos niños dicen que un compañero no puede jugar."
+              ],
+              "slots": {
+                "place": [
+                  "el recreo",
+                  "la clase de educación física",
+                  "el programa después de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "Tus amigos empiezan a cuchichear sobre un niño que quiere jugar.",
+              "back": "“Todos pueden jugar.”",
+              "act": "Dilo, y luego invita al niño. Cuéntale a un maestro si sigue pasando.",
+              "say": true
+            },
+            {
+              "front": "Un niño tira tus libros a propósito y tienes ganas de tirarle los suyos.",
+              "back": "“Yo no voy a hacer lo mismo.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Unos niños te dejaron fuera y quieres {thing}.",
+                  "act": "No lo hagas. Pasa tiempo con amigos amables y cuéntale a un adulto de confianza."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "dejarlos fuera también",
+                  "decirles algo feo",
+                  "inventar un chisme sobre ellos"
+                ]
+              }
+            },
+            {
+              "front": "Un niño se ríe de ti y quieres reírte de él enfrente de todos.",
+              "back": "“Yo no voy a hacer lo mismo.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza.",
+              "say": true
+            }
           ]
         },
         {
@@ -1055,6 +1697,136 @@
             "El apoyo silencioso a la persona acosada (como incluirla, o preguntarle cómo está) también puede ayudar.",
             "Unirse para evitar ser un objetivo solo empeora las cosas para todos.",
             "El silencio de los testigos puede hacer que el acoso parezca más aceptado, aunque no sea la intención."
+          ],
+          "flashcards": [
+            {
+              "front": "Ves varias veces que un grupo bloquea el casillero de un compañero y se ríe de él.",
+              "back": "“Vi algo que usted debería saber.”",
+              "act": "Cuéntale al consejero lo que viste: quién, cuándo y dónde.",
+              "say": true,
+              "alts": [
+                "Esta semana viste más de una vez {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "a unos chicos quitándole el almuerzo a un compañero",
+                  "a un grupo empujando a un estudiante en el pasillo",
+                  "a unos compañeros de equipo poniéndole apodos a un jugador nuevo",
+                  "a unos chicos burlándose de un estudiante que tartamudea"
+                ]
+              }
+            },
+            {
+              "front": "Un chat de grupo de tu escuela sigue publicando fotos crueles de un estudiante.",
+              "back": "“Vi algo que usted debería saber.”",
+              "act": "Cuéntale a un adulto de confianza y enséñaselas, si puedes.",
+              "say": true
+            },
+            {
+              "front": "Un grupo se está burlando de un compañero junto a los casilleros.",
+              "back": "“Oye, ¿quieres caminar conmigo?”",
+              "act": "Aléjense juntos hacia un maestro o un lugar seguro.",
+              "say": true,
+              "alts": [
+                "Ves a un grupo rodeando a {who} {where}."
+              ],
+              "slots": {
+                "who": [
+                  "un estudiante más chico",
+                  "un compañero",
+                  "una estudiante nueva"
+                ],
+                "where": [
+                  "en la parada del autobús",
+                  "en el pasillo",
+                  "afuera de la cafetería"
+                ]
+              }
+            },
+            {
+              "front": "Una compañera está sola después de que se rieron de ella en la cafetería.",
+              "back": "“Oye, ¿quieres caminar conmigo?”",
+              "act": "Caminen juntos a la siguiente clase o con un adulto.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos te dicen que te rías de un chico al que están molestando.",
+              "back": "“No voy a participar.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Un grupo te dice: “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Ponle el pie cuando pase.",
+                  "Ayúdanos a esconder su mochila.",
+                  "Únete o sigues tú.",
+                  "Publica esta foto de él para que todos la vean."
+                ]
+              }
+            },
+            {
+              "front": "Un compañero de equipo quiere que todos ignoren a una jugadora durante el entrenamiento.",
+              "back": "“No voy a participar.”",
+              "act": "Sigue tratando bien a esa jugadora. Cuéntale al entrenador.",
+              "say": true
+            },
+            {
+              "front": "Unos chicos se acaban de burlar de un compañero enfrente de todos.",
+              "back": "“¿Estás bien? Eso no fue justo.”",
+              "act": "Ofrécete a ir con esa persona a ver a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Después de clase, encuentras a {who} triste porque {why}."
+              ],
+              "slots": {
+                "who": [
+                  "un compañero",
+                  "tu compañera de laboratorio",
+                  "alguien de tu equipo"
+                ],
+                "why": [
+                  "le pusieron apodos",
+                  "un grupo le dio empujones",
+                  "todos se burlaron"
+                ]
+              }
+            },
+            {
+              "front": "Empujaron a un estudiante en el pasillo y nadie lo ayudó.",
+              "back": "“¿Estás bien? Eso no fue justo.”",
+              "act": "Pregúntale cómo está y cuéntale a un maestro lo que viste.",
+              "say": true
+            },
+            {
+              "front": "Un grupo en el pasillo te bloquea el paso y se burla de ti.",
+              "back": "“Déjame en paz. Me voy.”",
+              "act": "Camina hacia un maestro o el consejero y repórtalo.",
+              "say": true,
+              "alts": [
+                "{who} sigue {does}."
+              ],
+              "slots": {
+                "who": [
+                  "Un estudiante mayor",
+                  "Un compañero",
+                  "Un grupo de chicos"
+                ],
+                "does": [
+                  "empujándote en tu casillero",
+                  "quitándote tus cosas",
+                  "burlándose de cómo hablas",
+                  "esperándote a la salida de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "Un estudiante te dice: “Te espero a la salida para pelear.”",
+              "back": "“Déjame en paz. Me voy.”",
+              "act": "No vayas. Aléjate y cuéntale hoy a un adulto de confianza.",
+              "say": true
+            }
           ]
         }
       ]

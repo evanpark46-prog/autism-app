@@ -160,6 +160,123 @@
             "Your voice and ideas matter.",
             "You never have to just give up on being heard.",
             "You have the right to be heard whether or not you keep trying — but trying still matters."
+          ],
+          "flashcards": [
+            {
+              "front": "You are sharing an idea, but the group keeps talking and won’t let you finish.",
+              "back": "“Can I finish, please?”",
+              "act": "Wait for a quiet moment, then share the rest of your idea.",
+              "say": true,
+              "alts": [
+                "During {time}, someone talks while you are still sharing."
+              ],
+              "slots": {
+                "time": [
+                  "circle time",
+                  "show-and-tell",
+                  "snack time",
+                  "the class meeting"
+                ]
+              }
+            },
+            {
+              "front": "Your friend starts talking before you finish your story.",
+              "back": "“Can I finish, please?”",
+              "act": "Wait for a quiet moment, then share the rest of your idea.",
+              "say": true
+            },
+            {
+              "front": "Your teacher asks the class a question, and you know an answer.",
+              "back": "“I want to say something.”",
+              "act": "Raise your hand or wait for a pause, then share.",
+              "say": true,
+              "alts": [
+                "Your friends are making {thing}, and you have an idea."
+              ],
+              "slots": {
+                "thing": [
+                  "a game",
+                  "a fort",
+                  "a puppet show",
+                  "a snowman"
+                ]
+              }
+            },
+            {
+              "front": "Your family is talking at dinner, and you have an idea too.",
+              "back": "“I want to say something.”",
+              "act": "Raise your hand or wait for a pause, then share.",
+              "say": true
+            },
+            {
+              "front": "The same kids keep using the swings, and you are waiting.",
+              "back": "“Can I have a turn?”",
+              "act": "Wait for your turn. Ask a grown-up for help if you don’t get one.",
+              "say": true,
+              "alts": [
+                "Other kids keep playing with the {thing}, and you haven’t had a turn."
+              ],
+              "slots": {
+                "thing": [
+                  "tablet",
+                  "red ball",
+                  "big blocks",
+                  "toy kitchen"
+                ]
+              }
+            },
+            {
+              "front": "Everyone gets a turn to hold the class pet except you.",
+              "back": "“Can I have a turn?”",
+              "act": "Wait for your turn. Ask a grown-up for help if you don’t get one.",
+              "say": true
+            },
+            {
+              "front": "A kid hugs you without asking, and you don’t want a hug.",
+              "back": "“I don’t like that.”",
+              "act": "Move away, and tell a grown-up if it happens again.",
+              "say": true,
+              "alts": [
+                "Someone {action}, and it doesn’t feel okay."
+              ],
+              "slots": {
+                "action": [
+                  "pulls your shirt",
+                  "sits on you during a game",
+                  "grabs your hand without asking",
+                  "tickles you and won’t stop"
+                ]
+              }
+            },
+            {
+              "front": "A kid keeps touching your face.",
+              "back": "“I don’t like that.”",
+              "act": "Move away, and tell a grown-up if it happens again.",
+              "say": true
+            },
+            {
+              "front": "Your friend says your drawing is ugly.",
+              "back": "“I feel sad about that.”",
+              "act": "Tell a grown-up how you feel. Your feelings matter.",
+              "say": true,
+              "alts": [
+                "{what}, and you feel sad."
+              ],
+              "slots": {
+                "what": [
+                  "You didn’t get picked for the game",
+                  "Your friend can’t come over to play",
+                  "Someone knocked down your tower",
+                  "Someone laughed at your answer"
+                ]
+              }
+            },
+            {
+              "front": "Nobody listened when you tried to share your idea.",
+              "back": "“I feel sad about that.”",
+              "act": "Tell a grown-up how you feel. Your feelings matter.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +431,123 @@
             "Asking respectfully is different from arguing or being disrespectful.",
             "Every kid deserves fair, clear treatment from adults in charge.",
             "Asking respectfully seeks understanding; arguing just tries to win."
+          ],
+          "flashcards": [
+            {
+              "front": "Your coach keeps making you sit out of games without saying why.",
+              "back": "“Can you please tell me why?”",
+              "act": "Listen to the answer. If it still feels unfair, tell a parent.",
+              "say": true,
+              "alts": [
+                "{what}, and no one explains why."
+              ],
+              "slots": {
+                "what": [
+                  "You lose your recess",
+                  "Your name is taken off the team list",
+                  "Your turn on the computer gets skipped",
+                  "Your group project is given to another group"
+                ]
+              }
+            },
+            {
+              "front": "Your teacher moves your seat, and you don’t know why.",
+              "back": "“Can you please tell me why?”",
+              "act": "Listen to the answer. If it still feels unfair, tell a parent.",
+              "say": true
+            },
+            {
+              "front": "Your coach has made you sit out three games in a row, and you don’t know why. Now you are home with your parent.",
+              "back": "“Something keeps happening that doesn’t feel fair.”",
+              "act": "Tell your parent what happened and how many times.",
+              "say": true,
+              "alts": [
+                "{what}, again. Now you are home with your parent."
+              ],
+              "slots": {
+                "what": [
+                  "You got left out of the group",
+                  "A classmate took your seat",
+                  "You got blamed for something you didn’t do",
+                  "Your coach skipped your turn"
+                ]
+              }
+            },
+            {
+              "front": "A teacher only ever calls on the same few kids, never you. You tell your parent after school.",
+              "back": "“Something keeps happening that doesn’t feel fair.”",
+              "act": "Tell your parent what happened and how many times.",
+              "say": true
+            },
+            {
+              "front": "In a group discussion, a classmate starts talking in the middle of your sentence.",
+              "back": "“Excuse me, I wasn’t finished yet.”",
+              "act": "Calmly finish sharing your idea.",
+              "say": true,
+              "alts": [
+                "During {time}, someone interrupts you before you finish."
+              ],
+              "slots": {
+                "time": [
+                  "book club",
+                  "science group work",
+                  "a student council meeting",
+                  "a family meeting"
+                ]
+              }
+            },
+            {
+              "front": "You are sharing your idea for the class party, and someone starts talking over you.",
+              "back": "“Excuse me, I wasn’t finished yet.”",
+              "act": "Calmly finish sharing your idea.",
+              "say": true
+            },
+            {
+              "front": "The same kids always pick the game at recess.",
+              "back": "“Can everyone get a turn, please?”",
+              "act": "Ask a teacher for help if it keeps happening.",
+              "say": true,
+              "alts": [
+                "Only the same few kids ever get to {what}."
+              ],
+              "slots": {
+                "what": [
+                  "choose the music in class",
+                  "be line leader",
+                  "answer questions in class",
+                  "use the best art supplies"
+                ]
+              }
+            },
+            {
+              "front": "One kid keeps the classroom computer the whole time.",
+              "back": "“Can everyone get a turn, please?”",
+              "act": "Ask a teacher for help if it keeps happening.",
+              "say": true
+            },
+            {
+              "front": "Your classmate keeps using your markers without asking.",
+              "back": "“Please ask before you use my things.”",
+              "act": "If it keeps happening, tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "Someone takes your {thing} without asking."
+              ],
+              "slots": {
+                "thing": [
+                  "headphones",
+                  "snack",
+                  "pencil case",
+                  "soccer ball"
+                ]
+              }
+            },
+            {
+              "front": "Your brother takes your tablet without asking.",
+              "back": "“Please ask before you use my things.”",
+              "act": "If it keeps happening, tell a trusted adult.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +720,122 @@
             "If a pattern continues, it’s okay to involve another trusted adult, like a counselor.",
             "Loving someone doesn’t mean you have to accept feeling dismissed or disrespected by them.",
             "Love and respect for your feelings are both important — one doesn’t replace the other."
+          ],
+          "flashcards": [
+            {
+              "front": "A family member says, “It’s not a big deal,” every time you share how you feel.",
+              "back": "“My feelings are real. Please listen to me.”",
+              "act": "Say it calmly, then give them a chance to answer.",
+              "say": true,
+              "alts": [
+                "When you say you’re upset about {what}, {who} changes the subject."
+              ],
+              "slots": {
+                "what": [
+                  "a change in plans",
+                  "a fight with a friend",
+                  "a bad grade"
+                ],
+                "who": [
+                  "your dad",
+                  "your aunt",
+                  "your grandma"
+                ]
+              }
+            },
+            {
+              "front": "Your older sibling laughs when you say something upset you.",
+              "back": "“My feelings are real. Please listen to me.”",
+              "act": "Say it calmly, then give them a chance to answer.",
+              "say": true
+            },
+            {
+              "front": "You told your family member how it feels, but they keep saying your feelings don’t matter. You see the school counselor.",
+              "back": "“Can I talk to you about something that keeps happening at home?”",
+              "act": "Tell them what happens, how often, and how it makes you feel.",
+              "say": true,
+              "alts": [
+                "You see the school counselor in the hallway, and you have been worried about things at home.",
+                "A trusted teacher asks, “Is everything okay?” You have been feeling unheard at home.",
+                "A family member keeps reading your private journal after you asked them to stop. You go to the school counselor."
+              ],
+              "slots": {}
+            },
+            {
+              "front": "For weeks, you have felt like no one at home listens to you. You see a teacher you trust.",
+              "back": "“Can I talk to you about something that keeps happening at home?”",
+              "act": "Tell them what happens, how often, and how it makes you feel.",
+              "say": true
+            },
+            {
+              "front": "In a class debate, a classmate keeps talking over you.",
+              "back": "“I’d like to finish my point, please.”",
+              "act": "Finish calmly. If it keeps happening, ask the adult in charge for help.",
+              "say": true,
+              "alts": [
+                "During {event}, people keep talking before you can finish."
+              ],
+              "slots": {
+                "event": [
+                  "a group project meeting",
+                  "a club discussion",
+                  "a youth group meeting",
+                  "a student council vote"
+                ]
+              }
+            },
+            {
+              "front": "During a team meeting at your job, a coworker interrupts you.",
+              "back": "“I’d like to finish my point, please.”",
+              "act": "Finish calmly. Talk to your manager if it keeps happening.",
+              "say": true
+            },
+            {
+              "front": "Your grade on a project is lower than you expected, and there is no explanation.",
+              "back": "“Can you explain why that decision was made?”",
+              "act": "Listen, take notes, and ask a trusted adult if it still seems unfair.",
+              "say": true,
+              "alts": [
+                "{what}, and no one tells you the reason."
+              ],
+              "slots": {
+                "what": [
+                  "You are moved to a different class",
+                  "Your application for a club is turned down",
+                  "Your spot as team leader is given to someone else",
+                  "Your schedule is changed without asking you"
+                ]
+              }
+            },
+            {
+              "front": "Your manager cuts your work hours without telling you why.",
+              "back": "“Can you explain why that decision was made?”",
+              "act": "Listen, take notes, and ask a trusted adult if it still seems unfair.",
+              "say": true
+            },
+            {
+              "front": "Someone tells you to stop flapping your hands because it “looks weird.”",
+              "back": "“This is part of who I am.”",
+              "act": "Keep being yourself. Tell a trusted adult if it turns into bullying.",
+              "say": true,
+              "alts": [
+                "Someone says you should stop {what}."
+              ],
+              "slots": {
+                "what": [
+                  "wearing your headphones",
+                  "talking about your favorite topic",
+                  "rocking when you think",
+                  "wearing the clothes that feel comfortable to you"
+                ]
+              }
+            },
+            {
+              "front": "A classmate says your special interest is “for babies.”",
+              "back": "“This is part of who I am.”",
+              "act": "Keep being yourself. Tell a trusted adult if it turns into bullying.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1059,123 @@
             "Tu voz e ideas importan.",
             "Nunca tienes que dejar de intentar que te escuchen.",
             "Tienes derecho a que te escuchen, sigas intentando o no — pero intentar sigue importando."
+          ],
+          "flashcards": [
+            {
+              "front": "Estás compartiendo una idea, pero el grupo sigue hablando y no te deja terminar.",
+              "back": "“¿Puedo terminar, por favor?”",
+              "act": "Espera un momento de silencio y comparte el resto de tu idea.",
+              "say": true,
+              "alts": [
+                "Durante {time}, alguien habla mientras todavía estás compartiendo."
+              ],
+              "slots": {
+                "time": [
+                  "la hora del círculo",
+                  "la actividad de mostrar y contar",
+                  "la merienda",
+                  "la reunión de la clase"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo empieza a hablar antes de que termines tu historia.",
+              "back": "“¿Puedo terminar, por favor?”",
+              "act": "Espera un momento de silencio y comparte el resto de tu idea.",
+              "say": true
+            },
+            {
+              "front": "Tu maestra le hace una pregunta a la clase, y tú sabes una respuesta.",
+              "back": "“Quiero decir algo.”",
+              "act": "Levanta la mano o espera una pausa, y luego comparte.",
+              "say": true,
+              "alts": [
+                "Tus amigos están haciendo {thing}, y tienes una idea."
+              ],
+              "slots": {
+                "thing": [
+                  "un juego",
+                  "un fuerte",
+                  "un show de títeres",
+                  "un muñeco de nieve"
+                ]
+              }
+            },
+            {
+              "front": "Tu familia está platicando en la cena, y tú también tienes una idea.",
+              "back": "“Quiero decir algo.”",
+              "act": "Levanta la mano o espera una pausa, y luego comparte.",
+              "say": true
+            },
+            {
+              "front": "Los mismos niños siguen usando los columpios, y tú estás esperando.",
+              "back": "“¿Puedo tener un turno?”",
+              "act": "Espera tu turno. Pídele ayuda a un adulto si no te dan uno.",
+              "say": true,
+              "alts": [
+                "Los otros niños siguen jugando con {thing}, y tú no has tenido un turno."
+              ],
+              "slots": {
+                "thing": [
+                  "la tableta",
+                  "la pelota roja",
+                  "los bloques grandes",
+                  "la cocinita"
+                ]
+              }
+            },
+            {
+              "front": "Todos tienen un turno para cargar a la mascota del salón menos tú.",
+              "back": "“¿Puedo tener un turno?”",
+              "act": "Espera tu turno. Pídele ayuda a un adulto si no te dan uno.",
+              "say": true
+            },
+            {
+              "front": "Un niño te abraza sin preguntar, y tú no quieres un abrazo.",
+              "back": "“No me gusta eso.”",
+              "act": "Aléjate, y cuéntale a un adulto si vuelve a pasar.",
+              "say": true,
+              "alts": [
+                "Alguien {action}, y no te parece bien."
+              ],
+              "slots": {
+                "action": [
+                  "te jala la camisa",
+                  "se sienta encima de ti durante un juego",
+                  "te agarra la mano sin preguntar",
+                  "te hace cosquillas y no para"
+                ]
+              }
+            },
+            {
+              "front": "Un niño te sigue tocando la cara.",
+              "back": "“No me gusta eso.”",
+              "act": "Aléjate, y cuéntale a un adulto si vuelve a pasar.",
+              "say": true
+            },
+            {
+              "front": "Tu amigo dice que tu dibujo es feo.",
+              "back": "“Eso me pone triste.”",
+              "act": "Cuéntale a un adulto cómo te sientes. Tus sentimientos importan.",
+              "say": true,
+              "alts": [
+                "{what}, y sientes tristeza."
+              ],
+              "slots": {
+                "what": [
+                  "No te escogieron para el juego",
+                  "Tu amigo no puede venir a jugar",
+                  "Alguien tumbó tu torre",
+                  "Alguien se rió de tu respuesta"
+                ]
+              }
+            },
+            {
+              "front": "Nadie te escuchó cuando quisiste compartir tu idea.",
+              "back": "“Eso me pone triste.”",
+              "act": "Cuéntale a un adulto cómo te sientes. Tus sentimientos importan.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1330,123 @@
             "Preguntar respetuosamente es diferente de discutir o faltar al respeto.",
             "Todo niño merece un trato justo y claro de los adultos a cargo.",
             "Preguntar respetuosamente busca entender; discutir solo intenta ganar."
+          ],
+          "flashcards": [
+            {
+              "front": "Tu entrenador sigue dejándote en la banca sin decir por qué.",
+              "back": "“¿Me puede decir por qué, por favor?”",
+              "act": "Escucha la respuesta. Si todavía te parece injusto, cuéntale a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "{what}, y nadie te explica por qué."
+              ],
+              "slots": {
+                "what": [
+                  "Te quitan el recreo",
+                  "Te sacan de la lista del equipo",
+                  "Se saltan tu turno en la computadora",
+                  "Le dan tu proyecto a otro grupo"
+                ]
+              }
+            },
+            {
+              "front": "Tu maestro te cambia de lugar, y no sabes por qué.",
+              "back": "“¿Me puede decir por qué, por favor?”",
+              "act": "Escucha la respuesta. Si todavía te parece injusto, cuéntale a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Tu entrenador te ha dejado en la banca tres partidos seguidos, y no sabes por qué. Ahora estás en casa con tu mamá o tu papá.",
+              "back": "“Algo sigue pasando y no me parece justo.”",
+              "act": "Cuéntale a tu mamá o tu papá qué pasó y cuántas veces.",
+              "say": true,
+              "alts": [
+                "{what} otra vez. Ahora estás en casa con tu mamá o tu papá."
+              ],
+              "slots": {
+                "what": [
+                  "Te dejaron fuera del grupo",
+                  "Un compañero te quitó tu lugar",
+                  "Te culparon de algo que no hiciste",
+                  "Tu entrenador se saltó tu turno"
+                ]
+              }
+            },
+            {
+              "front": "Una maestra siempre les da la palabra a los mismos niños, y nunca a ti. Hablas con tu mamá o tu papá después de la escuela.",
+              "back": "“Algo sigue pasando y no me parece justo.”",
+              "act": "Cuéntale a tu mamá o tu papá qué pasó y cuántas veces.",
+              "say": true
+            },
+            {
+              "front": "En una conversación en grupo, un compañero empieza a hablar a la mitad de tu frase.",
+              "back": "“Perdón, todavía no terminé.”",
+              "act": "Termina de compartir tu idea con calma.",
+              "say": true,
+              "alts": [
+                "Durante {time}, alguien te interrumpe antes de que termines."
+              ],
+              "slots": {
+                "time": [
+                  "el club de lectura",
+                  "tu grupo de ciencias",
+                  "una reunión del consejo estudiantil",
+                  "una reunión familiar"
+                ]
+              }
+            },
+            {
+              "front": "Estás compartiendo tu idea para la fiesta del salón, y alguien empieza a hablar encima de ti.",
+              "back": "“Perdón, todavía no terminé.”",
+              "act": "Termina de compartir tu idea con calma.",
+              "say": true
+            },
+            {
+              "front": "Los mismos niños siempre escogen el juego en el recreo.",
+              "back": "“¿Todos pueden tener un turno, por favor?”",
+              "act": "Pídele ayuda a un maestro si sigue pasando.",
+              "say": true,
+              "alts": [
+                "Siempre son los mismos niños los que pueden {what}."
+              ],
+              "slots": {
+                "what": [
+                  "escoger la música en clase",
+                  "ir primero en la fila",
+                  "contestar preguntas en clase",
+                  "usar los mejores materiales de arte"
+                ]
+              }
+            },
+            {
+              "front": "Un niño se queda con la computadora del salón todo el tiempo.",
+              "back": "“¿Todos pueden tener un turno, por favor?”",
+              "act": "Pídele ayuda a un maestro si sigue pasando.",
+              "say": true
+            },
+            {
+              "front": "Tu compañero sigue usando tus marcadores sin preguntar.",
+              "back": "“Por favor, pregúntame antes de usar mis cosas.”",
+              "act": "Si sigue pasando, cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Alguien toma {thing} sin preguntar."
+              ],
+              "slots": {
+                "thing": [
+                  "tus audífonos",
+                  "tu merienda",
+                  "tu estuche",
+                  "tu balón de fútbol"
+                ]
+              }
+            },
+            {
+              "front": "Tu hermano toma tu tableta sin preguntar.",
+              "back": "“Por favor, pregúntame antes de usar mis cosas.”",
+              "act": "Si sigue pasando, cuéntale a un adulto de confianza.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1619,122 @@
             "Si un patrón continúa, está bien involucrar a otro adulto de confianza, como un consejero.",
             "Querer a alguien no significa que tengas que aceptar que esa persona le reste importancia a lo que sientes o te falte el respeto.",
             "El amor y el respeto por tus sentimientos son ambos importantes — uno no sustituye al otro."
+          ],
+          "flashcards": [
+            {
+              "front": "Un familiar dice “no es para tanto” cada vez que cuentas cómo te sientes.",
+              "back": "“Lo que siento es real. Por favor, escúchame.”",
+              "act": "Dilo con calma, y luego dale la oportunidad de responder.",
+              "say": true,
+              "alts": [
+                "Cuando dices que te molesta {what}, {who} cambia de tema."
+              ],
+              "slots": {
+                "what": [
+                  "un cambio de planes",
+                  "una pelea con un amigo",
+                  "una mala calificación"
+                ],
+                "who": [
+                  "tu papá",
+                  "tu tía",
+                  "tu abuela"
+                ]
+              }
+            },
+            {
+              "front": "Tu hermano mayor se ríe cuando dices que algo te molestó.",
+              "back": "“Lo que siento es real. Por favor, escúchame.”",
+              "act": "Dilo con calma, y luego dale la oportunidad de responder.",
+              "say": true
+            },
+            {
+              "front": "Le dijiste a tu familiar cómo te sientes, pero sigue diciendo que lo que sientes no importa. Ves a la consejera escolar.",
+              "back": "“¿Puedo hablar con usted sobre algo que sigue pasando en casa?”",
+              "act": "Cuéntale qué pasa, cada cuánto y cómo te hace sentir.",
+              "say": true,
+              "alts": [
+                "Ves a la consejera escolar en el pasillo, y te preocupan algunas cosas en casa.",
+                "Un maestro de confianza te pregunta: “¿Está todo bien?” Últimamente sientes que no te escuchan en casa.",
+                "Un familiar sigue leyendo tu diario privado aunque le pediste que no lo hiciera. Vas con la consejera escolar."
+              ],
+              "slots": {}
+            },
+            {
+              "front": "Desde hace semanas sientes que nadie te escucha en casa. Ves a un maestro de confianza.",
+              "back": "“¿Puedo hablar con usted sobre algo que sigue pasando en casa?”",
+              "act": "Cuéntale qué pasa, cada cuánto y cómo te hace sentir.",
+              "say": true
+            },
+            {
+              "front": "En un debate de la clase, un compañero sigue hablando encima de ti.",
+              "back": "“Me gustaría terminar mi idea, por favor.”",
+              "act": "Termina con calma. Si sigue pasando, pídele ayuda al adulto a cargo.",
+              "say": true,
+              "alts": [
+                "Durante {event}, la gente sigue hablando antes de que puedas terminar."
+              ],
+              "slots": {
+                "event": [
+                  "una reunión del proyecto en grupo",
+                  "una discusión del club",
+                  "una reunión del grupo de jóvenes",
+                  "una votación del consejo estudiantil"
+                ]
+              }
+            },
+            {
+              "front": "En una reunión de equipo en tu trabajo, un compañero te interrumpe.",
+              "back": "“Me gustaría terminar mi idea, por favor.”",
+              "act": "Termina con calma. Habla con tu gerente si sigue pasando.",
+              "say": true
+            },
+            {
+              "front": "Tu calificación en un proyecto es más baja de lo que esperabas, y no hay ninguna explicación.",
+              "back": "“¿Me puede explicar por qué se tomó esa decisión?”",
+              "act": "Escucha, toma notas y pregúntale a un adulto de confianza si todavía te parece injusto.",
+              "say": true,
+              "alts": [
+                "{what}, y nadie te dice la razón."
+              ],
+              "slots": {
+                "what": [
+                  "Te cambian a otra clase",
+                  "Rechazan tu solicitud para un club",
+                  "Le dan a otra persona tu lugar como líder del equipo",
+                  "Cambian tu horario sin preguntarte"
+                ]
+              }
+            },
+            {
+              "front": "Tu gerente te quita horas de trabajo sin decirte por qué.",
+              "back": "“¿Me puede explicar por qué se tomó esa decisión?”",
+              "act": "Escucha, toma notas y pregúntale a un adulto de confianza si todavía te parece injusto.",
+              "say": true
+            },
+            {
+              "front": "Alguien te dice que dejes de aletear las manos porque “se ve raro”.",
+              "back": "“Esto es parte de quién soy.”",
+              "act": "Sigue siendo como eres. Cuéntale a un adulto de confianza si se convierte en acoso.",
+              "say": true,
+              "alts": [
+                "Alguien te dice que dejes de {what}."
+              ],
+              "slots": {
+                "what": [
+                  "usar tus audífonos",
+                  "hablar de tu tema favorito",
+                  "mecerte cuando piensas",
+                  "usar la ropa que te resulta cómoda"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero dice que tu tema favorito es “para bebés”.",
+              "back": "“Esto es parte de quién soy.”",
+              "act": "Sigue siendo como eres. Cuéntale a un adulto de confianza si se convierte en acoso.",
+              "say": true
+            }
           ]
         }
       ]

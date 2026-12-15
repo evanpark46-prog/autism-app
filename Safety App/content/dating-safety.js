@@ -138,6 +138,125 @@
             "Your comfort matters, even if it might disappoint someone.",
             "Someone can ask first every time — that’s respect, not forgetfulness.",
             "You can change your mind at any time, in either direction."
+          ],
+          "flashcards": [
+            {
+              "front": "Someone you like asks to hold your hand, but you’re not sure yet.",
+              "back": "“Not yet. I’m not ready.”",
+              "act": "You don’t have to. A respectful person will say okay.",
+              "say": true,
+              "alts": [
+                "Someone you like wants to {thing}, and you don’t feel ready."
+              ],
+              "slots": {
+                "thing": [
+                  "hold your hand",
+                  "hug you",
+                  "sit very close to you",
+                  "kiss you on the cheek"
+                ]
+              }
+            },
+            {
+              "front": "Your crush asks, “Can I put my arm around you?” You’re not sure.",
+              "back": "“Not yet. I’m not ready.”",
+              "act": "You don’t have to. A respectful person will say okay.",
+              "say": true
+            },
+            {
+              "front": "You want to hold hands with someone you like.",
+              "back": "“Is this okay with you?”",
+              "act": "Wait for a clear “yes.” A “no” or a “maybe” means don’t.",
+              "say": true,
+              "alts": [
+                "You want to {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "hug your date",
+                  "put your arm around someone you like",
+                  "sit close to your date at the movies",
+                  "hold hands with your date"
+                ]
+              }
+            },
+            {
+              "front": "Your date said yes to holding hands last week. Today you want to hold hands again.",
+              "back": "“Is this okay with you?”",
+              "act": "Ask again. It’s their choice every single time.",
+              "say": true
+            },
+            {
+              "front": "You ask to hold hands, and the person says, “Not yet.”",
+              "back": "“Okay. Thanks for telling me.”",
+              "act": "Stop and give them space. Don’t ask again today.",
+              "say": true,
+              "alts": [
+                "You ask your date, “{ask}” They say, “No, thanks.”"
+              ],
+              "slots": {
+                "ask": [
+                  "Can I hug you?",
+                  "Can I hold your hand?",
+                  "Can I sit next to you?"
+                ]
+              }
+            },
+            {
+              "front": "Someone you like pulls their hand away from yours.",
+              "back": "“Okay. Thanks for telling me.”",
+              "act": "Let go and give them space.",
+              "say": true
+            },
+            {
+              "front": "You said yes to holding hands, but now you want to stop.",
+              "back": "“I changed my mind.”",
+              "act": "Let go. You can change your mind any time.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You agreed to {thing}, but now you don’t want to.",
+                  "act": "Say it and step back. You can change your mind any time."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a hug",
+                  "sit close",
+                  "a slow dance",
+                  "walk home together"
+                ]
+              }
+            },
+            {
+              "front": "You’re hugging someone you like, and you want the hug to end.",
+              "back": "“I changed my mind.”",
+              "act": "Step back. You can change your mind any time.",
+              "say": true
+            },
+            {
+              "front": "You said no, and the person keeps asking, “Please? Just once?”",
+              "back": "“Please stop asking.”",
+              "act": "Walk away and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "You said no to {thing}, and the person keeps asking."
+              ],
+              "slots": {
+                "thing": [
+                  "a hug",
+                  "holding hands",
+                  "a kiss",
+                  "a slow dance"
+                ]
+              }
+            },
+            {
+              "front": "Someone you like says, “Come on, you said yes last time.”",
+              "back": "“Please stop asking.”",
+              "act": "Your no still counts. Walk away and tell a trusted adult.",
+              "say": true
+            }
           ]
         },
         {
@@ -279,6 +398,130 @@
             "A respectful partner accepts your boundaries, even when it’s not what they originally wanted.",
             "Talking to a trusted friend or adult about a relationship worry is always a good idea.",
             "Pressure is a warning sign the first time it happens, not just if it repeats."
+          ],
+          "flashcards": [
+            {
+              "front": "Riley says, “If you really liked me, you’d stop hanging out with your other friends.”",
+              "back": "“I like you, and I’m keeping my friends.”",
+              "act": "Keep seeing your friends. Talk to a trusted adult if the pressure keeps going.",
+              "say": true,
+              "alts": [
+                "Your partner gets upset when you {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "sit with your friends at lunch",
+                  "go to a friend’s birthday party",
+                  "text your best friend",
+                  "hang out with friends without them"
+                ]
+              }
+            },
+            {
+              "front": "Your partner says, “It’s me or your friends. Pick one.”",
+              "back": "“I like you, and I’m keeping my friends.”",
+              "act": "Keep seeing your friends. Talk to a trusted adult if the pressure keeps going.",
+              "say": true
+            },
+            {
+              "front": "Your partner says, “If you cared about me, you’d skip dinner with your family.”",
+              "back": "“That’s pressure, not caring.”",
+              "act": "You don’t have to do it. Talk to a trusted adult.",
+              "say": true,
+              "alts": [
+                "Your partner says, “If you really liked me, you would {thing}.”"
+              ],
+              "slots": {
+                "thing": [
+                  "give me your password",
+                  "skip practice to see me",
+                  "send me a photo",
+                  "tell me everything you do"
+                ]
+              }
+            },
+            {
+              "front": "Your partner says, “Prove you love me.”",
+              "back": "“That’s pressure, not caring.”",
+              "act": "You don’t have to prove anything. Talk to a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "Your partner keeps trying to kiss you after you said no.",
+              "back": "“I said no. Please respect that.”",
+              "act": "Move away and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "You said no to {thing}, and your partner asks again and again."
+              ],
+              "slots": {
+                "thing": [
+                  "holding hands at school",
+                  "going to their house when no adults are home",
+                  "a kiss",
+                  "a long hug"
+                ]
+              }
+            },
+            {
+              "front": "Your partner pouts and says, “Fine, I guess you don’t like me.”",
+              "back": "“I said no. Please respect that.”",
+              "act": "Your no still counts. Talk to a trusted adult if it keeps happening.",
+              "say": true
+            },
+            {
+              "front": "Your partner gets angry every time you see your friends.",
+              "back": "“Can I talk to you about my relationship?”",
+              "act": "Tell a trusted adult what has been happening.",
+              "say": true,
+              "alts": [
+                "You feel {feel} because your partner {does}."
+              ],
+              "slots": {
+                "feel": [
+                  "nervous",
+                  "confused",
+                  "sad"
+                ],
+                "does": [
+                  "checks your phone",
+                  "tells you who you can talk to",
+                  "gets mad when you say no"
+                ]
+              }
+            },
+            {
+              "front": "You keep changing your plans so your partner won’t be upset.",
+              "back": "“Can I talk to you about my relationship?”",
+              "act": "Tell a trusted adult what has been happening.",
+              "say": true
+            },
+            {
+              "front": "Your partner says, “I want to hang out with my friends this weekend.”",
+              "back": "“Okay, I respect that.”",
+              "act": "Let them go. It’s good for each of you to have friends.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You ask your partner to {ask}, and they say, “Not today.”",
+                  "act": "Accept the answer. Don’t keep asking."
+                }
+              ],
+              "slots": {
+                "ask": [
+                  "hold hands",
+                  "hang out after school",
+                  "come to your game",
+                  "go to the movies"
+                ]
+              }
+            },
+            {
+              "front": "Your partner says, “I’m not ready to tell my parents we’re dating.”",
+              "back": "“Okay, I respect that.”",
+              "act": "Accept their answer. Don’t try to change their mind.",
+              "say": true
+            }
           ]
         },
         {
@@ -420,6 +663,130 @@
             "You can change your mind about anything, at any time, without needing to explain why.",
             "Having a safety plan (a trusted person, a code word) ready before anything happens is a smart, normal thing to do.",
             "You never need a “big enough” reason to ask for help or leave a situation that feels unsafe — trusting your gut is enough."
+          ],
+          "flashcards": [
+            {
+              "front": "Your partner wants to see your location at all times.",
+              "back": "“I’m keeping my location off.”",
+              "act": "You can keep it off. Tell a trusted adult if they get angry.",
+              "say": true,
+              "alts": [
+                "Your partner gets upset because you {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "turned off location sharing",
+                  "didn’t say where you were",
+                  "went out without checking in with them"
+                ]
+              }
+            },
+            {
+              "front": "Your partner says, “If you have nothing to hide, share your location.”",
+              "back": "“I’m keeping my location off.”",
+              "act": "You can keep it off. Tell a trusted adult if they get angry.",
+              "say": true
+            },
+            {
+              "front": "Your partner gets upset because you didn’t answer a text within five minutes.",
+              "back": "“I’ll reply when I can.”",
+              "act": "Healthy partners don’t demand instant replies. Talk to a trusted adult if this keeps happening.",
+              "say": true,
+              "alts": [
+                "Your partner sends you {n} texts while you are {where}."
+              ],
+              "slots": {
+                "n": [
+                  "ten",
+                  "twenty",
+                  "thirty"
+                ],
+                "where": [
+                  "in class",
+                  "at practice",
+                  "at a family dinner",
+                  "at work"
+                ]
+              }
+            },
+            {
+              "front": "Your partner calls again and again while you are with your friends.",
+              "back": "“I’ll reply when I can.”",
+              "act": "Healthy partners don’t demand instant replies. Talk to a trusted adult if this keeps happening.",
+              "say": true
+            },
+            {
+              "front": "Your partner checks your phone and gets angry about who you text.",
+              "back": "“Something in my relationship doesn’t feel right.”",
+              "act": "Tell a trusted adult what has been happening, and make a safety plan together.",
+              "say": true,
+              "alts": [
+                "Your partner {does}, and you want to talk to a trusted adult."
+              ],
+              "slots": {
+                "does": [
+                  "tells you what to wear",
+                  "says they’ll break up with you if you see your friends",
+                  "reads your messages",
+                  "yells when you say no"
+                ]
+              }
+            },
+            {
+              "front": "You feel nervous around your partner and don’t know why.",
+              "back": "“Something in my relationship doesn’t feel right.”",
+              "act": "Tell a trusted adult what has been happening, and make a safety plan together.",
+              "say": true
+            },
+            {
+              "front": "Your date drives you somewhere you didn’t plan to go.",
+              "back": "“Can you come get me? I need a ride.”",
+              "act": "Text your code word to a trusted person. Stay near other people.",
+              "say": true,
+              "alts": [
+                "You are at {place} with your partner, and you feel unsafe."
+              ],
+              "slots": {
+                "place": [
+                  "a party",
+                  "the mall",
+                  "a friend’s house",
+                  "a park at night"
+                ]
+              }
+            },
+            {
+              "front": "Your partner starts yelling at you while you are out together.",
+              "back": "“Can you come get me? I need a ride.”",
+              "act": "Go to a public place and call a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "Your partner wants to go further physically, and you don’t want to.",
+              "back": "“No. I don’t want to do that.”",
+              "act": "Move away. You don’t need a reason.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Your partner says, “{line}”",
+                  "act": "Your no counts. Leave and tell a trusted adult if they keep asking."
+                }
+              ],
+              "slots": {
+                "line": [
+                  "You did it before, so why not now?",
+                  "Everyone our age does this.",
+                  "If you loved me, you would.",
+                  "Let’s go somewhere nobody can see us."
+                ]
+              }
+            },
+            {
+              "front": "Your partner asks for a photo that you don’t want to send.",
+              "back": "“No. I don’t want to do that.”",
+              "act": "Don’t send it. You don’t need a reason.",
+              "say": true
+            }
           ]
         }
       ]
@@ -621,6 +988,125 @@
             "Tu comodidad importa, aunque pueda decepcionar a alguien.",
             "Alguien puede preguntar primero cada vez — eso es respeto, no olvido.",
             "Puedes cambiar de opinión en cualquier momento, en cualquier dirección."
+          ],
+          "flashcards": [
+            {
+              "front": "Alguien que te gusta te pide tomarte de la mano, pero todavía tienes dudas.",
+              "back": "“Todavía no. Aún no quiero.”",
+              "act": "No tienes que hacerlo. Una persona respetuosa te va a decir que está bien.",
+              "say": true,
+              "alts": [
+                "Alguien que te gusta quiere {thing}, pero tú todavía no quieres."
+              ],
+              "slots": {
+                "thing": [
+                  "tomarte de la mano",
+                  "abrazarte",
+                  "sentarse muy cerca de ti",
+                  "darte un beso en la mejilla"
+                ]
+              }
+            },
+            {
+              "front": "La persona que te gusta te pregunta: “¿Te puedo pasar el brazo por los hombros?” Tienes dudas.",
+              "back": "“Todavía no. Aún no quiero.”",
+              "act": "No tienes que hacerlo. Una persona respetuosa te va a decir que está bien.",
+              "say": true
+            },
+            {
+              "front": "Quieres tomarle la mano a alguien que te gusta.",
+              "back": "“¿Esto está bien para ti?”",
+              "act": "Espera un “sí” claro. Un “no” o un “tal vez” quiere decir que no.",
+              "say": true,
+              "alts": [
+                "Quieres {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "abrazar a la persona con quien sales",
+                  "pasarle el brazo por los hombros a alguien que te gusta",
+                  "sentarte cerca de tu cita en el cine",
+                  "tomarle la mano a tu cita"
+                ]
+              }
+            },
+            {
+              "front": "La semana pasada, la persona con quien sales dijo que sí a tomarse de la mano. Hoy quieres tomarle la mano otra vez.",
+              "back": "“¿Esto está bien para ti?”",
+              "act": "Pregunta otra vez. Es su decisión cada vez.",
+              "say": true
+            },
+            {
+              "front": "Le pides a alguien tomarse de la mano y te dice: “Todavía no.”",
+              "back": "“Está bien. Gracias por decirme.”",
+              "act": "Detente y dale espacio. No vuelvas a preguntar hoy.",
+              "say": true,
+              "alts": [
+                "Le preguntas a tu cita: “{ask}” y te dice: “No, gracias.”"
+              ],
+              "slots": {
+                "ask": [
+                  "¿Te puedo abrazar?",
+                  "¿Te puedo tomar de la mano?",
+                  "¿Me puedo sentar a tu lado?"
+                ]
+              }
+            },
+            {
+              "front": "Alguien que te gusta quita su mano de la tuya.",
+              "back": "“Está bien. Gracias por decirme.”",
+              "act": "Suéltale la mano y dale espacio.",
+              "say": true
+            },
+            {
+              "front": "Dijiste que sí a tomarse de la mano, pero ahora quieres parar.",
+              "back": "“Cambié de opinión.”",
+              "act": "Suelta su mano. Puedes cambiar de opinión cuando quieras.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Dijiste que sí a {thing}, pero ahora ya no quieres.",
+                  "act": "Dilo y da un paso atrás. Puedes cambiar de opinión cuando quieras."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "un abrazo",
+                  "sentarse juntos",
+                  "bailar una canción lenta",
+                  "caminar juntos a casa"
+                ]
+              }
+            },
+            {
+              "front": "Estás abrazando a alguien que te gusta y quieres que el abrazo termine.",
+              "back": "“Cambié de opinión.”",
+              "act": "Da un paso atrás. Puedes cambiar de opinión cuando quieras.",
+              "say": true
+            },
+            {
+              "front": "Dijiste que no, y la persona sigue diciendo: “¿Porfa? ¿Solo una vez?”",
+              "back": "“Por favor, deja de pedírmelo.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Dijiste que no a {thing}, y la persona te lo sigue pidiendo."
+              ],
+              "slots": {
+                "thing": [
+                  "un abrazo",
+                  "tomarse de la mano",
+                  "un beso",
+                  "bailar una canción lenta"
+                ]
+              }
+            },
+            {
+              "front": "Alguien que te gusta dice: “Anda, la otra vez dijiste que sí.”",
+              "back": "“Por favor, deja de pedírmelo.”",
+              "act": "Tu “no” sigue contando. Aléjate y cuéntale a un adulto de confianza.",
+              "say": true
+            }
           ]
         },
         {
@@ -762,6 +1248,130 @@
             "Una pareja respetuosa acepta tus límites, incluso cuando no es lo que quería al principio.",
             "Hablar con un amigo o adulto de confianza sobre una preocupación en una relación siempre es una buena idea.",
             "La presión es una señal de alerta la primera vez que pasa, no solo si se repite."
+          ],
+          "flashcards": [
+            {
+              "front": "Riley te dice: “Si de verdad te gustara, dejarías de salir con tus otros amigos.”",
+              "back": "“Me gustas, y no voy a dejar a mis amigos.”",
+              "act": "Sigue viendo a tus amigos. Habla con un adulto de confianza si la presión sigue.",
+              "say": true,
+              "alts": [
+                "Tu pareja se enoja cuando {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "te sientas con tus amigos en el almuerzo",
+                  "vas a la fiesta de cumpleaños de un amigo",
+                  "le escribes a tu mejor amigo",
+                  "sales con amigos sin tu pareja"
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja te dice: “Soy yo o tus amigos. Escoge.”",
+              "back": "“Me gustas, y no voy a dejar a mis amigos.”",
+              "act": "Sigue viendo a tus amigos. Habla con un adulto de confianza si la presión sigue.",
+              "say": true
+            },
+            {
+              "front": "Tu pareja te dice: “Si te importara, no irías a cenar con tu familia.”",
+              "back": "“Eso es presión, no cariño.”",
+              "act": "No tienes que hacerlo. Habla con un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Tu pareja te dice: “Si de verdad te gustara, {thing}.”"
+              ],
+              "slots": {
+                "thing": [
+                  "me darías tu contraseña",
+                  "faltarías al entrenamiento para verme",
+                  "me mandarías una foto",
+                  "me contarías todo lo que haces"
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja te dice: “Demuéstrame que me quieres.”",
+              "back": "“Eso es presión, no cariño.”",
+              "act": "No tienes que demostrar nada. Habla con un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Tu pareja sigue intentando besarte después de que dijiste que no.",
+              "back": "“Dije que no. Por favor, respétalo.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Le dijiste que no a {thing}, y tu pareja te lo pide una y otra vez."
+              ],
+              "slots": {
+                "thing": [
+                  "tomarse de la mano en la escuela",
+                  "ir a su casa cuando no hay adultos",
+                  "un beso",
+                  "un abrazo largo"
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja hace pucheros y dice: “Bueno, creo que no te gusto.”",
+              "back": "“Dije que no. Por favor, respétalo.”",
+              "act": "Tu “no” sigue contando. Habla con un adulto de confianza si sigue pasando.",
+              "say": true
+            },
+            {
+              "front": "Tu pareja se enoja cada vez que ves a tus amigos.",
+              "back": "“¿Puedo hablar con usted sobre mi relación?”",
+              "act": "Cuéntale a un adulto de confianza lo que ha estado pasando.",
+              "say": true,
+              "alts": [
+                "Sientes {feel} porque tu pareja {does}."
+              ],
+              "slots": {
+                "feel": [
+                  "nervios",
+                  "confusión",
+                  "tristeza"
+                ],
+                "does": [
+                  "revisa tu teléfono",
+                  "te dice con quién puedes hablar",
+                  "se enoja cuando dices que no"
+                ]
+              }
+            },
+            {
+              "front": "Sigues cambiando tus planes para que tu pareja no se moleste.",
+              "back": "“¿Puedo hablar con usted sobre mi relación?”",
+              "act": "Cuéntale a un adulto de confianza lo que ha estado pasando.",
+              "say": true
+            },
+            {
+              "front": "Tu pareja te dice: “Este fin de semana quiero salir con mis amigos.”",
+              "back": "“Está bien, lo respeto.”",
+              "act": "Está bien que vaya. Es bueno que cada quien tenga sus amigos.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Le pides a tu pareja {ask}, y te dice: “Hoy no.”",
+                  "act": "Acepta su respuesta. No sigas insistiendo."
+                }
+              ],
+              "slots": {
+                "ask": [
+                  "tomarse de la mano",
+                  "salir después de la escuela",
+                  "que vaya a tu partido",
+                  "ir al cine"
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja te dice: “Todavía no quiero contarles a mis papás que salimos.”",
+              "back": "“Está bien, lo respeto.”",
+              "act": "Acepta su respuesta. No trates de hacerle cambiar de opinión.",
+              "say": true
+            }
           ]
         },
         {
@@ -903,6 +1513,130 @@
             "Puedes cambiar de opinión sobre cualquier cosa, en cualquier momento, sin necesidad de explicar por qué.",
             "Tener un plan de seguridad (una persona de confianza, una palabra clave) listo antes de que pase algo es algo inteligente y normal.",
             "Nunca necesitas una razón “suficientemente grande” para pedir ayuda o dejar una situación que se siente insegura — confiar en tu instinto es suficiente."
+          ],
+          "flashcards": [
+            {
+              "front": "Tu pareja quiere ver tu ubicación todo el tiempo.",
+              "back": "“Voy a dejar mi ubicación apagada.”",
+              "act": "Puedes dejarla apagada. Cuéntale a un adulto de confianza si se enoja.",
+              "say": true,
+              "alts": [
+                "Tu pareja se molesta porque {thing}."
+              ],
+              "slots": {
+                "thing": [
+                  "apagaste tu ubicación",
+                  "no le dijiste dónde estabas",
+                  "saliste sin avisarle"
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja te dice: “Si no tienes nada que esconder, comparte tu ubicación.”",
+              "back": "“Voy a dejar mi ubicación apagada.”",
+              "act": "Puedes dejarla apagada. Cuéntale a un adulto de confianza si se enoja.",
+              "say": true
+            },
+            {
+              "front": "Tu pareja se enoja porque no contestaste un mensaje en cinco minutos.",
+              "back": "“Te contesto cuando pueda.”",
+              "act": "Una pareja sana no exige respuestas inmediatas. Habla con un adulto de confianza si sigue pasando.",
+              "say": true,
+              "alts": [
+                "Tu pareja te manda {n} mensajes mientras estás {where}."
+              ],
+              "slots": {
+                "n": [
+                  "diez",
+                  "veinte",
+                  "treinta"
+                ],
+                "where": [
+                  "en clase",
+                  "en el entrenamiento",
+                  "en una cena familiar",
+                  "en el trabajo"
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja te llama una y otra vez mientras estás con tus amigos.",
+              "back": "“Te contesto cuando pueda.”",
+              "act": "Una pareja sana no exige respuestas inmediatas. Habla con un adulto de confianza si sigue pasando.",
+              "say": true
+            },
+            {
+              "front": "Tu pareja revisa tu teléfono y se enoja por las personas a quienes les escribes.",
+              "back": "“Algo en mi relación no se siente bien.”",
+              "act": "Cuéntale a un adulto de confianza lo que ha estado pasando, y hagan juntos un plan de seguridad.",
+              "say": true,
+              "alts": [
+                "Tu pareja {does}, y quieres hablar con un adulto de confianza."
+              ],
+              "slots": {
+                "does": [
+                  "te dice qué ropa ponerte",
+                  "dice que va a terminar contigo si ves a tus amigos",
+                  "lee tus mensajes",
+                  "te grita cuando dices que no"
+                ]
+              }
+            },
+            {
+              "front": "Sientes nervios cuando estás con tu pareja y no sabes por qué.",
+              "back": "“Algo en mi relación no se siente bien.”",
+              "act": "Cuéntale a un adulto de confianza lo que ha estado pasando, y hagan juntos un plan de seguridad.",
+              "say": true
+            },
+            {
+              "front": "Tu cita te lleva en carro a un lugar al que no planeaste ir.",
+              "back": "“¿Puedes venir por mí? Necesito irme.”",
+              "act": "Mándale tu palabra clave a una persona de confianza. Quédate cerca de otras personas.",
+              "say": true,
+              "alts": [
+                "Estás en {place} con tu pareja y te sientes en peligro."
+              ],
+              "slots": {
+                "place": [
+                  "una fiesta",
+                  "el centro comercial",
+                  "la casa de un amigo",
+                  "un parque de noche"
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja empieza a gritarte mientras están fuera de casa.",
+              "back": "“¿Puedes venir por mí? Necesito irme.”",
+              "act": "Ve a un lugar público y llama a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Tu pareja quiere ir más lejos en lo físico, y tú no quieres.",
+              "back": "“No. No quiero hacer eso.”",
+              "act": "Aléjate. No necesitas dar una razón.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Tu pareja te dice: “{line}”",
+                  "act": "Tu “no” cuenta. Vete y cuéntale a un adulto de confianza si sigue insistiendo."
+                }
+              ],
+              "slots": {
+                "line": [
+                  "Ya lo hiciste antes, ¿por qué no ahora?",
+                  "Todos a nuestra edad lo hacen.",
+                  "Si me quisieras, lo harías.",
+                  "Vamos a un lugar donde nadie nos vea."
+                ]
+              }
+            },
+            {
+              "front": "Tu pareja te pide una foto que no quieres mandar.",
+              "back": "“No. No quiero hacer eso.”",
+              "act": "No la mandes. No necesitas dar una razón.",
+              "say": true
+            }
           ]
         }
       ]

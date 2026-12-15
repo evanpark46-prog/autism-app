@@ -160,6 +160,139 @@
             "Keep your real name, school, and address private from online-only contacts.",
             "Grown-ups can help you make safe choices online.",
             "Grown-ups can recognize online warning signs a kid might not notice yet."
+          ],
+          "flashcards": [
+            {
+              "front": "A message pops up from someone you don’t know.",
+              "back": "“Come look at this!”",
+              "act": "Don’t answer. Show your grown-up the screen.",
+              "say": true,
+              "alts": [
+                "In {game}, someone you don’t know sends you a message.",
+                "Someone you don’t know sends you {thing} in a game."
+              ],
+              "slots": {
+                "game": [
+                  "your building game",
+                  "your racing game",
+                  "your puzzle game",
+                  "your animal game"
+                ],
+                "thing": [
+                  "a gift",
+                  "a heart",
+                  "a sticker",
+                  "a friend invite"
+                ]
+              }
+            },
+            {
+              "front": "Someone you don’t know asks to be your friend in a game.",
+              "back": "“Come look at this!”",
+              "act": "Don’t tap yes. Show your grown-up.",
+              "say": true
+            },
+            {
+              "front": "Someone you don’t know wants to video chat with you.",
+              "back": "“Come look at this!”",
+              "act": "Don’t answer. Show your grown-up.",
+              "say": true
+            },
+            {
+              "front": "Someone in a game asks, “What’s your name?”",
+              "back": "“That’s private!”",
+              "act": "Don’t type or send it. Tell your grown-up.",
+              "say": true,
+              "alts": [
+                "Someone online asks for your {info}.",
+                "A game says, “Type your {detail} to win a prize!”"
+              ],
+              "slots": {
+                "info": [
+                  "real name",
+                  "address",
+                  "phone number",
+                  "school name",
+                  "picture"
+                ],
+                "detail": [
+                  "address",
+                  "phone number",
+                  "real name"
+                ]
+              }
+            },
+            {
+              "front": "Someone online asks, “Where do you live?”",
+              "back": "“That’s private!”",
+              "act": "Don’t type it. Tell your grown-up.",
+              "say": true
+            },
+            {
+              "front": "Someone in a game chat asks, “What school do you go to?”",
+              "back": "“That’s private!”",
+              "act": "Don’t type it. Tell your grown-up.",
+              "say": true
+            },
+            {
+              "front": "A box pops up: “Tap here to win a prize!”",
+              "back": "“I need to ask first.”",
+              "act": "Stop. Ask your grown-up before you tap.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You want to download {app}.",
+                  "act": "Ask your grown-up before you download it."
+                },
+                "A message says, “Tap here for free {prize}!”"
+              ],
+              "slots": {
+                "app": [
+                  "a new game",
+                  "a new app",
+                  "a drawing game",
+                  "a video app"
+                ],
+                "prize": [
+                  "coins",
+                  "gems",
+                  "toys",
+                  "stickers"
+                ]
+              }
+            },
+            {
+              "front": "A game asks you to buy more coins.",
+              "back": "“I need to ask first.”",
+              "act": "Stop. Ask your grown-up before you buy anything.",
+              "say": true
+            },
+            {
+              "front": "A scary video starts playing.",
+              "back": "“I don’t like this.”",
+              "act": "Turn the screen over and get your grown-up.",
+              "say": true,
+              "alts": [
+                "You see {thing} in a video, and you feel scared.",
+                {
+                  "front": "Someone in a game chat types mean words to you.",
+                  "act": "Stop playing and show your grown-up."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a scary monster",
+                  "people fighting",
+                  "a scary face"
+                ]
+              }
+            },
+            {
+              "front": "You see a picture that makes you feel yucky.",
+              "back": "“I don’t like this.”",
+              "act": "Turn the screen over and get your grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +447,155 @@
             "Trusted adults knowing about your online activity is part of staying safe, not something to avoid.",
             "Tell a trusted adult if an online contact suggests hiding a conversation.",
             "Both unsafe secrets in person and hidden online chats share the same pattern: cutting out a trusted adult."
+          ],
+          "flashcards": [
+            {
+              "front": "An online game friend asks, “What’s your address?”",
+              "back": "“I don’t share that online.”",
+              "act": "Don’t answer it. Tell a trusted adult about the question.",
+              "say": true,
+              "alts": [
+                "Someone you know only from {where} asks for your {info}.",
+                "A player says, “Tell me your {info} and I’ll send you free coins.”"
+              ],
+              "slots": {
+                "where": [
+                  "a game",
+                  "a video app",
+                  "a group chat"
+                ],
+                "info": [
+                  "address",
+                  "school name",
+                  "phone number",
+                  "full name",
+                  "password"
+                ]
+              }
+            },
+            {
+              "front": "A game friend asks what school you go to.",
+              "back": "“I don’t share that online.”",
+              "act": "Don’t answer it. Tell a trusted adult about the question.",
+              "say": true
+            },
+            {
+              "front": "Someone in a chat asks, “What’s your last name, and what town do you live in?”",
+              "back": "“I don’t share that online.”",
+              "act": "Don’t answer it. Tell a trusted adult about the question.",
+              "say": true
+            },
+            {
+              "front": "An online friend says, “Let’s move to a different app your parents don’t know about.”",
+              "back": "“I only chat where my parents can see.”",
+              "act": "Say no, and tell a parent about the request.",
+              "say": true,
+              "alts": [
+                "Someone from {game} says, “Let’s talk on {app} instead.”",
+                "An online friend says, “Delete our chats so your parents don’t see them.”"
+              ],
+              "slots": {
+                "game": [
+                  "your racing game",
+                  "your building game",
+                  "a video app"
+                ],
+                "app": [
+                  "a secret app",
+                  "a private chat",
+                  "my private server"
+                ]
+              }
+            },
+            {
+              "front": "A game friend asks you to start a secret chat with just the two of you.",
+              "back": "“I only chat where my parents can see.”",
+              "act": "Say no, and tell a parent about the request.",
+              "say": true
+            },
+            {
+              "front": "An online friend says, “Don’t tell your parents we talk.”",
+              "back": "“I only chat where my parents can see.”",
+              "act": "Tell your parents about it right away.",
+              "say": true
+            },
+            {
+              "front": "An online friend asks to meet you at the park.",
+              "back": "“I don’t meet online friends without a parent.”",
+              "act": "Don’t make a plan. Tell your parent right away.",
+              "say": true,
+              "alts": [
+                "A game friend says, “Let’s meet at {place} on Saturday.”",
+                "Someone you met online says, “I can come to your {event}!”"
+              ],
+              "slots": {
+                "place": [
+                  "the mall",
+                  "the park",
+                  "the library",
+                  "the pizza place"
+                ],
+                "event": [
+                  "soccer game",
+                  "school concert",
+                  "birthday party"
+                ]
+              }
+            },
+            {
+              "front": "Someone you met in a game wants to meet in real life.",
+              "back": "“I don’t meet online friends without a parent.”",
+              "act": "Don’t make a plan. Tell your parent right away.",
+              "say": true
+            },
+            {
+              "front": "A message says, “You won a prize! Click this link.”",
+              "back": "“Can you look at this message with me?”",
+              "act": "Show the whole message to a trusted adult. Don’t click anything.",
+              "say": true,
+              "alts": [
+                "Someone you don’t know sends you {thing}.",
+                "A player you don’t know sends you a friend request and a link."
+              ],
+              "slots": {
+                "thing": [
+                  "a friend request",
+                  "a link",
+                  "a strange picture",
+                  "a message that confuses you"
+                ]
+              }
+            },
+            {
+              "front": "A message from someone you don’t know makes you feel worried.",
+              "back": "“Can you look at this message with me?”",
+              "act": "Show the whole message to a trusted adult. Don’t click anything.",
+              "say": true
+            },
+            {
+              "front": "An online friend offers to send you free game coins.",
+              "back": "“No thanks. I don’t take gifts from online friends.”",
+              "act": "Don’t accept. Tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "A player you met online says, “I’ll give you {gift} if you keep our chats secret.”",
+                "Someone online offers to send you {gift}."
+              ],
+              "slots": {
+                "gift": [
+                  "free coins",
+                  "a rare skin",
+                  "a gift card",
+                  "a new game"
+                ]
+              }
+            },
+            {
+              "front": "A game friend wants to mail you a present and asks for your address.",
+              "back": "“No thanks. I don’t take gifts from online friends.”",
+              "act": "Don’t give your address. Tell a trusted adult.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +768,162 @@
             "Stop responding and tell a trusted adult, with screenshots if you can, about uncomfortable online requests.",
             "Trusted adults, not other kids, are the right people to involve in a situation like this.",
             "Trusted adults have the experience and ability to actually act on an uncomfortable online situation."
+          ],
+          "flashcards": [
+            {
+              "front": "An online contact asks you to send a photo that feels uncomfortable.",
+              "back": "“No. I’m not sending that.”",
+              "act": "Stop responding. Take screenshots and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "Someone you’ve chatted with for {time} asks for a photo of you and says, “{line}”",
+                "Someone online offers you {offer} for a photo of yourself."
+              ],
+              "slots": {
+                "time": [
+                  "weeks",
+                  "months",
+                  "a few days"
+                ],
+                "line": [
+                  "Everyone does this, it’s normal.",
+                  "Delete it after. No one will know.",
+                  "If you trusted me, you would."
+                ],
+                "offer": [
+                  "gift cards",
+                  "game money",
+                  "a new phone"
+                ]
+              }
+            },
+            {
+              "front": "Someone in a group chat keeps asking you for photos after you said no.",
+              "back": "“No. I’m not sending that.”",
+              "act": "Stop responding. Take screenshots and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "An online contact has been asking more and more personal questions.",
+              "back": "“I need to show you some messages.”",
+              "act": "Show a trusted adult the whole chat, with screenshots.",
+              "say": true,
+              "alts": [
+                "Someone you met {where} asks you to keep your chats a secret.",
+                {
+                  "front": "Someone online says they will share your messages unless you do what they say.",
+                  "act": "Don’t send anything. Show a trusted adult right away."
+                }
+              ],
+              "slots": {
+                "where": [
+                  "in a game",
+                  "on a video app",
+                  "in a group chat"
+                ]
+              }
+            },
+            {
+              "front": "Someone online keeps messaging you from new accounts after you blocked them.",
+              "back": "“I need to show you some messages.”",
+              "act": "Show a trusted adult the whole chat, with screenshots.",
+              "say": true
+            },
+            {
+              "front": "Someone you’ve gamed with for months asks to meet in person.",
+              "back": "“If we meet, my parent comes too.”",
+              "act": "Tell a parent. Only meet in a public place with your parent there.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "An online friend says, “Let’s meet at {place}. Don’t bring anyone.”",
+                  "act": "Don’t go. Tell a parent right away."
+                },
+                {
+                  "front": "An online friend offers to {offer}.",
+                  "act": "Don’t make plans. Tell a parent right away."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "the mall",
+                  "the movie theater",
+                  "the bus station",
+                  "a park"
+                ],
+                "offer": [
+                  "pick you up from school",
+                  "buy you a bus ticket to visit them",
+                  "drive you to a concert"
+                ]
+              }
+            },
+            {
+              "front": "A person from a group chat wants to come to your school game to meet you.",
+              "back": "“If we meet, my parent comes too.”",
+              "act": "Tell a parent. Only meet in a public place with your parent there.",
+              "say": true
+            },
+            {
+              "front": "Someone in a video chat says, “Turn on your camera. Don’t be boring.”",
+              "back": "“That’s pressure. I can say no.”",
+              "act": "Keep your camera off. Leave the chat if they keep asking.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Someone online says, “Everyone in the group already did it,” and asks you to {thing}.",
+                  "act": "Say no and leave the chat. Tell a trusted adult if it keeps happening."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "join a private video call",
+                  "send your phone number",
+                  "click a strange link",
+                  "try a risky online challenge"
+                ]
+              }
+            },
+            {
+              "front": "An online friend says, “It’s just this once. Don’t be a baby.”",
+              "back": "“That’s pressure. I can say no.”",
+              "act": "Stop responding. Tell a trusted adult if it keeps happening.",
+              "say": true
+            },
+            {
+              "front": "A message says it’s from the game company and asks for your password.",
+              "back": "“I don’t give my password to anyone.”",
+              "act": "Don’t answer. Report the message and tell a parent.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "A website says, “Log in here to get free {prize}.”",
+                  "act": "Don’t log in. Tell a parent."
+                },
+                {
+                  "front": "{who} asks to borrow your account and password.",
+                  "act": "Say no. Your password is only for you and your parent."
+                }
+              ],
+              "slots": {
+                "prize": [
+                  "skins",
+                  "game money",
+                  "followers"
+                ],
+                "who": [
+                  "A friend from school",
+                  "An online teammate",
+                  "Someone in a group chat"
+                ]
+              }
+            },
+            {
+              "front": "Someone online says they can level up your account if you give them your password.",
+              "back": "“I don’t give my password to anyone.”",
+              "act": "Don’t answer. Report the message and tell a parent.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1147,139 @@
             "No compartas tu nombre real, tu escuela ni tu dirección con quien solo conoces en línea.",
             "Los adultos pueden ayudarte a tomar decisiones seguras en línea.",
             "Los adultos pueden reconocer señales de advertencia en línea que un niño podría no notar todavía."
+          ],
+          "flashcards": [
+            {
+              "front": "Te aparece un mensaje de alguien que no conoces.",
+              "back": "“¡Ven a ver esto!”",
+              "act": "No contestes. Enséñale la pantalla a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "En {game}, alguien que no conoces te manda un mensaje.",
+                "Alguien que no conoces te manda {thing} en un juego."
+              ],
+              "slots": {
+                "game": [
+                  "tu juego de construir",
+                  "tu juego de carreras",
+                  "tu juego de rompecabezas",
+                  "tu juego de animales"
+                ],
+                "thing": [
+                  "un regalo",
+                  "un corazón",
+                  "una calcomanía",
+                  "una invitación de amistad"
+                ]
+              }
+            },
+            {
+              "front": "Alguien que no conoces te manda una solicitud de amistad en un juego.",
+              "back": "“¡Ven a ver esto!”",
+              "act": "No toques “sí”. Enséñaselo a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Alguien que no conoces quiere hacer una videollamada contigo.",
+              "back": "“¡Ven a ver esto!”",
+              "act": "No contestes. Enséñaselo a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Alguien en un juego te pregunta: “¿Cómo te llamas?”",
+              "back": "“¡Eso es privado!”",
+              "act": "No escribas ni mandes nada. Cuéntale a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Alguien en internet te pide {info}.",
+                "Un juego dice: “¡Escribe {detail} para ganar un premio!”"
+              ],
+              "slots": {
+                "info": [
+                  "tu nombre completo",
+                  "tu dirección",
+                  "tu número de teléfono",
+                  "el nombre de tu escuela",
+                  "una foto tuya"
+                ],
+                "detail": [
+                  "tu dirección",
+                  "tu número de teléfono",
+                  "tu nombre completo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien en internet te pregunta: “¿Dónde vives?”",
+              "back": "“¡Eso es privado!”",
+              "act": "No lo escribas. Cuéntale a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Alguien en el chat de un juego te pregunta: “¿A qué escuela vas?”",
+              "back": "“¡Eso es privado!”",
+              "act": "No lo escribas. Cuéntale a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Aparece un cuadro: “¡Toca aquí para ganar un premio!”",
+              "back": "“Primero tengo que preguntar.”",
+              "act": "Detente. Pregúntale a tu mamá o tu papá antes de tocar.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Quieres descargar {app}.",
+                  "act": "Pregúntale a tu mamá o tu papá antes de descargar."
+                },
+                "Un mensaje dice: “¡Toca aquí y recibe {prize} gratis!”"
+              ],
+              "slots": {
+                "app": [
+                  "un juego nuevo",
+                  "una aplicación nueva",
+                  "un juego de dibujar",
+                  "una aplicación de videos"
+                ],
+                "prize": [
+                  "monedas",
+                  "gemas",
+                  "juguetes",
+                  "calcomanías"
+                ]
+              }
+            },
+            {
+              "front": "Un juego te pide que compres más monedas.",
+              "back": "“Primero tengo que preguntar.”",
+              "act": "Detente. Pregúntale a tu mamá o tu papá antes de comprar algo.",
+              "say": true
+            },
+            {
+              "front": "Empieza un video que da miedo.",
+              "back": "“No me gusta esto.”",
+              "act": "Voltea la pantalla y busca a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Ves {thing} en un video y te da miedo.",
+                {
+                  "front": "Alguien en el chat de un juego te escribe cosas feas.",
+                  "act": "Deja de jugar y enséñaselo a tu mamá o tu papá."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "un monstruo feo",
+                  "gente peleando",
+                  "una cara que asusta"
+                ]
+              }
+            },
+            {
+              "front": "Ves una imagen que te hace sentir mal.",
+              "back": "“No me gusta esto.”",
+              "act": "Voltea la pantalla y busca a tu mamá o tu papá.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1434,155 @@
             "Que los adultos de confianza sepan sobre tu actividad en línea es parte de mantenerte seguro, no algo que evitar.",
             "Cuéntale a un adulto de confianza si un contacto en línea sugiere ocultar una conversación.",
             "Los secretos no seguros en persona y los chats ocultos en línea comparten el mismo patrón: dejar fuera a un adulto de confianza."
+          ],
+          "flashcards": [
+            {
+              "front": "Un amigo de un juego en línea te pregunta: “¿Cuál es tu dirección?”",
+              "back": "“No comparto eso en internet.”",
+              "act": "No contestes. Cuéntale a un adulto de confianza sobre la pregunta.",
+              "say": true,
+              "alts": [
+                "Alguien que solo conoces de {where} te pide {info}.",
+                "Un jugador te dice: “Dime {info} y te mando monedas gratis.”"
+              ],
+              "slots": {
+                "where": [
+                  "un juego",
+                  "una aplicación de videos",
+                  "un chat de grupo"
+                ],
+                "info": [
+                  "tu dirección",
+                  "el nombre de tu escuela",
+                  "tu número de teléfono",
+                  "tu nombre completo",
+                  "tu contraseña"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo de un juego te pregunta a qué escuela vas.",
+              "back": "“No comparto eso en internet.”",
+              "act": "No contestes. Cuéntale a un adulto de confianza sobre la pregunta.",
+              "say": true
+            },
+            {
+              "front": "Alguien en un chat te pregunta: “¿Cuál es tu apellido y en qué ciudad vives?”",
+              "back": "“No comparto eso en internet.”",
+              "act": "No contestes. Cuéntale a un adulto de confianza sobre la pregunta.",
+              "say": true
+            },
+            {
+              "front": "Un amigo en línea te dice: “Vámonos a otra aplicación que tus papás no conozcan.”",
+              "back": "“Solo chateo donde mis papás pueden ver.”",
+              "act": "Di que no, y cuéntales a tus papás lo que te pidió.",
+              "say": true,
+              "alts": [
+                "Alguien de {game} te dice: “Mejor hablemos en {app}.”",
+                "Un amigo en línea te dice: “Borra nuestros chats para que tus papás no los vean.”"
+              ],
+              "slots": {
+                "game": [
+                  "tu juego de carreras",
+                  "tu juego de construir",
+                  "una aplicación de videos"
+                ],
+                "app": [
+                  "una aplicación secreta",
+                  "un chat privado",
+                  "mi servidor privado"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo de un juego te pide empezar un chat secreto solo entre ustedes dos.",
+              "back": "“Solo chateo donde mis papás pueden ver.”",
+              "act": "Di que no, y cuéntales a tus papás lo que te pidió.",
+              "say": true
+            },
+            {
+              "front": "Un amigo en línea te dice: “No les digas a tus papás que hablamos.”",
+              "back": "“Solo chateo donde mis papás pueden ver.”",
+              "act": "Cuéntaselo a tus papás enseguida.",
+              "say": true
+            },
+            {
+              "front": "Un amigo en línea te pide que se vean en el parque.",
+              "back": "“No me veo con amigos de internet sin mis papás.”",
+              "act": "No hagas planes. Cuéntales a tus papás enseguida.",
+              "say": true,
+              "alts": [
+                "Un amigo de un juego te dice: “Veámonos en {place} el sábado.”",
+                "Alguien que conociste en línea te dice: “¡Puedo ir a tu {event}!”"
+              ],
+              "slots": {
+                "place": [
+                  "el centro comercial",
+                  "el parque",
+                  "la biblioteca",
+                  "la pizzería"
+                ],
+                "event": [
+                  "partido de fútbol",
+                  "concierto de la escuela",
+                  "fiesta de cumpleaños"
+                ]
+              }
+            },
+            {
+              "front": "Alguien que conociste en un juego quiere conocerte en persona.",
+              "back": "“No me veo con amigos de internet sin mis papás.”",
+              "act": "No hagas planes. Cuéntales a tus papás enseguida.",
+              "say": true
+            },
+            {
+              "front": "Un mensaje dice: “¡Ganaste un premio! Haz clic en este enlace.”",
+              "back": "“¿Puede ver este mensaje conmigo?”",
+              "act": "Enséñale todo el mensaje a un adulto de confianza. No hagas clic en nada.",
+              "say": true,
+              "alts": [
+                "Alguien que no conoces te manda {thing}.",
+                "Un jugador que no conoces te manda una solicitud de amistad y un enlace."
+              ],
+              "slots": {
+                "thing": [
+                  "una solicitud de amistad",
+                  "un enlace",
+                  "una imagen rara",
+                  "un mensaje que te confunde"
+                ]
+              }
+            },
+            {
+              "front": "Un mensaje de alguien que no conoces te preocupa.",
+              "back": "“¿Puede ver este mensaje conmigo?”",
+              "act": "Enséñale todo el mensaje a un adulto de confianza. No hagas clic en nada.",
+              "say": true
+            },
+            {
+              "front": "Un amigo en línea te ofrece mandarte monedas gratis para un juego.",
+              "back": "“No, gracias. No acepto regalos de amigos de internet.”",
+              "act": "No lo aceptes. Cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Un jugador que conociste en línea te dice: “Te doy {gift} si no le cuentas a nadie de nuestros chats.”",
+                "Alguien en internet te ofrece {gift}."
+              ],
+              "slots": {
+                "gift": [
+                  "monedas gratis",
+                  "un traje especial para tu personaje",
+                  "una tarjeta de regalo",
+                  "un juego nuevo"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo de un juego quiere mandarte un regalo por correo y te pide tu dirección.",
+              "back": "“No, gracias. No acepto regalos de amigos de internet.”",
+              "act": "No le des tu dirección. Cuéntale a un adulto de confianza.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1755,162 @@
             "Deja de responder y cuéntale a un adulto de confianza, con capturas de pantalla si puedes, sobre peticiones incómodas en línea.",
             "Los adultos de confianza, no otros niños, son las personas indicadas para pedir ayuda en una situación como esta.",
             "Los adultos de confianza tienen la experiencia y la capacidad de actuar ante una situación incómoda en línea."
+          ],
+          "flashcards": [
+            {
+              "front": "Un contacto en línea te pide que mandes una foto que te incomoda.",
+              "back": "“No. No voy a mandar eso.”",
+              "act": "Deja de responder. Toma capturas de pantalla y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Alguien con quien chateas desde hace {time} te pide una foto tuya y dice: “{line}”",
+                "Alguien en internet te ofrece {offer} a cambio de una foto tuya."
+              ],
+              "slots": {
+                "time": [
+                  "semanas",
+                  "meses",
+                  "unos días"
+                ],
+                "line": [
+                  "Todos lo hacen, es normal.",
+                  "Bórrala después. Nadie se va a enterar.",
+                  "Si confiaras en mí, lo harías."
+                ],
+                "offer": [
+                  "tarjetas de regalo",
+                  "dinero para juegos",
+                  "un teléfono nuevo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien en un chat de grupo te sigue pidiendo fotos después de que dijiste que no.",
+              "back": "“No. No voy a mandar eso.”",
+              "act": "Deja de responder. Toma capturas de pantalla y cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Un contacto en línea te hace preguntas cada vez más personales.",
+              "back": "“Tengo que enseñarte unos mensajes.”",
+              "act": "Enséñale todo el chat a un adulto de confianza, con capturas de pantalla.",
+              "say": true,
+              "alts": [
+                "Alguien que conociste {where} te pide que sus chats sean un secreto.",
+                {
+                  "front": "Alguien en internet dice que va a compartir tus mensajes si no haces lo que te pide.",
+                  "act": "No mandes nada. Enséñaselo a un adulto de confianza enseguida."
+                }
+              ],
+              "slots": {
+                "where": [
+                  "en un juego",
+                  "en una aplicación de videos",
+                  "en un chat de grupo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien te sigue escribiendo desde cuentas nuevas después de que lo bloqueaste.",
+              "back": "“Tengo que enseñarte unos mensajes.”",
+              "act": "Enséñale todo el chat a un adulto de confianza, con capturas de pantalla.",
+              "say": true
+            },
+            {
+              "front": "Alguien con quien juegas en línea desde hace meses quiere verte en persona.",
+              "back": "“Si nos vemos, viene uno de mis papás.”",
+              "act": "Cuéntales a tus papás. Solo pueden verse en un lugar público, con uno de tus papás ahí.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un amigo en línea te dice: “Veámonos en {place}. No traigas a nadie.”",
+                  "act": "No vayas. Cuéntales a tus papás enseguida."
+                },
+                {
+                  "front": "Un amigo en línea se ofrece a {offer}.",
+                  "act": "No hagas planes. Cuéntales a tus papás enseguida."
+                }
+              ],
+              "slots": {
+                "place": [
+                  "el centro comercial",
+                  "el cine",
+                  "la estación de autobuses",
+                  "un parque"
+                ],
+                "offer": [
+                  "recogerte en la escuela",
+                  "comprarte un boleto de autobús para ir a verlo",
+                  "llevarte en carro a un concierto"
+                ]
+              }
+            },
+            {
+              "front": "Una persona de un chat de grupo quiere ir a tu partido de la escuela para conocerte.",
+              "back": "“Si nos vemos, viene uno de mis papás.”",
+              "act": "Cuéntales a tus papás. Solo pueden verse en un lugar público, con uno de tus papás ahí.",
+              "say": true
+            },
+            {
+              "front": "Alguien en una videollamada dice: “Prende tu cámara. No seas aguafiestas.”",
+              "back": "“Eso es presión. Puedo decir que no.”",
+              "act": "Deja la cámara apagada. Sal del chat si siguen insistiendo.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Alguien en internet dice: “Todos en el grupo ya lo hicieron”, y te pide {thing}.",
+                  "act": "Di que no y sal del chat. Cuéntale a un adulto de confianza si sigue pasando."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "entrar a una videollamada privada",
+                  "tu número de teléfono",
+                  "hacer clic en un enlace raro",
+                  "hacer un reto peligroso en línea"
+                ]
+              }
+            },
+            {
+              "front": "Un amigo en línea dice: “Es solo esta vez. No seas bebé.”",
+              "back": "“Eso es presión. Puedo decir que no.”",
+              "act": "Deja de responder. Cuéntale a un adulto de confianza si sigue pasando.",
+              "say": true
+            },
+            {
+              "front": "Un mensaje dice que es de la compañía del juego y te pide tu contraseña.",
+              "back": "“No le doy mi contraseña a nadie.”",
+              "act": "No contestes. Reporta el mensaje y cuéntales a tus papás.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Una página dice: “Inicia sesión aquí para recibir {prize} gratis.”",
+                  "act": "No inicies sesión. Cuéntales a tus papás."
+                },
+                {
+                  "front": "{who} te pide prestada tu cuenta y tu contraseña.",
+                  "act": "Di que no. Tu contraseña es solo para ti y tus papás."
+                }
+              ],
+              "slots": {
+                "prize": [
+                  "skins",
+                  "monedas del juego",
+                  "seguidores"
+                ],
+                "who": [
+                  "Un amigo de la escuela",
+                  "Un compañero de equipo en línea",
+                  "Alguien de un chat de grupo"
+                ]
+              }
+            },
+            {
+              "front": "Alguien en internet dice que puede subir de nivel tu cuenta si le das tu contraseña.",
+              "back": "“No le doy mi contraseña a nadie.”",
+              "act": "No contestes. Reporta el mensaje y cuéntales a tus papás.",
+              "say": true
+            }
           ]
         }
       ]

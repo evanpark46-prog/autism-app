@@ -160,6 +160,106 @@
             "If one strategy isn’t enough, it’s okay to ask for more help.",
             "Asking a trusted adult for a short break is always okay.",
             "A quieter spot can help a big feeling feel smaller."
+          ],
+          "flashcards": [
+            {
+              "front": "The classroom is loud. Your hands squeeze tight, and it’s hard to focus.",
+              "back": "“I have a big feeling.”",
+              "act": "Take five slow breaths: in through your nose, out through your mouth.",
+              "say": true,
+              "alts": [
+                "You {cause}, and your body feels tight."
+              ],
+              "slots": {
+                "cause": [
+                  "lose a game",
+                  "can’t find your favorite toy",
+                  "have to stop playing",
+                  "spill your juice"
+                ]
+              }
+            },
+            {
+              "front": "Your block tower falls down, and you want to yell.",
+              "back": "“I have a big feeling.”",
+              "act": "Take five slow breaths: in through your nose, out through your mouth.",
+              "say": true
+            },
+            {
+              "front": "Your tummy feels tight and hot.",
+              "back": "“I have a big feeling.”",
+              "act": "Take five slow breaths: in through your nose, out through your mouth.",
+              "say": true
+            },
+            {
+              "front": "You took five slow breaths, but the big feeling is still there.",
+              "back": "“Can I go to the quiet spot?”",
+              "act": "When your teacher says yes, go there and breathe slowly.",
+              "say": true,
+              "alts": [
+                "During {time}, everything gets too noisy for you."
+              ],
+              "slots": {
+                "time": [
+                  "center time",
+                  "music time",
+                  "snack time",
+                  "art time"
+                ]
+              }
+            },
+            {
+              "front": "The classroom is noisy, and the big feeling keeps growing.",
+              "back": "“Can I go to the quiet spot?”",
+              "act": "When your teacher says yes, go there and breathe slowly.",
+              "say": true
+            },
+            {
+              "front": "You feel like crying, and you don’t know why.",
+              "back": "“Can you help me calm down?”",
+              "act": "Breathe slowly with your grown-up.",
+              "say": true,
+              "alts": [
+                "Your big feeling keeps getting bigger at {place}."
+              ],
+              "slots": {
+                "place": [
+                  "the doctor’s office",
+                  "the store",
+                  "Grandma’s house",
+                  "the park"
+                ]
+              }
+            },
+            {
+              "front": "The store is very busy, and you feel scared.",
+              "back": "“Can you help me calm down?”",
+              "act": "Breathe slowly with your grown-up.",
+              "say": true
+            },
+            {
+              "front": "You rested in the quiet spot. Now your body feels calm.",
+              "back": "“I feel better now.”",
+              "act": "Go back and join the group.",
+              "say": true,
+              "alts": [
+                "You {tool}, and now you feel calm."
+              ],
+              "slots": {
+                "tool": [
+                  "hugged your stuffed animal",
+                  "squeezed your squishy toy",
+                  "sat in the cozy corner",
+                  "drank some water"
+                ]
+              }
+            },
+            {
+              "front": "You took slow breaths, and your hands are not tight anymore.",
+              "back": "“I feel better now.”",
+              "act": "Go back and join the group.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +414,123 @@
             "Different situations might call for different strategies from your toolkit.",
             "Noticing your own early-warning signs, like a tight or hot feeling, helps you act early.",
             "Feeling calmer often lets you go back and enjoy what you were doing."
+          ],
+          "flashcards": [
+            {
+              "front": "At a birthday party, balloons keep popping, and you feel tight and hot.",
+              "back": "“I’m getting upset. I need my stress ball.”",
+              "act": "Squeeze the ball slowly until your body feels calmer.",
+              "say": true,
+              "alts": [
+                "{event}, and you notice the tight, hot feeling starting."
+              ],
+              "slots": {
+                "event": [
+                  "Your teacher changes the schedule",
+                  "Your sister takes your seat in the car",
+                  "Your video game freezes",
+                  "Your class gets a substitute teacher"
+                ]
+              }
+            },
+            {
+              "front": "You lose a game at recess, and your hands start to shake.",
+              "back": "“I’m getting upset. I need my stress ball.”",
+              "act": "Squeeze the ball slowly until your body feels calmer.",
+              "say": true
+            },
+            {
+              "front": "The party room is bright and loud, and it’s getting hard to think.",
+              "back": "“Can I go to a quieter corner for a minute?”",
+              "act": "Go there and breathe, then come back when you feel steady.",
+              "say": true,
+              "alts": [
+                "At {place}, there is too much noise and too many people."
+              ],
+              "slots": {
+                "place": [
+                  "the class party",
+                  "the zoo",
+                  "the museum",
+                  "the school fair"
+                ]
+              }
+            },
+            {
+              "front": "The gym is crowded and echoing during an assembly.",
+              "back": "“Can I go to a quieter corner for a minute?”",
+              "act": "Ask your teacher, then sit in a quieter spot until you feel steady.",
+              "say": true
+            },
+            {
+              "front": "You took slow breaths, but the big feeling is still there.",
+              "back": "“That didn’t help. Can I try another tool?”",
+              "act": "Pick a different tool from your calm-down kit, like headphones or a quiet corner.",
+              "say": true,
+              "alts": [
+                "You tried {tool}, but the big feeling is still there.",
+                "You sat quietly for a while, but your body still feels tight."
+              ],
+              "slots": {
+                "tool": [
+                  "counting to ten",
+                  "stretching your arms",
+                  "getting a drink of water"
+                ]
+              }
+            },
+            {
+              "front": "You squeezed your stress ball for a while, but you still feel tight and hot.",
+              "back": "“That didn’t help. Can I try another tool?”",
+              "act": "Pick a different tool from your calm-down kit, like headphones or a quiet corner.",
+              "say": true
+            },
+            {
+              "front": "You are squeezing your stress ball, and a friend keeps asking what’s wrong.",
+              "back": "“Please give me some space.”",
+              "act": "Keep using your calm-down tool. Talk when you’re ready.",
+              "say": true,
+              "alts": [
+                "While you are calming down, {who} keeps talking to you."
+              ],
+              "slots": {
+                "who": [
+                  "your brother",
+                  "a classmate",
+                  "a friend",
+                  "your cousin"
+                ]
+              }
+            },
+            {
+              "front": "You are calming down in a quiet corner, and a classmate stands very close to you.",
+              "back": "“Please give me some space.”",
+              "act": "Keep using your calm-down tool. Talk when you’re ready.",
+              "say": true
+            },
+            {
+              "front": "You squeezed your stress ball in a quiet corner. Now you feel steady.",
+              "back": "“I feel calm now. I’m ready to come back.”",
+              "act": "Go back and join in again.",
+              "say": true,
+              "alts": [
+                "You took a break from {thing}. Now your body feels calm again."
+              ],
+              "slots": {
+                "thing": [
+                  "the party",
+                  "the class game",
+                  "the family picnic",
+                  "the field trip"
+                ]
+              }
+            },
+            {
+              "front": "You took a break in the hallway with your teacher, and your body feels calm.",
+              "back": "“I feel calm now. I’m ready to come back.”",
+              "act": "Go back and join in again.",
+              "say": true
+            }
           ]
         },
         {
@@ -476,6 +693,127 @@
             "One hard moment doesn’t mean your calming strategies stopped working.",
             "Taking time to recover afterward, with a trusted adult nearby, is part of the plan.",
             "Talking about what happened afterward can help you feel more ready next time."
+          ],
+          "flashcards": [
+            {
+              "front": "After a surprise fire alarm, you tried breathing and a quiet corner, but the feeling is still too big.",
+              "back": "“I need to use my calm plan. Can I go to the calm room?”",
+              "act": "Go to your agreed calm spot with a trusted adult.",
+              "say": true,
+              "alts": [
+                "{event}, and your usual tools aren’t enough this time."
+              ],
+              "slots": {
+                "event": [
+                  "A substitute changes the whole class schedule",
+                  "Someone yells right next to you in the hallway",
+                  "A test gets moved to today without warning",
+                  "Your project partner quits the group the day before it’s due"
+                ]
+              }
+            },
+            {
+              "front": "A loud assembly ends, but your heart is still beating fast and you can’t calm down.",
+              "back": "“I need to use my calm plan. Can I go to the calm room?”",
+              "act": "Go to your agreed calm spot with a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "At a friend’s party, you notice your hands clenching, and the music feels too loud.",
+              "back": "“I need a few minutes. I’ll come back when I’m calmer.”",
+              "act": "Tell someone where you’ll be, use your tools in a quiet spot, then come back.",
+              "say": true,
+              "alts": [
+                "At {place}, you notice a big feeling starting."
+              ],
+              "slots": {
+                "place": [
+                  "the mall",
+                  "your part-time job",
+                  "a basketball game",
+                  "a crowded restaurant"
+                ]
+              }
+            },
+            {
+              "front": "At a long family dinner, everyone talks at once, and you start to feel tight and hot.",
+              "back": "“I need a few minutes. I’ll come back when I’m calmer.”",
+              "act": "Tell someone where you’ll be, use your tools in a quiet spot, then come back.",
+              "say": true
+            },
+            {
+              "front": "You are calming down, and classmates keep asking what’s wrong.",
+              "back": "“I’m okay. I just need quiet right now.”",
+              "act": "Keep breathing. Join in again when you’re ready.",
+              "say": true,
+              "alts": [
+                "While you are calming down, {who} keeps asking you questions."
+              ],
+              "slots": {
+                "who": [
+                  "a teammate",
+                  "your younger cousin",
+                  "a classmate",
+                  "a coworker"
+                ]
+              }
+            },
+            {
+              "front": "After a hard moment, a friend keeps texting you a lot of questions.",
+              "back": "“I’m okay. I just need quiet right now.”",
+              "act": "Text them those words, then rest. Reply later when you feel calmer.",
+              "say": true
+            },
+            {
+              "front": "The day after the fire alarm, you still feel worried. You see your teacher.",
+              "back": "“Can we talk about what happened yesterday?”",
+              "act": "Tell them what was hard and what helped.",
+              "say": true,
+              "alts": [
+                "Yesterday, {event}. Today you see a trusted adult."
+              ],
+              "slots": {
+                "event": [
+                  "you had a hard moment at the store",
+                  "a loud alarm upset you at school",
+                  "you needed the calm room during class",
+                  "you got overwhelmed at practice"
+                ]
+              }
+            },
+            {
+              "front": "Yesterday you left a party early because it was too much. Now you are home with your mom.",
+              "back": "“Can we talk about what happened yesterday?”",
+              "act": "Tell them what was hard and what helped.",
+              "say": true
+            },
+            {
+              "front": "You noticed that headphones helped a lot during the fire alarm.",
+              "back": "“Can we add something new to my calm plan?”",
+              "act": "Share your idea, like headphones or a warning before drills, and write it in your plan.",
+              "say": true,
+              "alts": [
+                "You learned that {tool} helps you calm down.",
+                {
+                  "front": "You worry that the next fire drill will be too loud.",
+                  "act": "Ask for a warning before drills, and add it to your plan."
+                }
+              ],
+              "slots": {
+                "tool": [
+                  "listening to music",
+                  "a weighted blanket",
+                  "a short walk",
+                  "a cold drink of water"
+                ]
+              }
+            },
+            {
+              "front": "You are starting at a new school next month.",
+              "back": "“Can we add something new to my calm plan?”",
+              "act": "Ask where your calm spot will be, and add it to your plan.",
+              "say": true
+            }
           ]
         }
       ]
@@ -699,6 +1037,106 @@
             "Si una estrategia no es suficiente, está bien pedir más ayuda.",
             "Pedirle a un adulto de confianza un descanso corto siempre está bien.",
             "Un lugar más tranquilo puede ayudar a que un sentimiento grande se sienta más pequeño."
+          ],
+          "flashcards": [
+            {
+              "front": "El salón tiene mucho ruido. Aprietas las manos, y te cuesta concentrarte.",
+              "back": "“Tengo un sentimiento grande.”",
+              "act": "Respira despacio cinco veces: el aire entra por la nariz y sale por la boca.",
+              "say": true,
+              "alts": [
+                "{cause}, y sientes el cuerpo tenso."
+              ],
+              "slots": {
+                "cause": [
+                  "Pierdes un juego",
+                  "No encuentras tu juguete favorito",
+                  "Tienes que dejar de jugar",
+                  "Se te derrama el jugo"
+                ]
+              }
+            },
+            {
+              "front": "Tu torre de bloques se cae, y te dan ganas de gritar.",
+              "back": "“Tengo un sentimiento grande.”",
+              "act": "Respira despacio cinco veces: el aire entra por la nariz y sale por la boca.",
+              "say": true
+            },
+            {
+              "front": "Sientes la panza apretada y caliente.",
+              "back": "“Tengo un sentimiento grande.”",
+              "act": "Respira despacio cinco veces: el aire entra por la nariz y sale por la boca.",
+              "say": true
+            },
+            {
+              "front": "Respiraste despacio cinco veces, pero el sentimiento grande sigue ahí.",
+              "back": "“¿Puedo ir al rincón tranquilo?”",
+              "act": "Cuando tu maestro diga que sí, ve ahí y respira despacio.",
+              "say": true,
+              "alts": [
+                "Durante {time}, todo se pone demasiado ruidoso para ti."
+              ],
+              "slots": {
+                "time": [
+                  "la hora de los centros",
+                  "la hora de música",
+                  "la merienda",
+                  "la clase de arte"
+                ]
+              }
+            },
+            {
+              "front": "El salón tiene mucho ruido, y el sentimiento grande sigue creciendo.",
+              "back": "“¿Puedo ir al rincón tranquilo?”",
+              "act": "Cuando tu maestro diga que sí, ve ahí y respira despacio.",
+              "say": true
+            },
+            {
+              "front": "Tienes ganas de llorar, y no sabes por qué.",
+              "back": "“¿Me puede ayudar a calmarme?”",
+              "act": "Respira despacio con el adulto.",
+              "say": true,
+              "alts": [
+                "Tu sentimiento grande sigue creciendo en {place}."
+              ],
+              "slots": {
+                "place": [
+                  "el consultorio del doctor",
+                  "la tienda",
+                  "la casa de la abuela",
+                  "el parque"
+                ]
+              }
+            },
+            {
+              "front": "La tienda tiene mucha gente, y sientes miedo.",
+              "back": "“¿Me puede ayudar a calmarme?”",
+              "act": "Respira despacio con el adulto.",
+              "say": true
+            },
+            {
+              "front": "Descansaste en el rincón tranquilo. Ahora tu cuerpo siente calma.",
+              "back": "“Ya me siento mejor.”",
+              "act": "Regresa y únete al grupo.",
+              "say": true,
+              "alts": [
+                "{tool}, y ahora sientes calma."
+              ],
+              "slots": {
+                "tool": [
+                  "Abrazaste tu peluche",
+                  "Apretaste tu juguete blandito",
+                  "Te sentaste en el rincón cómodo",
+                  "Tomaste un poco de agua"
+                ]
+              }
+            },
+            {
+              "front": "Respiraste despacio, y ya no aprietas las manos.",
+              "back": "“Ya me siento mejor.”",
+              "act": "Regresa y únete al grupo.",
+              "say": true
+            }
           ]
         },
         {
@@ -853,6 +1291,123 @@
             "Diferentes situaciones podrían necesitar diferentes estrategias de tu caja de herramientas.",
             "Notar tus propias señales tempranas, como una sensación de tensión o calor, te ayuda a actuar temprano.",
             "Sentir más calma a menudo te permite regresar y disfrutar lo que estabas haciendo."
+          ],
+          "flashcards": [
+            {
+              "front": "En una fiesta de cumpleaños, los globos siguen reventando, y sientes tensión y calor.",
+              "back": "“Me estoy alterando. Necesito mi pelota antiestrés.”",
+              "act": "Aprieta la pelota despacio hasta que tu cuerpo sienta más calma.",
+              "say": true,
+              "alts": [
+                "{event}, y notas que empieza la sensación de tensión y calor."
+              ],
+              "slots": {
+                "event": [
+                  "Tu maestro cambia el horario",
+                  "Tu hermana se sienta en tu lugar en el carro",
+                  "Tu videojuego se congela",
+                  "Tu clase tiene un maestro suplente"
+                ]
+              }
+            },
+            {
+              "front": "Pierdes un juego en el recreo, y te empiezan a temblar las manos.",
+              "back": "“Me estoy alterando. Necesito mi pelota antiestrés.”",
+              "act": "Aprieta la pelota despacio hasta que tu cuerpo sienta más calma.",
+              "say": true
+            },
+            {
+              "front": "El salón de la fiesta tiene mucha luz y mucho ruido, y te cuesta pensar.",
+              "back": "“¿Puedo ir a un rincón más tranquilo un minuto?”",
+              "act": "Ve ahí y respira; regresa cuando te sientas más estable.",
+              "say": true,
+              "alts": [
+                "En {place}, hay demasiado ruido y demasiada gente."
+              ],
+              "slots": {
+                "place": [
+                  "la fiesta del salón",
+                  "el zoológico",
+                  "el museo",
+                  "la feria de la escuela"
+                ]
+              }
+            },
+            {
+              "front": "El gimnasio está lleno y hace eco durante una asamblea.",
+              "back": "“¿Puedo ir a un rincón más tranquilo un minuto?”",
+              "act": "Pídele permiso a tu maestro y siéntate en un lugar más tranquilo hasta que te sientas más estable.",
+              "say": true
+            },
+            {
+              "front": "Respiraste despacio, pero el sentimiento grande sigue ahí.",
+              "back": "“Eso no me ayudó. ¿Puedo probar otra herramienta?”",
+              "act": "Escoge otra herramienta de tu kit para calmarte, como tus audífonos o un rincón tranquilo.",
+              "say": true,
+              "alts": [
+                "Intentaste {tool}, pero el sentimiento grande sigue ahí.",
+                "Te sentaste en silencio un rato, pero tu cuerpo todavía se siente tenso."
+              ],
+              "slots": {
+                "tool": [
+                  "contar hasta diez",
+                  "estirar los brazos",
+                  "tomar un poco de agua"
+                ]
+              }
+            },
+            {
+              "front": "Apretaste tu pelota antiestrés un rato, pero todavía sientes tensión y calor.",
+              "back": "“Eso no me ayudó. ¿Puedo probar otra herramienta?”",
+              "act": "Escoge otra herramienta de tu kit para calmarte, como tus audífonos o un rincón tranquilo.",
+              "say": true
+            },
+            {
+              "front": "Estás apretando tu pelota antiestrés, y un amigo te sigue preguntando qué te pasa.",
+              "back": "“Por favor, dame un poco de espacio.”",
+              "act": "Sigue usando tu herramienta para calmarte. Habla cuando puedas.",
+              "say": true,
+              "alts": [
+                "Mientras te calmas, {who} te sigue hablando."
+              ],
+              "slots": {
+                "who": [
+                  "tu hermano",
+                  "un compañero",
+                  "una amiga",
+                  "tu prima"
+                ]
+              }
+            },
+            {
+              "front": "Te estás calmando en un rincón tranquilo, y un compañero se para muy cerca de ti.",
+              "back": "“Por favor, dame un poco de espacio.”",
+              "act": "Sigue usando tu herramienta para calmarte. Habla cuando puedas.",
+              "say": true
+            },
+            {
+              "front": "Apretaste tu pelota antiestrés en un rincón tranquilo. Ahora te sientes más estable.",
+              "back": "“Ya me siento en calma. Ya puedo regresar.”",
+              "act": "Regresa y vuelve a participar.",
+              "say": true,
+              "alts": [
+                "Tomaste un descanso {thing}. Ahora tu cuerpo vuelve a sentir calma."
+              ],
+              "slots": {
+                "thing": [
+                  "de la fiesta",
+                  "del juego de la clase",
+                  "del picnic familiar",
+                  "de la excursión"
+                ]
+              }
+            },
+            {
+              "front": "Tomaste un descanso en el pasillo con tu maestro, y tu cuerpo siente calma.",
+              "back": "“Ya me siento en calma. Ya puedo regresar.”",
+              "act": "Regresa y vuelve a participar.",
+              "say": true
+            }
           ]
         },
         {
@@ -1015,6 +1570,127 @@
             "Un momento difícil no significa que tus estrategias calmantes dejaron de funcionar.",
             "Tomarte tiempo para recuperarte después, con un adulto de confianza cerca, es parte del plan.",
             "Hablar después sobre lo que pasó puede ayudarte a sentir más confianza la próxima vez."
+          ],
+          "flashcards": [
+            {
+              "front": "Después de una alarma de incendios sorpresa, intentaste respirar y buscar un rincón tranquilo, pero el sentimiento sigue siendo demasiado grande.",
+              "back": "“Necesito usar mi plan de calma. ¿Puedo ir al cuarto de calma?”",
+              "act": "Ve a tu lugar de calma acordado con un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "{event}, y esta vez tus herramientas de siempre no son suficientes."
+              ],
+              "slots": {
+                "event": [
+                  "Un maestro suplente cambia todo el horario de la clase",
+                  "Alguien grita justo a tu lado en el pasillo",
+                  "Adelantan un examen para hoy sin avisar",
+                  "Tu compañero de proyecto se sale del grupo un día antes de la entrega"
+                ]
+              }
+            },
+            {
+              "front": "Termina una asamblea ruidosa, pero tu corazón sigue latiendo rápido y no logras calmarte.",
+              "back": "“Necesito usar mi plan de calma. ¿Puedo ir al cuarto de calma?”",
+              "act": "Ve a tu lugar de calma acordado con un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "En la fiesta de un amigo, notas que aprietas las manos, y la música te parece demasiado fuerte.",
+              "back": "“Necesito unos minutos. Regreso cuando tenga más calma.”",
+              "act": "Dile a alguien adónde vas, usa tus herramientas en un lugar tranquilo y luego regresa.",
+              "say": true,
+              "alts": [
+                "En {place}, notas que empieza un sentimiento grande."
+              ],
+              "slots": {
+                "place": [
+                  "el centro comercial",
+                  "tu trabajo de medio tiempo",
+                  "un partido de básquetbol",
+                  "un restaurante lleno de gente"
+                ]
+              }
+            },
+            {
+              "front": "En una cena familiar larga, todos hablan a la vez, y empiezas a sentir tensión y calor.",
+              "back": "“Necesito unos minutos. Regreso cuando tenga más calma.”",
+              "act": "Dile a alguien adónde vas, usa tus herramientas en un lugar tranquilo y luego regresa.",
+              "say": true
+            },
+            {
+              "front": "Te estás calmando, y tus compañeros te siguen preguntando qué te pasa.",
+              "back": "“Estoy bien. Solo necesito silencio ahora.”",
+              "act": "Sigue respirando. Vuelve a participar cuando puedas.",
+              "say": true,
+              "alts": [
+                "Mientras te calmas, {who} te sigue haciendo preguntas."
+              ],
+              "slots": {
+                "who": [
+                  "un compañero de equipo",
+                  "tu primo menor",
+                  "una compañera de clase",
+                  "un compañero de trabajo"
+                ]
+              }
+            },
+            {
+              "front": "Después de un momento difícil, un amigo te manda muchas preguntas por mensaje.",
+              "back": "“Estoy bien. Solo necesito silencio ahora.”",
+              "act": "Mándale esas palabras por mensaje y descansa. Contesta después, cuando tengas más calma.",
+              "say": true
+            },
+            {
+              "front": "Un día después de la alarma de incendios, todavía sientes preocupación. Ves a tu maestro.",
+              "back": "“¿Podemos hablar de lo que pasó ayer?”",
+              "act": "Cuéntale qué fue difícil y qué te ayudó.",
+              "say": true,
+              "alts": [
+                "Ayer {event}. Hoy ves a un adulto de confianza."
+              ],
+              "slots": {
+                "event": [
+                  "tuviste un momento difícil en la tienda",
+                  "una alarma fuerte te alteró en la escuela",
+                  "necesitaste el cuarto de calma durante la clase",
+                  "todo te abrumó en el entrenamiento"
+                ]
+              }
+            },
+            {
+              "front": "Ayer te fuiste temprano de una fiesta porque era demasiado. Ahora estás en casa con tu mamá.",
+              "back": "“¿Podemos hablar de lo que pasó ayer?”",
+              "act": "Cuéntale qué fue difícil y qué te ayudó.",
+              "say": true
+            },
+            {
+              "front": "Notaste que los audífonos te ayudaron mucho durante la alarma de incendios.",
+              "back": "“¿Podemos agregar algo nuevo a mi plan de calma?”",
+              "act": "Comparte tu idea, como usar audífonos o recibir un aviso antes de los simulacros, y escríbela en tu plan.",
+              "say": true,
+              "alts": [
+                "Aprendiste que {tool} te ayuda a calmarte.",
+                {
+                  "front": "Te preocupa que el próximo simulacro de incendio sea demasiado ruidoso.",
+                  "act": "Pide un aviso antes de los simulacros, y agrégalo a tu plan."
+                }
+              ],
+              "slots": {
+                "tool": [
+                  "escuchar música",
+                  "una manta con peso",
+                  "caminar un poco",
+                  "tomar agua fría"
+                ]
+              }
+            },
+            {
+              "front": "Vas a empezar en una escuela nueva el próximo mes.",
+              "back": "“¿Podemos agregar algo nuevo a mi plan de calma?”",
+              "act": "Pregunta dónde va a estar tu lugar de calma, y agrégalo a tu plan.",
+              "say": true
+            }
           ]
         }
       ]

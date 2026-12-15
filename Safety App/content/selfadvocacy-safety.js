@@ -170,6 +170,133 @@
             "Asking for a break or for help is a strength, not something to feel bad about.",
             "Trusted adults can’t help with something they don’t know about — speaking up matters.",
             "Trusted adults can’t read your mind — saying how you feel directly works best."
+          ],
+          "flashcards": [
+            {
+              "front": "The classroom is loud and bright, and it feels like too much.",
+              "back": "“I need a break.”",
+              "act": "Tell your teacher, then rest in the quiet spot.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "At the {place}, everything feels like too much.",
+                  "act": "Tell your grown-up, then rest in a quiet spot."
+                },
+                "Circle time is very long, and your body needs to rest."
+              ],
+              "slots": {
+                "place": [
+                  "birthday party",
+                  "store",
+                  "fair"
+                ]
+              }
+            },
+            {
+              "front": "You worked on a hard puzzle for a long time. Now you feel very tired.",
+              "back": "“I need a break.”",
+              "act": "Tell your grown-up, then rest for a little while.",
+              "say": true
+            },
+            {
+              "front": "Lots of kids are crowding around you, and it feels like too much.",
+              "back": "“I need a break.”",
+              "act": "Tell your teacher, then rest in the quiet spot.",
+              "say": true
+            },
+            {
+              "front": "Kids are yelling at lunch, and it hurts your ears.",
+              "back": "“It’s too loud.”",
+              "act": "Tell a grown-up. Ask for your headphones or a quiet place.",
+              "say": true,
+              "alts": [
+                "The {noise} is too loud for your ears.",
+                "Kids are clapping and cheering very loudly in the gym."
+              ],
+              "slots": {
+                "noise": [
+                  "vacuum",
+                  "hand dryer",
+                  "music",
+                  "TV"
+                ]
+              }
+            },
+            {
+              "front": "The music in class is very loud.",
+              "back": "“It’s too loud.”",
+              "act": "Tell a grown-up. Ask for your headphones or a quiet place.",
+              "say": true
+            },
+            {
+              "front": "You can’t open your snack.",
+              "back": "“Can you help me?”",
+              "act": "Wait for the grown-up to help you.",
+              "say": true,
+              "alts": [
+                "You can’t {task} by yourself."
+              ],
+              "slots": {
+                "task": [
+                  "open your milk",
+                  "put on your coat",
+                  "find your cubby",
+                  "reach the paper towels"
+                ]
+              }
+            },
+            {
+              "front": "Your zipper is stuck.",
+              "back": "“Can you help me?”",
+              "act": "Wait for the grown-up to help you.",
+              "say": true
+            },
+            {
+              "front": "A kid keeps poking your arm.",
+              "back": "“Please stop. I don’t like that.”",
+              "act": "If they don’t stop, tell your teacher.",
+              "say": true,
+              "alts": [
+                "A kid keeps {action}."
+              ],
+              "slots": {
+                "action": [
+                  "touching your hair",
+                  "taking your crayons",
+                  "pushing you in line",
+                  "making faces at you"
+                ]
+              }
+            },
+            {
+              "front": "A kid keeps calling you a silly name.",
+              "back": "“Please stop. I don’t like that.”",
+              "act": "If they don’t stop, tell your teacher.",
+              "say": true
+            },
+            {
+              "front": "Your teacher gives directions, but you don’t know what to do.",
+              "back": "“I don’t understand.”",
+              "act": "Your teacher can show you. Watch, then try again.",
+              "say": true,
+              "alts": [
+                "Your teacher says, “{direction}” You don’t know what that means."
+              ],
+              "slots": {
+                "direction": [
+                  "Get your materials.",
+                  "Make a pattern.",
+                  "Find your partner.",
+                  "Clean up your station."
+                ]
+              }
+            },
+            {
+              "front": "Everyone starts a new game, and you don’t know the rules.",
+              "back": "“I don’t understand.”",
+              "act": "Your teacher can show you. Watch, then try again.",
+              "say": true
+            }
           ]
         },
         {
@@ -334,6 +461,127 @@
             "Teasing back usually makes a situation worse, not better.",
             "Worrying that telling an adult might make things worse is normal, but adults are usually able to help.",
             "Teasing back tends to escalate a situation instead of solving it."
+          ],
+          "flashcards": [
+            {
+              "front": "A class activity is very loud and bright, and you start to feel overwhelmed.",
+              "back": "“I feel overwhelmed. Can I have a break?”",
+              "act": "Take your break in a quiet spot, then come back when you feel better.",
+              "say": true,
+              "alts": [
+                "During {event}, there is too much noise and too many people.",
+                {
+                  "front": "You have been working on a hard test for a long time, and now it is hard to think.",
+                  "act": "Ask your teacher for a short break, then finish the test."
+                }
+              ],
+              "slots": {
+                "event": [
+                  "the class party",
+                  "indoor recess",
+                  "the book fair",
+                  "practice for the school play"
+                ]
+              }
+            },
+            {
+              "front": "You have been in a crowded assembly for a long time, and it feels like too much.",
+              "back": "“I feel overwhelmed. Can I have a break?”",
+              "act": "Take your break in a quiet spot, then come back when you feel better.",
+              "say": true
+            },
+            {
+              "front": "A classmate teases you about the same thing every day at lunch.",
+              "back": "“Please stop. That’s not okay.”",
+              "act": "Walk away and tell a trusted adult what happened.",
+              "say": true,
+              "alts": [
+                "A classmate keeps {action}, even though you look upset."
+              ],
+              "slots": {
+                "action": [
+                  "copying everything you say",
+                  "taking your pencil",
+                  "making fun of your shoes",
+                  "kicking your chair"
+                ]
+              }
+            },
+            {
+              "front": "A kid keeps laughing at the way you talk.",
+              "back": "“Please stop. That’s not okay.”",
+              "act": "Walk away and tell a trusted adult what happened.",
+              "say": true
+            },
+            {
+              "front": "The cafeteria is so loud that it hurts your ears.",
+              "back": "“It’s too loud. Can I wear my headphones?”",
+              "act": "Put on your headphones when the adult says yes.",
+              "say": true,
+              "alts": [
+                "At {place}, the noise is too much for you."
+              ],
+              "slots": {
+                "place": [
+                  "the school concert",
+                  "music class",
+                  "the bowling alley",
+                  "a birthday party"
+                ]
+              }
+            },
+            {
+              "front": "Your class is going to a loud pep rally in the gym.",
+              "back": "“It’s too loud. Can I wear my headphones?”",
+              "act": "Put on your headphones when the adult says yes.",
+              "say": true
+            },
+            {
+              "front": "Your teacher explains a new math problem, and you aren’t sure what to do.",
+              "back": "“I don’t understand. Can you show me?”",
+              "act": "Watch while they show you, then try it yourself.",
+              "say": true,
+              "alts": [
+                "You get a new {thing}, and the directions are confusing."
+              ],
+              "slots": {
+                "thing": [
+                  "worksheet",
+                  "board game",
+                  "science kit",
+                  "computer program"
+                ]
+              }
+            },
+            {
+              "front": "Your coach tells the team about a new drill, but you don’t know where to stand.",
+              "back": "“I don’t understand. Can you show me?”",
+              "act": "Watch while they show you, then try it yourself.",
+              "say": true
+            },
+            {
+              "front": "You told a classmate to stop teasing you, but they keep doing it.",
+              "back": "“Someone keeps teasing me. Can you help?”",
+              "act": "Tell the adult what happened and when.",
+              "say": true,
+              "alts": [
+                "Someone keeps teasing you at {place}."
+              ],
+              "slots": {
+                "place": [
+                  "recess",
+                  "lunch",
+                  "the bus stop",
+                  "your after-school club"
+                ]
+              }
+            },
+            {
+              "front": "Kids on the bus tease you every morning.",
+              "back": "“Someone keeps teasing me. Can you help?”",
+              "act": "Tell the bus driver or a teacher what happened.",
+              "say": true
+            }
           ]
         },
         {
@@ -506,6 +754,119 @@
             "Quietly going along or quietly doing your own thing usually doesn’t solve the real problem.",
             "Self-advocacy matters in everyday moments, not just emergencies.",
             "Feeling unheard is reason enough to speak up, even when no one is being mean."
+          ],
+          "flashcards": [
+            {
+              "front": "In a group project, another student keeps deciding your part without asking you.",
+              "back": "“I have ideas for this part too. Can we talk about it together?”",
+              "act": "Listen to their ideas, then share yours. Ask the teacher for support if it keeps happening.",
+              "say": true,
+              "alts": [
+                "While planning {thing}, one person makes all the choices and doesn’t ask what you think."
+              ],
+              "slots": {
+                "thing": [
+                  "a class presentation",
+                  "a club event",
+                  "a group video",
+                  "a science fair project"
+                ]
+              }
+            },
+            {
+              "front": "Your lab partner does every step before you can share your plan.",
+              "back": "“I have ideas for this part too. Can we talk about it together?”",
+              "act": "Listen to their ideas, then share yours. Ask the teacher for support if it keeps happening.",
+              "say": true
+            },
+            {
+              "front": "A new teacher calls on you suddenly, and you can’t find the words right away.",
+              "back": "“I have autism. I need a minute to answer.”",
+              "act": "Take a slow breath, think, then answer when you’re ready.",
+              "say": true,
+              "alts": [
+                "{who} asks you a question and waits for you to answer right away."
+              ],
+              "slots": {
+                "who": [
+                  "A new coach",
+                  "A manager interviewing you for a job",
+                  "A substitute teacher",
+                  "A school counselor you just met"
+                ]
+              }
+            },
+            {
+              "front": "At a doctor’s visit, the nurse asks you a lot of questions very fast.",
+              "back": "“I have autism. I need a minute to answer.”",
+              "act": "Take a slow breath, think, then answer when you’re ready.",
+              "say": true
+            },
+            {
+              "front": "On your first day at a job, your manager gives you a lot of instructions very quickly.",
+              "back": "“Can you say that more slowly, or write it down?”",
+              "act": "Listen again, or read the steps they write down for you.",
+              "say": true,
+              "alts": [
+                "A pharmacist explains how to take your medicine, but talks too fast.",
+                "Your coach explains a new play very quickly.",
+                "Someone at the front desk gives you directions to a room, but talks very fast.",
+                "The bus driver tells you about a new route very quickly."
+              ],
+              "slots": {}
+            },
+            {
+              "front": "Your teacher reads the homework instructions out loud very fast.",
+              "back": "“Can you say that more slowly, or write it down?”",
+              "act": "Listen again, or read the steps they write down for you.",
+              "say": true
+            },
+            {
+              "front": "The pep rally gets louder and louder, and you start to feel overwhelmed.",
+              "back": "“I’m overwhelmed. I need to step out for a few minutes.”",
+              "act": "Tell the adult where you’ll be, go there, then come back when you feel calmer.",
+              "say": true,
+              "alts": [
+                "During {event}, the noise and the crowd become too much for you."
+              ],
+              "slots": {
+                "event": [
+                  "a school dance",
+                  "a long assembly",
+                  "a crowded club meeting",
+                  "a family party"
+                ]
+              }
+            },
+            {
+              "front": "The hallway is packed and loud between classes, and it’s too much.",
+              "back": "“I’m overwhelmed. I need to step out for a few minutes.”",
+              "act": "Tell a teacher, go to your calm spot, then go to class.",
+              "say": true
+            },
+            {
+              "front": "Your friends keep making jokes about your special interest, and it bothers you.",
+              "back": "“That’s not okay with me. Please stop.”",
+              "act": "If it keeps happening, tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "Someone keeps {action}, even though you don’t like it."
+              ],
+              "slots": {
+                "action": [
+                  "copying the way you talk",
+                  "sharing photos of you without asking",
+                  "reading your messages over your shoulder",
+                  "calling you a nickname"
+                ]
+              }
+            },
+            {
+              "front": "A classmate keeps touching your things without asking.",
+              "back": "“That’s not okay with me. Please stop.”",
+              "act": "If it keeps happening, tell a trusted adult.",
+              "say": true
+            }
           ]
         }
       ]
@@ -809,6 +1170,133 @@
             "Pedir un descanso o ayuda es una fortaleza, no algo de lo que sentirse mal.",
             "Los adultos de confianza no pueden ayudar con algo que no saben — hablar importa.",
             "Los adultos de confianza no pueden leer tu mente — decir cómo te sientes directamente funciona mejor."
+          ],
+          "flashcards": [
+            {
+              "front": "El salón tiene mucho ruido y mucha luz, y todo te parece demasiado.",
+              "back": "“Necesito un descanso.”",
+              "act": "Díselo a tu maestro y descansa en el rincón tranquilo.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "En {place}, todo te parece demasiado.",
+                  "act": "Díselo a tu mamá o tu papá y descansa en un lugar tranquilo."
+                },
+                "La hora del círculo es muy larga, y tu cuerpo necesita descansar."
+              ],
+              "slots": {
+                "place": [
+                  "la fiesta de cumpleaños",
+                  "la tienda",
+                  "la feria"
+                ]
+              }
+            },
+            {
+              "front": "Trabajaste mucho tiempo en un rompecabezas difícil. Ahora sientes mucho cansancio.",
+              "back": "“Necesito un descanso.”",
+              "act": "Díselo a tu mamá o tu papá y descansa un ratito.",
+              "say": true
+            },
+            {
+              "front": "Muchos niños se amontonan a tu alrededor, y te parece demasiado.",
+              "back": "“Necesito un descanso.”",
+              "act": "Díselo a tu maestro y descansa en el rincón tranquilo.",
+              "say": true
+            },
+            {
+              "front": "Los niños gritan en el almuerzo, y te duelen los oídos.",
+              "back": "“Hay mucho ruido.”",
+              "act": "Díselo a un adulto. Pide tus audífonos o un lugar tranquilo.",
+              "say": true,
+              "alts": [
+                "{noise} hace demasiado ruido para tus oídos.",
+                "Los niños aplauden y gritan muy fuerte en el gimnasio."
+              ],
+              "slots": {
+                "noise": [
+                  "La aspiradora",
+                  "El secador de manos",
+                  "La música",
+                  "La tele"
+                ]
+              }
+            },
+            {
+              "front": "La música en el salón está muy fuerte.",
+              "back": "“Hay mucho ruido.”",
+              "act": "Díselo a un adulto. Pide tus audífonos o un lugar tranquilo.",
+              "say": true
+            },
+            {
+              "front": "No puedes abrir tu merienda.",
+              "back": "“¿Me puede ayudar?”",
+              "act": "Espera a que el adulto te ayude.",
+              "say": true,
+              "alts": [
+                "No puedes {task} sin ayuda."
+              ],
+              "slots": {
+                "task": [
+                  "abrir tu leche",
+                  "ponerte el abrigo",
+                  "encontrar tu casillero",
+                  "alcanzar las toallas de papel"
+                ]
+              }
+            },
+            {
+              "front": "Se te atoró el cierre.",
+              "back": "“¿Me puede ayudar?”",
+              "act": "Espera a que el adulto te ayude.",
+              "say": true
+            },
+            {
+              "front": "Un niño te sigue picando el brazo.",
+              "back": "“Por favor, para. No me gusta.”",
+              "act": "Si no para, díselo a tu maestro.",
+              "say": true,
+              "alts": [
+                "Un niño sigue {action}."
+              ],
+              "slots": {
+                "action": [
+                  "tocándote el pelo",
+                  "quitándote los crayones",
+                  "empujándote en la fila",
+                  "haciéndote caras"
+                ]
+              }
+            },
+            {
+              "front": "Un niño te sigue llamando con un apodo tonto.",
+              "back": "“Por favor, para. No me gusta.”",
+              "act": "Si no para, díselo a tu maestro.",
+              "say": true
+            },
+            {
+              "front": "Tu maestro da instrucciones, pero no sabes qué hacer.",
+              "back": "“No entiendo.”",
+              "act": "Tu maestro te puede enseñar. Mira y vuelve a intentarlo.",
+              "say": true,
+              "alts": [
+                "Tu maestro dice: “{direction}” No sabes qué quiere decir."
+              ],
+              "slots": {
+                "direction": [
+                  "Saquen sus materiales.",
+                  "Hagan un patrón.",
+                  "Busquen a su pareja.",
+                  "Limpien su mesa."
+                ]
+              }
+            },
+            {
+              "front": "Todos empiezan un juego nuevo, y no sabes las reglas.",
+              "back": "“No entiendo.”",
+              "act": "Tu maestro te puede enseñar. Mira y vuelve a intentarlo.",
+              "say": true
+            }
           ]
         },
         {
@@ -973,6 +1461,127 @@
             "Burlarse de vuelta usualmente empeora una situación, no la mejora.",
             "Preocuparse de que contarle a un adulto pueda empeorar las cosas es normal, pero los adultos usualmente pueden ayudar.",
             "Burlarse de vuelta tiende a intensificar una situación en lugar de resolverla."
+          ],
+          "flashcards": [
+            {
+              "front": "Una actividad en el salón tiene mucho ruido y mucha luz, y todo empieza a abrumarte.",
+              "back": "“Todo esto me abruma. ¿Puedo tomar un descanso?”",
+              "act": "Toma tu descanso en un lugar tranquilo y regresa cuando te sientas mejor.",
+              "say": true,
+              "alts": [
+                "Durante {event}, hay demasiado ruido y demasiada gente.",
+                {
+                  "front": "Llevas mucho tiempo haciendo un examen difícil, y ahora te cuesta pensar.",
+                  "act": "Pídele a tu maestro un descanso corto, y luego termina el examen."
+                }
+              ],
+              "slots": {
+                "event": [
+                  "la fiesta del salón",
+                  "el recreo adentro",
+                  "la feria del libro",
+                  "el ensayo de la obra de teatro"
+                ]
+              }
+            },
+            {
+              "front": "Llevas mucho tiempo en una asamblea llena de gente, y ya es demasiado.",
+              "back": "“Todo esto me abruma. ¿Puedo tomar un descanso?”",
+              "act": "Toma tu descanso en un lugar tranquilo y regresa cuando te sientas mejor.",
+              "say": true
+            },
+            {
+              "front": "Un compañero se burla de ti por lo mismo todos los días en el almuerzo.",
+              "back": "“Por favor, detente. Eso no está bien.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza lo que pasó.",
+              "say": true,
+              "alts": [
+                "Un compañero sigue {action}, aunque se nota que te molesta."
+              ],
+              "slots": {
+                "action": [
+                  "imitando todo lo que dices",
+                  "quitándote el lápiz",
+                  "burlándose de tus zapatos",
+                  "pateando tu silla"
+                ]
+              }
+            },
+            {
+              "front": "Un niño se sigue riendo de tu forma de hablar.",
+              "back": "“Por favor, detente. Eso no está bien.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "En la cafetería hay tanto ruido que te duelen los oídos.",
+              "back": "“Hay mucho ruido. ¿Puedo ponerme mis audífonos?”",
+              "act": "Ponte los audífonos cuando el adulto diga que sí.",
+              "say": true,
+              "alts": [
+                "En {place}, el ruido es demasiado para ti."
+              ],
+              "slots": {
+                "place": [
+                  "el concierto de la escuela",
+                  "la clase de música",
+                  "el boliche",
+                  "una fiesta de cumpleaños"
+                ]
+              }
+            },
+            {
+              "front": "Tu clase va a una asamblea muy ruidosa en el gimnasio.",
+              "back": "“Hay mucho ruido. ¿Puedo ponerme mis audífonos?”",
+              "act": "Ponte los audífonos cuando el adulto diga que sí.",
+              "say": true
+            },
+            {
+              "front": "Tu maestro explica un problema de matemáticas nuevo, y no sabes bien qué hacer.",
+              "back": "“No entiendo. ¿Me puede enseñar?”",
+              "act": "Mira cómo lo hace, y luego inténtalo tú.",
+              "say": true,
+              "alts": [
+                "Te dan {thing}, y las instrucciones son confusas."
+              ],
+              "slots": {
+                "thing": [
+                  "una hoja de trabajo nueva",
+                  "un juego de mesa nuevo",
+                  "un kit de ciencias nuevo",
+                  "un programa nuevo en la computadora"
+                ]
+              }
+            },
+            {
+              "front": "Tu entrenador le explica al equipo un ejercicio nuevo, pero no sabes dónde pararte.",
+              "back": "“No entiendo. ¿Me puede enseñar?”",
+              "act": "Mira cómo lo hace, y luego inténtalo tú.",
+              "say": true
+            },
+            {
+              "front": "Le dijiste a un compañero que dejara de burlarse de ti, pero sigue haciéndolo.",
+              "back": "“Alguien se sigue burlando de mí. ¿Me puede ayudar?”",
+              "act": "Cuéntale al adulto qué pasó y cuándo.",
+              "say": true,
+              "alts": [
+                "Alguien sigue burlándose de ti en {place}."
+              ],
+              "slots": {
+                "place": [
+                  "el recreo",
+                  "el almuerzo",
+                  "la parada del autobús",
+                  "tu club después de clases"
+                ]
+              }
+            },
+            {
+              "front": "Unos niños se burlan de ti en el autobús todas las mañanas.",
+              "back": "“Alguien se sigue burlando de mí. ¿Me puede ayudar?”",
+              "act": "Cuéntale al chofer o a un maestro lo que pasó.",
+              "say": true
+            }
           ]
         },
         {
@@ -1145,6 +1754,119 @@
             "Seguir la corriente en silencio o hacer las cosas por tu cuenta en silencio usualmente no resuelve el problema real.",
             "Abogar por ti importa en los momentos cotidianos, no solo en emergencias.",
             "Sentir que no te escuchan ya es razón suficiente para hablar, incluso si nadie está siendo malo."
+          ],
+          "flashcards": [
+            {
+              "front": "En un proyecto en grupo, otro estudiante sigue decidiendo tu parte sin preguntarte.",
+              "back": "“Yo también tengo ideas para esta parte. ¿Podemos hablarlo juntos?”",
+              "act": "Escucha sus ideas y luego comparte las tuyas. Pídele apoyo al maestro si sigue pasando.",
+              "say": true,
+              "alts": [
+                "Mientras planean {thing}, una persona toma todas las decisiones y no te pregunta qué piensas."
+              ],
+              "slots": {
+                "thing": [
+                  "una presentación de la clase",
+                  "un evento del club",
+                  "un video en grupo",
+                  "un proyecto para la feria de ciencias"
+                ]
+              }
+            },
+            {
+              "front": "Tu compañero de laboratorio hace cada paso antes de que puedas compartir tu plan.",
+              "back": "“Yo también tengo ideas para esta parte. ¿Podemos hablarlo juntos?”",
+              "act": "Escucha sus ideas y luego comparte las tuyas. Pídele apoyo al maestro si sigue pasando.",
+              "say": true
+            },
+            {
+              "front": "Un maestro nuevo te hace una pregunta de repente, y no encuentras las palabras enseguida.",
+              "back": "“Tengo autismo. Necesito un minuto para contestar.”",
+              "act": "Respira despacio, piensa y contesta cuando puedas.",
+              "say": true,
+              "alts": [
+                "{who} te hace una pregunta y espera que contestes de inmediato."
+              ],
+              "slots": {
+                "who": [
+                  "Un entrenador nuevo",
+                  "Una gerente que te entrevista para un trabajo",
+                  "Un maestro suplente",
+                  "Una consejera escolar que acabas de conocer"
+                ]
+              }
+            },
+            {
+              "front": "En una cita médica, la enfermera te hace muchas preguntas muy rápido.",
+              "back": "“Tengo autismo. Necesito un minuto para contestar.”",
+              "act": "Respira despacio, piensa y contesta cuando puedas.",
+              "say": true
+            },
+            {
+              "front": "En tu primer día de trabajo, tu gerente te da muchas instrucciones muy rápido.",
+              "back": "“¿Puede decirlo más despacio, o escribirlo?”",
+              "act": "Escucha otra vez, o lee los pasos que te escriban.",
+              "say": true,
+              "alts": [
+                "Un farmacéutico te explica cómo tomar tu medicina, pero habla muy rápido.",
+                "Tu entrenador explica una jugada nueva muy rápido.",
+                "Alguien en la recepción te explica cómo llegar a un salón, pero habla muy rápido.",
+                "El chofer del autobús te explica una ruta nueva muy rápido."
+              ],
+              "slots": {}
+            },
+            {
+              "front": "Tu maestro lee en voz alta las instrucciones de la tarea muy rápido.",
+              "back": "“¿Puede decirlo más despacio, o escribirlo?”",
+              "act": "Escucha otra vez, o lee los pasos que te escriban.",
+              "say": true
+            },
+            {
+              "front": "La asamblea con porras se pone cada vez más ruidosa, y todo empieza a abrumarte.",
+              "back": "“Todo esto me abruma. Necesito salir unos minutos.”",
+              "act": "Dile al adulto adónde vas, ve ahí y regresa cuando tengas más calma.",
+              "say": true,
+              "alts": [
+                "Durante {event}, el ruido y la gente se vuelven demasiado para ti."
+              ],
+              "slots": {
+                "event": [
+                  "un baile escolar",
+                  "una asamblea larga",
+                  "una reunión del club con mucha gente",
+                  "una fiesta familiar"
+                ]
+              }
+            },
+            {
+              "front": "El pasillo está lleno y ruidoso entre clases, y es demasiado.",
+              "back": "“Todo esto me abruma. Necesito salir unos minutos.”",
+              "act": "Avísale a un maestro, ve a tu lugar de calma y luego ve a tu clase.",
+              "say": true
+            },
+            {
+              "front": "Tus amigos siguen haciendo bromas sobre tu tema favorito, y te molesta.",
+              "back": "“Eso no me parece bien. Por favor, para.”",
+              "act": "Si sigue pasando, cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Alguien sigue {action}, aunque no te gusta."
+              ],
+              "slots": {
+                "action": [
+                  "imitando tu forma de hablar",
+                  "compartiendo fotos tuyas sin preguntarte",
+                  "leyendo tus mensajes por encima de tu hombro",
+                  "llamándote con un apodo"
+                ]
+              }
+            },
+            {
+              "front": "Un compañero sigue tocando tus cosas sin preguntar.",
+              "back": "“Eso no me parece bien. Por favor, para.”",
+              "act": "Si sigue pasando, cuéntale a un adulto de confianza.",
+              "say": true
+            }
           ]
         }
       ]

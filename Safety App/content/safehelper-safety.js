@@ -160,6 +160,103 @@
             "Just being near something fun doesn’t make someone a safe helper.",
             "Stay with the safe helper while they help you.",
             "Asking a safe helper for help is always okay when you need it."
+          ],
+          "flashcards": [
+            {
+              "front": "You can’t find your mom in the store. A worker with a name tag is close by.",
+              "back": "“I can’t find my family.”",
+              "act": "Tell the worker. Stay with them while they call your family.",
+              "say": true,
+              "alts": [
+                "You can’t find your {who} at the {place}. You see a worker with a name tag."
+              ],
+              "slots": {
+                "who": [
+                  "mom",
+                  "dad",
+                  "grandma"
+                ],
+                "place": [
+                  "store",
+                  "library",
+                  "zoo"
+                ]
+              }
+            },
+            {
+              "front": "You can’t see your dad in the store. A worker in an apron walks by.",
+              "back": "“I can’t find my family.”",
+              "act": "Tell the worker. Stay right there with them.",
+              "say": true
+            },
+            {
+              "front": "You are lost in a store. Who can help?",
+              "back": "“Look for a name tag!”",
+              "act": "Go to the worker with a name tag or uniform and ask for help.",
+              "say": true,
+              "alts": [
+                "You can’t see your grown-up at the {place}. Who can help?"
+              ],
+              "slots": {
+                "place": [
+                  "big store",
+                  "toy store",
+                  "grocery store",
+                  "library"
+                ]
+              }
+            },
+            {
+              "front": "Lots of people are walking by, and you don’t know who to ask.",
+              "back": "“Look for a name tag!”",
+              "act": "Find a worker in a uniform, an apron, or a name tag.",
+              "say": true
+            },
+            {
+              "front": "You are lost at a parade. You see a police officer.",
+              "back": "“Officer, I need help!”",
+              "act": "Stay with the police officer.",
+              "say": true,
+              "alts": [
+                "You are lost at the {place}. A police officer is close by."
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "fair",
+                  "beach",
+                  "zoo"
+                ]
+              }
+            },
+            {
+              "front": "You can’t find your family on a busy street. A police officer is at the corner.",
+              "back": "“Officer, I need help!”",
+              "act": "Walk to the officer and stay with them.",
+              "say": true
+            },
+            {
+              "front": "You are lost at the playground. There is no worker, but a mom with kids is on the bench.",
+              "back": "“Excuse me, I need help.”",
+              "act": "Stay with that mom. She can help find your grown-up.",
+              "say": true,
+              "alts": [
+                "You are lost at the {place}. A mom with her kids is close by."
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "beach",
+                  "soccer field"
+                ]
+              }
+            },
+            {
+              "front": "You can’t see your grown-up at the park. A dad with his kids is nearby.",
+              "back": "“Excuse me, I need help.”",
+              "act": "Stay with that dad. He can help find your grown-up.",
+              "say": true
+            }
           ]
         },
         {
@@ -314,6 +411,128 @@
             "Looking “nice” is not a reliable way to know if someone is a safe helper.",
             "You can ask a safe helper to help you find another safe helper, too.",
             "Waiting in a safe, visible spot with a helper makes it easier to be found."
+          ],
+          "flashcards": [
+            {
+              "front": "You get separated from your dad at a big park. You see a park ranger.",
+              "back": "“I got separated from my family. Can you help?”",
+              "act": "Stay with the ranger in a place where people can see you.",
+              "say": true,
+              "alts": [
+                "You get separated from your family at the {place}. You see {helper}."
+              ],
+              "slots": {
+                "place": [
+                  "park",
+                  "lake",
+                  "campground",
+                  "beach"
+                ],
+                "helper": [
+                  "a park ranger",
+                  "a mom with her kids",
+                  "a police officer",
+                  "a dad with his kids"
+                ]
+              }
+            },
+            {
+              "front": "You can’t find your family at the beach. A lifeguard is in the tall chair.",
+              "back": "“I got separated from my family. Can you help?”",
+              "act": "Walk to the lifeguard stand and stay there.",
+              "say": true
+            },
+            {
+              "front": "A store worker asks, “How can we find your family?”",
+              "back": "“Can you call my mom? I know her number.”",
+              "act": "Say the phone number slowly, and stay with the helper.",
+              "say": true,
+              "alts": [
+                "{helper} asks, “How can we find your family?”"
+              ],
+              "slots": {
+                "helper": [
+                  "A police officer",
+                  "A park ranger",
+                  "A mom with kids",
+                  "A security guard"
+                ]
+              }
+            },
+            {
+              "front": "The lifeguard asks if you know a phone number for your family.",
+              "back": "“Can you call my mom? I know her number.”",
+              "act": "Say the phone number slowly, and stay with the helper.",
+              "say": true
+            },
+            {
+              "front": "You get lost at a big park, and there are no stores nearby.",
+              "back": "“I’ll look for a uniform or a parent with kids.”",
+              "act": "Ask that person for help, and stay where you are.",
+              "say": true,
+              "alts": [
+                "You can’t find your family at the {place}, and there are no stores around."
+              ],
+              "slots": {
+                "place": [
+                  "beach",
+                  "hiking trail",
+                  "lake",
+                  "soccer fields"
+                ]
+              }
+            },
+            {
+              "front": "Lots of people are around, and you don’t know who to ask.",
+              "back": "“I’ll look for a uniform or a parent with kids.”",
+              "act": "Ask that person for help, and stay where you are.",
+              "say": true
+            },
+            {
+              "front": "The ranger says, “Your dad is on his way.”",
+              "back": "“I’ll wait right here where people can see me.”",
+              "act": "Stay in that spot with the helper until your family comes.",
+              "say": true,
+              "alts": [
+                "{helper} says, “Your family is on the way. Wait here with me.”"
+              ],
+              "slots": {
+                "helper": [
+                  "The police officer",
+                  "The store worker",
+                  "The lifeguard",
+                  "The mom with kids"
+                ]
+              }
+            },
+            {
+              "front": "The worker called your mom on the store speaker.",
+              "back": "“I’ll wait right here where people can see me.”",
+              "act": "Wait at the front of the store with the worker until Mom comes.",
+              "say": true
+            },
+            {
+              "front": "A person without a uniform says, “Come with me. I know where your dad is.”",
+              "back": "“No, thank you. I’ll find a worker.”",
+              "act": "Find a worker, a police officer, or a mom with kids instead.",
+              "say": true,
+              "alts": [
+                "A grown-up you don’t know says, “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "I’ll take you to the parking lot to look.",
+                  "Come to my car. I’ll call your mom.",
+                  "Follow me. Your family is over there."
+                ]
+              }
+            },
+            {
+              "front": "A teenager says, “I’ll help you look. Let’s go behind the building.”",
+              "back": "“No, thank you. I’ll find a worker.”",
+              "act": "Stay where people can see you, and find a worker.",
+              "say": true
+            }
           ]
         },
         {
@@ -486,6 +705,129 @@
             "An official helper has a real role — a badge, uniform, or job — and helps out in the open.",
             "It’s okay to say no to one person’s offer and go find a different helper instead.",
             "This rule applies even for small things, not just big emergencies."
+          ],
+          "flashcards": [
+            {
+              "front": "At a busy fair, a stranger with no uniform says, “I saw your grandma. Come with me.”",
+              "back": "“No. I’ll go to the help desk.”",
+              "act": "Walk to the help desk or a staff member out in the open.",
+              "say": true,
+              "alts": [
+                "A person with no badge says, “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Your family is by the exit. Come with me.",
+                  "I can drive you to find your parents.",
+                  "Let’s look for them behind the building."
+                ]
+              }
+            },
+            {
+              "front": "A stranger offers to help you look for your lost phone, away from the crowd.",
+              "back": "“No. I’ll go to the help desk.”",
+              "act": "Stay in the open and go to a staff member.",
+              "say": true
+            },
+            {
+              "front": "You’re separated from your grandma at a concert. You reach a staff member.",
+              "back": "“Can you call my family or announce my name?”",
+              "act": "Give your name and a phone number. Stay at the help desk.",
+              "say": true,
+              "alts": [
+                "You’re separated from {who} at {place}. You find a staff member."
+              ],
+              "slots": {
+                "who": [
+                  "your grandma",
+                  "your parents",
+                  "your group"
+                ],
+                "place": [
+                  "a concert",
+                  "the airport",
+                  "a stadium",
+                  "a theme park"
+                ]
+              }
+            },
+            {
+              "front": "A security guard asks how they can help you find your family.",
+              "back": "“Can you call my family or announce my name?”",
+              "act": "Give your name and a phone number. Stay at the help desk.",
+              "say": true
+            },
+            {
+              "front": "A friendly person offers to help you find your bus at a big station.",
+              "back": "“I’ll check for a badge, not a nice smile.”",
+              "act": "Go to someone with a badge, a uniform, or a name tag.",
+              "say": true,
+              "alts": [
+                "A smiling adult with no uniform offers to help you at {place}."
+              ],
+              "slots": {
+                "place": [
+                  "the mall",
+                  "the stadium",
+                  "the train station",
+                  "the amusement park"
+                ]
+              }
+            },
+            {
+              "front": "Someone says, “I’m really nice. You can trust me,” but has no uniform or badge.",
+              "back": "“I’ll check for a badge, not a nice smile.”",
+              "act": "Go to someone with a badge, a uniform, or a name tag.",
+              "say": true
+            },
+            {
+              "front": "The first worker you ask says, “I’m busy. Go look yourself.”",
+              "back": "“I’d like to ask someone else, thanks.”",
+              "act": "Find another worker or a security guard.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "The person you asked for help {issue}.",
+                  "act": "Go to another worker or the help desk, where people can see you."
+                }
+              ],
+              "slots": {
+                "issue": [
+                  "wants you to leave the building with them",
+                  "asks you to come to a back room alone",
+                  "isn’t listening to you"
+                ]
+              }
+            },
+            {
+              "front": "A helper tells you to go wait in the parking lot by yourself.",
+              "back": "“I’d like to ask someone else, thanks.”",
+              "act": "Stay inside and ask a different worker.",
+              "say": true
+            },
+            {
+              "front": "A security guard walks you to the help desk.",
+              "back": "“Can you stay with me until my family gets here?”",
+              "act": "Stay with the staff member and answer their questions.",
+              "say": true,
+              "alts": [
+                "{helper} says, “Your family is on the way.”"
+              ],
+              "slots": {
+                "helper": [
+                  "The security guard",
+                  "The staff member",
+                  "The police officer",
+                  "The airport worker"
+                ]
+              }
+            },
+            {
+              "front": "A worker calls your grandma, and she says she’s coming.",
+              "back": "“Can you stay with me until my family gets here?”",
+              "act": "Stay with the worker and answer their questions.",
+              "say": true
+            }
           ]
         }
       ]
@@ -709,6 +1051,103 @@
             "Solo estar cerca de algo divertido no hace que alguien sea un ayudante seguro.",
             "Quédate con el ayudante seguro mientras te ayuda.",
             "Pedirle ayuda a un ayudante seguro siempre está bien cuando lo necesitas."
+          ],
+          "flashcards": [
+            {
+              "front": "No encuentras a tu mamá en la tienda. Hay un trabajador con gafete cerca.",
+              "back": "“No encuentro a mi familia.”",
+              "act": "Dile al trabajador. Quédate con él mientras llama a tu familia.",
+              "say": true,
+              "alts": [
+                "No encuentras a tu {who} en {place}. Ves a un trabajador con gafete."
+              ],
+              "slots": {
+                "who": [
+                  "mamá",
+                  "papá",
+                  "abuela"
+                ],
+                "place": [
+                  "la tienda",
+                  "la biblioteca",
+                  "el zoológico"
+                ]
+              }
+            },
+            {
+              "front": "No ves a tu papá en la tienda. Pasa una trabajadora con delantal.",
+              "back": "“No encuentro a mi familia.”",
+              "act": "Dile a la trabajadora. Quédate ahí con ella.",
+              "say": true
+            },
+            {
+              "front": "Te perdiste en una tienda. ¿Quién te puede ayudar?",
+              "back": "“¡Busco un gafete!”",
+              "act": "Ve con el trabajador que tiene gafete o uniforme y pídele ayuda.",
+              "say": true,
+              "alts": [
+                "No ves a tu mamá o tu papá en {place}. ¿Quién te puede ayudar?"
+              ],
+              "slots": {
+                "place": [
+                  "la tienda grande",
+                  "la juguetería",
+                  "el supermercado",
+                  "la biblioteca"
+                ]
+              }
+            },
+            {
+              "front": "Pasa mucha gente y no sabes a quién preguntarle.",
+              "back": "“¡Busco un gafete!”",
+              "act": "Busca a un trabajador con uniforme, delantal o gafete.",
+              "say": true
+            },
+            {
+              "front": "Te perdiste en un desfile. Ves a un policía.",
+              "back": "“¡Oficial, necesito ayuda!”",
+              "act": "Quédate con el policía.",
+              "say": true,
+              "alts": [
+                "Te perdiste en {place}. Hay un policía cerca."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "la feria",
+                  "la playa",
+                  "el zoológico"
+                ]
+              }
+            },
+            {
+              "front": "No encuentras a tu familia en una calle con mucha gente. Hay un policía en la esquina.",
+              "back": "“¡Oficial, necesito ayuda!”",
+              "act": "Camina hacia el policía y quédate con él.",
+              "say": true
+            },
+            {
+              "front": "Te perdiste en el patio de juegos. No hay trabajadores, pero hay una mamá con niños en la banca.",
+              "back": "“Disculpe, necesito ayuda.”",
+              "act": "Quédate con esa mamá. Ella te puede ayudar a encontrar a tu familia.",
+              "say": true,
+              "alts": [
+                "Te perdiste en {place}. Hay una mamá con sus hijos cerca."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "la playa",
+                  "la cancha de fútbol"
+                ]
+              }
+            },
+            {
+              "front": "No ves a tu mamá o tu papá en el parque. Hay un papá con sus hijos cerca.",
+              "back": "“Disculpe, necesito ayuda.”",
+              "act": "Quédate con ese papá. Él te puede ayudar a encontrar a tu familia.",
+              "say": true
+            }
           ]
         },
         {
@@ -863,6 +1302,128 @@
             "Verse “amable” no es una forma confiable de saber si alguien es un ayudante seguro.",
             "Puedes pedirle a un ayudante seguro que te ayude a encontrar a otro ayudante seguro también.",
             "Esperar en un lugar seguro y visible con un ayudante hace más fácil que te encuentren."
+          ],
+          "flashcards": [
+            {
+              "front": "Te separas de tu papá en un parque grande. Ves a un guardabosques.",
+              "back": "“Me separé de mi familia. ¿Me puede ayudar?”",
+              "act": "Quédate con el guardabosques en un lugar donde la gente te pueda ver.",
+              "say": true,
+              "alts": [
+                "Te separas de tu familia en {place}. Ves a {helper}."
+              ],
+              "slots": {
+                "place": [
+                  "el parque",
+                  "el lago",
+                  "el campamento",
+                  "la playa"
+                ],
+                "helper": [
+                  "un guardabosques",
+                  "una mamá con sus hijos",
+                  "un policía",
+                  "un papá con sus hijos"
+                ]
+              }
+            },
+            {
+              "front": "No encuentras a tu familia en la playa. Hay un salvavidas en su silla alta.",
+              "back": "“Me separé de mi familia. ¿Me puede ayudar?”",
+              "act": "Camina a la silla del salvavidas y quédate ahí.",
+              "say": true
+            },
+            {
+              "front": "Una trabajadora de la tienda te pregunta: “¿Cómo podemos encontrar a tu familia?”",
+              "back": "“¿Puede llamar a mi mamá? Me sé su número.”",
+              "act": "Di el número de teléfono despacio y quédate con quien te ayuda.",
+              "say": true,
+              "alts": [
+                "{helper} te pregunta: “¿Cómo podemos encontrar a tu familia?”"
+              ],
+              "slots": {
+                "helper": [
+                  "Un policía",
+                  "Un guardabosques",
+                  "Una mamá con niños",
+                  "Un guardia de seguridad"
+                ]
+              }
+            },
+            {
+              "front": "El salvavidas te pregunta si sabes el número de teléfono de tu familia.",
+              "back": "“¿Puede llamar a mi mamá? Me sé su número.”",
+              "act": "Di el número de teléfono despacio y quédate con quien te ayuda.",
+              "say": true
+            },
+            {
+              "front": "Te pierdes en un parque grande y no hay tiendas cerca.",
+              "back": "“Voy a buscar un uniforme o una familia con niños.”",
+              "act": "Pídele ayuda a esa persona y quédate donde estás.",
+              "say": true,
+              "alts": [
+                "No encuentras a tu familia en {place} y no hay tiendas cerca."
+              ],
+              "slots": {
+                "place": [
+                  "la playa",
+                  "el sendero",
+                  "el lago",
+                  "las canchas de fútbol"
+                ]
+              }
+            },
+            {
+              "front": "Hay mucha gente alrededor y no sabes a quién preguntarle.",
+              "back": "“Voy a buscar un uniforme o una familia con niños.”",
+              "act": "Pídele ayuda a esa persona y quédate donde estás.",
+              "say": true
+            },
+            {
+              "front": "El guardabosques dice: “Tu papá ya viene en camino.”",
+              "back": "“Voy a esperar aquí, donde me puedan ver.”",
+              "act": "Quédate en ese lugar con quien te ayuda hasta que llegue tu familia.",
+              "say": true,
+              "alts": [
+                "{helper} dice: “Tu familia ya viene. Espera aquí conmigo.”"
+              ],
+              "slots": {
+                "helper": [
+                  "El policía",
+                  "La trabajadora de la tienda",
+                  "El salvavidas",
+                  "La mamá con niños"
+                ]
+              }
+            },
+            {
+              "front": "La trabajadora llamó a tu mamá por el altavoz de la tienda.",
+              "back": "“Voy a esperar aquí, donde me puedan ver.”",
+              "act": "Espera en la entrada de la tienda con la trabajadora hasta que llegue tu mamá.",
+              "say": true
+            },
+            {
+              "front": "Una persona sin uniforme dice: “Ven conmigo. Yo sé dónde está tu papá.”",
+              "back": "“No, gracias. Voy a buscar a un trabajador.”",
+              "act": "Mejor busca a un trabajador, a un policía o a una mamá con niños.",
+              "say": true,
+              "alts": [
+                "Un adulto que no conoces dice: “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Te llevo al estacionamiento a buscarlos.",
+                  "Ven a mi carro. Yo llamo a tu mamá.",
+                  "Sígueme. Tu familia está por allá."
+                ]
+              }
+            },
+            {
+              "front": "Un muchacho dice: “Te ayudo a buscar. Vamos detrás del edificio.”",
+              "back": "“No, gracias. Voy a buscar a un trabajador.”",
+              "act": "Quédate donde la gente te pueda ver y busca a un trabajador.",
+              "say": true
+            }
           ]
         },
         {
@@ -1035,6 +1596,129 @@
             "Un ayudante oficial tiene un rol real — un gafete, un uniforme o un trabajo — y ayuda a la vista de todos.",
             "Está bien decirle que no a la oferta de una persona e ir a buscar a otro ayudante.",
             "Esta regla vale incluso para cosas pequeñas, no solo para grandes emergencias."
+          ],
+          "flashcards": [
+            {
+              "front": "En una feria llena de gente, un desconocido sin uniforme dice: “Vi a tu abuela. Ven conmigo.”",
+              "back": "“No. Voy a ir al punto de información.”",
+              "act": "Camina al punto de información o hacia alguien del personal, a la vista de todos.",
+              "say": true,
+              "alts": [
+                "Una persona sin gafete dice: “{line}”"
+              ],
+              "slots": {
+                "line": [
+                  "Tu familia está en la salida. Ven conmigo.",
+                  "Te puedo llevar en mi carro a buscar a tus papás.",
+                  "Vamos a buscarlos detrás del edificio."
+                ]
+              }
+            },
+            {
+              "front": "Un desconocido te ofrece ayudarte a buscar tu teléfono perdido, lejos de la gente.",
+              "back": "“No. Voy a ir al punto de información.”",
+              "act": "Quédate a la vista y ve con alguien del personal.",
+              "say": true
+            },
+            {
+              "front": "Te separaste de tu abuela en un concierto. Llegas con alguien del personal.",
+              "back": "“¿Puede llamar a mi familia o decir mi nombre por el altavoz?”",
+              "act": "Da tu nombre y un número de teléfono. Quédate en el punto de información.",
+              "say": true,
+              "alts": [
+                "Te separaste de {who} en {place}. Encuentras a alguien del personal."
+              ],
+              "slots": {
+                "who": [
+                  "tu abuela",
+                  "tus papás",
+                  "tu grupo"
+                ],
+                "place": [
+                  "un concierto",
+                  "el aeropuerto",
+                  "un estadio",
+                  "un parque de diversiones"
+                ]
+              }
+            },
+            {
+              "front": "Un guardia de seguridad te pregunta cómo te puede ayudar a encontrar a tu familia.",
+              "back": "“¿Puede llamar a mi familia o decir mi nombre por el altavoz?”",
+              "act": "Da tu nombre y un número de teléfono. Quédate en el punto de información.",
+              "say": true
+            },
+            {
+              "front": "Una persona amable se ofrece a ayudarte a encontrar tu autobús en una estación grande.",
+              "back": "“Me fijo en el gafete, no en la sonrisa.”",
+              "act": "Ve con alguien que tenga placa, uniforme o gafete.",
+              "say": true,
+              "alts": [
+                "Un adulto sonriente sin uniforme se ofrece a ayudarte en {place}."
+              ],
+              "slots": {
+                "place": [
+                  "el centro comercial",
+                  "el estadio",
+                  "la estación de tren",
+                  "el parque de diversiones"
+                ]
+              }
+            },
+            {
+              "front": "Alguien dice: “Soy muy buena gente, puedes confiar en mí”, pero no tiene uniforme ni gafete.",
+              "back": "“Me fijo en el gafete, no en la sonrisa.”",
+              "act": "Ve con alguien que tenga placa, uniforme o gafete.",
+              "say": true
+            },
+            {
+              "front": "El primer trabajador al que le preguntas dice: “Estoy ocupado. Búscalos tú.”",
+              "back": "“Prefiero preguntarle a otra persona, gracias.”",
+              "act": "Busca a otro trabajador o a un guardia de seguridad.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "La persona a la que le pediste ayuda {issue}.",
+                  "act": "Ve con otro trabajador o al punto de información, donde la gente te pueda ver."
+                }
+              ],
+              "slots": {
+                "issue": [
+                  "quiere que salgas del edificio con ella",
+                  "te pide que vayas a solas a un cuarto de atrás",
+                  "no te está escuchando"
+                ]
+              }
+            },
+            {
+              "front": "Alguien que te está ayudando te dice que esperes a solas en el estacionamiento.",
+              "back": "“Prefiero preguntarle a otra persona, gracias.”",
+              "act": "Quédate adentro y pregúntale a otro trabajador.",
+              "say": true
+            },
+            {
+              "front": "Un guardia de seguridad te acompaña al punto de información.",
+              "back": "“¿Se puede quedar conmigo hasta que llegue mi familia?”",
+              "act": "Quédate con esa persona del personal y contesta sus preguntas.",
+              "say": true,
+              "alts": [
+                "{helper} dice: “Tu familia ya viene en camino.”"
+              ],
+              "slots": {
+                "helper": [
+                  "El guardia de seguridad",
+                  "La persona del personal",
+                  "El policía",
+                  "La trabajadora del aeropuerto"
+                ]
+              }
+            },
+            {
+              "front": "Una trabajadora llama a tu abuela, y ella dice que ya viene.",
+              "back": "“¿Se puede quedar conmigo hasta que llegue mi familia?”",
+              "act": "Quédate con la trabajadora y contesta sus preguntas.",
+              "say": true
+            }
           ]
         }
       ]

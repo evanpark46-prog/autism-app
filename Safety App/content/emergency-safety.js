@@ -170,6 +170,121 @@
             "In a real emergency with no grown-up around, call 911 (or your local emergency number).",
             "Telling an adult quickly, even if it turns out to be nothing serious, is always the right choice.",
             "You’re never wrong for calling 911 when you’re unsure."
+          ],
+          "flashcards": [
+            {
+              "front": "The smoke alarm starts beeping loudly. Your grown-up is in another room.",
+              "back": "“The alarm is beeping!”",
+              "act": "Go find your grown-up right away.",
+              "say": true,
+              "alts": [
+                "You hear a loud alarm beeping in the {room}.",
+                {
+                  "front": "You hear the smoke alarm, and you see smoke.",
+                  "act": "Get outside fast. Tell a grown-up outside."
+                }
+              ],
+              "slots": {
+                "room": [
+                  "kitchen",
+                  "hallway",
+                  "living room",
+                  "basement"
+                ]
+              }
+            },
+            {
+              "front": "An alarm is beeping, but you don’t see anything wrong.",
+              "back": "“The alarm is beeping!”",
+              "act": "Tell a grown-up anyway. Don’t touch the alarm.",
+              "say": true
+            },
+            {
+              "front": "The alarm beeps and beeps. You want to cover your ears and hide.",
+              "back": "“The alarm is beeping!”",
+              "act": "Don’t hide. Go tell your grown-up.",
+              "say": true
+            },
+            {
+              "front": "Mom fell down. She won’t wake up. No other grown-up is home.",
+              "back": "“I need to call 911.”",
+              "act": "Get a phone and call 911.",
+              "say": true,
+              "alts": [
+                "Your {who} is badly hurt, and no other grown-up is around.",
+                {
+                  "front": "You see smoke in your house, and no grown-up is with you.",
+                  "act": "Get outside first. Then call 911."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "dad",
+                  "grandma",
+                  "grandpa",
+                  "babysitter"
+                ]
+              }
+            },
+            {
+              "front": "Grandpa fell and can’t get up. He says, “Call for help!”",
+              "back": "“I need to call 911.”",
+              "act": "Call 911 and tell them what happened.",
+              "say": true
+            },
+            {
+              "front": "You call 911. The helper asks, “What’s your emergency?” Dad fell and is not moving.",
+              "back": "“I need help. Someone is hurt.”",
+              "act": "Answer the helper’s questions. Stay on the phone.",
+              "say": true,
+              "alts": [
+                "You call 911. The helper says, “911, what’s happening?” Your {who} is hurt."
+              ],
+              "slots": {
+                "who": [
+                  "mom",
+                  "dad",
+                  "grandma",
+                  "brother"
+                ]
+              }
+            },
+            {
+              "front": "You call 911 because your babysitter fell and can’t get up.",
+              "back": "“I need help. Someone is hurt.”",
+              "act": "Listen and answer the questions.",
+              "say": true
+            },
+            {
+              "front": "The 911 helper says, “Help is coming. Don’t hang up.”",
+              "back": "“I’ll stay on the phone.”",
+              "act": "Keep the phone by your ear and listen.",
+              "say": true,
+              "alts": [
+                "The 911 helper says, “The {help} is on the way. Stay with me.”",
+                {
+                  "front": "You called 911. You hear sirens coming.",
+                  "act": "Stay on the phone until the helper says goodbye."
+                },
+                {
+                  "front": "You called 911. You feel scared and want to hang up.",
+                  "act": "Keep the phone. Take a big breath and listen."
+                }
+              ],
+              "slots": {
+                "help": [
+                  "ambulance",
+                  "fire truck",
+                  "police officer"
+                ]
+              }
+            },
+            {
+              "front": "You told the 911 helper what happened. The helper asks you to wait.",
+              "back": "“I’ll stay on the phone.”",
+              "act": "Stay on the phone until the helper says you can hang up.",
+              "say": true
+            }
           ]
         },
         {
@@ -335,6 +450,116 @@
             "The most important information to give is your location and what’s happening.",
             "Staying on the phone and following the dispatcher’s instructions helps them help you.",
             "Your answers to the dispatcher’s questions help them send exactly the right help."
+          ],
+          "flashcards": [
+            {
+              "front": "Grandma sits down. She feels dizzy and looks pale. She says, “I just need a minute.”",
+              "back": "“You don’t look okay. I’m calling for help.”",
+              "act": "Call 911 or a parent right away. Stay nearby.",
+              "say": true,
+              "alts": [
+                "{who} says, “I’m fine,” but {sign}."
+              ],
+              "slots": {
+                "who": [
+                  "Grandpa",
+                  "Your mom",
+                  "Your babysitter"
+                ],
+                "sign": [
+                  "can’t stand up",
+                  "is breathing very fast",
+                  "can’t talk clearly",
+                  "looks pale and sweaty"
+                ]
+              }
+            },
+            {
+              "front": "Your uncle fell and hit his head. Now he seems confused.",
+              "back": "“You don’t look okay. I’m calling for help.”",
+              "act": "Call 911 right away and stay with him.",
+              "say": true
+            },
+            {
+              "front": "You call 911. The dispatcher asks, “What’s your emergency?” Grandma is dizzy and pale.",
+              "back": "“I need an ambulance at my house.”",
+              "act": "Say what is happening. Then say your address.",
+              "say": true,
+              "alts": [
+                "You call 911 because your {who} {what}."
+              ],
+              "slots": {
+                "who": [
+                  "dad",
+                  "grandma",
+                  "older brother"
+                ],
+                "what": [
+                  "fell and can’t get up",
+                  "won’t wake up",
+                  "is having trouble breathing"
+                ]
+              }
+            },
+            {
+              "front": "Your mom fainted and isn’t answering you. The 911 dispatcher picks up.",
+              "back": "“I need an ambulance at my house.”",
+              "act": "Say what happened, then say your address.",
+              "say": true
+            },
+            {
+              "front": "The dispatcher says, “Help is on the way. Stay on the line with me.”",
+              "back": "“Okay. I will stay on the line.”",
+              "act": "Keep the phone with you and listen.",
+              "say": true,
+              "alts": [
+                "The dispatcher says, “The {help} is coming. Don’t hang up.”",
+                {
+                  "front": "You hear sirens outside, but the dispatcher hasn’t said you can hang up.",
+                  "act": "Stay on the line until the dispatcher says it’s okay."
+                },
+                {
+                  "front": "You feel nervous and want to hang up and call your mom instead.",
+                  "act": "Stay on the line. The dispatcher can help you."
+                }
+              ],
+              "slots": {
+                "help": [
+                  "ambulance",
+                  "fire truck",
+                  "police officer"
+                ]
+              }
+            },
+            {
+              "front": "The dispatcher says, “Don’t hang up. I’m going to ask you some questions.”",
+              "back": "“Okay. I will stay on the line.”",
+              "act": "Answer each question as best you can.",
+              "say": true
+            },
+            {
+              "front": "The dispatcher asks, “Can you unlock the front door for the paramedics?”",
+              "back": "“Okay. I’ll do that and come right back.”",
+              "act": "Do it, then pick up the phone again.",
+              "say": true,
+              "alts": [
+                "The dispatcher asks, “Can you {task}?”"
+              ],
+              "slots": {
+                "task": [
+                  "turn on the porch light",
+                  "put your dog in a bedroom",
+                  "get a blanket for your grandma",
+                  "open the front gate"
+                ]
+              }
+            },
+            {
+              "front": "The dispatcher says, “Go look out the window for the ambulance, then come back.”",
+              "back": "“Okay. I’ll do that and come right back.”",
+              "act": "Look, then pick up the phone again.",
+              "say": true
+            }
           ]
         },
         {
@@ -507,6 +732,104 @@
             "If it is a clear emergency, call 911 directly rather than waiting to reach one specific person.",
             "It’s always okay to report something unusual, even if it turns out to be nothing serious.",
             "Calling 911 directly is the right backup plan if you can’t reach a trusted adult."
+          ],
+          "flashcards": [
+            {
+              "front": "You’re home alone. The power goes out in a storm, and you hear a loud crash outside.",
+              "back": "“I’m okay, but something happened. Can you call me?”",
+              "act": "Stay inside, get a flashlight, and text or call a trusted adult.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You’re home alone, and {what}.",
+                  "act": "Stay inside and reach a trusted adult."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "a tree branch cracks your window",
+                  "water is leaking under the sink",
+                  "you hear a loud bang in the garage",
+                  "a car alarm outside won’t stop"
+                ]
+              }
+            },
+            {
+              "front": "A big storm knocks out the lights while your parents are at work.",
+              "back": "“I’m okay, but something happened. Can you call me?”",
+              "act": "Stay inside and text your parents.",
+              "say": true
+            },
+            {
+              "front": "Your dad isn’t answering. Your little brother fell down the stairs and can’t move his leg.",
+              "back": "“I can’t reach anyone. I’m calling 911.”",
+              "act": "Call 911. Keep your brother still.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "You can’t reach any trusted adult, and {what}.",
+                  "act": "Call 911 now and say what’s happening."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "your grandpa won’t wake up",
+                  "a stranger is trying to open your back door",
+                  "your sister cut her hand and it won’t stop bleeding"
+                ]
+              }
+            },
+            {
+              "front": "You see flames coming from your neighbor’s window, and your parents don’t answer.",
+              "back": "“I can’t reach anyone. I’m calling 911.”",
+              "act": "Stay far back and call 911.",
+              "say": true
+            },
+            {
+              "front": "You see a person lying on the sidewalk who isn’t moving. You call 911.",
+              "back": "“I’m not sure, but I think this is an emergency.”",
+              "act": "Tell the dispatcher what you see and where you are.",
+              "say": true,
+              "alts": [
+                "You see {what}. You call 911."
+              ],
+              "slots": {
+                "what": [
+                  "a car crash, and no one has gotten out",
+                  "a power line down and sparking on the street",
+                  "an older neighbor who fell in their yard",
+                  "a little kid alone by a busy road"
+                ]
+              }
+            },
+            {
+              "front": "You smell gas outside your house. You walk away and call 911.",
+              "back": "“I’m not sure, but I think this is an emergency.”",
+              "act": "Stay away from the house and answer the dispatcher’s questions.",
+              "say": true
+            },
+            {
+              "front": "Smoke fills the kitchen, and the pan fire won’t go out. You get outside and call 911.",
+              "back": "“There’s a fire. I’m outside now.”",
+              "act": "Say your address. Don’t go back inside.",
+              "say": true,
+              "alts": [
+                "The smoke alarm goes off and you see {what}. You get out and call 911."
+              ],
+              "slots": {
+                "what": [
+                  "flames on the stove",
+                  "smoke coming from the dryer",
+                  "flames in the garage"
+                ]
+              }
+            },
+            {
+              "front": "You got out after the fire alarm. The dispatcher asks, “What’s going on?”",
+              "back": "“There’s a fire. I’m outside now.”",
+              "act": "Say your address, and stay outside.",
+              "say": true
+            }
           ]
         }
       ]
@@ -740,6 +1063,121 @@
             "En una emergencia real sin ningún adulto cerca, llama al 911 (o tu número de emergencia local).",
             "Avisar rápido a un adulto, aunque resulte no ser grave, siempre es la decisión correcta.",
             "Nunca te equivocas por llamar al 911 cuando tienes dudas."
+          ],
+          "flashcards": [
+            {
+              "front": "La alarma de humo empieza a sonar muy fuerte. Tu adulto está en otro cuarto.",
+              "back": "“¡La alarma está sonando!”",
+              "act": "Ve a buscar a tu adulto de inmediato.",
+              "say": true,
+              "alts": [
+                "Oyes una alarma muy fuerte en {room}.",
+                {
+                  "front": "Oyes la alarma de humo y ves humo.",
+                  "act": "Sal rápido de la casa. Avísale a un adulto afuera."
+                }
+              ],
+              "slots": {
+                "room": [
+                  "la cocina",
+                  "el pasillo",
+                  "la sala",
+                  "el sótano"
+                ]
+              }
+            },
+            {
+              "front": "Una alarma está sonando, pero no ves nada raro.",
+              "back": "“¡La alarma está sonando!”",
+              "act": "Avísale a un adulto de todos modos. No toques la alarma.",
+              "say": true
+            },
+            {
+              "front": "La alarma suena y suena. Quieres taparte los oídos y esconderte.",
+              "back": "“¡La alarma está sonando!”",
+              "act": "No te escondas. Ve a avisarle a tu adulto.",
+              "say": true
+            },
+            {
+              "front": "Mamá se cayó. No despierta. No hay otro adulto en casa.",
+              "back": "“Tengo que llamar al 911.”",
+              "act": "Busca un teléfono y llama al 911.",
+              "say": true,
+              "alts": [
+                "{who} se lastimó mucho, y no hay otro adulto cerca.",
+                {
+                  "front": "Ves humo en tu casa, y no hay ningún adulto contigo.",
+                  "act": "Primero sal de la casa. Luego llama al 911."
+                }
+              ],
+              "slots": {
+                "who": [
+                  "Tu papá",
+                  "Tu abuela",
+                  "Tu abuelo",
+                  "Tu niñera"
+                ]
+              }
+            },
+            {
+              "front": "El abuelo se cayó y no se puede levantar. Te dice: “¡Pide ayuda!”",
+              "back": "“Tengo que llamar al 911.”",
+              "act": "Llama al 911 y diles lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "Llamas al 911. La persona del 911 pregunta: “¿Cuál es su emergencia?” Papá se cayó y no se mueve.",
+              "back": "“Necesito ayuda. Alguien está lastimado.”",
+              "act": "Contesta las preguntas. No cuelgues.",
+              "say": true,
+              "alts": [
+                "Llamas al 911. Te dicen: “911, ¿qué está pasando?” {who} se lastimó."
+              ],
+              "slots": {
+                "who": [
+                  "Tu mamá",
+                  "Tu papá",
+                  "Tu abuela",
+                  "Tu hermano"
+                ]
+              }
+            },
+            {
+              "front": "Llamas al 911 porque tu niñera se cayó y no se puede levantar.",
+              "back": "“Necesito ayuda. Alguien está lastimado.”",
+              "act": "Escucha y contesta las preguntas.",
+              "say": true
+            },
+            {
+              "front": "La persona del 911 te dice: “Ya va la ayuda. No cuelgues.”",
+              "back": "“Me quedo en el teléfono.”",
+              "act": "Mantén el teléfono en tu oído y escucha.",
+              "say": true,
+              "alts": [
+                "La persona del 911 te dice: “Ya va {help}. Quédate conmigo.”",
+                {
+                  "front": "Llamaste al 911. Oyes que vienen las sirenas.",
+                  "act": "No cuelgues hasta que la persona del 911 se despida."
+                },
+                {
+                  "front": "Llamaste al 911. Tienes miedo y quieres colgar.",
+                  "act": "No sueltes el teléfono. Respira hondo y escucha."
+                }
+              ],
+              "slots": {
+                "help": [
+                  "la ambulancia",
+                  "el camión de bomberos",
+                  "un policía"
+                ]
+              }
+            },
+            {
+              "front": "Le contaste a la persona del 911 lo que pasó. Te pide que esperes.",
+              "back": "“Me quedo en el teléfono.”",
+              "act": "No cuelgues hasta que te digan que ya puedes colgar.",
+              "say": true
+            }
           ]
         },
         {
@@ -905,6 +1343,116 @@
             "La información más importante que debes dar es tu ubicación y lo que está pasando.",
             "Quedarte en el teléfono y seguir las instrucciones del operador le ayuda a ayudarte.",
             "Tus respuestas a las preguntas del operador le ayudan a enviar exactamente la ayuda correcta."
+          ],
+          "flashcards": [
+            {
+              "front": "La abuela se sienta. Se siente mareada y está pálida. Dice: “Solo necesito un minuto.”",
+              "back": "“No te ves bien. Voy a pedir ayuda.”",
+              "act": "Llama al 911 o a mamá o papá de inmediato. Quédate cerca.",
+              "say": true,
+              "alts": [
+                "{who} dice: “Estoy bien”, pero {sign}."
+              ],
+              "slots": {
+                "who": [
+                  "El abuelo",
+                  "Tu mamá",
+                  "Tu niñera"
+                ],
+                "sign": [
+                  "no se puede levantar",
+                  "respira muy rápido",
+                  "no puede hablar bien",
+                  "suda mucho y tiene la cara pálida"
+                ]
+              }
+            },
+            {
+              "front": "Tu tío se cayó y se pegó en la cabeza. Ahora parece confundido.",
+              "back": "“No te ves bien. Voy a pedir ayuda.”",
+              "act": "Llama al 911 de inmediato y quédate con él.",
+              "say": true
+            },
+            {
+              "front": "Llamas al 911. El operador pregunta: “¿Cuál es su emergencia?” La abuela está mareada y pálida.",
+              "back": "“Necesito una ambulancia en mi casa.”",
+              "act": "Di lo que está pasando. Luego di tu dirección.",
+              "say": true,
+              "alts": [
+                "Llamas al 911 porque {who} {what}."
+              ],
+              "slots": {
+                "who": [
+                  "tu papá",
+                  "tu abuela",
+                  "tu hermano mayor"
+                ],
+                "what": [
+                  "se cayó y no se puede levantar",
+                  "no despierta",
+                  "no puede respirar bien"
+                ]
+              }
+            },
+            {
+              "front": "Tu mamá se desmayó y no te contesta. El operador del 911 contesta la llamada.",
+              "back": "“Necesito una ambulancia en mi casa.”",
+              "act": "Di lo que pasó y luego di tu dirección.",
+              "say": true
+            },
+            {
+              "front": "El operador dice: “La ayuda ya va en camino. Quédate en la línea conmigo.”",
+              "back": "“Está bien. Me quedo en la línea.”",
+              "act": "Mantén el teléfono contigo y escucha.",
+              "say": true,
+              "alts": [
+                "El operador dice: “Ya va {help}. No cuelgues.”",
+                {
+                  "front": "Oyes sirenas afuera, pero el operador no te ha dicho que puedes colgar.",
+                  "act": "Quédate en la línea hasta que el operador te diga que está bien."
+                },
+                {
+                  "front": "Te dan nervios y quieres colgar para llamar a tu mamá.",
+                  "act": "Quédate en la línea. El operador te puede ayudar."
+                }
+              ],
+              "slots": {
+                "help": [
+                  "la ambulancia",
+                  "el camión de bomberos",
+                  "un policía"
+                ]
+              }
+            },
+            {
+              "front": "El operador dice: “No cuelgues. Te voy a hacer unas preguntas.”",
+              "back": "“Está bien. Me quedo en la línea.”",
+              "act": "Contesta cada pregunta lo mejor que puedas.",
+              "say": true
+            },
+            {
+              "front": "El operador pregunta: “¿Puedes abrir la puerta de enfrente para los paramédicos?”",
+              "back": "“Está bien. Lo hago y regreso enseguida.”",
+              "act": "Hazlo y vuelve a tomar el teléfono.",
+              "say": true,
+              "alts": [
+                "El operador pregunta: “¿Puedes {task}?”"
+              ],
+              "slots": {
+                "task": [
+                  "prender la luz de afuera",
+                  "encerrar a tu perro en un cuarto",
+                  "traerle una cobija a tu abuela",
+                  "abrir el portón de enfrente"
+                ]
+              }
+            },
+            {
+              "front": "El operador dice: “Asómate por la ventana a ver si ya llegó la ambulancia, y regresa.”",
+              "back": "“Está bien. Lo hago y regreso enseguida.”",
+              "act": "Asómate y vuelve a tomar el teléfono.",
+              "say": true
+            }
           ]
         },
         {
@@ -1077,6 +1625,104 @@
             "Si es una emergencia clara, llama directamente al 911 en lugar de esperar a contactar a una persona específica.",
             "Siempre está bien reportar algo inusual, aunque resulte no ser grave.",
             "Llamar directamente al 911 es el plan de respaldo correcto si no puedes contactar a un adulto de confianza."
+          ],
+          "flashcards": [
+            {
+              "front": "No hay ningún adulto en casa. Se va la luz por una tormenta y oyes un golpe fuerte afuera.",
+              "back": "“Estoy bien, pero pasó algo. ¿Me puedes llamar?”",
+              "act": "Quédate adentro, busca una linterna y llama o manda un mensaje a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "No hay ningún adulto en casa y {what}.",
+                  "act": "Quédate adentro y comunícate con un adulto de confianza."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "una rama rompe el vidrio de tu ventana",
+                  "hay una fuga de agua debajo del fregadero",
+                  "oyes un golpe fuerte en el garaje",
+                  "la alarma de un carro afuera no para"
+                ]
+              }
+            },
+            {
+              "front": "Una tormenta fuerte deja la casa sin luz mientras tus papás están en el trabajo.",
+              "back": "“Estoy bien, pero pasó algo. ¿Me puedes llamar?”",
+              "act": "Quédate adentro y mándales un mensaje a tus papás.",
+              "say": true
+            },
+            {
+              "front": "Tu papá no contesta. Tu hermanito se cayó por las escaleras y no puede mover la pierna.",
+              "back": "“No puedo localizar a nadie. Voy a llamar al 911.”",
+              "act": "Llama al 911. No muevas a tu hermanito.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "No puedes localizar a ningún adulto de confianza, y {what}.",
+                  "act": "Llama al 911 ahora y di lo que está pasando."
+                }
+              ],
+              "slots": {
+                "what": [
+                  "tu abuelo no despierta",
+                  "un desconocido está tratando de abrir la puerta de atrás",
+                  "tu hermana se cortó la mano y no para de sangrar"
+                ]
+              }
+            },
+            {
+              "front": "Ves que salen llamas de la ventana de tu vecino, y tus papás no contestan.",
+              "back": "“No puedo localizar a nadie. Voy a llamar al 911.”",
+              "act": "Quédate lejos y llama al 911.",
+              "say": true
+            },
+            {
+              "front": "Ves a una persona tirada en la acera que no se mueve. Llamas al 911.",
+              "back": "“No sé bien, pero creo que es una emergencia.”",
+              "act": "Dile al operador lo que ves y dónde estás.",
+              "say": true,
+              "alts": [
+                "Ves {what}. Llamas al 911."
+              ],
+              "slots": {
+                "what": [
+                  "un choque de carros, y nadie ha salido",
+                  "un cable de luz caído y echando chispas en la calle",
+                  "a un vecino mayor que se cayó en su jardín",
+                  "a un niño pequeño solo junto a una calle con mucho tráfico"
+                ]
+              }
+            },
+            {
+              "front": "Hueles a gas afuera de tu casa. Te alejas y llamas al 911.",
+              "back": "“No sé bien, pero creo que es una emergencia.”",
+              "act": "Quédate lejos de la casa y contesta las preguntas del operador.",
+              "say": true
+            },
+            {
+              "front": "La cocina se llena de humo y el fuego de la sartén no se apaga. Sales de la casa y llamas al 911.",
+              "back": "“Hay un incendio. Ya estoy afuera.”",
+              "act": "Di tu dirección. No vuelvas a entrar.",
+              "say": true,
+              "alts": [
+                "Suena la alarma de humo y ves {what}. Sales y llamas al 911."
+              ],
+              "slots": {
+                "what": [
+                  "llamas en la estufa",
+                  "humo saliendo de la secadora",
+                  "llamas en el garaje"
+                ]
+              }
+            },
+            {
+              "front": "Saliste de la casa cuando sonó la alarma de incendio. El operador pregunta: “¿Qué está pasando?”",
+              "back": "“Hay un incendio. Ya estoy afuera.”",
+              "act": "Di tu dirección y quédate afuera.",
+              "say": true
+            }
           ]
         }
       ]

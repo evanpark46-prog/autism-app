@@ -160,6 +160,113 @@
             "You can block or step away from someone who is mean online.",
             "Being mean online is never okay.",
             "Sending a mean message back usually makes things worse, not better."
+          ],
+          "flashcards": [
+            {
+              "front": "Someone in a game chat says, “You play so bad!”",
+              "back": "“Someone was mean to me.”",
+              "act": "Show your grown-up the message.",
+              "say": true,
+              "alts": [
+                "In {game}, a player calls you {word}.",
+                "Someone sends you a mean face in a game."
+              ],
+              "slots": {
+                "game": [
+                  "your racing game",
+                  "your building game",
+                  "your animal game"
+                ],
+                "word": [
+                  "a mean name",
+                  "a baby",
+                  "a loser"
+                ]
+              }
+            },
+            {
+              "front": "A player types, “Nobody likes you.”",
+              "back": "“Someone was mean to me.”",
+              "act": "Show your grown-up the message.",
+              "say": true
+            },
+            {
+              "front": "Someone in a video game laughs at how you play.",
+              "back": "“Someone was mean to me.”",
+              "act": "Show your grown-up the game.",
+              "say": true
+            },
+            {
+              "front": "Someone sends you a mean message, and you feel mad.",
+              "back": "“I won’t be mean back.”",
+              "act": "Don’t type back. Get your grown-up.",
+              "say": true,
+              "alts": [
+                "A player says, “{line}” You want to say something mean back."
+              ],
+              "slots": {
+                "line": [
+                  "You’re a baby!",
+                  "Your drawing is ugly.",
+                  "You can’t play with us."
+                ]
+              }
+            },
+            {
+              "front": "You want to type mean words to a player who was mean to you.",
+              "back": "“I won’t be mean back.”",
+              "act": "Don’t type back. Get your grown-up.",
+              "say": true
+            },
+            {
+              "front": "A friend says, “Let’s type mean words to that kid in the game.”",
+              "back": "“No. That’s mean.”",
+              "act": "Don’t send it. Tell a grown-up.",
+              "say": true,
+              "alts": [
+                "A friend wants to send {thing} to another kid.",
+                {
+                  "front": "A friend wants to post a funny picture of a kid so everyone can laugh at them.",
+                  "act": "Don’t help. Tell a grown-up."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a mean picture",
+                  "a mean message",
+                  "a mean face"
+                ]
+              }
+            },
+            {
+              "front": "A kid in your class wants to leave a mean comment on a friend’s video.",
+              "back": "“No. That’s mean.”",
+              "act": "Don’t help. Tell a grown-up.",
+              "say": true
+            },
+            {
+              "front": "The same player sends you mean messages again.",
+              "back": "“Please help me block them.”",
+              "act": "Let your grown-up help you block that player.",
+              "say": true,
+              "alts": [
+                "A player in {game} keeps saying mean things to you.",
+                "Someone keeps sending you mean pictures."
+              ],
+              "slots": {
+                "game": [
+                  "your racing game",
+                  "your building game",
+                  "your animal game"
+                ]
+              }
+            },
+            {
+              "front": "A player won’t stop being mean, even after you stopped playing with them.",
+              "back": "“Please help me block them.”",
+              "act": "Let your grown-up help you block that player.",
+              "say": true
+            }
           ]
         },
         {
@@ -324,6 +431,129 @@
             "Arguing back in the chat usually makes a pile-on worse.",
             "Screenshots help trusted adults understand and address the situation.",
             "Arguing back tends to escalate a pile-on instead of ending it."
+          ],
+          "flashcards": [
+            {
+              "front": "A group chat starts making fun of a photo you posted.",
+              "back": "“Screenshot first, then leave.”",
+              "act": "Take a screenshot, leave the chat, and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "Kids in a group chat make fun of your {thing}.",
+                "Someone posts a mean joke about you in the class chat."
+              ],
+              "slots": {
+                "thing": [
+                  "drawing",
+                  "video",
+                  "haircut",
+                  "voice message"
+                ]
+              }
+            },
+            {
+              "front": "Several classmates leave mean comments under your video.",
+              "back": "“Screenshot first, then leave.”",
+              "act": "Take a screenshot, leave the chat, and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "You took screenshots of a mean group chat. Now you see a trusted adult.",
+              "back": "“Kids are being mean to me online. Can you help?”",
+              "act": "Show the screenshots and tell what happened.",
+              "say": true,
+              "alts": [
+                "Someone keeps sending you mean messages {where}.",
+                "A classmate posted a mean comment about you, and now you feel sad."
+              ],
+              "slots": {
+                "where": [
+                  "in a game",
+                  "in the class chat",
+                  "on a video app"
+                ]
+              }
+            },
+            {
+              "front": "Kids in a game keep kicking you out and calling you names.",
+              "back": "“Kids are being mean to me online. Can you help?”",
+              "act": "Show a trusted adult the messages and tell what happened.",
+              "say": true
+            },
+            {
+              "front": "Someone in the chat writes, “Come on, say something back!”",
+              "back": "“I’m not going to argue online.”",
+              "act": "Don’t reply. Leave the chat and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "You want to type a long, angry message to {who}.",
+                "Someone writes, “{line}” Then they wait for you to answer."
+              ],
+              "slots": {
+                "who": [
+                  "someone in the group chat",
+                  "the player who teased you",
+                  "a classmate who posted about you"
+                ],
+                "line": [
+                  "Prove it!",
+                  "You’re too scared to answer.",
+                  "Everyone is laughing at you."
+                ]
+              }
+            },
+            {
+              "front": "You feel angry and want to defend your photo to everyone in the chat.",
+              "back": "“I’m not going to argue online.”",
+              "act": "Don’t reply. Leave the chat and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "Kids in a group chat are making fun of a classmate.",
+              "back": "“Are you okay? I’m sorry they said that.”",
+              "act": "Tell a trusted adult about the chat, too.",
+              "say": true,
+              "alts": [
+                "You see mean comments under {who}’s video.",
+                "A classmate looks sad after kids made fun of them online."
+              ],
+              "slots": {
+                "who": [
+                  "a friend",
+                  "a classmate",
+                  "your cousin"
+                ]
+              }
+            },
+            {
+              "front": "A new kid got left out of the class chat and called names.",
+              "back": "“Are you okay? I’m sorry they said that.”",
+              "act": "Tell a trusted adult about the chat, too.",
+              "say": true
+            },
+            {
+              "front": "Someone sends you an embarrassing photo of a classmate and says, “Pass it on!”",
+              "back": "“I won’t share that.”",
+              "act": "Don’t forward it. Tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "A friend asks you to share {thing}.",
+                "Someone says, “Like this post so it gets more views!” The post makes fun of a kid."
+              ],
+              "slots": {
+                "thing": [
+                  "a mean meme about a classmate",
+                  "a video of a kid falling down",
+                  "a rumor about a classmate"
+                ]
+              }
+            },
+            {
+              "front": "A group chat asks everyone to repost a mean joke about a kid.",
+              "back": "“I won’t share that.”",
+              "act": "Don’t share it. Tell a trusted adult.",
+              "say": true
+            }
           ]
         },
         {
@@ -496,6 +726,134 @@
             "Creating a fake account back to retaliate usually makes things worse.",
             "Reporting to the platform and telling a trusted adult solve two different parts of the problem.",
             "The platform removes the account; a trusted adult addresses the real-world impact of people having seen it."
+          ],
+          "flashcards": [
+            {
+              "front": "A classmate asks why you posted something embarrassing, but a fake account posted it.",
+              "back": "“That account isn’t me. I’m reporting it.”",
+              "act": "Screenshot the fake account, report it, and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "A friend sends you a link to a fake account with your {thing}.",
+                "Someone made a fake profile pretending to be you, and it is messaging {who}."
+              ],
+              "slots": {
+                "thing": [
+                  "name and photos",
+                  "school picture",
+                  "name and made-up posts"
+                ],
+                "who": [
+                  "your classmates",
+                  "your teammates",
+                  "your friends"
+                ]
+              }
+            },
+            {
+              "front": "People are reacting to posts from an account that uses your name and photo.",
+              "back": "“That account isn’t me. I’m reporting it.”",
+              "act": "Screenshot the fake account, report it, and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "A fake account using your name is posting made-up messages. You go to the school counselor.",
+              "back": "“I need your help. Here are the screenshots.”",
+              "act": "Show everything and explain what happened.",
+              "say": true,
+              "alts": [
+                "You go to talk to a teacher about {thing}.",
+                {
+                  "front": "Someone posted an edited photo of you, and classmates are sharing it. You go to a trusted adult.",
+                  "act": "Show the screenshots and report the post."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a rumor in the class group chat",
+                  "mean comments that won’t stop",
+                  "a fake account pretending to be you"
+                ]
+              }
+            },
+            {
+              "front": "A group chat has posted about you every night for a week. You go to a trusted adult.",
+              "back": "“I need your help. Here are the screenshots.”",
+              "act": "Show everything and explain what happened.",
+              "say": true
+            },
+            {
+              "front": "You want to make a fake account to embarrass whoever made one of you.",
+              "back": "“I won’t get revenge. I’ll report it.”",
+              "act": "Don’t post anything. Report the account and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "You know a secret about {who}, and you want to post it because they were mean to you.",
+                "A friend says, “Let’s make a meme about them so they know how it feels.”"
+              ],
+              "slots": {
+                "who": [
+                  "the person who made the fake account",
+                  "the kid who posted about you",
+                  "the classmate who started the rumor"
+                ]
+              }
+            },
+            {
+              "front": "You feel very angry and want to send a threatening message to the person bullying you.",
+              "back": "“I won’t get revenge. I’ll report it.”",
+              "act": "Don’t send it. Report the bullying and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "A classmate posted a video of you crying without asking.",
+              "back": "“Please delete that post now.”",
+              "act": "If they don’t delete it, report it and tell a trusted adult.",
+              "say": true,
+              "alts": [
+                "Someone posted {thing} of you to make others laugh.",
+                "A friend shared a screenshot of your private message with the whole class."
+              ],
+              "slots": {
+                "thing": [
+                  "an edited picture",
+                  "an embarrassing video",
+                  "a meme"
+                ]
+              }
+            },
+            {
+              "front": "Someone posted something mean about you on the team page.",
+              "back": "“Please delete that post now.”",
+              "act": "If they don’t delete it, report it and tell a trusted adult.",
+              "say": true
+            },
+            {
+              "front": "A group chat is sharing a rumor about a classmate.",
+              "back": "“That’s not okay. I won’t share it.”",
+              "act": "Leave the chat, report the posts, and check on that person.",
+              "say": true,
+              "alts": [
+                "Someone in your chat posts {thing} and asks everyone to share it.",
+                {
+                  "front": "Friends dare you to leave a mean comment on a classmate’s post.",
+                  "act": "Don’t post. Tell a trusted adult if it keeps happening."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "a video making fun of a new student",
+                  "a meme about a classmate",
+                  "a fake rumor about a teammate"
+                ]
+              }
+            },
+            {
+              "front": "Your friend sends you a fake account that makes fun of a student at your school.",
+              "back": "“That’s not okay. I won’t share it.”",
+              "act": "Report the account and tell a trusted adult.",
+              "say": true
+            }
           ]
         }
       ]
@@ -761,6 +1119,113 @@
             "Puedes bloquear a alguien que es cruel en línea o alejarte de esa persona.",
             "Ser cruel en línea nunca está bien.",
             "Responder con un mensaje cruel usualmente empeora las cosas en vez de mejorarlas."
+          ],
+          "flashcards": [
+            {
+              "front": "Alguien en el chat de un juego te dice: “¡Juegas muy mal!”",
+              "back": "“Alguien me trató mal.”",
+              "act": "Enséñale el mensaje a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "En {game}, un jugador te dice {word}.",
+                "Alguien te manda una cara fea en un juego."
+              ],
+              "slots": {
+                "game": [
+                  "tu juego de carreras",
+                  "tu juego de construir",
+                  "tu juego de animales"
+                ],
+                "word": [
+                  "groserías",
+                  "“bebé”",
+                  "cosas feas"
+                ]
+              }
+            },
+            {
+              "front": "Un jugador escribe: “Nadie te quiere.”",
+              "back": "“Alguien me trató mal.”",
+              "act": "Enséñale el mensaje a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Alguien en un videojuego se burla de cómo juegas.",
+              "back": "“Alguien me trató mal.”",
+              "act": "Enséñale el juego a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Alguien te manda un mensaje feo y te enojas.",
+              "back": "“No voy a contestar feo.”",
+              "act": "No le contestes. Busca a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Un jugador te dice: “{line}” Tienes ganas de contestarle algo feo."
+              ],
+              "slots": {
+                "line": [
+                  "¡Eres un bebé!",
+                  "Tu dibujo está feo.",
+                  "No puedes jugar con nosotros."
+                ]
+              }
+            },
+            {
+              "front": "Quieres escribirle cosas feas a un jugador que te trató mal.",
+              "back": "“No voy a contestar feo.”",
+              "act": "No le contestes. Busca a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "Un amigo te dice: “Vamos a escribirle cosas feas a ese niño del juego.”",
+              "back": "“No. Eso es cruel.”",
+              "act": "No lo mandes. Cuéntale a tu mamá o tu papá.",
+              "say": true,
+              "alts": [
+                "Un amigo quiere mandarle {thing} a otro niño.",
+                {
+                  "front": "Un amigo quiere publicar una foto chistosa de un niño para que todos se rían de él.",
+                  "act": "No le ayudes. Cuéntale a tu mamá o tu papá."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "una foto fea",
+                  "un mensaje feo",
+                  "una cara fea"
+                ]
+              }
+            },
+            {
+              "front": "Un niño de tu clase quiere dejar un comentario feo en el video de una amiga.",
+              "back": "“No. Eso es cruel.”",
+              "act": "No le ayudes. Cuéntale a tu mamá o tu papá.",
+              "say": true
+            },
+            {
+              "front": "El mismo jugador te vuelve a mandar mensajes feos.",
+              "back": "“¿Me ayudas a bloquearlo?”",
+              "act": "Deja que tu mamá o tu papá te ayude a bloquear a ese jugador.",
+              "say": true,
+              "alts": [
+                "Un jugador en {game} te sigue diciendo cosas feas.",
+                "Alguien te sigue mandando fotos feas."
+              ],
+              "slots": {
+                "game": [
+                  "tu juego de carreras",
+                  "tu juego de construir",
+                  "tu juego de animales"
+                ]
+              }
+            },
+            {
+              "front": "Un jugador no deja de tratarte mal, aunque ya dejaste de jugar con él.",
+              "back": "“¿Me ayudas a bloquearlo?”",
+              "act": "Deja que tu mamá o tu papá te ayude a bloquear a ese jugador.",
+              "say": true
+            }
           ]
         },
         {
@@ -925,6 +1390,132 @@
             "Discutir en el chat usualmente empeora una avalancha de comentarios.",
             "Las capturas de pantalla ayudan a los adultos de confianza a entender y resolver la situación.",
             "Discutir suele empeorar una avalancha de comentarios en lugar de terminarla."
+          ],
+          "flashcards": [
+            {
+              "front": "En un chat de grupo empiezan a burlarse de una foto que publicaste.",
+              "back": "“Primero la captura, después me salgo.”",
+              "act": "Toma una captura de pantalla, sal del chat y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Unos niños en un chat de grupo se burlan de {thing}.",
+                "Alguien publica un chiste cruel sobre ti en el chat de la clase."
+              ],
+              "slots": {
+                "thing": [
+                  "tu dibujo",
+                  "tu video",
+                  "tu corte de pelo",
+                  "tu mensaje de voz"
+                ]
+              }
+            },
+            {
+              "front": "Varios compañeros dejan comentarios crueles en tu video.",
+              "back": "“Primero la captura, después me salgo.”",
+              "act": "Toma una captura de pantalla, sal del chat y cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Tomaste capturas de un chat de grupo cruel. Ahora ves a un adulto de confianza.",
+              "back": "“Me están tratando mal en internet. ¿Me ayuda?”",
+              "act": "Enséñale las capturas y cuéntale lo que pasó.",
+              "say": true,
+              "alts": [
+                "Alguien te sigue mandando mensajes crueles {where}.",
+                "Un compañero publicó un comentario cruel sobre ti y ahora te sientes triste."
+              ],
+              "slots": {
+                "where": [
+                  "en un juego",
+                  "en el chat de la clase",
+                  "en una aplicación de videos"
+                ]
+              }
+            },
+            {
+              "front": "Unos niños en un juego te siguen sacando de la partida y poniéndote apodos.",
+              "back": "“Me están tratando mal en internet. ¿Me ayuda?”",
+              "act": "Enséñale los mensajes a un adulto de confianza y cuéntale lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "Alguien en el chat escribe: “¡Anda, contesta algo!”",
+              "back": "“No voy a discutir en internet.”",
+              "act": "No contestes. Sal del chat y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Quieres mandarle un mensaje largo y enojado a {who}.",
+                "Alguien escribe: “{line}” Luego espera a que contestes."
+              ],
+              "slots": {
+                "who": [
+                  "alguien del chat de grupo",
+                  "un jugador que se burló de ti",
+                  "un compañero que publicó algo sobre ti"
+                ],
+                "line": [
+                  "¡Demuéstralo!",
+                  "Te da miedo contestar.",
+                  "Todos se están riendo de ti."
+                ]
+              }
+            },
+            {
+              "front": "Sientes enojo y quieres defender tu foto ante todos en el chat.",
+              "back": "“No voy a discutir en internet.”",
+              "act": "No contestes. Sal del chat y cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "En un chat de grupo se están burlando de un compañero.",
+              "back": "“¿Estás bien? Siento mucho lo que te dijeron.”",
+              "act": "Cuéntale también a un adulto de confianza sobre el chat.",
+              "say": true,
+              "alts": [
+                "Ves comentarios crueles en el video de {who}.",
+                "Un compañero se ve triste porque se burlaron de él en internet."
+              ],
+              "slots": {
+                "who": [
+                  "un amigo",
+                  "una compañera",
+                  "tu prima"
+                ]
+              }
+            },
+            {
+              "front": "A un niño nuevo lo dejaron fuera del chat de la clase y le pusieron apodos.",
+              "back": "“¿Estás bien? Siento mucho lo que te dijeron.”",
+              "act": "Cuéntale también a un adulto de confianza sobre el chat.",
+              "say": true
+            },
+            {
+              "front": "Alguien te manda una foto vergonzosa de un compañero y dice: “¡Pásala!”",
+              "back": "“No voy a compartir eso.”",
+              "act": "No la reenvíes. Cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                {
+                  "front": "Un amigo te pide que compartas {thing}.",
+                  "act": "No lo compartas. Cuéntale a un adulto de confianza."
+                },
+                "Alguien dice: “¡Dale me gusta para que tenga más vistas!” La publicación se burla de un niño."
+              ],
+              "slots": {
+                "thing": [
+                  "un meme cruel sobre un compañero",
+                  "un video de un niño que se cae",
+                  "un chisme sobre una compañera"
+                ]
+              }
+            },
+            {
+              "front": "En un chat de grupo piden que todos vuelvan a publicar un chiste cruel sobre un niño.",
+              "back": "“No voy a compartir eso.”",
+              "act": "No lo compartas. Cuéntale a un adulto de confianza.",
+              "say": true
+            }
           ]
         },
         {
@@ -1097,6 +1688,134 @@
             "Crear otra cuenta falsa para vengarte usualmente empeora las cosas.",
             "Reportar a la plataforma y contarle a un adulto de confianza resuelven dos partes diferentes del problema.",
             "La plataforma elimina la cuenta; un adulto de confianza aborda el impacto real de que la gente ya la haya visto."
+          ],
+          "flashcards": [
+            {
+              "front": "Un compañero te pregunta por qué publicaste algo vergonzoso, pero lo publicó una cuenta falsa.",
+              "back": "“Esa cuenta no soy yo. La voy a reportar.”",
+              "act": "Toma captura de la cuenta falsa, repórtala y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Un amigo te manda el enlace de una cuenta falsa con {thing}.",
+                "Alguien hizo un perfil falso haciéndose pasar por ti, y les está escribiendo a {who}."
+              ],
+              "slots": {
+                "thing": [
+                  "tu nombre y tus fotos",
+                  "tu foto de la escuela",
+                  "tu nombre y publicaciones inventadas"
+                ],
+                "who": [
+                  "tus compañeros de clase",
+                  "tus compañeros de equipo",
+                  "tus amigos"
+                ]
+              }
+            },
+            {
+              "front": "Hay gente reaccionando a publicaciones de una cuenta que usa tu nombre y tu foto.",
+              "back": "“Esa cuenta no soy yo. La voy a reportar.”",
+              "act": "Toma captura de la cuenta falsa, repórtala y cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Una cuenta falsa con tu nombre publica mensajes inventados. Vas con el consejero de la escuela.",
+              "back": "“Necesito su ayuda. Aquí están las capturas.”",
+              "act": "Enséñale todo y explícale lo que pasó.",
+              "say": true,
+              "alts": [
+                "Vas a hablar con un maestro sobre {thing}.",
+                {
+                  "front": "Alguien publicó una foto tuya editada y tus compañeros la están compartiendo. Vas con un adulto de confianza.",
+                  "act": "Enséñale las capturas y reporta la publicación."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "un chisme en el chat de grupo de la clase",
+                  "comentarios crueles que no paran",
+                  "una cuenta falsa que se hace pasar por ti"
+                ]
+              }
+            },
+            {
+              "front": "Un chat de grupo lleva una semana publicando cosas sobre ti todas las noches. Vas con un adulto de confianza.",
+              "back": "“Necesito su ayuda. Aquí están las capturas.”",
+              "act": "Enséñale todo y explícale lo que pasó.",
+              "say": true
+            },
+            {
+              "front": "Quieres hacer una cuenta falsa para avergonzar a quien hizo una de ti.",
+              "back": "“No voy a vengarme. Lo voy a reportar.”",
+              "act": "No publiques nada. Reporta la cuenta y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Sabes un secreto de {who} y quieres publicarlo porque te trató mal.",
+                "Un amigo dice: “Hagamos un meme de esa persona para que sepa lo que se siente.”"
+              ],
+              "slots": {
+                "who": [
+                  "la persona que hizo la cuenta falsa",
+                  "un chico que publicó cosas sobre ti",
+                  "la compañera que empezó el chisme"
+                ]
+              }
+            },
+            {
+              "front": "Sientes mucho enojo y quieres mandarle un mensaje amenazante a quien te acosa.",
+              "back": "“No voy a vengarme. Lo voy a reportar.”",
+              "act": "No lo mandes. Reporta el acoso y cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Un compañero publicó un video tuyo llorando sin preguntarte.",
+              "back": "“Por favor, borra esa publicación ya.”",
+              "act": "Si no la borra, repórtala y cuéntale a un adulto de confianza.",
+              "say": true,
+              "alts": [
+                "Alguien publicó {thing} de ti para que otros se rían.",
+                "Un amigo compartió con toda la clase una captura de tu mensaje privado."
+              ],
+              "slots": {
+                "thing": [
+                  "una foto editada",
+                  "un video vergonzoso",
+                  "un meme"
+                ]
+              }
+            },
+            {
+              "front": "Alguien publicó algo cruel sobre ti en la página del equipo.",
+              "back": "“Por favor, borra esa publicación ya.”",
+              "act": "Si no la borra, repórtala y cuéntale a un adulto de confianza.",
+              "say": true
+            },
+            {
+              "front": "Un chat de grupo está compartiendo un chisme sobre un compañero.",
+              "back": "“Eso no está bien. No lo voy a compartir.”",
+              "act": "Sal del chat, reporta las publicaciones y pregúntale a esa persona cómo está.",
+              "say": true,
+              "alts": [
+                "Alguien en tu chat publica {thing} y pide que todos lo compartan.",
+                {
+                  "front": "Unos amigos te retan a dejar un comentario cruel en la publicación de una compañera.",
+                  "act": "No publiques nada. Cuéntale a un adulto de confianza si sigue pasando."
+                }
+              ],
+              "slots": {
+                "thing": [
+                  "un video que se burla de un estudiante nuevo",
+                  "un meme sobre una compañera",
+                  "un chisme falso sobre un compañero de equipo"
+                ]
+              }
+            },
+            {
+              "front": "Tu amigo te manda una cuenta falsa que se burla de un estudiante de tu escuela.",
+              "back": "“Eso no está bien. No lo voy a compartir.”",
+              "act": "Reporta la cuenta y cuéntale a un adulto de confianza.",
+              "say": true
+            }
           ]
         }
       ]
