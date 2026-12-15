@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/css/styles.css">
+<style>body{background:#fffaf0;padding:12px;font-family:sans-serif} .g{display:grid;grid-template-columns:repeat(8,1fr);gap:10px} .c{text-align:center;font-size:11px} .p{width:120px;height:120px;border-radius:50%;overflow:hidden;margin:0 auto 4px;border:3px solid #2f7d5b}</style></head>
+<body><div class="g" id="g"></div>
+<script src="/js/topics-index.js"></script><script src="/js/heroes.js"></script><script src="/js/animal-heroes.js"></script><script src="/js/kid-heroes.js"></script>
+<script>
+const list = (typeof TOPICS !== 'undefined' ? TOPICS : []).map(t => [t.id, t.theme]);
+document.getElementById('g').innerHTML = list.map(([id, th]) => `<div class="c" data-theme="${th}"><div class="p">${kidHeroSvg(id, th, heroEmblemInner(HEROES[id].emblem), {backdrop:true})}</div>${id.replace('-safety','')}</div>`).join('');
+</script></body></html>

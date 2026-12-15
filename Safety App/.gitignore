@@ -2,3 +2,8 @@
 # Kokoro voice model files (downloaded by tools/voice/generate.py)
 tools/voice/model/
 .venv-voice/
+
+# Local packages and test output
+node_modules/
+tools/dev/out/
+__pycache__/
