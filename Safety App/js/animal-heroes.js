@@ -707,8 +707,9 @@ function flyingHeroSvg(topicId, theme){
     + `<rect x="102.6" y="57.5" width="12.8" height="13" rx="2.6" fill="url(#${u}g)" ${ahSt(1.8)}/><rect x="105.8" y="60.6" width="6.4" height="6.8" rx="1.2" fill="${accent}" stroke="${AH_GOLD_DARK}" stroke-width="1"/>`
     + ahBadgeSvg(143, 63, 11, accent, emblem, u)
     // head
-    + animalHeroSvg(topicId, theme, '', { headOnly: true })
-        .replace(' width="100%" height="100%"', ' x="148" y="-2" width="72" height="70"')
+    + (typeof kidHeroSvg === 'function' && typeof KID_HEROES !== 'undefined' && KID_HEROES[topicId]
+      ? kidHeroSvg(topicId, theme, '', { headOnly: true }).replace(' width="100%" height="100%"', ' x="150" y="1" width="66" height="70"')
+      : animalHeroSvg(topicId, theme, '', { headOnly: true }).replace(' width="100%" height="100%"', ' x="148" y="-2" width="72" height="70"'))
     // front arm under the chin, glove fist forward
     + ahLimb(160, 70, 216, 66, 14, accent)
     + big(222, 66, 1.6, ahGlove(222, 66, 160, 70, trim, u))
