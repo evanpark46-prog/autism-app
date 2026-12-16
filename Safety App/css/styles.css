@@ -3784,3 +3784,69 @@ html.is-touring .calmspace-btn{z-index:150;}
 .jump-links a:hover{border-color:var(--blue);}
 main section.section[id]{scroll-margin-top:140px;}
 @media (max-width:640px){ main section.section[id]{scroll-margin-top:12px;} }
+
+/* ==========================================================================
+   Learning plan (js/learning-plan.js): Today card, map lead, lesson status
+   ========================================================================== */
+.today-card{
+  max-width:760px; margin:0 auto 26px; background:var(--panel); border:3px solid var(--blue);
+  border-radius:var(--radius-lg); padding:18px 20px; box-shadow:var(--shadow);
+}
+.today-card__head{display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap;}
+.today-card__head h2{margin:0; font-size:1.45rem; color:var(--blue-dark);}
+.today-card__date{font-weight:700; color:var(--ink-soft); font-size:.92rem;}
+.today-card__lead{margin:4px 0 12px; color:var(--ink-soft);}
+.today-list{list-style:none; margin:0; padding:0; display:grid; gap:10px;}
+.today-item{
+  display:flex; align-items:center; gap:12px; padding:10px 12px; border-radius:18px;
+  background:var(--blue-tint); border:2px solid transparent;
+}
+.today-item--review{background:#fff6dc;}
+.today-item--real{background:var(--green-tint, #e7f6ec);}
+.today-item--start{border-color:var(--blue);}
+.today-item__hero{flex:none; width:56px; height:56px;}
+.today-item__hero .hero-badge{width:56px !important; height:56px !important;}
+.today-item__body{flex:1; min-width:0; display:flex; flex-direction:column; gap:1px;}
+.today-item__kind{font-size:.78rem; font-weight:900; text-transform:uppercase; letter-spacing:.04em; color:var(--blue-dark);}
+.today-item--review .today-item__kind{color:#9a6400;}
+.today-item--real .today-item__kind{color:var(--green, #2f7d5b);}
+.today-item__title{font-size:1.08rem; line-height:1.25;}
+.today-item__sub{font-size:.88rem; color:var(--ink-soft);}
+.today-item__go{flex:none; min-height:48px; white-space:nowrap;}
+.today-card__all{font-size:1.15rem; font-weight:800; color:var(--green, #2f7d5b); margin:8px 0;}
+.today-card__note{margin:8px 0 0; color:var(--ink-soft); font-weight:700;}
+.today-done{list-style:none; margin:12px 0 0; padding:10px 0 0; border-top:1px dashed var(--border); display:flex; flex-wrap:wrap; gap:6px 14px;}
+.today-done li{font-weight:700; color:var(--ink-soft); font-size:.92rem;}
+.today-done li span{color:var(--green, #2f7d5b); font-weight:900;}
+.today-done small{font-weight:600; opacity:.8;}
+.today-card__more{margin:12px 0 0; font-size:.92rem;}
+@media (max-width:560px){
+  .today-card{padding:14px 12px; border-radius:20px;}
+  .today-item{flex-wrap:wrap; gap:10px;}
+  .today-item__go{width:100%; justify-content:center;}
+}
+.map-lead{max-width:640px; margin:0 auto 14px; text-align:center; font-weight:700; color:var(--ink-soft);}
+
+.plan-status{margin:10px 0 0; display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:.9rem;}
+.plan-status__chip{display:inline-flex; align-items:center; gap:5px; padding:4px 12px; border-radius:999px; font-weight:800; background:var(--blue-tint); color:var(--blue-dark);}
+.plan-status--learned .plan-status__chip{background:var(--green-tint, #e7f6ec); color:var(--green, #2f7d5b);}
+.plan-status--mastered .plan-status__chip{background:#fff3c4; color:#8a5a00;}
+.plan-status__due{font-weight:700; color:var(--ink-soft);}
+.reallife-wrap{max-width:760px;}
+.reallife-lead{font-size:1.05rem; font-weight:600; margin:0 0 14px;}
+/* the step labels already carry their numbers ("1. Tell —") */
+.in-situ-steps{list-style:none; padding-left:0;}
+@media (max-width:640px){
+  /* long (Spanish) app name wraps instead of running under Help */
+  .brand{white-space:normal; line-height:1.05; min-width:0;}
+}
+@media (max-width:520px){
+  /* four lesson parts as a tidy 2 x 2 grid */
+  .mode-tabs{display:grid; grid-template-columns:1fr 1fr; width:100%; box-sizing:border-box;}
+  .mode-tab{justify-content:flex-start; text-align:left; line-height:1.2;}
+}
+@media (max-width:640px){
+  .site-header__bar > .brand{grid-column:auto; grid-area:brand; white-space:normal; line-height:1.05;}
+  :root[data-look="playful"]:not([data-calm-mode="on"]):not([data-contrast]) .site-header__bar > .brand{white-space:normal;}
+  .site-header__bar > .display-settings{justify-self:start;}
+}

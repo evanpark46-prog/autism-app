@@ -26,8 +26,8 @@ const TOUR_UI = {
     welcome_kid: 'Show me around', welcome_adult: 'Grown-up guide', welcome_no: 'No thanks',
     qs_title: 'Quick start: 3 steps',
     qs_1: 'On Home, choose the learner’s age.',
-    qs_2: 'Open one lesson and do its three parts in order: Video, Flashcards, Safety Scenario.',
-    qs_3: 'Practice the safety words in real life the same day, then come back tomorrow for a short flashcard review.',
+    qs_2: 'Open the lesson Today’s plan suggests and do its parts in order, left to right.',
+    qs_3: 'Do step 4, Real life, the same day. After that, Today’s plan on Home schedules short reviews and the next lesson.',
     qs_tour: 'Show me how the app works (1-minute tour)',
     jump: 'On this page:'
   },
@@ -42,8 +42,8 @@ const TOUR_UI = {
     welcome_kid: 'Enséñame', welcome_adult: 'Guía para adultos', welcome_no: 'No, gracias',
     qs_title: 'Inicio rápido: 3 pasos',
     qs_1: 'En Inicio, elija la edad del estudiante.',
-    qs_2: 'Abra una lección y haga sus tres partes en orden: Video, Tarjetas, Escenario de seguridad.',
-    qs_3: 'Practique las palabras de seguridad en la vida real el mismo día, y vuelva mañana para un repaso corto con las tarjetas.',
+    qs_2: 'Abra la lección que sugiere el plan de hoy y haga sus partes en orden, de izquierda a derecha.',
+    qs_3: 'Haga el paso 4, Vida real, el mismo día. Después, el plan de hoy en Inicio programa repasos cortos y la siguiente lección.',
     qs_tour: 'Muéstreme cómo funciona la app (recorrido de 1 minuto)',
     jump: 'En esta página:'
   }
@@ -64,12 +64,15 @@ const TOUR_STEPS = {
   home: [
     { kid: { en: 'I’ll show you how this app works. Tap Next to start.', es: 'Te voy a enseñar cómo funciona esta app. Toca Siguiente para empezar.' },
       adult: { en: 'I’ll walk you through how Safety Superheroes works and where the settings are. It takes about a minute. Use Back and Next, or the arrow keys.', es: 'Le mostraré cómo funciona Safety Superheroes y dónde están los ajustes. Toma un minuto. Use Atrás y Siguiente, o las flechas del teclado.' } },
+    { sel: '[data-today-plan] .today-card',
+      kid: { en: 'This is your plan for today. Do these, then you are all done!', es: 'Este es tu plan de hoy. ¡Haz esto y terminaste!' },
+      adult: { en: 'Today’s plan picks what to do each day: one new lesson at a time in the recommended order, short reviews 1, 3, 7, 14 and 30 days after a lesson, and a real-life practice. About 10 to 15 minutes.', es: 'El plan de hoy elige qué hacer cada día: una lección nueva a la vez en el orden recomendado, repasos cortos 1, 3, 7, 14 y 30 días después, y una práctica en la vida real. Unos 10 a 15 minutos.' } },
     { sel: '.age-gate',
       kid: { en: 'First, tap who is learning today.', es: 'Primero, toca quién va a aprender hoy.' },
       adult: { en: 'Choose the learner’s age group. Home then shows the lessons that fit that age. You can change it any time.', es: 'Elija el grupo de edad del estudiante. Inicio mostrará las lecciones para esa edad. Puede cambiarlo cuando quiera.' } },
     { sel: '[data-topic-grid] .lesson-map, [data-topic-grid]',
-      kid: { en: 'These are your lessons. Tap a hero to start a lesson.', es: 'Estas son tus lecciones. Toca un héroe para empezar una lección.' },
-      adult: { en: 'Lessons are grouped into worlds on a map, and finished lessons get a star. Every lesson has three parts: a video with questions, flashcards for saying the safety words, and a story where the learner makes choices.', es: 'Las lecciones están agrupadas en mundos en un mapa, y las terminadas reciben una estrella. Cada lección tiene tres partes: un video con preguntas, tarjetas para decir las palabras de seguridad y un cuento donde el estudiante elige.' } },
+      kid: { en: 'This is your path. Start at the flag. Tap a hero to start a lesson.', es: 'Este es tu camino. Empieza en la bandera. Toca un héroe para empezar una lección.' },
+      adult: { en: 'The map follows the recommended order: five steps, starting with the biggest risks and the skills other lessons build on. The flag shows what is next. Nothing is locked, and the Cards view groups lessons by topic instead.', es: 'El mapa sigue el orden recomendado: cinco pasos, empezando por los riesgos más grandes y las habilidades en que se basan las demás lecciones. La bandera muestra lo que sigue. Nada está bloqueado, y la vista de Tarjetas agrupa las lecciones por tema.' } },
     { sel: '[data-practice-path]',
       adult: { en: 'Practice path: pick a goal, like going somewhere safely, and get a short set of lessons in a sensible order.', es: 'Ruta de práctica: elija una meta, como ir a algún lugar con seguridad, y reciba un grupo corto de lecciones en un orden lógico.' } },
     { sel: '[data-emotion-card]',
@@ -95,16 +98,22 @@ const TOUR_STEPS = {
       kid: { en: 'This is today’s lesson. Its hero will help you.', es: 'Esta es la lección de hoy. Su héroe te va a ayudar.' },
       adult: { en: 'Each lesson page shows its hero and the lesson goal. The ☆ star saves the lesson as a favorite.', es: 'Cada página de lección muestra su héroe y la meta de la lección. La estrella ☆ guarda la lección como favorita.' } },
     { sel: '.mode-tabs',
-      adult: { en: 'The three parts work best in order (1 Video, 2 Flashcards, 3 Safety Scenario), but you can open any part.', es: 'Las tres partes funcionan mejor en orden (1 Video, 2 Tarjetas, 3 Escenario de seguridad), pero puede abrir cualquier parte.' } },
+      adult: { en: 'Do the parts in order, left to right. The numbers show the order, and the last one, Real life, happens away from the screen. You can still open any part.', es: 'Haga las partes en orden, de izquierda a derecha. Los números muestran el orden, y la última, Vida real, pasa lejos de la pantalla. Puede abrir cualquier parte.' } },
     { sel: '#tab-video',
-      kid: { en: 'Step 1: Video. Watch it. It stops and asks you questions.', es: 'Paso 1: Video. Míralo. Se detiene y te hace preguntas.' },
+      kid: { en: 'Watch the video. It stops and asks you questions.', es: 'Mira el video. Se detiene y te hace preguntas.' },
       adult: { en: 'Video: it pauses at checkpoints to ask a question. A wrong answer gets a short, gentle explanation and another try. There is no failing.', es: 'Video: se detiene en puntos de control para hacer una pregunta. Una respuesta incorrecta recibe una explicación corta y amable, y otro intento. No se puede fallar.' } },
     { sel: '#tab-flashcards',
-      kid: { en: 'Step 2: Flashcards. Practice saying the safe words. We say each one a few times. That’s how heroes learn!', es: 'Paso 2: Tarjetas. Practica decir las palabras seguras. Decimos cada una varias veces. ¡Así aprenden los héroes!' },
+      kid: { en: 'Flashcards: practice saying the safe words. We say each one a few times. That’s how heroes learn!', es: 'Tarjetas: practica decir las palabras seguras. Decimos cada una varias veces. ¡Así aprenden los héroes!' },
       adult: { en: 'The flashcards repeat and adapt. Each phrase is practiced a few times in a row, help fades as the learner gets it (the hero climbs the ladder), and hard phrases come back sooner. A session stops after about 30 tries. Mark each try ⭐ alone, 🤝 with help, or 🔁 not yet, under Grown-up tools.', es: 'Las tarjetas repiten y se adaptan. Cada frase se practica varias veces seguidas, la ayuda disminuye cuando el estudiante lo logra (el héroe sube la escalera) y las frases difíciles regresan antes. Una sesión termina después de unos 30 intentos. Marque cada intento ⭐ solo, 🤝 con ayuda o 🔁 todavía no, en Herramientas para adultos.' } },
     { sel: '#tab-story',
-      kid: { en: 'Step 3: Safety Scenario. Read a story and pick what the hero should do.', es: 'Paso 3: Escenario de seguridad. Lee un cuento y elige qué debe hacer el héroe.' },
+      film: {
+        kid: { en: 'Hero Movie: watch the story and help the hero choose.', es: 'Película de héroes: mira la historia y ayuda al héroe a elegir.' },
+        adult: { en: 'Hero Movie: an interactive episode that pauses for the learner to choose. Right answers continue with the lesson song; wrong ones get a gentle rewind and a tip.', es: 'Película de héroes: un episodio interactivo que se detiene para que el estudiante elija. Las respuestas correctas siguen con la canción; las incorrectas reciben un repaso amable y un consejo.' } },
+      kid: { en: 'Safety Scenario: read a story and pick what the hero should do.', es: 'Escenario de seguridad: lee un cuento y elige qué debe hacer el héroe.' },
       adult: { en: 'Safety Scenario: a short illustrated story with a decision point. Every choice gets a calm explanation.', es: 'Escenario de seguridad: un cuento corto ilustrado con una decisión. Cada opción recibe una explicación tranquila.' } },
+    { sel: '#tab-reallife',
+      kid: { en: 'Real life: do it for real with your grown-up!', es: 'Vida real: ¡hazlo de verdad con tu adulto!' },
+      adult: { en: 'Real life: practice the lesson in the real place, then tap how it went. A lesson counts as mastered once the learner does it on their own in real life.', es: 'Vida real: practique la lección en el lugar real y luego toque cómo le fue. Una lección cuenta como dominada cuando el estudiante lo hace solo en la vida real.' } },
     { sel: 'main a[href^="worksheet.html"]',
       adult: { en: 'Print a worksheet with this lesson’s questions, for practice away from the screen.', es: 'Imprima una hoja con las preguntas de esta lección, para practicar lejos de la pantalla.' } }
   ],
@@ -344,13 +353,21 @@ function tourBegin(mode){
   tourGo(0);
 }
 
+// A lesson with a Hero Movie uses the step's film wording for the movie tab.
+function tourStepText(step){
+  const tab = document.getElementById('tab-story');
+  const film = step.film && tab && tab.textContent.indexOf('🎬') !== -1;
+  return (film ? step.film : step)[tourState.mode];
+}
+
 function tourGo(i){
   const steps = tourState.steps;
   if (i < 0) return;
   if (i >= steps.length){ tourClose(true); return; }
   tourState.i = i;
   const step = steps[i], lang = tourLang(), el = tourState.el;
-  const text = step[tourState.mode][lang] || step[tourState.mode].en;
+  const src = tourStepText(step);
+  const text = src[lang] || src.en;
   el.querySelector('#tour-name').textContent = TOUR_GUIDE.name[lang] + ' · ' + tourT('step', { n: i + 1, total: steps.length });
   el.querySelector('.tour__text').textContent = text;
   el.querySelector('.tour__dots').innerHTML = steps.map((_, k) => `<span class="${k === i ? 'is-on' : k < i ? 'is-done' : ''}"></span>`).join('');

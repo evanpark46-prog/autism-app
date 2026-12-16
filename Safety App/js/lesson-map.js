@@ -26,7 +26,10 @@ function homeViewToggleHtml(view){
     </div>`;
 }
 
-function lessonMapHtml(groups, lang, completedIds){
+// opts.nextId: the lesson to flag as "Next!" (the learning plan's pick);
+// without it, the first lesson not finished yet.
+function lessonMapHtml(groups, lang, completedIds, opts){
+  const nextId = opts && opts.nextId;
   let i = 0;
   let nextMarked = false;
   const worlds = groups.map((group, gi) => {
@@ -35,7 +38,7 @@ function lessonMapHtml(groups, lang, completedIds){
       const x = MAP_SWAY[n % MAP_SWAY.length];
       const content = getTopicSummary(meta.id, lang);
       const done = completedIds.has(meta.id);
-      const isNext = !done && !nextMarked;
+      const isNext = nextId ? meta.id === nextId && !nextMarked : (!done && !nextMarked);
       if (isNext) nextMarked = true;
       const hasVillain = typeof villainFor === 'function' && villainFor(meta.id);
       const beaten = hasVillain && villainBeaten(meta.id);
@@ -57,7 +60,7 @@ function lessonMapHtml(groups, lang, completedIds){
     }).join('');
     return `
       <section class="map-world" style="--group-accent:${group.accent}">
-        <h3 class="map-world__title"><span>${escapeHtml(t('map_world_label', { n: gi + 1 }))}</span> ${escapeHtml(group.title)}</h3>
+        <h3 class="map-world__title"><span>${escapeHtml(group.label || t('map_world_label', { n: gi + 1 }))}</span> ${escapeHtml(group.title)}</h3>
         <ol class="map-road" start="${i - group.metas.length + 1}">${stops}</ol>
       </section>`;
   }).join('');

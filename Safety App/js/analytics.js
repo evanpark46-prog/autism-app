@@ -42,6 +42,7 @@ function trackEvent(topicId, action, meta){
   data.recent.unshift({ ts: Date.now(), topicId, action, level: meta && meta.level });
   data.recent = data.recent.slice(0, 200);
   saveAnalytics(data);
+  if (typeof planOnEvent === 'function') planOnEvent(topicId, action);
 }
 
 // The real-world half of Behavioral Skills Training: whether the learner
@@ -57,6 +58,7 @@ function recordInSitu(topicId, result, note){
   entry.inSitu.unshift({ date: new Date().toISOString(), result, note: note || '' });
   entry.inSitu = entry.inSitu.slice(0, 50);
   saveAnalytics(data);
+  if (typeof planOnEvent === 'function') planOnEvent(topicId, 'insitu_' + result);
 }
 
 function getInSituHistory(topicId){

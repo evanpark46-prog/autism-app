@@ -170,6 +170,14 @@ function renderTopicGrid(){
   const view = hasMap ? getHomeView() : 'cards';
   const toggleHtml = hasMap ? homeViewToggleHtml(view) : '';
   if (view === 'map'){
+    // The map follows the learning plan's recommended order (Start here).
+    if (typeof planMapGroups === 'function'){
+      const groups = planMapGroups(ageBand).filter(g => g.metas.length);
+      const lead = `<p class="map-lead">${escapeHtml(planT('map_lead'))}</p>`;
+      grid.innerHTML = progressHtml + toggleHtml + lead + lessonMapHtml(groups, lang, completedIds, { nextId: planNextId(ageBand) });
+      wireLessonMap(grid);
+      return;
+    }
     const mapGroups = TOPIC_CATEGORIES.map(group => ({
       title: t('home_category_' + group.key),
       accent: CATEGORY_ACCENT_VAR[group.color],
@@ -218,5 +226,6 @@ function initHomePage(){
   window.addEventListener('safetylib:agebandchange', renderTopicGrid);
   window.addEventListener('safetylib:agebandchange', renderHeroWall);
   if (typeof initEmotionCheckin === 'function') initEmotionCheckin();
+  if (typeof initLearningPlan === 'function') initLearningPlan();
 }
 

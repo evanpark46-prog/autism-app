@@ -154,6 +154,8 @@ function initTopicPage(){
     renderHeroPin();
     renderHeroBuddy();
     renderSongLink();
+    renderPlanStatus();
+    labelRealTab();
   }
 
   // Lessons with a Hero Jukebox song (js/songs-data.js) get a pill under the tagline.
@@ -260,7 +262,8 @@ function initTopicPage(){
   }
 
   function renderActivePanel(){
-    if (mode === 'story') renderStory();
+    if (mode === 'reallife') renderRealLife();
+    else if (mode === 'story') renderStory();
     else if (mode === 'flashcards') renderFlashcards();
     else if (mode === 'video') renderVideo();
   }
@@ -399,8 +402,8 @@ function initTopicPage(){
     return `<div class="in-situ-card" data-in-situ-root>${inSituCardInnerHtml(meta, content)}</div>`;
   }
 
-  function wireInSituCard(meta, content){
-    const root = document.querySelector('[data-in-situ-root]');
+  function wireInSituCard(meta, content, rootEl){
+    const root = rootEl || document.querySelector('[data-in-situ-root]');
     if (!root) return;
     root.querySelectorAll('[data-in-situ-result]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -408,9 +411,42 @@ function initTopicPage(){
         const note = noteEl ? noteEl.value.trim() : '';
         recordInSitu(meta.id, btn.dataset.inSituResult, note);
         root.innerHTML = inSituCardInnerHtml(meta, content) + `<p class="in-situ-saved" role="status">${t('in_situ_saved_confirm')}</p>`;
-        wireInSituCard(meta, content);
+        wireInSituCard(meta, content, root);
+        renderPlanStatus();
       });
     });
+  }
+
+  // Step 4 of every lesson: practice it in the real place (Behavioral Skills
+  // Training's in-situ step), with the learning plan's status for the lesson.
+  function renderRealLife(){
+    const panel = document.querySelector('[data-panel="reallife"]');
+    if (!panel) return;
+    stopSpeaking();
+    const content = currentContent();
+    const lead = typeof planT === 'function' ? planT('real_lead') : '';
+    panel.innerHTML = `
+      <div class="reallife-wrap">
+        ${lead ? `<p class="reallife-lead">${escapeHtml(lead)}</p>` : ''}
+        ${content.practicePrompt ? inSituCardHtml(meta, content) : ''}
+      </div>`;
+    wireInSituCard(meta, content, panel.querySelector('[data-in-situ-root]'));
+  }
+
+  function renderPlanStatus(){
+    if (!taglineEl || typeof planStatusHtml !== 'function') return;
+    let el = taglineEl.parentNode.querySelector('[data-plan-status]');
+    if (!el){
+      el = document.createElement('div');
+      el.setAttribute('data-plan-status', '');
+      taglineEl.parentNode.appendChild(el);
+    }
+    el.innerHTML = planStatusHtml(meta.id);
+  }
+
+  function labelRealTab(){
+    const label = document.querySelector('[data-plan-real-label]');
+    if (label && typeof planT === 'function') label.textContent = planT('real_tab');
   }
 
   function renderStory(){
@@ -437,6 +473,7 @@ function initTopicPage(){
         storyState.trackedComplete = true;
         justCompleted = true;
         trackEvent(meta.id, 'level_complete', { level: storyState.level });
+        renderPlanStatus();
         const fanfared = typeof playHeroFanfare === 'function' && playHeroFanfare();
         if (!fanfared && typeof playCompletionChime === 'function') playCompletionChime();
       }
@@ -1717,6 +1754,12 @@ function initTopicPage(){
 
   function renderSayDone(panel, cards){
     renderHeroBuddy();
+    // One finished flashcard session = one practice for the learning plan.
+    if (sayState.session && !sayState.session.planTracked && (sayState.log || []).length){
+      sayState.session.planTracked = true;
+      trackEvent(meta.id, 'say_session_done', { level: flashState.level });
+      renderPlanStatus();
+    }
     const status = SayLadder.levelStatus(meta.id, flashState.level, getLang(), cards);
     // Situations still on a phrase's "stuck" list: good ones to act out at home.
     const tricky = status.flatMap(({ phrase, entry }) => (entry.stuck || []).map(x => ({ phrase: phrase.text, text: x.text })));
@@ -2186,7 +2229,10 @@ function initTopicPage(){
   window.addEventListener('safetylib:langchange', labelFilmTab);
   ensureTopicContentLoaded(meta.id).then(() => {
     renderHero();
-    setActiveTab(hasFilm ? 'story' : 'video');
+    // ?mode=flashcards|story|video|reallife opens that part (Today's plan links).
+    const wanted = new URLSearchParams(location.search).get('mode');
+    const valid = ['flashcards', 'story', 'video', 'reallife'].indexOf(wanted) !== -1 && document.querySelector(`.mode-tab[data-mode="${wanted}"]`);
+    setActiveTab(valid ? wanted : (hasFilm ? 'story' : 'video'));
   }).catch(() => {
     if (storyPanel) storyPanel.innerHTML = `<p class="center">${t('topic_load_error')}</p>`;
   });

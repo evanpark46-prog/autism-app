@@ -527,6 +527,32 @@
     });
   }
 
+  // One lesson's flashcard progress across levels and languages (the
+  // learning plan uses it): phrases practiced, phrases learned (said with no
+  // help on DAYS_TO_MASTER days), and when the next learned one is due.
+  function topicSummary(topicId){
+    const store = readStore();
+    const prefix = topicId + '|';
+    const best = {};
+    Object.keys(store).forEach(k => {
+      if (!k.startsWith(prefix)) return;
+      const e = store[k] || {};
+      if (!e.tries) return;
+      const parts = k.split('|');
+      const id = parts[1] + '|' + parts.slice(3).join('|');   // level|phrase (either language)
+      const cur = best[id];
+      if (!cur || (e.mastered && !cur.mastered) || (!!e.mastered === !!cur.mastered && (e.step || 0) > (cur.step || 0))) best[id] = e;
+    });
+    const list = Object.values(best);
+    const mastered = list.filter(e => e.mastered);
+    return {
+      phrases: list.length,
+      mastered: mastered.length,
+      nextDue: mastered.length ? Math.min.apply(null, mastered.map(e => e.due || 0)) : 0,
+      last: list.length ? Math.max.apply(null, list.map(e => e.last || 0)) : 0,
+    };
+  }
+
   function resetLevel(topicId, level, lang){
     const store = readStore();
     const prefix = `${topicId}|${level}|${lang}|`;
@@ -537,7 +563,7 @@
   root.SayLadder = {
     MAX_STEP, DAYS_TO_MASTER, DELAYS, LEVEL_PLAN, MAX_CLIMB,
     normalize, stripQuotes, isSayCard, groupPhrases, buildPool, maskPhrase, delayFor,
-    applyResult, createSession, saveEntry, levelStatus, resetLevel, dayStamp,
+    applyResult, createSession, saveEntry, levelStatus, resetLevel, dayStamp, topicSummary,
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
