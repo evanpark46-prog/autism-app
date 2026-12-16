@@ -200,6 +200,20 @@ for (const file of ['js/villains.js', 'js/heroes.js', 'js/animal-heroes.js', 'js
   }
 }
 
+// 0: the break space (js/calmspace.js): "I need a break" activities, read aloud on request
+{
+  const bg = loadGlobals('js/calmspace.js');
+  for (const lang of LANGS){
+    const ui = bg.BREAK_UI[lang];
+    ['pick', 'rest_pick', 'rest_text', 'rest_done', 'feel_q', 'done', 'upset_title', 'upset_text', 'help_card', 'breathe_in', 'breathe_out']
+      .forEach(k => add(lang, ui[k], 0));
+    for (const a of Object.values(bg.BREAK_ACTS)){
+      if (a.intro) add(lang, a.intro[lang], 0);
+      (a.steps || []).forEach(st => add(lang, st.text[lang], 0));
+    }
+  }
+}
+
 // 6: interface text
 const i18n = loadGlobals('js/i18n.js');
 for (const lang of LANGS){
