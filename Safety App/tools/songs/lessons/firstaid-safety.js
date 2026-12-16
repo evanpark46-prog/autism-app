@@ -1,0 +1,36 @@
+addSong({
+  id: 'firstaid-safety',
+  tune: 'old-macdonald',
+  v: 1,
+  title: { en: 'Get a Grown-Up, Quick!', es: '¡Llamo a un adulto!' },
+  hook: { en: 'If someone is hurt, get a grown-up fast. Don’t touch blood. Cool water for a burn.', es: 'Si alguien se lastima, busca a un adulto rápido. No toques la sangre. Agua para una quemadura.' },
+  verses: [
+    {
+      pics: ['fa-hurt', 'run-to-grownup', 'fa-cut', 'run-to-grownup', 'fa-no-touch', 'run-to-grownup', null, 'fa-come-quick', 'fa-hurt', 'run-to-grownup'],
+      en: ['If some|one gets hurt, I know:', 'Get a grown|-up, quick!', 'If my friend falls and gets cut,', 'get a grown|-up, quick!',
+        'Don’t touch the blood, no!', 'Get a grown|-up, go!', 'Run and get help, fast, fast!', '“Come quick! Some|one is hurt!”',
+        'If some|one gets hurt, I know:', 'Get a grown|-up, quick!'],
+      es: ['Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!', 'Si mi_a|mi|go se cor|tó,', '¡lla|mo_a_un a|dul|to!',
+        '¡San|gre no to|co!', '¡Bus|co_a|yu|da ya!', '¡Co|rro por a|yu|da!', '“¡Ven|gan rá|pi|do, ya!”',
+        'Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!'],
+    },
+    {
+      pics: ['fa-hurt', 'run-to-grownup', 'fa-hot-pan', 'run-to-grownup', 'fa-ouch', 'tell-grownup', null, 'fa-cool-water', 'fa-hurt', 'run-to-grownup'],
+      en: ['If some|one gets hurt, I know:', 'Get a grown|-up, quick!', 'If I touch a hot, hot pan,', 'get a grown|-up, quick!',
+        '“Ouch! Ouch! That was hot!”', 'Then I yell for help!', '“I got burned! I need help!”', 'Cool, cool wa|ter, not ice!',
+        'If some|one gets hurt, I know:', 'Get a grown|-up, quick!'],
+      es: ['Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!', 'Si me que|mo con la_o|lla,', '¡lla|mo_a_un a|dul|to!',
+        '“¡Ay! ¡E|so que|ma!”', '¡Gri|to: “A|yu|da!”', '“¡Me que|mé! ¡A|yu|da!”', '¡A|gua, no con hie|lo!',
+        'Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!'],
+    },
+    {
+      pics: ['fa-hurt', 'run-to-grownup', 'fa-choking', 'run-to-grownup', 'run-to-grownup', null, 'fa-choking-help', 'fa-911', 'fa-hurt', 'hero-cheer'],
+      en: ['If some|one gets hurt, I know:', 'Get a grown|-up, quick!', 'If my friend can’t breathe or talk,', 'get a grown|-up, quick!',
+        'I run fast, fast, fast', 'to a grown|-up, go!', '“Help! My friend is chok|ing!”', '“Please call nine|-one|-one now!”',
+        'If some|one gets hurt, I know:', 'Get a grown|-up, quick!'],
+      es: ['Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!', 'Si no pue|de res|pi|rar,', '¡lla|mo_a_un a|dul|to!',
+        'Co|rro rá|pi|do', 'por un a|dul|to.', '“¡A|yu|da! ¡Se_a|ho|ga!”', '“¡Lla|men al nue|ve_on|ce!”',
+        'Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!'],
+    },
+  ],
+});

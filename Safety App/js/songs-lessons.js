@@ -4,4 +4,1458 @@
   if (typeof SONGS === 'undefined') return;
   const addTune = (id, tune) => { if (typeof SONG_TUNES !== 'undefined' && !SONG_TUNES[id]) SONG_TUNES[id] = tune; };
   const add = (song, ready) => { song.ready = ready; if (!SONGS.some(s => s.id === song.id)) SONGS.push(song); };
+
+  // ---- awareness-safety.js (ready)
+  (function(){
+    const addSong = (song) => add(song, true);
+    // "This Old Man" (traditional nursery song, published 1906). In F major so it
+    // sits in a child's range (F4 to D5). Lines follow the sung phrases:
+    // This old man, / he played one, / He played knick-knack / on my thumb,
+    // with a knick-knack paddywhack, / give a dog a bone, / This old man came / rolling home.
+    addTune('this-old-man', {
+      name: { en: 'This Old Man', es: 'This Old Man (canción tradicional)' },
+      bpm: 112, beatsPerBar: 4,
+      lines: [
+        { notes: [[72, 1], [69, 1], [72, 2]], chords: [['F', 4]] },
+        { notes: [[72, 1], [69, 1], [72, 2]], chords: [['F', 4]] },
+        { notes: [[74, 1], [72, 1], [70, 1], [69, 1]], chords: [['Bb', 2], ['F', 2]] },
+        { notes: [[67, 0.5], [69, 0.5], [70, 3]], chords: [['C7', 4]] },
+        { notes: [[69, 0.5], [70, 0.5], [72, 1], [65, 1], [65, 0.5], [65, 0.5], [65, 1]], chords: [['F', 4]] },
+        { notes: [[65, 0.5], [67, 0.5], [69, 0.5], [70, 0.5], [72, 2]], chords: [['Bb', 2], ['F', 2]] },
+        { notes: [[72, 1], [67, 1], [67, 1], [70, 1]], chords: [['F', 1], ['C7', 3]] },
+        { notes: [[69, 1], [67, 1], [65, 2]], chords: [['C7', 2], ['F', 2]] },
+      ],
+      intro: [6, 7],
+      outro: [6, 7],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'awareness-safety',
+      tune: 'this-old-man',
+      v: 1,
+      title: { en: 'Look Up! Look Around!', es: '¡Mira a tu alrededor!' },
+      hook: { en: 'Look up. Look around. Notice what is near you.', es: 'Levanta la vista. Mira a tu alrededor.' },
+      verses: [
+        {
+          pics: ['aware-parking', null, 'aware-toy-away', null, 'aware-look-around', 'hero-cheer', 'aware-look-up', null],
+          en: ['Park|ing lot!', 'Cars go by!', 'I can put my', 'toy a|way.',
+            'I can look up, look a|round,', 'I am safe and sound!', 'Look up! Look up!', 'Look a|round!'],
+          es: ['Hay ca|rros', 'por a|quí.', 'Yo guar|do mi', 'ju|gue|te.',
+            'Yo le|van|to la vis|ta_y', 'mi|ro_al|re|de|dor.', '¡Mi|ra_a|rri|ba!', '¡Mi|ra bien!'],
+        },
+        {
+          pics: ['aware-car-backing', null, 'aware-wait', null, 'aware-look-around', 'hero-cheer', 'aware-look-up', null],
+          en: ['Back|ing up!', 'Beep, beep, beep!', 'I will wait for', 'it to pass.',
+            'I can look up, look a|round,', 'I am safe and sound!', 'Look up! Look up!', 'Look a|round!'],
+          es: ['¡Un ca|rro!', '¡Bip, bip, bip!', 'Yo es|pe|ro_a', 'que pa|se.',
+            'Yo le|van|to la vis|ta_y', 'mi|ro_al|re|de|dor.', '¡Mi|ra_a|rri|ba!', '¡Mi|ra bien!'],
+        },
+        {
+          pics: ['aware-cars-fast', null, 'aware-hold-hand', null, 'aware-look-around', 'hero-cheer', 'aware-look-up', null],
+          en: ['Cars go fast,', 'zoom, zoom, zoom!', 'Can I hold your', 'hand? Let’s go!',
+            'I can look up, look a|round,', 'I am safe and sound!', 'Look up! Look up!', 'Look a|round!'],
+          es: ['¡Qué ve|loz!', '¡Zum, zum, zum!', 'Pa|pá, ¿me das', 'la ma|no?',
+            'Yo le|van|to la vis|ta_y', 'mi|ro_al|re|de|dor.', '¡Mi|ra_a|rri|ba!', '¡Mi|ra bien!'],
+        },
+        {
+          pics: ['aware-dog-bark', null, 'aware-uh-oh', 'aware-hold-hand', 'aware-look-around', 'hero-cheer', 'aware-look-up', null],
+          picsByLang: { es: ['aware-dog-bark', null, 'aware-uh-oh', null, 'aware-look-around', 'hero-cheer', 'aware-look-up', null] },
+          en: ['Big dog barks!', 'Woof! Woof! Woof!', 'Some|thing feels wrong.', 'Stay with Dad!',
+            'I can look up, look a|round,', 'I am safe and sound!', 'Look up! Look up!', 'Look a|round!'],
+          es: ['¡Un pe|rro!', '¡Guau, guau, guau!', 'Al|go no se', 'sien|te bien.',
+            'Yo le|van|to la vis|ta_y', 'mi|ro_al|re|de|dor.', '¡Mi|ra_a|rri|ba!', '¡Mi|ra bien!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- bike-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Old MacDonald Had a Farm" (traditional; earliest printed form 1917). In G
+    // so it sits in a child's range (D4 to B4). The "E-I-E-I-O" line comes back
+    // three times a verse, which is where the song's one rule goes; the
+    // "with a moo moo here" lines are the part each verse changes.
+    addTune('old-macdonald', {
+      name: { en: 'Old MacDonald Had a Farm', es: 'El viejo MacDonald tenía una granja' },
+      bpm: 128, beatsPerBar: 4,
+      lines: [
+        { notes: [[67, 1], [67, 1], [67, 1], [62, 1], [64, 1], [64, 1], [62, 2]], chords: [['G', 4], ['C', 2], ['G', 2]] }, // Old MacDonald had a farm
+        { notes: [[71, 1], [71, 1], [69, 1], [69, 1], [67, 4]], chords: [['G', 2], ['D7', 2], ['G', 4]] },                   // E-I-E-I-O
+        { notes: [[67, 1], [67, 1], [67, 1], [62, 1], [64, 1], [64, 1], [62, 2]], chords: [['G', 4], ['C', 2], ['G', 2]] }, // And on that farm he had a cow
+        { notes: [[71, 1], [71, 1], [69, 1], [69, 1], [67, 4]], chords: [['G', 2], ['D7', 2], ['G', 4]] },                   // E-I-E-I-O
+        { notes: [[62, 0.5], [62, 0.5], [67, 1], [67, 1], [67, 1]], chords: [['G', 4]] },                                   // With a moo moo here
+        { notes: [[62, 0.5], [62, 0.5], [67, 1], [67, 1], [67, 1]], chords: [['G', 4]] },                                   // and a moo moo there
+        { notes: [[67, 0.5], [67, 0.5], [67, 1], [67, 0.5], [67, 0.5], [67, 1]], chords: [['G', 4]] },                      // here a moo, there a moo
+        { notes: [[67, 0.5], [67, 0.5], [67, 0.5], [67, 0.5], [67, 1], [67, 1]], chords: [['G', 2], ['D7', 2]] },           // everywhere a moo moo
+        { notes: [[67, 1], [67, 1], [67, 1], [62, 1], [64, 1], [64, 1], [62, 2]], chords: [['G', 4], ['C', 2], ['G', 2]] }, // Old MacDonald had a farm
+        { notes: [[71, 1], [71, 1], [69, 1], [69, 1], [67, 4]], chords: [['G', 2], ['D7', 2], ['G', 4]] },                   // E-I-E-I-O
+      ],
+      intro: [9],
+      outro: [8, 9],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'bike-safety',
+      tune: 'old-macdonald',
+      v: 1,
+      title: { en: 'Helmet On First!', es: '¡Primero el casco!' },
+      hook: { en: 'Helmet on first, every ride, even short ones.', es: 'Primero el casco, siempre, aunque el paseo sea corto.' },
+      verses: [
+        {
+          pics: ['bike-ride', 'bike-helmet', 'bike-buckle', 'bike-helmet', 'bike-click', null, 'bike-tug', null, 'bike-ride', 'bike-helmet'],
+          en: ['Ev|ery time I ride my bike,', '“Hel|met on~ first!”', 'On my head, I buck|le up.', '“Hel|met on~ first!”',
+            'With a click, click here,', 'and a tug, tug there,', 'here a click, there a tug,', 'ev|ery|where a click, click!',
+            'Ev|ery time I ride my bike,', '“Hel|met on~ first!”'],
+          es: ['Siem|pre que voy en bi|ci,', '“¡Pri|me|ro_el cas|co!”', 'Me lo pon|go_y ha|ce “¡clic!”', '“¡Pri|me|ro_el cas|co!”',
+            'Clic, clic por a|cá,', 'clic, clic por a|llá,', 'clic a|cá, clic a|llá,', '¡bien a|bro|cha|di|to!',
+            'Siem|pre que voy en bi|ci,', '“¡Pri|me|ro_el cas|co!”'],
+        },
+        {
+          pics: ['bike-ride', 'bike-helmet', 'bike-short-ride', 'bike-helmet', 'bike-short-long', null, null, 'bike-short-ride', 'bike-ride', 'bike-helmet'],
+          en: ['Ev|ery time I ride my bike,', '“Hel|met on~ first!”', 'Just a short ride down the street?', '“Hel|met on~ first!”',
+            'Short ride? Hel|met on!', 'Long ride? Hel|met on!', 'Near or far, short or long,', 'hel|met for short rides too!',
+            'Ev|ery time I ride my bike,', '“Hel|met on~ first!”'],
+          es: ['Siem|pre que voy en bi|ci,', '“¡Pri|me|ro_el cas|co!”', '¿Un pa|se|o cor|ti|to?', '“¡Pri|me|ro_el cas|co!”',
+            '¿Cor|to? ¡Cas|co, sí!', '¿Lar|go? ¡Cas|co, sí!', 'Cer|ca, le|jos, cor|to,', '¡siem|pre con mi cas|co!',
+            'Siem|pre que voy en bi|ci,', '“¡Pri|me|ro_el cas|co!”'],
+        },
+        {
+          pics: ['bike-ride', 'bike-helmet', 'bike-car', 'bike-stop', 'bike-stop', 'bike-look', null, null, 'bike-ride', 'hero-cheer'],
+          en: ['Ev|ery time I ride my bike,', '“Hel|met on~ first!”', 'If a car is com|ing by,', '“Stop! A car!” I say!',
+            'With a stop, stop here,', 'and a look, look there,', 'here a stop, there a look,', 'ev|ery|where a look, look!',
+            'Ev|ery time I ride my bike,', '“Hel|met on~ first!”'],
+          es: ['Siem|pre que voy en bi|ci,', '“¡Pri|me|ro_el cas|co!”', 'Si un ca|rro se_a|cer|ca,', '“¡Al|to! ¡Un ca|rro!”',
+            'Al|to por a|cá,', 'mi|ro por a|llá,', 'pa|ro y mi|ro bien,', '¡es|pe|ro que pa|se!',
+            'Siem|pre que voy en bi|ci,', '“¡Pri|me|ro_el cas|co!”'],
+        },
+      ],
+    });
+  })();
+
+  // ---- body-boundaries-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // Tune: "Mary Had a Little Lamb" (defined in tools/songs/lessons/fire-safety.js).
+    addSong({
+      id: 'body-boundaries-safety',
+      tune: 'mary-lamb',
+      v: 1,
+      title: { en: 'My Body Belongs to Me', es: 'Mi cuerpo me pertenece' },
+      hook: {
+        en: 'My body belongs to me. I can say “Stop.” I can pick a high-five. I tell a grown-up.',
+        es: 'Mi cuerpo me pertenece. Puedo decir “¡Basta!”. Puedo chocar los cinco. Se lo cuento a un adulto.',
+      },
+      verses: [
+        {
+          pics: ['body-mine', 'body-head-toes', 'body-every-part', 'body-belongs'],
+          en: ['“My bod|y be|longs to me!”', 'Head to toes, head to toes!', 'Ev|ery part of me, my bod|y,', 'it be|longs to me!'],
+          es: ['Mi cuer|po_es só|lo mí|o,', '¡ca|be|za, ma|nos, pies!', 'Ca|da par|te de mi cuer|po', '¡me per|te|ne|ce!'],
+        },
+        {
+          pics: ['body-tickle', 'body-stop', 'body-every-part', 'body-belongs'],
+          en: ['Tick|ling’s not fun a|ny|more.', '“Stop! Stop! I don’t like that!”', 'Ev|ery part of me, my bod|y,', 'it be|longs to me!'],
+          es: ['Ya no quie|ro cos|qui|llas.', '“¡Bas|ta! No me gus|ta.”', 'Ca|da par|te de mi cuer|po', '¡me per|te|ne|ce!'],
+        },
+        {
+          pics: ['body-hug', 'body-high-five', 'body-every-part', 'body-belongs'],
+          en: ['Aunt|ie wants a hug. I say,', '“High|-five, please! High|-five, please!”', 'Ev|ery part of me, my bod|y,', 'it be|longs to me!'],
+          es: ['Mi tí|a quie|re_a|bra|zos.', '“¡Me|jor cho+|ca|mos los cin+|co!”', 'Ca|da par|te de mi cuer|po', '¡me per|te|ne|ce!'],
+        },
+        {
+          pics: ['body-tell', null, 'body-every-part', 'body-belongs'],
+          en: ['“Some|thing hap|pened,” I tell Dad,', '“and I did|n’t like it.”', 'Ev|ery part of me, my bod|y,', 'it be|longs to me!'],
+          es: ['“Pa|só_al|go que no me gus+|tó”,', 'le cuen|to_a mi pa|pá.', 'Ca|da par|te de mi cuer|po', '¡me per|te|ne|ce!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- bullying-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Skip to My Lou" (traditional American play-party song, 1840s). In G major
+    // (F#4 to D5). One tune line per sung phrase:
+    // Lou, Lou, / skip to my Lou, / Lou, Lou, / skip to my Lou,
+    // Lou, Lou, / skip to my Lou, / skip to my Lou, my / darling.
+    addTune('skip-to-my-lou', {
+      name: { en: 'Skip to My Lou', es: 'Skip to My Lou (canción tradicional)' },
+      bpm: 120, beatsPerBar: 4,
+      lines: [
+        { notes: [[71, 2], [67, 2]], chords: [['G', 4]] },
+        { notes: [[71, 1], [71, 0.5], [71, 0.5], [74, 2]], chords: [['G', 4]] },
+        { notes: [[69, 2], [66, 2]], chords: [['D7', 4]] },
+        { notes: [[69, 1], [69, 0.5], [69, 0.5], [72, 2]], chords: [['D7', 4]] },
+        { notes: [[71, 2], [67, 2]], chords: [['G', 4]] },
+        { notes: [[71, 1], [71, 0.5], [71, 0.5], [74, 2]], chords: [['G', 4]] },
+        { notes: [[69, 1], [69, 0.5], [71, 0.5], [69, 1], [66, 1]], chords: [['D7', 4]] },
+        { notes: [[67, 2], [67, 2]], chords: [['G', 4]] },
+      ],
+      intro: [6, 7],
+      outro: [6, 7],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'bullying-safety',
+      tune: 'skip-to-my-lou',
+      v: 1,
+      title: { en: 'Stop! I Don’t Like That!', es: '¡Basta! No me gusta' },
+      hook: { en: 'Say STOP. Walk away. Tell a grown-up.', es: 'Di ¡BASTA! Aléjate. Avísale a un adulto.' },
+      verses: [
+        {
+          pics: ['bully-names', null, 'bully-laugh', null, 'bully-stop', 'bully-dont-like', 'bully-walk-away', 'bully-tell'],
+          en: ['Mean names!', 'Call|ing me names!', 'Ha, ha!', 'Laugh|ing at me.',
+            'Stop! Stop!', 'I don’t like that!', 'I will walk a|way', 'and tell!'],
+          es: ['¡Ay, no!', '¡Nom|bres fe|os!', '¡Ja, ja!', '¡Bur|las y más!',
+            '¡Bas|ta!', '¡No me gus|ta!', 'Me|jor me_a|le|jo', '¡y_a|vi+|so!'],
+        },
+        {
+          pics: ['bully-poke', null, 'bully-push', null, 'bully-stop', 'bully-dont-like', 'bully-walk-away', 'bully-tell'],
+          en: ['Poke! Poke!', 'Pok|ing in line.', 'Push! Push!', 'Push|ing me, too.',
+            'Stop! Stop!', 'I don’t like that!', 'I will walk a|way', 'and tell!'],
+          es: ['¡Ay! ¡Ay!', 'Me pi|ca_a mí.', '¡Ay! ¡Ay!', 'Me_em|pu|ja_a mí.',
+            '¡Bas|ta!', '¡No me gus|ta!', 'Me|jor me_a|le|jo', '¡y_a|vi+|so!'],
+        },
+        {
+          pics: ['bully-every-day', null, 'bully-tell', null, 'bully-stop', 'bully-dont-like', 'bully-walk-away', 'bully-tell'],
+          en: ['Mean, mean,', 'ev|er|y day!', 'Teach|er,', 'I need your help!',
+            'Stop! Stop!', 'I don’t like that!', 'I will walk a|way', 'and tell!'],
+          es: ['¡Siem|pre!', '¡Ca|da dí|a!', 'Pro|fe,', '¿me_a|yu|da, sí?',
+            '¡Bas|ta!', '¡No me gus|ta!', 'Me|jor me_a|le|jo', '¡y_a|vi+|so!'],
+        },
+        {
+          pics: ['bully-not-my-fault', null, 'hero-cheer', null, 'bully-stop', 'bully-dont-like', 'bully-walk-away', 'bully-tell'],
+          en: ['Not me!', 'It’s not my fault!', 'Not me!', 'It’s not my fault!',
+            'Stop! Stop!', 'I don’t like that!', 'I will walk a|way', 'and tell!'],
+          es: ['¡Yo no!', 'No_es mi cul|pa.', '¡Yo no!', 'No_es mi cul|pa.',
+            '¡Bas|ta!', '¡No me gus|ta!', 'Me|jor me_a|le|jo', '¡y_a|vi+|so!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- citizenship-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'citizenship-safety',
+      tune: 'farmer-dell',
+      v: 1,
+      title: { en: 'Be a Helper', es: 'Sé un buen amigo' },
+      hook: { en: 'Don’t just watch. Ask “Are you okay?” and tell a grown-up.', es: 'No te quedes mirando. Pregunta «¿Estás bien?» y busca a un adulto.' },
+      verses: [
+        {
+          pics: ['citizen-fell', null, 'citizen-okay', null, 'citizen-dont-watch', 'citizen-okay', 'run-to-grownup', 'citizen-helper'],
+          en: ['Some|one fell down, ouch!', 'Some|one fell down, ouch!', '“Are you o|kay, friend?”', '“Are you o|kay, friend?”',
+            'Don’t just stand and watch,', 'ask, “Are you o|kay?”', 'Tell a grown|-up, quick!', 'Be a help|er, too!'],
+          es: ['¡Se ca|yó, se ca+|yó!', '¡Se ca|yó, se ca+|yó!', '“¿Es|tás bien, a|mi+|go?”', '“¿Es|tás bien, a|mi+|go?”',
+            '¡Ve_y a|yu|da ya!', '“¿Es|tás bien?”, pre|gun+|ta.', '¡Bus|ca_a un a|dul+|to!', '¡Sé un buen a|mi+|go!'],
+        },
+        {
+          pics: ['citizen-stuck', null, 'citizen-needs-help', null, 'citizen-dont-watch', 'citizen-okay', 'run-to-grownup', 'citizen-helper'],
+          en: ['Stuck up on the slide,', 'scared up on the slide.', 'Hey! Some|one needs help!', 'Hey! Some|one needs help!',
+            'Don’t just stand and watch,', 'ask, “Are you o|kay?”', 'Tell a grown|-up, quick!', 'Be a help|er, too!'],
+          es: ['Tie|ne mie|do, ¡ay!', '¡No pue|de ba|jar!', '¡Ne|ce|si|ta_a|yu+|da!', '¡Ne|ce|si|ta_a|yu+|da!',
+            '¡Ve_y a|yu|da ya!', '“¿Es|tás bien?”, pre|gun+|ta.', '¡Bus|ca_a un a|dul+|to!', '¡Sé un buen a|mi+|go!'],
+        },
+        {
+          pics: ['citizen-alone', null, 'citizen-come-play', null, 'citizen-dont-watch', 'citizen-okay', 'run-to-grownup', 'citizen-helper'],
+          en: ['Sit|ting all a|lone,', 'sit|ting all a|lone.', '“Come and play with us!”', '“Do you want to play?”',
+            'Don’t just stand and watch,', 'ask, “Are you o|kay?”', 'Tell a grown|-up, quick!', 'Be a help|er, too!'],
+          es: ['Jue|ga so~|li+|to,', 'jue|ga so~|li+|to.', '“¡Ven a ju|gar, ven!”', '“¿Quie|res ju|gar?”~',
+            '¡Ve_y a|yu|da ya!', '“¿Es|tás bien?”, pre|gun+|ta.', '¡Bus|ca_a un a|dul+|to!', '¡Sé un buen a|mi+|go!'],
+        },
+        {
+          pics: ['citizen-blocks-fall', null, 'citizen-not-kind', 'citizen-help-up', 'citizen-dont-watch', 'citizen-okay', 'run-to-grownup', 'citizen-helper'],
+          en: ['Knock|ing blocks down! Crash!', 'On pur|pose! Oh, no!', '“Stop! That’s not kind!” Stop!', '“Can I help you, friend?”',
+            'Don’t just stand and watch,', 'ask, “Are you o|kay?”', 'Tell a grown|-up, quick!', 'Be a help|er, too!'],
+          es: ['¡Pum! La to|rre ca+|yó.', '¡A pro|pó|si|to!', '“¡Pa|ra! ¡No_es a|ma+|ble!”', '“¡Yo te_a|yu|do, ven!”',
+            '¡Ve_y a|yu|da ya!', '“¿Es|tás bien?”, pre|gun+|ta.', '¡Bus|ca_a un a|dul+|to!', '¡Sé un buen a|mi+|go!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- cyberbullying-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'cyberbullying-safety',
+      tune: 'this-old-man',
+      v: 1,
+      title: { en: 'I Won’t Be Mean Back', es: 'No contesto feo' },
+      hook: { en: 'If someone is mean online, don’t be mean back. Tell a grown-up and block them.', es: 'Si alguien es cruel en internet, no contestes feo. Cuéntaselo a un adulto y bloquea.' },
+      verses: [
+        {
+          pics: ['cyber-gaming', null, 'cyber-sad', 'cyber-mean-msg', 'cyber-not-back', 'cyber-block', 'cyber-tell', null],
+          en: ['Play|ing games', 'on my screen.', 'Some|one was mean:', '“You play bad!”',
+            'I won’t be mean back, not me!', '“Please help me block them!”', 'Tell a grown|-up,', 'show and block!'],
+          es: ['¡A ju|gar!', '¡En lí|nea!', 'Me tra|tan mal:', '“¡Jue|gas mal!”',
+            'No con|tes|to fe|o, no.', '“¡Blo|quear, por fa|vor!”', '¡Cuén|ta|se|lo', 'y blo|quea!'],
+        },
+        {
+          pics: ['cyber-mean-words', null, 'cyber-sad', 'cyber-go-away', 'cyber-not-back', 'cyber-block', 'cyber-tell', null],
+          en: ['In the chat,', 'mean words come.', 'Some|one was mean:', '“Go a|way!”',
+            'I won’t be mean back, not me!', '“Please help me block them!”', 'Tell a grown|-up,', 'show and block!'],
+          es: ['En el chat,', '¡qué fe|o!', 'Me tra|tan mal:', '“¡Ve|te ya!”',
+            'No con|tes|to fe|o, no.', '“¡Blo|quear, por fa|vor!”', '¡Cuén|ta|se|lo', 'y blo|quea!'],
+        },
+        {
+          pics: ['cyber-friend', null, 'cyber-thats-mean', null, 'cyber-not-back', 'cyber-block', 'cyber-tell', null],
+          en: ['My friend says,', '“Let’s be mean!”', 'No, no! That’s mean!', 'I won’t join.',
+            'I won’t be mean back, not me!', '“Please help me block them!”', 'Tell a grown|-up,', 'show and block!'],
+          es: ['Mi_a|mi|go:', '“¡Sé ma|lo!”', '¡No! ¡E|so_es cruel!', '¡Yo no voy!',
+            'No con|tes|to fe|o, no.', '“¡Blo|quear, por fa|vor!”', '¡Cuén|ta|se|lo', 'y blo|quea!'],
+        },
+        {
+          pics: ['cyber-again', null, 'cyber-sad', 'cyber-log-off', 'cyber-not-back', 'cyber-block', 'cyber-tell', null],
+          en: ['Mean a|gain', 'and a|gain!', 'I feel sad, so', 'I log off.',
+            'I won’t be mean back, not me!', '“Please help me block them!”', 'Tell a grown|-up,', 'show and block!'],
+          es: ['O|tra vez', 'y_o|tra vez.', 'Me sien|to mal,', 'me sal|go.',
+            'No con|tes|to fe|o, no.', '“¡Blo|quear, por fa|vor!”', '¡Cuén|ta|se|lo', 'y blo|quea!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- dating-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'dating-safety',
+      tune: 'muffin-man',
+      v: 1,
+      title: { en: 'Is This Okay?', es: '¿Te parece?' },
+      hook: { en: 'Ask first, and listen to the answer. My body, my choice. Your body, your choice.', es: 'Pregunta primero y escucha la respuesta. Mi cuerpo, mi elección. Tu cuerpo, tu elección.' },
+      verses: [
+        {
+          pics: ['date-hand', null, null, 'date-not-yet', 'date-my-choice'],
+          en: ['“Do you want to hold my hand?”', '“To hold my hand?”', '“To hold my hand?”', '“No, not yet, I’m not read|y.”', 'It’s my bod|y, my choice.'],
+          es: ['“¿Me quie|res dar la ma|no?”', '“¿Tu ma|ni|ta?”', '“¿Tu ma|ni|ta?”', '“Hoy no, to|da|ví|a no.”', 'Mi cuer|po, mi_e|lec|ción.'],
+        },
+        {
+          pics: ['date-ask-hug', null, 'date-no-thanks', 'date-ok-thanks', 'date-your-choice'],
+          en: ['I ask, “Can I hug you now?”', '“Is this o|kay?”', '“No, thanks, not now.”', '“O|kay. Thanks for tell|ing me.”', 'It’s your bod|y, your choice.'],
+          es: ['Yo pre|gun|to: “¿Te_a|bra|zo?”', '“¿Te pa|re|ce?”', '“No, gra|cias, no.”', '“Gra|cias por de|cír|me|lo.”', 'Tu cuer|po, tu_e|lec|ción.'],
+        },
+        {
+          pics: ['date-changed', null, null, 'date-mind-ok', 'date-my-choice'],
+          en: ['I said yes, but now it’s no:', '“I changed my mind.”', '“I changed my mind.”', 'Chang|ing my mind is o|kay.', 'It’s my bod|y, my choice.'],
+          es: ['Di|je sí, y_a|ho|ra no:', '“Cam|bié de_o|pi+|nión.”', '“Cam|bié de_o|pi+|nión.”', 'Cam|biar de_i|de|a_es|tá bien.', 'Mi cuer|po, mi_e|lec|ción.'],
+        },
+        {
+          pics: ['date-again', 'date-stop', null, 'tell-grownup', 'hero-cheer'],
+          en: ['If they ask a|gain, a|gain,', '“Please stop ask|ing.”', '“Please stop ask|ing.”', 'I can tell a grown|-up, too.', 'It’s my bod|y, my choice.'],
+          es: ['Si me pi|den o|tra vez,', '“¡Ya, por fa|vor!”', '“¡No pi|das más!”', 'Se lo cuen|to_a_un a|dul|to.', 'Mi cuer|po, mi_e|lec|ción.'],
+        },
+      ],
+    });
+  })();
+
+  // ---- earthquake-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // Tune: "Frère Jacques" (defined in js/song-tunes.js).
+    addSong({
+      id: 'earthquake-safety',
+      tune: 'frere-jacques',
+      v: 1,
+      title: { en: 'Drop, Cover, Hold On!', es: '¡Agáchate, cúbrete y sujétate!' },
+      hook: {
+        en: 'The ground shakes? DROP down, COVER your head, HOLD ON until it stops.',
+        es: '¿Tiembla? AGÁCHATE, CÚBRETE la cabeza y SUJÉTATE hasta que pare.',
+      },
+      tiles: { en: ['DROP', 'COVER', 'HOLD ON'], es: ['AGÁCHATE', 'CÚBRETE', 'SUJÉTATE'] },
+      hl: {
+        4: { en: [0, 1, 1, 1, 2, 2], es: [0, 0, 0, 0, 1, 1, 1] },
+        5: { en: [0, 1, 1, 1, 2, 2], es: [2, 2, 2, 2, 2, 2] },
+      },
+      verses: [
+        {
+          pics: ['quake-shake', null, 'quake-rumble', null, 'quake-tiles', null, 'quake-hold', 'quake-stops'],
+          en: ['Ground is shak|ing,', 'ground is shak|ing!', 'Rum|ble, boom!', 'Rum|ble, boom!',
+            'Drop, cov|er, and hold on!', 'Drop, cov|er, and hold on!', 'Hold on tight', 'till it stops!'],
+          es: ['Tiem|bla_el pi|so,', 'tiem|bla_el pi|so.', '¡Bum, bum, bum!', '¡Bum, bum, bum!',
+            '¡A|gá|cha|te, cú|bre+|te', 'y_su|jé|ta|te muy bien!', 'Me que|do', 'has+|ta que pa+|re.'],
+        },
+        {
+          pics: ['quake-table', null, 'quake-under', null, 'quake-tiles', null, 'quake-hold', 'quake-stops'],
+          en: ['Find a ta|ble,', 'find a ta|ble,', 'crawl un|der,', 'crawl un|der!',
+            'Drop, cov|er, and hold on!', 'Drop, cov|er, and hold on!', 'Hold on tight', 'till it stops!'],
+          es: ['U|na me|sa,', 'u|na me|sa,', '¡de|ba|jo!', '¡de|ba|jo!',
+            '¡A|gá|cha|te, cú|bre+|te', 'y_su|jé|ta|te muy bien!', 'Me que|do', 'has+|ta que pa+|re.'],
+        },
+        {
+          pics: ['quake-no-table', null, 'quake-cover-head', null, 'quake-tiles', null, 'quake-cover-head', 'quake-stops'],
+          en: ['No ta|ble near?', 'No ta|ble near?', 'Cov|er head,', 'cov|er neck!',
+            'Drop, cov|er, and hold on!', 'Drop, cov|er, and hold on!', 'Hold on tight', 'till it stops!'],
+          es: ['¿No hay me|sa?', '¿No hay me|sa?', '¡Ca|be|za', 'y cue|llo!',
+            '¡A|gá|cha|te, cú|bre+|te', 'y_su|jé|ta|te muy bien!', 'Me que|do', 'has+|ta que pa+|re.'],
+        },
+      ],
+    });
+  })();
+
+  // ---- elopement-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Los pollitos dicen" (traditional Spanish-language children's song). In G
+    // (F#4 to C5). Four short phrases, sung twice: the first four lines tell the
+    // verse's situation, the last four are the refrain.
+    addTune('los-pollitos', {
+      name: { en: 'Los Pollitos Dicen (The Little Chicks Say)', es: 'Los pollitos dicen' },
+      bpm: 104, beatsPerBar: 4,
+      lines: [
+        { notes: [[67, 0.5], [66, 0.5], [67, 0.5], [69, 0.5], [71, 1], [71, 1]], chords: [['G', 4]] },             // Los pollitos dicen
+        { notes: [[69, 0.5], [72, 0.5], [71, 0.5], [69, 0.5], [67, 1], [67, 1]], chords: [['D7', 2], ['G', 2]] },  // pío, pío, pío
+        { notes: [[67, 0.5], [66, 0.5], [67, 0.5], [66, 0.5], [69, 1], [69, 1]], chords: [['G', 2], ['D', 2]] },   // cuando tienen hambre
+        { notes: [[66, 0.5], [66, 0.5], [67, 0.5], [69, 0.5], [67, 1], [67, 1]], chords: [['D7', 2], ['G', 2]] },  // cuando tienen frío
+        { notes: [[67, 0.5], [66, 0.5], [67, 0.5], [69, 0.5], [71, 1], [71, 1]], chords: [['G', 4]] },             // La gallina busca
+        { notes: [[69, 0.5], [72, 0.5], [71, 0.5], [69, 0.5], [67, 1], [67, 1]], chords: [['D7', 2], ['G', 2]] },  // el maíz y el trigo
+        { notes: [[67, 0.5], [66, 0.5], [67, 0.5], [66, 0.5], [69, 1], [69, 1]], chords: [['G', 2], ['D', 2]] },   // les da la comida
+        { notes: [[66, 0.5], [66, 0.5], [67, 0.5], [69, 0.5], [67, 1], [67, 1]], chords: [['D7', 2], ['G', 2]] },  // y les presta abrigo
+      ],
+      intro: [6, 7],
+      outro: [6, 7],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'elopement-safety',
+      tune: 'los-pollitos',
+      v: 1,
+      title: { en: 'I Stay With My Grown-Up', es: 'Me quedo contigo' },
+      hook: { en: 'Stay with your grown-up. Stop, breathe, and ask before you go.', es: 'Quédate con tu adulto. Detente, respira y pregunta antes de ir.' },
+      verses: [
+        {
+          pics: ['elope-balloon', null, 'elope-breathe', null, 'elope-stay', 'elope-ask', null, 'elope-not-without'],
+          en: ['Look! A shi|ny bal|loon!', 'I want to go see it!', 'Stop. I take a big breath.', 'I don’t run. I ask first.',
+            'I stay with my grown|-up.', 'Be|fore I go, I ask:', '“Can we go to|geth|er?”', 'Not with|out my grown|-up!'],
+          es: ['¡Mi|ra_un glo|bo ro|jo!', '¡Quie|ro_ir a ver|lo ya!', 'Pa|ro y res|pi|ro,', 'no co|rro: pre|gun|to.',
+            'Me que|do con|ti|go,', 'an|tes de_ir, pre|gun|to:', '“¿Va|mos jun|tos a ver?”', '¡Sin un a|dul|to, no!'],
+        },
+        {
+          pics: ['elope-ahead', 'elope-wait', 'elope-crowd', null, 'elope-stay', 'elope-ask', null, 'elope-not-without'],
+          en: ['My grown|-up walks a|head.', 'I call out, “Wait for me!”', 'I hold on to a hand', 'when the place is bus|y.',
+            'I stay with my grown|-up.', 'Be|fore I go, I ask:', '“Can we go to|geth|er?”', 'Not with|out my grown|-up!'],
+          es: ['Mi_a|dul|to ca|mi|na.', 'Gri|to: “¡Es|pé|ra|me!”', 'Le_a|ga|rro la ma|no', 'si hay mu|cha gen|te.',
+            'Me que|do con|ti|go,', 'an|tes de_ir, pre|gun|to:', '“¿Va|mos jun|tos a ver?”', '¡Sin un a|dul|to, no!'],
+        },
+        {
+          pics: ['elope-told-stop', 'elope-freeze', null, 'elope-still', 'elope-stay', 'elope-ask', null, 'hero-cheer'],
+          en: ['If my grown|-up says “Stop!”', 'I freeze! I stop! I stay!', '“O|kay! O|kay, I stopped!”', 'I wait right here, so still.',
+            'I stay with my grown|-up.', 'Be|fore I go, I ask:', '“Can we go to|geth|er?”', 'Not with|out my grown|-up!'],
+          es: ['Si me di|cen: “¡Al|to!”', 'yo me de|ten|go ya.', '“¡Sí, ya me de|tu|ve!”', 'Me que|do_a|quí mis|mo.',
+            'Me que|do con|ti|go,', 'an|tes de_ir, pre|gun|to:', '“¿Va|mos jun|tos a ver?”', '¡Sin un a|dul|to, no!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- emergency-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "London Bridge Is Falling Down" (traditional English, 17th century or older).
+    // In F major (F4 to D5). Lines: the phrase, the echo, the phrase again, the tag.
+    addTune('london-bridge', {
+      name: { en: 'London Bridge Is Falling Down', es: 'El puente de Londres (London Bridge)' },
+      bpm: 108, beatsPerBar: 4,
+      lines: [
+        { notes: [[72, 1.5], [74, 0.5], [72, 1], [70, 1], [69, 1], [70, 1], [72, 2]], chords: [['F', 4], ['F', 4]] },
+        { notes: [[67, 1], [69, 1], [70, 2], [69, 1], [70, 1], [72, 2]], chords: [['C7', 4], ['F', 4]] },
+        { notes: [[72, 1.5], [74, 0.5], [72, 1], [70, 1], [69, 1], [70, 1], [72, 2]], chords: [['F', 4], ['F', 4]] },
+        { notes: [[67, 2], [72, 2], [69, 1], [65, 3]], chords: [['C7', 4], ['F', 4]] },
+      ],
+      intro: [2, 3],
+      outro: [2, 3],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'emergency-safety',
+      tune: 'london-bridge',
+      v: 1,
+      title: { en: 'Call 9-1-1', es: '¡Llama al 911!' },
+      hook: {
+        en: 'Someone is hurt? Call 9-1-1. Say “I need help. Someone is hurt.” Stay on the phone.',
+        es: '¿Alguien está lastimado? Llama al 911. Di: “Necesito ayuda.” No cuelgues.',
+      },
+      verses: [
+        {
+          pics: ['sos-dad-fell', null, 'sos-dad-fell', 'sos-911'],
+          en: ['Dad|dy fell and can’t get up,', 'can’t get up, can’t get up.', 'Dad|dy fell and can’t get up!', 'Call nine-|one-|one!'],
+          es: ['Pa|pá se ca|yó, ¡ay, no!', 'se ca|yó, se ca|yó.', 'Pa|pá se ca|yó, ¡ay, no!', '¡Nue|ve_u|no_u|no!'],
+        },
+        {
+          pics: ['sos-phone', 'sos-911', 'sos-dial', 'sos-can-do'],
+          en: ['Get the phone and call for help:', 'nine-|one-|one, nine-|one-|one.', '“I need to call nine-|one-|one!”', 'I can do it!'],
+          es: ['Bus|co_el te|lé|fo|no ya:', 'nue|ve, u|no, u|no.', 'Mar|co nue|ve_u|no, u|no.', '¡Yo sí pue|do!'],
+        },
+        {
+          pics: ['sos-talk', 'sos-hurt', 'sos-talk', 'sos-hurt'],
+          en: ['Tell the help|er what is wrong:', '“I need help! Some|one’s hurt!”', 'Tell the help|er what is wrong:', '“Some|one is hurt!”'],
+          es: ['Le di|go lo que pa|só:', '“¡Ne|ce|si|to_a|yu|da!”', '“Al|guien_es|tá las|ti|ma|do.”', '¡Ven|gan pron|to!'],
+        },
+        {
+          pics: ['sos-stay-on', null, 'sos-stay-on', 'sos-help-coming'],
+          en: ['Don’t hang up! Stay on the phone,', 'on the phone, on the phone.', '“O|kay! I’ll stay on the phone.”', 'Help is com|ing!'],
+          es: ['No cuel|go_el te|lé|fo|no,', '¡no cuel|go, no cuel|go!', '“Me que|do_al te|lé|fo|no.”', '¡Vie|ne_a|yu|da!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- fire-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Mary Had a Little Lamb" (words 1830; tune traditional, as set by Lowell
+    // Mason). In F major (F4 to C5). Lines: the phrase, the echo, the phrase again
+    // with a pick-up word, the tag.
+    addTune('mary-lamb', {
+      name: { en: 'Mary Had a Little Lamb', es: 'María tenía un corderito (Mary Had a Little Lamb)' },
+      bpm: 104, beatsPerBar: 4,
+      lines: [
+        { notes: [[69, 1], [67, 1], [65, 1], [67, 1], [69, 1], [69, 1], [69, 2]], chords: [['F', 4], ['F', 4]] },
+        { notes: [[67, 1], [67, 1], [67, 2], [69, 1], [72, 1], [72, 2]], chords: [['C7', 4], ['F', 4]] },
+        { notes: [[69, 1], [67, 1], [65, 1], [67, 1], [69, 1], [69, 1], [69, 1], [69, 1]], chords: [['F', 4], ['F', 4]] },
+        { notes: [[67, 1], [67, 1], [69, 1], [67, 1], [65, 4]], chords: [['C7', 4], ['F', 4]] },
+      ],
+      intro: [2, 3],
+      outro: [2, 3],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'fire-safety',
+      tune: 'mary-lamb',
+      v: 1,
+      title: { en: 'Get Out and Stay Out!', es: '¡Salgo y no vuelvo!' },
+      hook: {
+        en: 'Fire alarm? Get out and stay out! Smoke? Get low and go. Never hide. Never go back in.',
+        es: '¿Alarma de humo? ¡Sal y no vuelvas! ¿Humo? Agáchate y gatea. No te escondas. No vuelvas a entrar.',
+      },
+      verses: [
+        {
+          pics: ['fire-alarm', null, 'fire-leave-toys', 'fire-get-out'],
+          en: ['Beep! The smoke a|larm is on,', 'beep, beep, beep! Beep, beep, beep!', 'Beep! The smoke a|larm is on, so', 'get out and stay out!'],
+          es: ['¡Bip! ¡La_a|lar|ma de hu|mo!', '¡Bip, bip, bip! ¡Bip, bip, bip!', '¡Bip! ¡La_a|lar|ma! ¡De|jo to|do,', '¡sal|go_y no vuel|vo!'],
+        },
+        {
+          pics: ['fire-smoke', 'fire-crawl', null, 'fire-get-out'],
+          en: ['Smoke! Smoke! Smoke! Get low and go!', 'Low and go, low and go!', 'Smoke! Smoke! Smoke! Get low and go, then', 'get out and stay out!'],
+          es: ['¡Hu|mo, hu|mo! Me_a|ga|cho,', 'ba|ji|to, ba|ji|to.', '¡Hu|mo! Me_a|ga|cho_y ga|te|o,', '¡sal|go_y no vuel|vo!'],
+        },
+        {
+          pics: ['fire-no-hide', null, 'fire-no-hide', 'fire-get-out'],
+          en: ['I won’t hide un|der the bed,', 'I won’t hide, I won’t hide.', 'Hid|ing is not safe at all, I', 'get out and stay out!'],
+          es: ['No me_es|con|do, no, no, no,', '¡ba|jo la ca|ma no!', 'No me_es|con|do, nun|ca, nun|ca,', '¡sal|go_y no vuel|vo!'],
+        },
+        {
+          pics: ['fire-meet-spot', 'fire-no-back', null, 'fire-get-out'],
+          en: ['Once I’m out, I don’t go back,', 'don’t go back, don’t go back,', 'not for toys or a|ny|thing. I', 'get out and stay out!'],
+          es: ['Ya_es|toy fue|ra, no_en|tro más,', '¡no_en|tro más! ¡No_en|tro más!', 'No re|gre|so por ju|gue|tes,', '¡sal|go_y no vuel|vo!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- firstaid-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'firstaid-safety',
+      tune: 'old-macdonald',
+      v: 1,
+      title: { en: 'Get a Grown-Up, Quick!', es: '¡Llamo a un adulto!' },
+      hook: { en: 'If someone is hurt, get a grown-up fast. Don’t touch blood. Cool water for a burn.', es: 'Si alguien se lastima, busca a un adulto rápido. No toques la sangre. Agua para una quemadura.' },
+      verses: [
+        {
+          pics: ['fa-hurt', 'run-to-grownup', 'fa-cut', 'run-to-grownup', 'fa-no-touch', 'run-to-grownup', null, 'fa-come-quick', 'fa-hurt', 'run-to-grownup'],
+          en: ['If some|one gets hurt, I know:', 'Get a grown|-up, quick!', 'If my friend falls and gets cut,', 'get a grown|-up, quick!',
+            'Don’t touch the blood, no!', 'Get a grown|-up, go!', 'Run and get help, fast, fast!', '“Come quick! Some|one is hurt!”',
+            'If some|one gets hurt, I know:', 'Get a grown|-up, quick!'],
+          es: ['Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!', 'Si mi_a|mi|go se cor|tó,', '¡lla|mo_a_un a|dul|to!',
+            '¡San|gre no to|co!', '¡Bus|co_a|yu|da ya!', '¡Co|rro por a|yu|da!', '“¡Ven|gan rá|pi|do, ya!”',
+            'Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!'],
+        },
+        {
+          pics: ['fa-hurt', 'run-to-grownup', 'fa-hot-pan', 'run-to-grownup', 'fa-ouch', 'tell-grownup', null, 'fa-cool-water', 'fa-hurt', 'run-to-grownup'],
+          en: ['If some|one gets hurt, I know:', 'Get a grown|-up, quick!', 'If I touch a hot, hot pan,', 'get a grown|-up, quick!',
+            '“Ouch! Ouch! That was hot!”', 'Then I yell for help!', '“I got burned! I need help!”', 'Cool, cool wa|ter, not ice!',
+            'If some|one gets hurt, I know:', 'Get a grown|-up, quick!'],
+          es: ['Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!', 'Si me que|mo con la_o|lla,', '¡lla|mo_a_un a|dul|to!',
+            '“¡Ay! ¡E|so que|ma!”', '¡Gri|to: “A|yu|da!”', '“¡Me que|mé! ¡A|yu|da!”', '¡A|gua, no con hie|lo!',
+            'Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!'],
+        },
+        {
+          pics: ['fa-hurt', 'run-to-grownup', 'fa-choking', 'run-to-grownup', 'run-to-grownup', null, 'fa-choking-help', 'fa-911', 'fa-hurt', 'hero-cheer'],
+          en: ['If some|one gets hurt, I know:', 'Get a grown|-up, quick!', 'If my friend can’t breathe or talk,', 'get a grown|-up, quick!',
+            'I run fast, fast, fast', 'to a grown|-up, go!', '“Help! My friend is chok|ing!”', '“Please call nine|-one|-one now!”',
+            'If some|one gets hurt, I know:', 'Get a grown|-up, quick!'],
+          es: ['Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!', 'Si no pue|de res|pi|rar,', '¡lla|mo_a_un a|dul|to!',
+            'Co|rro rá|pi|do', 'por un a|dul|to.', '“¡A|yu|da! ¡Se_a|ho|ga!”', '“¡Lla|men al nue|ve_on|ce!”',
+            'Si al|guien se las|ti|ma,', '¡lla|mo_a_un a|dul|to!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- home-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'home-safety',
+      tune: 'frere-jacques',
+      v: 1,
+      title: { en: 'Safe at Home', es: 'Me cuido en casa' },
+      hook: { en: 'Don’t open the door, don’t touch hot or grown-up things, walk, don’t run. Tell a grown-up!', es: 'No abras la puerta, no toques cosas calientes ni de adultos, camina, no corras. ¡Avísale a un adulto!' },
+      verses: [
+        {
+          pics: ['home-doorbell', null, 'home-someone-door', null, 'home-dont-open', 'home-tell-dad', 'home-safe', null],
+          en: ['Ding|-dong! Ding|-dong!', 'Knock, knock! Knock, knock!', 'Some|one’s there', 'at the door!',
+            'Don’t o|pen! Stay in|side!', 'Go and tell a grown|-up!', 'Safe at home,', 'safe at home!'],
+          es: ['¡Din, don! ¡Din, don!', '¡Toc, toc! ¡Toc, toc!', 'Hay al|guien.', '¿Quién se|rá?',
+            '¡No a|bro la puer|ta!', '¡Lla|mo_a un a|dul|to!', 'Me cui|do', '¡en ca|sa!'],
+        },
+        {
+          pics: ['home-kitchen', null, 'home-hot', 'home-stay-back', 'home-hot-pot', 'home-stay-back', 'home-safe', null],
+          en: ['In the kitch|en,', 'in the kitch|en,', 'hot, hot, hot!', 'Hot! Stay back!',
+            'Don’t touch! Hot pots can burn!', 'Hot! Hot! Stay back, stay back!', 'Safe at home,', 'safe at home!'],
+          es: ['En la co|ci+|na,', 'en la co|ci+|na,', '¡ca|lien|te!', '¡Me_a|le|jo!',
+            '¡No! ¡La_es|tu|fa que|ma!', '¡Ay, ay, ay! ¡Me_a|le|jo!', 'Me cui|do', '¡en ca|sa!'],
+        },
+        {
+          pics: ['home-pills', null, 'home-not-for-me', null, 'home-dont-touch', 'home-tell-dad', 'home-safe', null],
+          en: ['In the bath|room,', 'pills and bot|tles.', 'Not for me!', 'Grown|-up stuff!',
+            'Don’t touch! Tell a grown|-up!', 'Don’t touch! Tell a grown|-up!', 'Safe at home,', 'safe at home!'],
+          es: ['En el ba|ño,', 'las pas|ti|llas.', '¡No, no, no!', '¡De_a|dul|tos!',
+            '¡No se to|ca! ¡A|vi+|so!', '¡Lla|mo_a un a|dul|to!', 'Me cui|do', '¡en ca|sa!'],
+        },
+        {
+          pics: ['home-stairs', null, 'home-walk', null, 'home-railing', null, 'home-safe', null],
+          en: ['In the hall|way,', 'on the stair|case,', 'walk, don’t run!', 'Walk, don’t run!',
+            'Hold the rail|ing! Slow, slow!', 'Slow and safe, step by step!', 'Safe at home,', 'safe at home!'],
+          es: ['En la ca|sa,', 'la_es|ca|le|ra:', 'ca|mi|no,', '¡no co|rro!',
+            '¡Me_a|ga|rro, des|pa|cio!', '¡Pa|so_a pa|so, len|to!', 'Me cui|do', '¡en ca|sa!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- lost-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Twinkle, Twinkle, Little Star" = "Ah! vous dirai-je, maman" (French
+    // folk tune, 1761) = "Estrellita, ¿dónde estás?". In D major (D4 to B4).
+    // Shape: A A B B A A (lines 0-1 = lines 4-5, line 2 = line 3).
+    addTune('twinkle', {
+      name: { en: 'Twinkle, Twinkle, Little Star', es: 'Estrellita, ¿dónde estás?' },
+      bpm: 104, beatsPerBar: 4,
+      lines: [
+        { notes: [[62, 1], [62, 1], [69, 1], [69, 1], [71, 1], [71, 1], [69, 2]], chords: [['D', 4], ['G', 2], ['D', 2]] },
+        { notes: [[67, 1], [67, 1], [66, 1], [66, 1], [64, 1], [64, 1], [62, 2]], chords: [['G', 2], ['D', 2], ['A7', 2], ['D', 2]] },
+        { notes: [[69, 1], [69, 1], [67, 1], [67, 1], [66, 1], [66, 1], [64, 2]], chords: [['D', 2], ['G', 2], ['D', 2], ['A7', 2]] },
+        { notes: [[69, 1], [69, 1], [67, 1], [67, 1], [66, 1], [66, 1], [64, 2]], chords: [['D', 2], ['G', 2], ['D', 2], ['A7', 2]] },
+        { notes: [[62, 1], [62, 1], [69, 1], [69, 1], [71, 1], [71, 1], [69, 2]], chords: [['D', 4], ['G', 2], ['D', 2]] },
+        { notes: [[67, 1], [67, 1], [66, 1], [66, 1], [64, 1], [64, 1], [62, 2]], chords: [['G', 2], ['D', 2], ['A7', 2], ['D', 2]] },
+      ],
+      intro: [4, 5],
+      outro: [5],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'lost-safety',
+      tune: 'twinkle',
+      v: 1,
+      title: { en: 'I’m Lost, Please Help Me', es: 'Me perdí, ayúdeme' },
+      hook: {
+        en: 'Find a worker and say, “I’m lost. Please help me.” Then stay right there.',
+        es: 'Busca a un trabajador y di: “Me perdí. Ayúdeme.” Y quédate ahí.',
+      },
+      verses: [
+        {
+          pics: ['lost-where', 'lost-no-hide', 'lost-worker', 'lost-ask', 'lost-stay', 'lost-family'],
+          en: ['Where’s my grown|-up? I can’t see!', 'I won’t run, and I won’t hide.', 'Find a work|er, then I say:', '“I’m~ lost!~ Please help me!”',
+            'I will stay right here, right here,', 'then I see my fam|i|ly!'],
+          es: ['¿Dón|de_es|tá mi fa|mi|lia?', 'No me_es|con|do ni me voy.', 'Bus|co_a un tra|ba|ja|dor:', '“Me per|dí. A|yú|de|me.”',
+            'Me voy a que|dar a|quí,', '¡y ve|o_a mi fa|mi|lia!'],
+        },
+        {
+          pics: ['lost-zoo', 'lost-stay-put', 'lost-worker', 'lost-ask', 'lost-stay', 'lost-family'],
+          en: ['At the zoo, where did they go?', 'I won’t wan|der off a|lone.', 'Find a work|er, then I say:', '“I’m~ lost!~ Please help me!”',
+            'I will stay right here, right here,', 'then I see my fam|i|ly!'],
+          es: ['En el zo|o, ¿dón|de_es|tán?', 'No me mue|vo de a|quí.', 'Bus|co_a un tra|ba|ja|dor:', '“Me per|dí. A|yú|de|me.”',
+            'Me voy a que|dar a|quí,', '¡y ve|o_a mi fa|mi|lia!'],
+        },
+        {
+          pics: ['lost-crowd', 'lost-breathe', 'lost-worker', 'lost-ask', 'lost-stay', 'lost-family'],
+          en: ['Lots of peo|ple! Where’s my dad?', 'Take a breath. I’ll be o|kay.', 'Find a work|er, then I say:', '“I’m~ lost!~ Please help me!”',
+            'I will stay right here, right here,', 'then I see my fam|i|ly!'],
+          es: ['¡Cuán|ta gen|te! ¿Y pa|pá?', 'Yo res|pi|ro_y es|toy bien.', 'Bus|co_a un tra|ba|ja|dor:', '“Me per|dí. A|yú|de|me.”',
+            'Me voy a que|dar a|quí,', '¡y ve|o_a mi fa|mi|lia!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- medical-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'medical-safety',
+      tune: 'frere-jacques',
+      v: 1,
+      title: { en: 'Use My Words', es: 'Lo digo' },
+      hook: { en: 'At the doctor I can ask what will happen, ask for a break, and show where it hurts.', es: 'Con el doctor puedo preguntar qué va a pasar, pedir un descanso y mostrar dónde me duele.' },
+      verses: [
+        {
+          pics: ['med-doctor', null, 'med-ask', null, 'med-what', null, 'med-words', null],
+          en: ['At the doc|tor,', 'at the doc|tor,', 'I can ask:', 'I can ask:',
+            '“What will hap|pen to|day?”', '“What will hap|pen to|day?”', 'Use my words!', 'Use my words!'],
+          es: ['Con el doc|tor,', 'con el doc|tor,', 'pre|gun|to:', 'pre|gun|to:',
+            '“¿Qué va a pa|sar hoy?”', '“¿Qué va a pa|sar hoy?”', '¡Lo di|go!', '¡Lo di|go!'],
+        },
+        {
+          pics: ['med-too-much', null, 'med-ask', null, 'med-break', null, 'med-words', null],
+          en: ['If it’s too much,', 'if it’s too much,', 'I can say:', 'I can say:',
+            '“Wait, I need a break, please!”', '“Wait, I need a break, please!”', 'Use my words!', 'Use my words!'],
+          es: ['Si es mu|cho,', 'si es mu|cho,', 'le di|go:', 'le di|go:',
+            '“Des|can|so, por fa|vor.”', '“Des|can|so, por fa|vor.”', '¡Lo di|go!', '¡Lo di|go!'],
+        },
+        {
+          pics: ['med-hurts', null, 'med-point', null, null, null, 'med-words', null],
+          en: ['When it hurts me,', 'when it hurts me,', 'I can point:', 'I can point:',
+            '“It hurts right here! Right here!”', '“It hurts right here! Right here!”', 'Use my words!', 'Use my words!'],
+          es: ['Si me due|le,', 'si me due|le,', 'se|ña|lo:', 'se|ña|lo:',
+            '“Me due|le_a|quí, a|quí.”', '“Me due|le_a|quí, a|quí.”', '¡Lo di|go!', '¡Lo di|go!'],
+        },
+        {
+          pics: ['med-medicine', null, 'med-ask-grownup', null, null, null, 'med-words', 'hero-cheer'],
+          en: ['Med|i|cine time?', 'Med|i|cine time?', 'Wait! I ask', 'my grown|-up:',
+            '“I need to ask Mom first.”', '“I need to ask Dad first.”', 'Use my words!', 'Use my words!'],
+          es: ['¿Me|di|ci|na?', '¿Me|di|ci|na?', '¡Es|pe|ro!', 'Pre|gun|to:',
+            '“Le pre|gun|to_a ma|má.”', '“Le pre|gun|to_a pa|pá.”', '¡Lo di|go!', '¡Lo di|go!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- money-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'money-safety',
+      tune: 'frere-jacques',
+      v: 1,
+      title: { en: 'First I Ask!', es: '¡Pregunto!' },
+      hook: { en: 'Money, passwords, buying, prizes: first I ask a grown-up I trust.', es: 'Dinero, claves, compras, premios: primero le pregunto a un adulto de confianza.' },
+      verses: [
+        {
+          pics: ['money-asks', null, 'say-no', null, 'money-first-ask', 'tell-grownup', 'money-first-ask', null],
+          en: ['Some|one asks me,', '“Give me mon|ey!”', 'I say no.', 'I say no.',
+            '“I need+ to ask a grown|-up.”', '“Some|one asked+ me for mon|ey!”', 'First I ask!', 'First I ask!'],
+          es: ['Al|guien pi|de:', '“¡Tu di|ne|ro!”', 'Di|go no.', 'Di|go no.',
+            '“Pre|gun|to_a_un a|dul|to.”', '“¡Me pi+|die|ron di|ne|ro!”', '¡Pre|gun|to!', '¡Pre|gun|to!'],
+        },
+        {
+          pics: ['money-password', null, 'say-no', null, 'money-zip', null, 'money-first-ask', null],
+          en: ['Some|one asks me,', '“What’s your pass|word?”', 'I say no.', 'I say no.',
+            '“I can’t tell you that, no.”', '“My pass|word is just mine.”', 'First I ask!', 'First I ask!'],
+          es: ['Al|guien pi|de:', '“¿Y tu cla|ve?”', 'Di|go no.', 'Di|go no.',
+            '“E|so no lo di|go.”', '“Mi cla|ve no la doy.”', '¡Pre|gun|to!', '¡Pre|gun|to!'],
+        },
+        {
+          pics: ['money-toy', null, 'money-price', null, null, 'money-buy-ask', 'money-first-ask', null],
+          en: ['Want a new toy?', 'Want a new toy?', 'I can ask:', 'I can ask:',
+            '“How much does it cost, please?”', '“Can I buy this one, please?”', 'First I ask!', 'First I ask!'],
+          es: ['¿Un ju|gue|te?', '¿Un ju|gue|te?', 'Yo di|go:', 'Yo di|go:',
+            '“¿Cuán|to cues|ta es|to?”', '“¿Lo pue|do com|prar, sí?”', '¡Pre|gun|to!', '¡Pre|gun|to!'],
+        },
+        {
+          pics: ['money-prize', null, 'money-wait', null, 'money-look-together', null, 'money-first-ask', 'hero-cheer'],
+          en: ['On the tab|let:', '“You won a prize!”', 'Wait! I stop.', 'Wait! I stop.',
+            '“Can you look+ at this with me?”', '“Can you look+ at this with me?”', 'First I ask!', 'First I ask!'],
+          es: ['¡Un men|sa|je!', '“¡Ga|nas|te_un pre+|mio!”', '¡Es|pe|ra!', '¡Es|pe|ra!',
+            '“¿Lo ve|mos jun|tos, sí?”', '“¿Lo ve|mos jun|tos, sí?”', '¡Pre|gun|to!', '¡Pre|gun|to!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- online-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'online-safety',
+      tune: 'frere-jacques',
+      v: 1,
+      title: { en: 'That’s Private!', es: '¡Eso es privado!' },
+      hook: { en: 'Online, my name, my home and my school are private. Stop, ask and tell a grown-up.', es: 'En internet, mi nombre, mi casa y mi escuela son privados. Pregunta y avisa a un adulto.' },
+      verses: [
+        {
+          pics: ['online-tablet', null, 'online-name-q', null, 'online-private', 'online-show-dad', 'online-stop-ask', 'tell-grownup'],
+          en: ['On my tab|let,', 'on my tab|let,', '“What’s your name?”', '“What’s your name?”',
+            '“That’s pri|vate! I won’t tell!”', 'Come and look at this, Dad!', 'Stop and ask!', 'Stop and tell!'],
+          es: ['En in|ter|net,', 'en in|ter|net:', '“¿Tu nom|bre?”', '“¿Tu nom|bre?”',
+            '“¡No! ¡E|so_es pri|va|do!”', '¡Ven, mi|ra_es|to, pa|pá!', '¡Pre|gun|ta!', '¡A|ví|sa!'],
+        },
+        {
+          pics: ['online-game', null, 'online-house-q', 'online-school-q', 'online-private', 'online-show-dad', 'online-stop-ask', 'tell-grownup'],
+          en: ['In a game chat,', 'in a game chat,', '“Where’s your house?”', '“What’s your school?”',
+            '“That’s pri|vate! I won’t tell!”', 'Come and look at this, Dad!', 'Stop and ask!', 'Stop and tell!'],
+          es: ['En un jue|go,', 'en un jue|go:', '“¿Tu ca|sa?”', '“¿Tu_es|cue|la?”',
+            '“¡No! ¡E|so_es pri|va|do!”', '¡Ven, mi|ra_es|to, pa|pá!', '¡Pre|gun|ta!', '¡A|ví|sa!'],
+        },
+        {
+          pics: ['online-popup', null, 'online-prize', null, 'online-wait-ask', 'online-show-dad', 'online-stop-ask', 'tell-grownup'],
+          en: ['A box pops up,', 'a box pops up:', '“Win a prize!”', '“Win a prize!”',
+            '“Wait! I need to ask first!”', 'Come and look at this, Dad!', 'Stop and ask!', 'Stop and tell!'],
+          es: ['¡Un a|vi|so!', '¡Un a|vi|so!', '“¡Ga|na ya!”', '“¡Ga|na ya!”',
+            '“¡Pri|me|ro pre|gun|to!”', '¡Ven, mi|ra_es|to, pa|pá!', '¡Pre|gun|ta!', '¡A|ví|sa!'],
+        },
+        {
+          pics: ['online-yucky', null, 'online-feel-bad', null, 'online-dont-like', 'online-show-dad', 'online-stop-ask', 'tell-grownup'],
+          en: ['Yuck|y pic|ture,', 'yuck|y pic|ture,', 'I feel bad.', 'I feel bad.',
+            '“I don’t like this! Turn off!”', 'Come and look at this, Dad!', 'Stop and ask!', 'Stop and tell!'],
+          es: ['Al|go fe|o,', 'al|go fe|o.', '¡Qué mie|do!', '¡Qué mie|do!',
+            '“¡No, no me gus|ta_es|to!”', '¡Ven, mi|ra_es|to, pa|pá!', '¡Pre|gun|ta!', '¡A|ví|sa!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- peer-pressure-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "The Muffin Man" (traditional English nursery song, written down c. 1820).
+    // In G (D4 to B4). Five phrases: "Do you know the muffin man, / the muffin
+    // man, / the muffin man? / Do you know the muffin man / who lives on Drury
+    // Lane?" The opening "Oh" pickup is left out so each verse starts on the beat.
+    addTune('muffin-man', {
+      name: { en: 'The Muffin Man', es: 'The Muffin Man (canción tradicional inglesa)' },
+      bpm: 116, beatsPerBar: 4,
+      lines: [
+        { notes: [[62, 1.5], [67, 0.5], [67, 1], [69, 1], [71, 1.5], [67, 0.5], [67, 1]], chords: [['G', 4], ['G', 3]] }, // Do you know the muffin man,
+        { notes: [[66, 1], [69, 1.5], [69, 0.5], [66, 1]], chords: [['G', 1], ['D7', 3]] },                                // the muffin man,
+        { notes: [[62, 1], [67, 1.5], [67, 0.5], [67, 2]], chords: [['D7', 1], ['G', 4]] },                                // the muffin man?
+        { notes: [[62, 1.5], [67, 0.5], [67, 1], [69, 1], [71, 1.5], [67, 0.5], [67, 1]], chords: [['G', 4], ['G', 3]] }, // Do you know the muffin man
+        { notes: [[66, 1], [69, 1.5], [69, 0.5], [62, 1], [62, 1], [67, 4]], chords: [['G', 1], ['D7', 4], ['G', 4]] },   // who lives on Drury Lane?
+      ],
+      intro: [3, 4],
+      outro: [3, 4],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'peer-pressure-safety',
+      tune: 'muffin-man',
+      v: 1,
+      title: { en: 'No, Thank You!', es: '¡No, gracias!' },
+      hook: { en: 'Friends can ask. I can still say no. I make my own choice.', es: 'Mis amigos pueden pedirme algo. Yo puedo decir que no. Yo decido por mí.' },
+      verses: [
+        {
+          pics: ['pp-wall', null, null, 'pp-no-thanks', 'pp-choice'],
+          en: ['Friends say, “Climb up on the wall!”', '“Up on the wall!”', '“Up on the wall!”', '“No, thank you, I don’t want to!”', 'I can make my own choice.'],
+          es: ['Di|cen: “¡Sú|be|te_al mu|ro!”', '“¡Sú|be|te ya!”', '“¡Sú|be|te ya!”', '“No, gra|cias, no quie|ro, no.”', 'Yo de|ci|do por mí.'],
+        },
+        {
+          pics: ['pp-toy', null, null, 'pp-no-thanks', 'pp-choice'],
+          en: ['Friends say, “Let’s go grab that toy!”', '“Go grab that toy!”', '“Go grab that toy!”', '“No, thank you, I don’t want to!”', 'I can make my own choice.'],
+          es: ['Di|cen: “¡Quí|ta|se|lo ya!”', '“¡Quí|ta|se|lo!”', '“¡Quí|ta|se|lo!”', '“No, gra|cias, no quie|ro, no.”', 'Yo de|ci|do por mí.'],
+        },
+        {
+          pics: ['pp-once', null, null, 'pp-no-thanks', 'pp-choice'],
+          en: ['Friends say, “Come on, just this once!”', '“Just this one time!”', '“Come on, come on!”', '“No, thank you, I don’t want to!”', 'I can make my own choice.'],
+          es: ['Di|cen: “Só|lo u|na vez.”', '“¡Só|lo u|na!”', '“¡Va|mos, ven, ven!”', '“No, gra|cias, no quie|ro, no.”', 'Yo de|ci|do por mí.'],
+        },
+        {
+          pics: ['pp-real-friends', 'pp-not-today', 'pp-play', 'pp-no-thanks', 'hero-cheer'],
+          en: ['Real friends lis|ten when I say,', '“No, not to|day!”', '“Play some|thing else!”', '“No, thank you, I don’t want to!”', 'I can make my own choice.'],
+          es: ['Los a|mi|gos me_es|cu|chan:', '“Hoy no, gra|cias.”', '“¡O|tro jue|go!”', '“No, gra|cias, no quie|ro, no.”', 'Yo de|ci|do por mí.'],
+        },
+      ],
+    });
+  })();
+
+  // ---- plan-safety.js (ready)
+  (function(){
+    const addSong = (song) => add(song, true);
+    // "The Farmer in the Dell" (traditional, first printed 1883). In F major
+    // (F4 to D5). The 6/8 skip is written as dotted quarter + sixteenth
+    // (0.75 + 0.25) so it sits on the band's straight beat; the pickup notes are
+    // left out so every line starts on the beat. Sung through twice per verse:
+    // The farmer in the dell, / the farmer in the dell, / hi-ho, the derry-o, / the farmer in the dell.
+    addTune('farmer-dell', {
+      name: { en: 'The Farmer in the Dell', es: 'The Farmer in the Dell (canción tradicional)' },
+      bpm: 92, beatsPerBar: 4,
+      lines: [
+        { notes: [[65, 0.75], [65, 0.25], [65, 0.75], [65, 0.25], [65, 2]], chords: [['F', 4]] },
+        { notes: [[69, 0.75], [69, 0.25], [69, 0.75], [69, 0.25], [69, 2]], chords: [['F', 4]] },
+        { notes: [[72, 0.75], [74, 0.25], [72, 0.75], [69, 0.25], [65, 2]], chords: [['Bb', 1], ['F', 3]] },
+        { notes: [[69, 0.75], [69, 0.25], [67, 0.75], [67, 0.25], [65, 2]], chords: [['F', 1], ['C7', 1], ['F', 2]] },
+        { notes: [[65, 0.75], [65, 0.25], [65, 0.75], [65, 0.25], [65, 2]], chords: [['F', 4]] },
+        { notes: [[69, 0.75], [69, 0.25], [69, 0.75], [69, 0.25], [69, 2]], chords: [['F', 4]] },
+        { notes: [[72, 0.75], [74, 0.25], [72, 0.75], [69, 0.25], [65, 2]], chords: [['Bb', 1], ['F', 3]] },
+        { notes: [[69, 0.75], [69, 0.25], [67, 0.75], [67, 0.25], [65, 2]], chords: [['F', 1], ['C7', 1], ['F', 2]] },
+      ],
+      intro: [6, 7],
+      outro: [6, 7],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'plan-safety',
+      tune: 'farmer-dell',
+      v: 1,
+      title: { en: 'Ask Before I Go', es: 'Pido permiso' },
+      hook: { en: 'Wait! Ask your grown-up before you go anywhere.', es: '¡Espera! Pide permiso antes de ir a cualquier lugar.' },
+      verses: [
+        {
+          pics: ['plan-invite', null, 'plan-wait', 'plan-ask-dad', 'plan-ask', null, 'plan-wait', 'plan-ask'],
+          en: ['Come and play with me!', 'Come and play right now!', 'Wait! I have to ask:', '“Can I go? Please, please?”',
+            'Ask be|fore I go,', 'ask be|fore I go.', 'Wait! I need to ask!', 'Ask be|fore I go!'],
+          es: ['¡Ven, ju|gue|mos ya!', '¡Ven, ju|gue|mos ya!', 'Voy a pre|gun|tar:', '“¿Pue|do_ir, por fa|vor?”',
+            '¡Pi~|do per|mi+|so!', '¡Pi~|do per|mi+|so!', '¡Ten|go que+ pre|gun|tar!', '¡Pi~|do per|mi+|so!'],
+        },
+        {
+          pics: ['plan-where', null, 'plan-friend-house', 'plan-come-home', 'plan-ask', null, 'plan-wait', 'plan-ask'],
+          en: ['Tell where I will be,', 'tell where I will be:', 'At my friend’s house, Dad!', 'Then I’ll come back home.',
+            'Ask be|fore I go,', 'ask be|fore I go.', 'Wait! I need to ask!', 'Ask be|fore I go!'],
+          es: ['Di|go_a dón|de voy,', 'di|go_a dón|de voy:', '“A su ca|sa voy.', 'Lue|go vuel|vo, ¿sí?”',
+            '¡Pi~|do per|mi+|so!', '¡Pi~|do per|mi+|so!', '¡Ten|go que+ pre|gun|tar!', '¡Pi~|do per|mi+|so!'],
+        },
+        {
+          pics: ['plan-park', null, 'plan-call-home', null, 'plan-ask', null, 'plan-wait', 'plan-ask'],
+          en: ['“Let’s go to the park!”', '“Let’s go to the park!”', 'Can we call home first?', 'Can we call home first?',
+            'Ask be|fore I go,', 'ask be|fore I go.', 'Wait! I need to ask!', 'Ask be|fore I go!'],
+          es: ['“¡Va|mos~ al par+|que!”', '“¡Va|mos~ al par+|que!”', 'Ten|go que lla|mar', 'a mi ca|sa, ¿sí?',
+            '¡Pi~|do per|mi+|so!', '¡Pi~|do per|mi+|so!', '¡Ten|go que+ pre|gun|tar!', '¡Pi~|do per|mi+|so!'],
+        },
+        {
+          pics: ['plan-come-home', null, 'plan-im-home', null, 'plan-ask', null, 'plan-wait', 'plan-ask'],
+          en: ['When I get back home,', 'when I get back home,', '“Hi, Mom! I am home!”', '“Hi, Dad! I am home!”',
+            'Ask be|fore I go,', 'ask be|fore I go.', 'Wait! I need to ask!', 'Ask be|fore I go!'],
+          es: ['A mi ca|sa voy,', 'a mi ca|sa voy.', '“¡Ya lle|gué, ma|má!”', '“¡Ya lle|gué, pa|pá!”',
+            '¡Pi~|do per|mi+|so!', '¡Pi~|do per|mi+|so!', '¡Ten|go que+ pre|gun|tar!', '¡Pi~|do per|mi+|so!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- privacy-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Here We Go Round the Mulberry Bush" (traditional; printed in the 1800s).
+    // In F major (C4 to C5). The 6/8 lilt is written on the band's straight
+    // beat: three eighths -> 0.5 + 0.25 + 0.25, quarter + eighth -> 0.75 + 0.25.
+    // Sung through twice per verse:
+    // Here we go round the mulberry bush, (the) / mulberry bush, the mulberry bush,
+    // Here we go round the mulberry bush, (so) / early in the morning.
+    addTune('mulberry-bush', {
+      name: { en: 'Here We Go Round the Mulberry Bush', es: 'Here We Go Round the Mulberry Bush (canción tradicional)' },
+      bpm: 92, beatsPerBar: 4,
+      lines: [
+        { notes: [[65, 0.5], [65, 0.25], [65, 0.25], [65, 0.75], [69, 0.25], [72, 0.5], [72, 0.25], [69, 0.25], [65, 0.75], [65, 0.25]], chords: [['F', 4]] },
+        { notes: [[67, 0.5], [67, 0.25], [64, 0.25], [60, 0.75], [60, 0.25], [69, 0.5], [69, 0.25], [67, 0.25], [65, 1]], chords: [['C7', 2], ['F', 2]] },
+        { notes: [[65, 0.5], [65, 0.25], [65, 0.25], [65, 0.75], [69, 0.25], [72, 0.5], [72, 0.25], [69, 0.25], [65, 0.75], [65, 0.25]], chords: [['F', 4]] },
+        { notes: [[67, 0.5], [67, 0.25], [67, 0.25], [60, 0.75], [64, 0.25], [65, 1], [65, 1]], chords: [['C7', 2], ['F', 2]] },
+        { notes: [[65, 0.5], [65, 0.25], [65, 0.25], [65, 0.75], [69, 0.25], [72, 0.5], [72, 0.25], [69, 0.25], [65, 0.75], [65, 0.25]], chords: [['F', 4]] },
+        { notes: [[67, 0.5], [67, 0.25], [64, 0.25], [60, 0.75], [60, 0.25], [69, 0.5], [69, 0.25], [67, 0.25], [65, 1]], chords: [['C7', 2], ['F', 2]] },
+        { notes: [[65, 0.5], [65, 0.25], [65, 0.25], [65, 0.75], [69, 0.25], [72, 0.5], [72, 0.25], [69, 0.25], [65, 0.75], [65, 0.25]], chords: [['F', 4]] },
+        { notes: [[67, 0.5], [67, 0.25], [67, 0.25], [60, 0.75], [64, 0.25], [65, 1], [65, 1]], chords: [['C7', 2], ['F', 2]] },
+      ],
+      intro: [6, 7],
+      outro: [6, 7],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'privacy-safety',
+      tune: 'mulberry-bush',
+      v: 1,
+      title: { en: 'Knock and Wait', es: 'Toco y espero' },
+      hook: { en: 'Knock and wait. Private means just for me. My body belongs to me.', es: 'Toca y espera. Lo privado es solo para mí. Mi cuerpo es mío.' },
+      verses: [
+        {
+          pics: ['priv-knock', 'priv-wait', 'priv-knock', 'priv-may-i', 'priv-just-me', null, null, 'priv-my-body'],
+          en: ['This is the way we knock~ and wait,~', 'knock~ and wait, we knock~ and wait.', 'This is the way we knock~ and wait,~', '“Knock,~ knock! May I come in?”',
+            'Pri|vate is pri|vate, just~ for me,~', 'just~ for me, it’s just~ for me.', 'Pri|vate is pri|vate, just~ for me,~', 'Yes,~ my bod|y is mine!'],
+          es: ['¡Toc, toc! Yo to|co~ y es|pe|ro,', 'to|co_y es|pe|ro, to|co_y es|pe+|ro.', '¡Toc, toc! Yo to|co~ y es|pe|ro.', '“¡Toc,~ toc! ¿Pue|do pa|sar?”',
+            'Mi cuer|po_es mí|o, sí, sí, es mí|o,', 'sí, sí, es mí|o, sí, sí, es mí+|o.', 'Mi cuer|po_es mí|o, sí, sí, es mí|o.', '¡Sí,~ mi cuer|po_es mí|o!'],
+        },
+        {
+          pics: ['priv-close-door', null, null, 'priv-changing', 'priv-just-me', null, null, 'priv-my-body'],
+          en: ['This is the way we close~ the door,~', 'close~ the door, we close~ the door.', 'This is the way we close~ the door,~', '“Please~ wait! I am chang|ing!”',
+            'Pri|vate is pri|vate, just~ for me,~', 'just~ for me, it’s just~ for me.', 'Pri|vate is pri|vate, just~ for me,~', 'Yes,~ my bod|y is mine!'],
+          es: ['Cie|rro la puer|ta~ y me cam|bio,', 'cie|rro la puer|ta, cie|rro la puer+|ta.', 'Cie|rro la puer|ta~ y me cam|bio.', '“¡Es|pe~|ra, por fa|vor!”',
+            'Mi cuer|po_es mí|o, sí, sí, es mí|o,', 'sí, sí, es mí|o, sí, sí, es mí+|o.', 'Mi cuer|po_es mí|o, sí, sí, es mí|o.', '¡Sí,~ mi cuer|po_es mí|o!'],
+        },
+        {
+          pics: ['priv-ask-friend', null, null, 'priv-picture', 'priv-just-me', null, null, 'priv-my-body'],
+          en: ['This is the way we ask~ a friend,~', 'ask~ a friend, we ask~ a friend.', 'This is the way we ask~ a friend,~', '“Can~ I take your pic|ture?”',
+            'Pri|vate is pri|vate, just~ for me,~', 'just~ for me, it’s just~ for me.', 'Pri|vate is pri|vate, just~ for me,~', 'Yes,~ my bod|y is mine!'],
+          es: ['Pi|do per|mi|so~ a mi_a|mi|go,', 'pi|do per|mi|so, pi|do per|mi+|so.', 'Pi|do per|mi|so~ a mi_a|mi|go:', '“¿Te~ to|mo_u|na fo|to?”',
+            'Mi cuer|po_es mí|o, sí, sí, es mí|o,', 'sí, sí, es mí|o, sí, sí, es mí+|o.', 'Mi cuer|po_es mí|o, sí, sí, es mí|o.', '¡Sí,~ mi cuer|po_es mí|o!'],
+        },
+        {
+          pics: ['priv-cover-up', null, null, 'priv-private-parts', 'priv-just-me', null, null, 'priv-my-body'],
+          en: ['This is the way we cov~|er up,~', 'cov~|er up, we cov~|er up.', 'This is the way we cov~|er up:~', 'Pri~|vate parts stay cov|ered.',
+            'Pri|vate is pri|vate, just~ for me,~', 'just~ for me, it’s just~ for me.', 'Pri|vate is pri|vate, just~ for me,~', 'Yes,~ my bod|y is mine!'],
+          es: ['Cu|bro mi cuer|po~ con la ro|pa,', 'cu|bro mi cuer|po, cu|bro mi cuer+|po.', 'Cu|bro mi cuer|po~ con la ro|pa:', 'Mis~ par|tes pri|va|das.',
+            'Mi cuer|po_es mí|o, sí, sí, es mí|o,', 'sí, sí, es mí|o, sí, sí, es mí+|o.', 'Mi cuer|po_es mí|o, sí, sí, es mí|o.', '¡Sí,~ mi cuer|po_es mí|o!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- rainyweather-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // Tune: "Row, Row, Row Your Boat" (defined in tools/songs/lessons/street-safety.js).
+    addSong({
+      id: 'rainyweather-safety',
+      tune: 'row-boat',
+      v: 1,
+      title: { en: 'When Thunder Roars, Go Indoors!', es: '¡Si hay truenos, adentro!' },
+      hook: {
+        en: 'Hear thunder? Go indoors right away. Not under a tree. Slow feet on wet ground.',
+        es: '¿Oyes truenos? Ve adentro enseguida. Debajo de un árbol no. Despacito en el piso mojado.',
+      },
+      verses: [
+        {
+          pics: ['rain-thunder', null, 'rain-clouds', 'rain-stop-play', 'rain-go-in', null, 'rain-no-tree', 'rain-inside'],
+          en: ['Rum|ble, rum|ble, boom!', 'Thun|der in the sky!', 'Dark~ clouds, big~ clouds, rum|ble and boom!~~', 'Stop my game and go!',
+            'Boom! When thun|der roars,', 'go in|doors right now!', 'Not un|der trees,~~ not un|der trees!~~', 'Safe in|side I stay.'],
+          es: ['¡Bum, bum! ¡Ca|ta|plum!', 'True|na_en el cie|lo.', 'Nu~|bes ne~|gras, nu~|bes gran~|des.', 'De|jo de ju|gar.',
+            '¡Bum, bum! Si_hay true|nos,', '¡va|mos a|den|tro!', '¡Ár~|bol, no!~~ ¡Ár~|bol, no!~~', 'A|den|tro_es|toy bien.'],
+        },
+        {
+          pics: ['rain-rain', 'rain-tree', 'rain-friend-tree', 'rain-not-tree', 'rain-go-in', null, 'rain-no-tree', 'rain-inside'],
+          en: ['Splish! Splash! Here comes rain!', 'There’s a big, tall tree.', 'Friend~ says, “Let’s hide~ un|der the tree!”~~', '“Not un|der a tree!”',
+            'Boom! When thun|der roars,', 'go in|doors right now!', 'Not un|der trees,~~ not un|der trees!~~', 'Safe in|side I stay.'],
+          es: ['¡Plic, ploc! ¡Llue|ve ya!', 'Hay_un ár|bol al|to.', 'Di|ce mi_a|mi|go: “¡Va|mos ba|jo_el ár|bol!”~', '“¡Ba|jo_un ár|bol no!”',
+            '¡Bum, bum! Si_hay true|nos,', '¡va|mos a|den|tro!', '¡Ár~|bol, no!~~ ¡Ár~|bol, no!~~', 'A|den|tro_es|toy bien.'],
+        },
+        {
+          pics: ['rain-puddles', null, 'rain-slow-feet', null, 'rain-go-in', null, 'rain-no-tree', 'rain-inside'],
+          en: ['Drip, drop! Pud|dles here!', 'Side|walk’s wet and slick.', 'Slow~ feet, slow~ feet, slip|pe|ry ground.~~', '“Slow feet. It’s slip|pery.”',
+            'Boom! When thun|der roars,', 'go in|doors right now!', 'Not un|der trees,~~ not un|der trees!~~', 'Safe in|side I stay.'],
+          es: ['¡Plic, ploc! ¡Char|cos hay!', 'Pi|so mo|ja|do.', 'Des|pa|ci|to, des|pa|ci|to, sin co|rrer.~', '“Es|tá res|ba|lo+|so.”',
+            '¡Bum, bum! Si_hay true|nos,', '¡va|mos a|den|tro!', '¡Ár~|bol, no!~~ ¡Ár~|bol, no!~~', 'A|den|tro_es|toy bien.'],
+        },
+      ],
+    });
+  })();
+
+  // ---- reporting-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // Tune: "London Bridge Is Falling Down" (defined in tools/songs/lessons/emergency-safety.js).
+    addSong({
+      id: 'reporting-safety',
+      tune: 'london-bridge',
+      v: 1,
+      title: { en: 'Tell a Grown-Up!', es: '¡Voy a avisar!' },
+      hook: {
+        en: 'Someone is hurt, or might get hurt? That’s telling: tell a grown-up! Small stuff? Ask nicely first.',
+        es: '¿Alguien se lastimó o se puede lastimar? ¡Eso es contar: avisa a un adulto! ¿Algo pequeño? Primero pide bien.',
+      },
+      verses: [
+        {
+          pics: ['report-fall', 'report-hurt', 'report-help', 'report-tell'],
+          en: ['Friend fell off the slide and cried,', 'some|one’s hurt, some|one’s hurt!', 'Quick, I say, “Help! Some|one’s hurt!”', 'Tell a grown|-up!'],
+          es: ['Se ca|yó del to|bo|gán,', '¡ay, ay, ay! ¡Ay, ay, ay!', '“¡A|yu|da! ¡Se las|ti|mó!”', '¡Voy a_a|vi|sar!'],
+        },
+        {
+          pics: ['report-rail', null, 'report-might', 'report-tell'],
+          en: ['Climb|ing on the rail up high,', 'way up high, way up high!', '“Some|one might get hurt!” I say.', 'Tell a grown|-up!'],
+          es: ['Tre|pa_en la ba|ran|da, ¡ay!', '¡qué al|to, qué al|to!', '“¡Al|guien se pue|de las|ti+|mar!”', '¡Voy a_a|vi|sar!'],
+        },
+        {
+          pics: ['report-swing', 'report-wait', 'report-my-turn', null],
+          en: ['Some|one’s had the swing so long.', 'Wait, wait, wait. Wait, wait, wait.', '“Can I have my turn now, please?”', 'Ask them nice|ly!'],
+          es: ['No me pres|ta_el co|lum|pio.', 'Es|pe|ro, es|pe|ro.', '“¿Ya me to|ca_a mí, por fa+|vor?”', '¡Lo pi|do bien!'],
+        },
+        {
+          pics: ['report-wont-share', null, 'report-take-turns', 'report-tell'],
+          en: ['Asked two times, they still won’t share,', 'still won’t share, still won’t share.', '“Can you help us take turns, please?”', 'Tell a grown|-up!'],
+          es: ['Dos ve|ces ya le pe|dí,', '¡y no me lo pres|ta!', '“¿Nos a|yu|da_a to|mar tur+|nos?”', '¡Voy a_a|vi|sar!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- rights-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'rights-safety',
+      tune: 'mulberry-bush',
+      v: 1,
+      title: { en: 'My Voice Is Heard', es: 'Mi voz se escucha' },
+      hook: { en: 'Every kid has the right to be safe, respected and heard. Speak up!', es: 'Todos los niños tienen derecho a estar seguros, a que los respeten y los escuchen. ¡Habla!' },
+      verses: [
+        {
+          pics: ['rights-talk-over', 'rights-not-done', 'rights-talk-over', 'rights-can-finish', 'rights-speak-up', 'rights-heard', null, 'rights-every-kid'],
+          en: ['Some|one is talk|ing o|ver~ me,~', 'Wait,~ wait, I’m not fin~|ished yet.', 'Some|one is talk|ing o|ver~ me,~', '“Can~ I fin|ish, please?”~',
+            'Speak up, speak up, my voice~ is heard,~', 'voice~ is heard, my voice~ is heard.', 'Speak up, speak up, my voice~ is heard,~', 'Ev~|ery kid has rights!~'],
+          es: ['Yo_es|toy ha|blan|do~ y no_es|cu|chan,', '¡no ter|mi|né, no, no ter|mi|né!', 'Yo_es|toy ha|blan|do~ y no_es|cu|chan:', '“¿Pue|do~ ter|mi|nar?”~',
+            'Mi voz se_es|cu|cha, mi voz se_es|cu|cha,', '¡ten|go de|re|chos, ten|go de|re+|chos!', 'Mi voz se_es|cu|cha, mi voz se_es|cu|cha.', '¡Ten|go de|re~|chos, sí!'],
+        },
+        {
+          pics: ['rights-hand-up', null, null, 'rights-say-something', 'rights-speak-up', 'rights-heard', null, 'rights-every-kid'],
+          en: ['Hand up, up high, I want~ to speak,~', 'want~ to speak, I want~ to speak.', 'Hand up, up high, I want~ to speak:~', '“I want to say~ some|thing!”',
+            'Speak up, speak up, my voice~ is heard,~', 'voice~ is heard, my voice~ is heard.', 'Speak up, speak up, my voice~ is heard,~', 'Ev~|ery kid has rights!~'],
+          es: ['Al|zo la ma|no, quie|ro ha|blar,~', 'quie|ro ha|blar, yo quie|ro ha|blar.', 'Al|zo la ma|no, quie|ro ha|blar:~', '“Quie|ro de|cir~ al|go.”',
+            'Mi voz se_es|cu|cha, mi voz se_es|cu|cha,', '¡ten|go de|re|chos, ten|go de|re+|chos!', 'Mi voz se_es|cu|cha, mi voz se_es|cu|cha.', '¡Ten|go de|re~|chos, sí!'],
+        },
+        {
+          pics: ['rights-swings', null, null, 'rights-my-turn', 'rights-speak-up', 'rights-heard', null, 'rights-every-kid'],
+          en: ['Ev|ery kid gets a turn~ but me,~', 'turn~ but me, a turn~ but me.', 'Ev|ery kid gets a turn~ but me,~', '“Can~ I have a turn?”~',
+            'Speak up, speak up, my voice~ is heard,~', 'voice~ is heard, my voice~ is heard.', 'Speak up, speak up, my voice~ is heard,~', 'Ev~|ery kid has rights!~'],
+          es: ['Tie|nen su tur|no~ y yo no,~', '¡yo no! ¡Yo no! Me to|ca_a mí.~', 'Tie|nen su tur|no~ y yo no.~', '“¿Pue|do te|ner un tur|no?”',
+            'Mi voz se_es|cu|cha, mi voz se_es|cu|cha,', '¡ten|go de|re|chos, ten|go de|re+|chos!', 'Mi voz se_es|cu|cha, mi voz se_es|cu|cha.', '¡Ten|go de|re~|chos, sí!'],
+        },
+        {
+          pics: ['rights-hug', 'rights-not-okay', 'rights-hug', 'rights-dont-like', 'rights-speak-up', 'rights-heard', null, 'rights-every-kid'],
+          en: ['Hugs when I did|n’t say~ o|kay,~', 'Not~ o|kay, it’s not~ o|kay!', 'Hugs when I did|n’t say~ o|kay,~', '“I~ don’t like that, no!”~',
+            'Speak up, speak up, my voice~ is heard,~', 'voice~ is heard, my voice~ is heard.', 'Speak up, speak up, my voice~ is heard,~', 'Ev~|ery kid has rights!~'],
+          es: ['Me dan a|bra|zos sin pre|gun|tar,~', 'sin pre|gun|tar, no, sin pre|gun|tar.', 'Me dan a|bra|zos sin pre|gun|tar.~', '“¡No,~ no, no me gus|ta!”',
+            'Mi voz se_es|cu|cha, mi voz se_es|cu|cha,', '¡ten|go de|re|chos, ten|go de|re+|chos!', 'Mi voz se_es|cu|cha, mi voz se_es|cu|cha.', '¡Ten|go de|re~|chos, sí!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- safehelper-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Oh My Darling, Clementine" (Percy Montrose, 1884). In F, 3/4 (C4 to C5).
+    // The melody is sung twice a verse: the first time tells the situation, the
+    // second time is the refrain. The "Oh my" / "You are" pickups are left out so
+    // each half starts on the beat ("DAR-ling, oh my DAR-ling...").
+    addTune('clementine', {
+      name: { en: 'Oh My Darling, Clementine', es: 'Clementina (Oh My Darling, Clementine)' },
+      bpm: 120, beatsPerBar: 3,
+      lines: [
+        { notes: [[65, 1.5], [60, 0.5], [69, 0.5], [69, 0.5], [69, 1.5], [65, 0.5]], chords: [['F', 3], ['F', 2]] },                    // (Oh my) darling, oh my darling,
+        { notes: [[65, 0.5], [69, 0.5], [72, 1.5], [72, 0.5], [70, 0.5], [69, 0.5], [67, 3]], chords: [['F', 4], ['C7', 3]] },          // oh my darling Clementine,
+        { notes: [[70, 1.5], [70, 0.5], [69, 0.5], [67, 0.5], [69, 1.5], [65, 0.5]], chords: [['C7', 3], ['F', 2]] },                   // (you are) lost and gone forever,
+        { notes: [[65, 0.5], [69, 0.5], [67, 1.5], [60, 0.5], [64, 0.5], [67, 0.5], [65, 3]], chords: [['F', 1], ['C7', 3], ['F', 3]] }, // dreadful sorry Clementine.
+        { notes: [[65, 1.5], [60, 0.5], [69, 0.5], [69, 0.5], [69, 1.5], [65, 0.5]], chords: [['F', 3], ['F', 2]] },
+        { notes: [[65, 0.5], [69, 0.5], [72, 1.5], [72, 0.5], [70, 0.5], [69, 0.5], [67, 3]], chords: [['F', 4], ['C7', 3]] },
+        { notes: [[70, 1.5], [70, 0.5], [69, 0.5], [67, 0.5], [69, 1.5], [65, 0.5]], chords: [['C7', 3], ['F', 2]] },
+        { notes: [[65, 0.5], [69, 0.5], [67, 1.5], [60, 0.5], [64, 0.5], [67, 0.5], [65, 3]], chords: [['F', 1], ['C7', 3], ['F', 3]] },
+      ],
+      intro: [6, 7],
+      outro: [6, 7],
+      gapBeats: 3,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'safehelper-safety',
+      tune: 'clementine',
+      v: 1,
+      title: { en: 'Find a Safe Helper', es: 'Busco un ayudante' },
+      hook: { en: 'Lost? Stop and look for a helper with a name tag, a uniform or a badge.', es: '¿Te perdiste? Detente y busca a alguien con gafete, uniforme o placa.' },
+      verses: [
+        {
+          pics: ['help-lost', null, 'help-look', 'help-who', 'help-helper', 'help-tags', 'help-walk-up', 'help-excuse-me'],
+          en: ['Look|ing, I am look|ing,', 'I can’t find my mom or dad.', 'Stop, then look for help|ers,', 'who can help me? Who is safe?',
+            'Help|er, find a help|er', 'with a name tag or a badge.', 'Walk right up and tell them,', '“Hi! Ex|cuse me, I need help!”'],
+          es: ['Bus|co, bus|co, ¿dón|de?', '“No_en|cuen|tro_a mi fa|mi|lia.”', 'Pa|ro, bus|co_a|yu|da,', '¿y quién me pue|de_a|yu|dar?',
+            'Bus|co_un a|yu|dan|te', 'que tra|ba|je por a|quí,', 'lle|go y le di|go:', '“¡A|yú|de|me, por fa|vor!”'],
+        },
+        {
+          pics: ['help-store', null, 'help-name-tag', 'help-call', 'help-helper', 'help-tags', 'help-walk-up', 'help-excuse-me'],
+          en: ['Store work|ers can help me,', 'look for one who works right here.', 'See the name tag? That one!', '“Can you call my mom or dad?”',
+            'Help|er, find a help|er', 'with a name tag or a badge.', 'Walk right up and tell them,', '“Hi! Ex|cuse me, I need help!”'],
+          es: ['Gen|te de la tien|da', 'lle|van su ga|fe|te, ¡sí!', '¡Bus|co_un ga|fe~|te!', '“¿Pue|de lla|mar a ma|má?”',
+            'Bus|co_un a|yu|dan|te', 'que tra|ba|je por a|quí,', 'lle|go y le di|go:', '“¡A|yú|de|me, por fa|vor!”'],
+        },
+        {
+          pics: ['help-officer', null, 'help-officer-talk', null, 'help-helper', 'help-tags', 'help-walk-up', 'hero-cheer'],
+          en: ['Of|fi|cers can help me,', 'with a u|ni|form and badge.', '“Of|fi|cer, I need help!”', 'Then I tell them who I am.',
+            'Help|er, find a help|er', 'with a name tag or a badge.', 'Walk right up and tell them,', '“Hi! Ex|cuse me, I need help!”'],
+          es: ['Un_o|fi|cial a|yu|da', 'con u|ni|for|me_y pla|ca.', '“¡O|fi|cial, a|yu|da!”', 'Y le di|go mi nom|bre.',
+            'Bus|co_un a|yu|dan|te', 'que tra|ba|je por a|quí,', 'lle|go y le di|go:', '“¡A|yú|de|me, por fa|vor!”'],
+        },
+      ],
+    });
+  })();
+
+  // ---- secrets-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // Tune: "Frère Jacques" (defined in js/song-tunes.js).
+    addSong({
+      id: 'secrets-safety',
+      tune: 'frere-jacques',
+      v: 1,
+      title: { en: 'Fun Surprise or Yucky Secret?', es: '¿Sorpresa o secreto feo?' },
+      hook: {
+        en: 'A fun surprise is OK to keep for a little while. A yucky secret? Tell a grown-up!',
+        es: 'Una sorpresa divertida se guarda un ratito. ¿Un secreto feo? ¡Cuéntaselo a un adulto!',
+      },
+      verses: [
+        {
+          pics: ['secret-present', null, 'secret-for-mom', null, 'secret-surprise', null, 'secret-soon', null],
+          en: ['Here’s a pres|ent,', 'here’s a pres|ent,', 'just for Mom,', 'just for Mom!',
+            '“That’s a fun sur|prise!” Yay!', '“That’s a fun sur|prise!” Yay!', 'Soon she’ll know!', 'Soon she’ll know!'],
+          es: ['Un re|ga|lo,', 'un re|ga|lo,', '¡sor|pre|sa!', '¡sor|pre|sa!',
+            '“¡Qué sor|pre|sa! ¡Qué bien!”', '“¡Qué sor|pre|sa! ¡Qué bien!”', '¡Fal+|ta po|qui+|to!', '¡Fal+|ta po|qui+|to!'],
+        },
+        {
+          pics: ['secret-dont-tell', null, 'secret-yucky', null, 'secret-no-yucky', null, 'secret-will-tell', null],
+          en: ['“Don’t tell your mom,”', '“don’t tell your mom!”', 'Yuck|y, yuck!', 'Tum|my hurts!',
+            '“No! No yuck|y se|crets!”', '“No! No yuck|y se|crets!”', 'I will tell!', 'I will tell!'],
+          es: ['“No le di|gas', 'a tu ma|má.”', '¡Qué fe|o!', '¡Qué mie|do!',
+            '“¡No! ¡Se|cre|tos fe+|os no!”', '“¡No! ¡Se|cre|tos fe+|os no!”', '¡Lo cuen|to!', '¡Lo cuen|to!'],
+        },
+        {
+          pics: ['secret-see-mom', null, 'secret-say', null, 'secret-tell-mom', null, 'secret-will-tell', null],
+          en: ['Here’s my grown|-up,', 'here’s my grown|-up.', 'I can say,', 'I can say:',
+            '“I have a yuck|y se+|cret.”', '“I have a yuck|y se+|cret.”', 'I will tell!', 'I will tell!'],
+          es: ['Ve|o_a ma|má,', 've|o_a ma|má,', 'le di|go,', 'le di|go:',
+            '“Ten|go_un se|cre|to fe+|o.”', '“Ten|go_un se|cre|to fe+|o.”', '¡Lo cuen|to!', '¡Lo cuen|to!'],
+        },
+        {
+          pics: ['secret-keep', null, 'secret-ask', null, 'secret-is-surprise', null, 'secret-fun-wait', 'secret-will-tell'],
+          en: ['“Keep a se|cret?”', '“Keep a se|cret?”', 'First I ask,', 'first I ask:',
+            '“Is it a sur|prise?”~', '“Is it a sur|prise?”~', 'Fun? I’ll wait.', 'Yuck|y? Tell!'],
+          es: ['“¿Un se|cre|to?', '¿un se|cre|to?”', 'Pre|gun|to,', 'pre|gun|to:',
+            '“¿Es u|na sor|pre|sa?”', '“¿Es u|na sor|pre|sa?”', '¿Sor+|pre|sa? ¡Bien!', '¿Fe+|o? ¡Lo cuen+|to!'],
+        },
+      ],
+    });
+  })();
+
+  // ---- seizure-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'seizure-safety',
+      tune: 'clementine',
+      v: 1,
+      bpm: 112,
+      title: { en: 'Stay Calm and Help', es: 'Calma y ayuda' },
+      hook: { en: 'Stay calm, get a grown-up, move hard things away, nothing in their mouth, and time it.', es: 'Calma, busca a un adulto, quita lo duro, nada en la boca, y mide cuánto dura.' },
+      verses: [
+        {
+          pics: ['seiz-fall', 'seiz-call', 'seiz-dont-hold', 'seiz-stay', 'seiz-calm', 'seiz-move', 'seiz-mouth', 'seiz-timer'],
+          en: ['Down goes my friend, shak|ing.', '“Come quick, please! My friend needs help!”', '“Stop! Don’t hold them down, no!”', 'Get a grown|-up! I’ll stay here.',
+            'Stay calm, get a grown|-up,', 'move the hard things far a|way,', 'noth|ing in their mouth, no,', 'and I time how long it lasts.'],
+          es: ['Se ca|yó tem|blan|do.', '“¡Ven|gan rá|pi|do,_a|yu|da!”', '“¡No, no lo su|je|tes!”', '“¡Ve por un a|dul|to, ya!”',
+            'Cal|ma, bus|co_a|yu|da,', 'mue|vo lo du|ro de_a|llí,', '¡no, na|da_en su bo|ca!', 'yo mi|do cuán|to du|ra.'],
+        },
+        {
+          pics: ['seiz-move', null, 'seiz-pillow', 'seiz-stay', 'seiz-calm', 'seiz-move', 'seiz-mouth', 'seiz-timer'],
+          en: ['Move the chairs and ta|bles.', '“I can help move things a|way!”', 'Some|thing soft for their head,', 'and I stay right next to them.',
+            'Stay calm, get a grown|-up,', 'move the hard things far a|way,', 'noth|ing in their mouth, no,', 'and I time how long it lasts.'],
+          es: ['Mue|vo si|llas, me|sas,', '“¡Yo_a|yu|do_a mo|ver|las, sí!”', 'u|na_al|mo|ha|di|ta', 'y me que|do_a su la|do.',
+            'Cal|ma, bus|co_a|yu|da,', 'mue|vo lo du|ro de_a|llí,', '¡no, na|da_en su bo|ca!', 'yo mi|do cuán|to du|ra.'],
+        },
+        {
+          pics: ['seiz-rest', null, 'seiz-safe', null, 'seiz-calm', 'seiz-move', 'seiz-mouth', 'seiz-timer'],
+          en: ['Af|ter, when it’s o|ver,', 'my friend’s tired and needs to rest.', '“You’re safe. You can rest now.”', '“I’ll stay with you while you rest.”',
+            'Stay calm, get a grown|-up,', 'move the hard things far a|way,', 'noth|ing in their mouth, no,', 'and I time how long it lasts.'],
+          es: ['Cuan|do ya ter|mi|na,', 'ne|ce|si|ta des|can|sar.', '“Es|tás a sal|vo, sí,', 'pue|des des|can|sar a|quí.”',
+            'Cal|ma, bus|co_a|yu|da,', 'mue|vo lo du|ro de_a|llí,', '¡no, na|da_en su bo|ca!', 'yo mi|do cuán|to du|ra.'],
+        },
+      ],
+    });
+  })();
+
+  // ---- selfadvocacy-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // Tune: "Twinkle, Twinkle, Little Star" (defined in tools/songs/lessons/lost-safety.js).
+    addSong({
+      id: 'selfadvocacy-safety',
+      tune: 'twinkle',
+      v: 1,
+      title: { en: 'I Can Use My Words', es: 'Uso mis palabras' },
+      hook: {
+        en: 'Say what you need: “It’s too loud.” “I need a break.” “I don’t understand.” “Please stop.”',
+        es: 'Di lo que necesitas: “Hay mucho ruido.” “Necesito un descanso.” “No entiendo.” “Para, por favor.”',
+      },
+      verses: [
+        {
+          pics: ['voice-loud-class', null, 'voice-too-loud', 'voice-break', 'voice-words', null],
+          en: ['Class is loud and much too bright.', 'Ev|ery|thing is too much now.', '“It’s~ too~ loud!”~~', '“I~ need~ a break.”~',
+            'I can use my words to say', 'what I need and how I feel.'],
+          es: ['Mu|cha luz, mu|cho rui|do.', 'To|do_es de|ma|sia|do ya.', '“Hay~ mu|cho rui|do.”~', '“Ne|ce|si|to_un des|can|so.”',
+            'U|so mis pa|la|bras, sí,', 'di|go lo que sien|to yo.'],
+        },
+        {
+          pics: ['voice-teacher', 'voice-confused', 'voice-dont-understand', 'voice-help', 'voice-words', null],
+          en: ['Teach|er says a lot of words,', 'but I don’t know what to do.', '“I~ don’t~ un|der|stand.”', '“Can you help me? Can you help?”',
+            'I can use my words to say', 'what I need and how I feel.'],
+          es: ['Ha|bla_y ha|bla la maes|tra,', 'y no sé qué de|bo_ha|cer.', '“No~ en|tien|do.”~~', '“¿Me a|yu|da, por fa|vor?”',
+            'U|so mis pa|la|bras, sí,', 'di|go lo que sien|to yo.'],
+        },
+        {
+          pics: ['voice-poke', null, 'voice-stop', null, 'voice-words', null],
+          en: ['A kid pokes my arm a|gain.', 'I don’t like it. I can say:', '“Please~ stop. I don’t like that.”', '“Please~ stop. I don’t like that.”',
+            'I can use my words to say', 'what I need and how I feel.'],
+          es: ['Me pi|can el bra|zo, ¡ay!', 'Yo le di|go con mi voz:', '“Por fa|vor, pa|ra.~ ¡No!”', '“Pa|ra ya. No me gus|ta.”',
+            'U|so mis pa|la|bras, sí,', 'di|go lo que sien|to yo.'],
+        },
+      ],
+    });
+  })();
+
+  // ---- selfregulation-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'selfregulation-safety',
+      tune: 'los-pollitos',
+      v: 1,
+      bpm: 96,
+      title: { en: 'I Can Find My Calm', es: 'Encuentro mi calma' },
+      hook: { en: 'Notice the big feeling, then breathe in slowly and out slowly.', es: 'Nota el sentimiento grande y luego toma aire despacio y suéltalo despacio.' },
+      verses: [
+        {
+          pics: ['calm-big-feeling', 'calm-hot', 'calm-squeeze', 'calm-stop', 'calm-in', 'calm-out', 'calm-find', 'calm-better'],
+          en: ['I have a big feel|ing!', 'My face feels hot and red,', 'my hands are squeez|ing tight.', 'I stop. I take a breath.',
+            'Breathe in, slow|ly, slow|ly,', 'breathe out, slow|ly, slow|ly.', 'I am find|ing my calm.', '“Ahh, I feel bet|ter now.”'],
+          es: ['Sien|to_al|go muy gran|de,', 'mi ca|ra_ar|de, ar|de,', 'mis ma|nos a|prie|tan,', 'pa|ro y res|pi|ro.',
+            'To|mo_ai|re des|pa|cio,', 'lo suel|to des|pa|cio,', 'en|cuen|tro mi cal|ma.', '“Ya me sien|to me|jor.”'],
+        },
+        {
+          pics: ['calm-loud', 'calm-ask-quiet', null, 'calm-spot', 'calm-in', 'calm-out', 'calm-find', 'calm-better'],
+          en: ['It’s so loud, so loud here!', '“Can I have some qui|et?', 'To the qui|et spot, please?”', 'There I sit and I breathe.',
+            'Breathe in, slow|ly, slow|ly,', 'breathe out, slow|ly, slow|ly.', 'I am find|ing my calm.', '“Ahh, I feel bet|ter now.”'],
+          es: ['¡Hay mu|cho rui|do_a|quí!', '“¿Pue|do ir al rin|cón,', 'al rin|cón tran|qui|lo?”', 'Me sien|to, res|pi|ro.',
+            'To|mo_ai|re des|pa|cio,', 'lo suel|to des|pa|cio,', 'en|cuen|tro mi cal|ma.', '“Ya me sien|to me|jor.”'],
+        },
+        {
+          pics: ['calm-hard', 'calm-ask-help', null, 'calm-together', 'calm-in', 'calm-out', 'calm-find', 'hero-cheer'],
+          en: ['Some|times it is too hard.', 'I can ask for some help:', '“Can you help me calm down?”', 'Then we breathe to|geth|er.',
+            'Breathe in, slow|ly, slow|ly,', 'breathe out, slow|ly, slow|ly.', 'I am find|ing my calm.', '“Ahh, I feel bet|ter now.”'],
+          es: ['Si es muy di|fí|cil,', 'pi|do que me_a|yu|den:', '“¿Me_a|yu|das, por fa|vor?”', 'Res|pi|ra|mos jun|tos.',
+            'To|mo_ai|re des|pa|cio,', 'lo suel|to des|pa|cio,', 'en|cuen|tro mi cal|ma.', '“Ya me sien|to me|jor.”'],
+        },
+      ],
+    });
+  })();
+
+  // ---- street-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    // "Row, Row, Row Your Boat" (traditional; first printed 1852). The 6/8 lilt is
+    // written as a dotted (swung) 4/4 so it sits on the band's straight beat:
+    // each 6/8 bar = 2 beats, "row your" = .75 + .25, "mer-ri-ly" = .5 + .25 + .25.
+    // In D major (D4 to D5). The verse sings the tune twice through (8 lines).
+    addTune('row-boat', {
+      name: { en: 'Row, Row, Row Your Boat', es: 'Rema, rema tu barquito (Row, Row, Row Your Boat)' },
+      bpm: 92, beatsPerBar: 4,
+      lines: [
+        { notes: [[62, 1], [62, 1], [62, 0.75], [64, 0.25], [66, 1]], chords: [['D', 4]] },
+        { notes: [[66, 0.75], [64, 0.25], [66, 0.75], [67, 0.25], [69, 2]], chords: [['D', 2], ['G', 2]] },
+        { notes: [[74, 0.5], [74, 0.25], [74, 0.25], [69, 0.5], [69, 0.25], [69, 0.25], [66, 0.5], [66, 0.25], [66, 0.25], [62, 0.5], [62, 0.25], [62, 0.25]], chords: [['D', 4]] },
+        { notes: [[69, 0.75], [67, 0.25], [66, 0.75], [64, 0.25], [62, 2]], chords: [['A7', 2], ['D', 2]] },
+        { notes: [[62, 1], [62, 1], [62, 0.75], [64, 0.25], [66, 1]], chords: [['D', 4]] },
+        { notes: [[66, 0.75], [64, 0.25], [66, 0.75], [67, 0.25], [69, 2]], chords: [['D', 2], ['G', 2]] },
+        { notes: [[74, 0.5], [74, 0.25], [74, 0.25], [69, 0.5], [69, 0.25], [69, 0.25], [66, 0.5], [66, 0.25], [66, 0.25], [62, 0.5], [62, 0.25], [62, 0.25]], chords: [['D', 4]] },
+        { notes: [[69, 0.75], [67, 0.25], [66, 0.75], [64, 0.25], [62, 2]], chords: [['A7', 2], ['D', 2]] },
+      ],
+      intro: [6, 7],
+      outro: [6, 7],
+      gapBeats: 4,
+      rows: 2,
+    });
+
+    addSong({
+      id: 'street-safety',
+      tune: 'row-boat',
+      v: 1,
+      title: { en: 'Stop at the Curb', es: '¡Alto en la orilla!' },
+      hook: {
+        en: 'STOP at the curb. HOLD my grown-up’s hand. LOOK left, right, left. Then WALK.',
+        es: 'ALTO en la orilla. DAME la mano. MIRA izquierda, derecha, izquierda. Y CAMINA.',
+      },
+      verses: [
+        {
+          pics: ['street-cars', null, 'street-what', null, 'street-stop-curb', 'street-hold-hand', 'street-look', 'street-walk'],
+          en: ['Zoom, zoom! Cars go by!', 'Here’s a bu|sy street.', 'What do I do?~~ What do I do?~~', 'I know what to do!',
+            'Stop, stop at the curb.', 'Hold my hand, please.~', 'Look~~ left,~~ right,~~ left.~~', 'Then I walk, don’t run!'],
+          es: ['¡Zum, zum! ¡Bip, bip, bip!', '¡Cuán|tos ca|rros hay!', '¿Qué ha|go yo?~~ ¿Qué ha|go yo?~~', '¡Ya sé qué ha|cer!',
+            '¡Al|to! Me de|ten+|go.', 'Da|me la ma|no.', 'Mi|ro iz|quier|da, de|re|cha, iz|quier|da.~', 'Ca|mi|no, no co+|rro.'],
+        },
+        {
+          pics: ['street-friend', null, 'street-want-run', null, 'street-stop-curb', 'street-hold-hand', 'street-look', 'street-walk'],
+          en: ['Look! My friend is there!', 'Way a|cross the street.', 'I want to run,~~ I want to run,~~', 'but I walk, don’t run!',
+            'Stop, stop at the curb.', 'Hold my hand, please.~', 'Look~~ left,~~ right,~~ left.~~', 'Then I walk, don’t run!'],
+          es: ['¡Mi|ra, mi_a|mi|go!', 'Al o|tro la|do.', '¡Quie|ro co|rrer!~~ ¡Quie|ro co|rrer!~~', 'Pe|ro no co|rro.',
+            '¡Al|to! Me de|ten+|go.', 'Da|me la ma|no.', 'Mi|ro iz|quier|da, de|re|cha, iz|quier|da.~', 'Ca|mi|no, no co+|rro.'],
+        },
+        {
+          pics: ['street-ball', null, 'street-stay-curb', 'street-ask', 'street-stop-curb', 'street-hold-hand', 'street-look', 'street-walk'],
+          en: ['Oh no! There’s my ball,', 'rol|ling in the street!', 'Stay on the curb,~~ stay on the curb.~~', '“Can you get it, please?”',
+            'Stop, stop at the curb.', 'Hold my hand, please.~', 'Look~~ left,~~ right,~~ left.~~', 'Then I walk, don’t run!'],
+          es: ['¡Ay! ¡Mi pe|lo|ta!', 'Ro|da_a la ca|lle.', 'Me que|do_a|quí,~~ me que|do_a|quí.~~', '¿Me_a|yu|das, por fa+|vor?',
+            '¡Al|to! Me de|ten+|go.', 'Da|me la ma|no.', 'Mi|ro iz|quier|da, de|re|cha, iz|quier|da.~', 'Ca|mi|no, no co+|rro.'],
+        },
+      ],
+    });
+  })();
+
+  // ---- water-safety.js (no audio yet)
+  (function(){
+    const addSong = (song) => add(song, false);
+    addSong({
+      id: 'water-safety',
+      tune: 'skip-to-my-lou',
+      v: 1,
+      title: { en: 'Can You Watch Me Swim?', es: '¿Me miras nadar?' },
+      hook: { en: 'Only swim when a grown-up is watching. Life jacket first!', es: 'Nada solo cuando un adulto te está mirando. ¡Primero el chaleco salvavidas!' },
+      verses: [
+        {
+          pics: ['water-pool', null, 'water-wait', 'water-where-grownup', 'water-wait', 'water-no-grownup', 'water-watch-me', 'water-swim-safe'],
+          en: ['Pool! Pool!', 'I want to swim!', 'But wait!', 'Where’s a grown|-up?',
+            'Wait! Wait!', 'No grown|-up yet!', 'Can you watch me swim?', 'Thank you!'],
+          es: ['¡A|gua!', '¡Quie|ro na|dar!', 'Pe|ro…', '¿Y_el a|dul|to?',
+            '¡Es|pe+|ra!', '¡No_hay a|dul|to!', '¿Me mi|ras na|dar?', '¡Gra|cias!'],
+        },
+        {
+          pics: ['water-boat', null, 'water-jacket', null, 'water-wait', 'water-no-grownup', 'water-watch-me', 'water-swim-safe'],
+          en: ['Boat ride!', 'Out on the lake.', 'Snap! Click!', 'Life jack|et first!',
+            'Wait! Wait!', 'No grown|-up yet!', 'Can you watch me swim?', 'Thank you!'],
+          es: ['¡Al la+|go!', 'Su|bo_al bo|te.', '¡Clic, clac!', '¡Pon|go_el cha|le+|co!',
+            '¡Es|pe+|ra!', '¡No_hay a|dul|to!', '¿Me mi|ras na|dar?', '¡Gra|cias!'],
+        },
+        {
+          pics: ['water-wet-floor', null, 'water-walk', null, 'water-wait', 'water-no-grownup', 'water-watch-me', 'water-swim-safe'],
+          en: ['Wet floor!', 'Don’t run, don’t slip!', 'Walk, walk.', 'Walk|ing feet, please!',
+            'Wait! Wait!', 'No grown|-up yet!', 'Can you watch me swim?', 'Thank you!'],
+          es: ['¡Res|ba+|la!', '¡No co|rro, no!', 'Des|pa+|cio', 'ca|mi|no yo.',
+            '¡Es|pe+|ra!', '¡No_hay a|dul|to!', '¿Me mi|ras na|dar?', '¡Gra|cias!'],
+        },
+        {
+          pics: ['water-friend-help', null, 'water-shout', null, 'water-dont-jump', null, 'water-lifeguard', null],
+          en: ['Look! Look!', 'My friend needs help!', 'I shout,', '“Help! Help! Come quick!”',
+            'Don’t jump!', 'Don’t go in there!', 'Get a grown|-up fast!', '“Come quick!”'],
+          es: ['¡Mi|ra!', '¡Pi|de_a|yu|da!', 'Gri|to:', '“¡Ven|gan rá|pi+|do!”',
+            '¡No_en|tres!', '¡Bus|co_a|yu|da!', '¡Un a|dul|to, ya!', '“¡Ven|gan!”'],
+        },
+      ],
+    });
+  })();
 })();

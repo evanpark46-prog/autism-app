@@ -140,7 +140,10 @@ function buildBand(T, seed){
   });
 
   // Guitar: a bouncy down-down-up-up-down-up strum on every beat group.
-  const STRUM = [[0, 'D', 92], [1, 'D', 78], [1.5, 'U', 62], [2.5, 'U', 66], [3, 'D', 80], [3.5, 'U', 60]];
+  // (3/4 tunes get an oom-pah-pah waltz strum instead)
+  const STRUM = bpb === 3
+    ? [[0, 'D', 92], [1, 'D', 66], [1.5, 'U', 54], [2, 'D', 68], [2.5, 'U', 54]]
+    : [[0, 'D', 92], [1, 'D', 78], [1.5, 'U', 62], [2.5, 'U', 66], [3, 'D', 80], [3.5, 'U', 60]];
   T.chords.forEach(c => {
     const kind = partAt(c.b).kind;
     const voicing = chordPitches(c.c, 52, 67).slice(-5); // E3..G4
@@ -190,14 +193,20 @@ function buildBand(T, seed){
     const isGap = kind === 'gap';
     for (let q = 0; q < bpb; q++){
       const at = b0 + q;
-      if (q % 2 === 0 && !(isGap && q === 2)) drums.note(at, 0.3, DR.kick, (q === 0 ? 104 : 92) + hum(5), hum(3));
-      if (q % 2 === 1 && !isGap) drums.note(at, 0.3, DR.clap, 84 + hum(6), hum(4));
+      if (bpb === 3){
+        // waltz: kick on 1, soft claps on 2 and 3
+        if (q === 0) drums.note(at, 0.3, DR.kick, 104 + hum(5), hum(3));
+        else if (!isGap) drums.note(at, 0.3, DR.clap, 70 + hum(6), hum(4));
+      } else {
+        if (q % 2 === 0 && !(isGap && q === 2)) drums.note(at, 0.3, DR.kick, (q === 0 ? 104 : 92) + hum(5), hum(3));
+        if (q % 2 === 1 && !isGap) drums.note(at, 0.3, DR.clap, 84 + hum(6), hum(4));
+      }
       drums.note(at, 0.2, DR.shaker, 50 + hum(6), hum(4));
       drums.note(at + 0.5, 0.2, DR.shaker, 36 + hum(6), hum(4));
       if (chorus) drums.note(at + 0.5, 0.2, DR.tamb, 54 + hum(6), hum(4));
     }
     if (isGap){ // tom fill into the next verse
-      [[2, DR.tomHi], [2.5, DR.tomHi], [3, DR.tomMid], [3.5, DR.tomLo]].forEach(([o, n], k) => drums.note(b0 + o, 0.3, n, 88 + k * 4));
+      [[bpb - 2, DR.tomHi], [bpb - 1.5, DR.tomHi], [bpb - 1, DR.tomMid], [bpb - 0.5, DR.tomLo]].forEach(([o, n], k) => drums.note(b0 + o, 0.3, n, 88 + k * 4));
     }
     if (part.b0 === b0 && (kind === 'verse' || kind === 'outro')) drums.note(b0, 1.5, DR.crash, kind === 'verse' && part.verse === 0 ? 96 : 84);
   }

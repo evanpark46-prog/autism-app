@@ -8,6 +8,8 @@ const srv = http.createServer((req, res) => { let p = decodeURIComponent(req.url
   const b = await chromium.launch(); const page = await b.newPage({ viewport: { width: 1250, height: 1000 } });
   await page.goto(`http://localhost:${srv.address().port}/songs.html`); await page.waitForTimeout(600);
   const want = process.argv[2] || '';
+  // jump every pop-in/bounce animation to its end so speech bubbles show in the screenshot
+  await page.addStyleTag({ content: '*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}' });
   await page.evaluate((want) => {
     const song = (want && SONGS.find(s => s.id === want)) || SONGS[0];
     const names = want ? Array.from(new Set(song.verses.flatMap(v => [].concat(v.pics, ...Object.values(v.picsByLang || {}))).filter(Boolean))) : Object.keys(SONG_PICS);

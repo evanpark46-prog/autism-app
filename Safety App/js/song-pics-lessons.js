@@ -3,4 +3,3934 @@
 (function(){
   if (typeof SONG_PICS === 'undefined') return;
   const addPics = (map) => Object.assign(SONG_PICS, map);
+
+  // ---- awareness-safety.pics.js
+  (function(){
+    // Pictures for "Look Up! Look Around!" (awareness-safety)
+    const awT = (o, en, es) => (o.lang === 'es' ? es : en);
+    // a little teddy bear toy
+    const awToy = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})">`
+      + `<circle cx="-9" cy="-20" r="6" fill="#c98a4b" ${spS(2.5)}/><circle cx="9" cy="-20" r="6" fill="#c98a4b" ${spS(2.5)}/>`
+      + `<ellipse cx="0" cy="4" rx="13" ry="14" fill="#c98a4b" ${spS(2.5)}/><circle cx="0" cy="-12" r="11" fill="#c98a4b" ${spS(2.5)}/>`
+      + `<circle cx="-4" cy="-14" r="1.8" fill="${SP_INK}"/><circle cx="4" cy="-14" r="1.8" fill="${SP_INK}"/><ellipse cx="0" cy="-8" rx="4" ry="3" fill="#f3d3a8"/></g>`;
+    // a big eye with a look direction, for "look around"
+    const awEye = (x, y, s, dx) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float">`
+      + `<path d="M-30 0 Q0 -26 30 0 Q0 26 -30 0 Z" fill="#fff" ${spS(3)}/><circle cx="${dx || 0}" cy="0" r="11" fill="#3d7be0" ${spS(2)}/><circle cx="${dx || 0}" cy="0" r="5" fill="${SP_INK}"/><circle cx="${(dx || 0) + 3}" cy="-4" r="2.5" fill="#fff"/></g></g>`;
+    const awArrow = (x, y, rot, col) => `<g transform="translate(${x} ${y}) rotate(${rot})"><path d="M-22 -8 h22 v-12 l24 20 l-24 20 v-12 h-22 z" fill="${col || '#ffd23f'}" ${spS(3)}/></g>`;
+    const awCar = (x, y, s, col, flip) => `<g transform="translate(${x} ${y}) scale(${flip ? -s : s} ${s})">${typeof mcCar === 'function' ? mcCar(col) : ''}</g>`;
+    const awWalkPose = { hipF: -25, kneeF: 20, hipB: 20, kneeB: 25 };
+
+    addPics({
+      // Parking lot: cars go by while Alex looks down at a toy.
+      'aware-parking': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = Object.assign({ shF: -60, elF: -50, head: 14, look: [0.6, 1], mouth: [0.05, 0.3] }, awWalkPose);
+        const alex = spActor('alex', 96, 252, 0.44, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [130, 190];
+        return spStage(spStreet(u) + awCar(300, 290, 0.42, '#ff8a8a') + spSpeedLines(214, 226)
+          + alex.svg + awToy(hand[0] + 4, hand[1] - 4, 0.9) + spQuestion(176, 92, 0.8, '#ff7a1a'));
+      },
+      // Toy goes in the pocket, eyes come up.
+      'aware-toy-away': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 170, 262, 0.56, 1, { shF: -20, elF: -60, shB: 10, look: [0.4, -0.8], brows: 1, mouth: [0.3, 0.8], head: -6 });
+        return spStage(spStreet(u)
+          + `<g class="sp-pop"><rect x="236" y="168" width="70" height="64" rx="12" fill="#ff7a8a" ${spS(3)}/><path d="M236 186 h70" ${spS(3)}/><rect x="256" y="152" width="30" height="20" rx="8" fill="none" ${spS(4)}/></g>`
+          + awToy(271, 150, 1.0) + `<g class="sp-float"><path d="M271 98 v26" stroke="${SP_INK}" stroke-width="10" stroke-linecap="round"/><path d="M271 98 v26" stroke="#ffd23f" stroke-width="5" stroke-linecap="round"/><path d="M258 116 l13 16 l13 -16" fill="#ffd23f" ${spS(3)}/></g>`
+          + alex.svg + spSparkles([[120, 40, 0.9], [60, 80, 0.7]]));
+      },
+      // Alex shades their eyes and looks both ways; big eyes look left and right.
+      'aware-look-around': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 276, 0.56, 1, { shF: -110, elF: -10, look: [1, -0.3], brows: 1, mouth: [0.3, 0.9] });
+        return spStage(spPark(u)
+          + awEye(64, 128, 1.1, -12) + awEye(336, 128, 1.1, 12)
+          + awArrow(66, 190, 180, '#4fc3f7') + awArrow(334, 190, 0, '#4fc3f7')
+          + alex.svg);
+      },
+      // Look UP: head up, arrows up.
+      'aware-look-up': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 280, 0.52, 1, { shF: -125, elF: -25, shB: -150, elB: 20, head: -10, look: [0.2, -1], brows: 1, mouth: [0.55, 1] });
+        return spStage(spPark(u, { sky1: '#bfe6ff', sky2: '#fff7d6' })
+          + awArrow(80, 120, -90, '#ffd23f') + awArrow(320, 120, -90, '#ffd23f')
+          + awEye(80, 210, 0.9, 0) + awEye(320, 210, 0.9, 0)
+          + alex.svg + spSparkles([[140, 30, 0.9], [262, 34, 1]]));
+      },
+      // A car backs up: white reverse lights + back arrow + BEEP.
+      'aware-car-backing': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 66, 246, 0.4, 1, { look: [1, 0.2], brows: 1, mouth: [0.4, 0] });
+        return spStage(spStreet(u) + awCar(290, 290, 0.48, '#8ec5ff')
+          + `<g class="sp-pulse" style="transform-origin:222px 264px"><circle cx="222" cy="264" r="11" fill="#fffbe0" ${spS(2.5)}/></g>`
+          + `<g class="sp-float"><path d="M200 196 h-50" fill="none" stroke="${SP_INK}" stroke-width="12" stroke-linecap="round"/><path d="M200 196 h-50" fill="none" stroke="#ff7a1a" stroke-width="6" stroke-linecap="round"/><path d="M152 180 l-24 16 l24 16 z" fill="#ff7a1a" ${spS(3)}/></g>`
+          + spBubble(214, 40, 160, 56, awT(o, 'BEEP!', '¡BIP!'), { size: 32, color: '#d7263d', tail: 'right' })
+          + alex.svg);
+      },
+      // Alex stands still with Dad and waits; the car goes by.
+      'aware-wait': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -95, elF: -10, look: [1, 0.1], brows: 0.6, mouth: [0.1, 0.4] };
+        const alex = spActor('alex', 112, 240, 0.42, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [110, 170];
+        const dad = spActor('dad', 50, 242, 0.38, 1, { shF: -30, look: [1, 0.2], mouth: [0.1, 0.8] });
+        return spStage(spStreet(u) + awCar(300, 292, 0.42, '#8ec5ff', true) + spSpeedLines(400, 218)
+          + dad.svg + alex.svg + spPalm(hand[0] + 14, hand[1] - 4, 0.8, '#fff')
+          + spBubble(200, 40, 150, 52, awT(o, 'WAIT', 'ESPERO'), { size: awT(o, 32, 26), color: '#1f5fc7', tail: 'left' }));
+      },
+      // Cars zoom fast down the street.
+      'aware-cars-fast': (o) => {
+        const u = 'sp' + (++spUid);
+        return spStage(spStreet(u) + awCar(240, 292, 0.46, '#ff8a8a', true) + spSpeedLines(400, 210)
+          + awCar(120, 292, 0.34, '#ffd84d', true) + spSpeedLines(220, 234)
+          + spBubble(40, 30, 170, 56, awT(o, 'ZOOM!', '¡ZUM!'), { size: 34, color: '#d7263d', tail: 'right' }));
+      },
+      // Alex holds Dad's hand by the road.
+      'aware-hold-hand': (o) => {
+        const u = 'sp' + (++spUid);
+        const dad = spActor('dad', 226, 246, 0.42, -1, { shF: -12, elF: -4, look: [1, 0.6], head: 6, mouth: [0.2, 1], brows: 0.8 });
+        const alex = spActor('alex', 168, 246, 0.46, 1, { shF: -58, elF: -6, look: [1, -0.6], mouth: [0.4, 1], brows: 0.6 });
+        return spStage(spStreet(u) + dad.svg + alex.svg + spHeart(200, 80, 1.1) + spSparkles([[90, 60, 0.8], [320, 60, 0.8]]));
+      },
+      // A big dog is loose and barking.
+      'aware-dog-bark': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 320, 272, 0.48, -1, { shF: -100, elF: -20, look: [1, 0], brows: 1, mouth: [0.5, -0.4], head: 6 });
+        return spStage(spPark(u, { trees: false }) + spPuppy(120, 270, 2.1)
+          + spBubble(14, 26, 210, 60, awT(o, 'WOOF! WOOF!', '¡GUAU, GUAU!'), { size: 24, color: '#d7263d', tail: 'right' })
+          + alex.svg + `<g transform="translate(360 64)">${MC_EMOTE['!']}</g>`);
+      },
+      // An uh-oh feeling in the tummy.
+      'aware-uh-oh': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 278, 0.58, 1, { shF: 0, elF: -60, shB: 10, elB: -40, look: [0, 0.3], brows: 0, mouth: [0.25, -0.8], head: 4 });
+        return spStage(spPark(u, { sky1: '#c9c3e8', sky2: '#eeeaff' })
+          + alex.svg
+          + `<g class="sp-wiggle"><path d="M200 222 q10 -10 18 0 q8 10 -4 16 q-14 4 -14 -8 q2 -8 10 -6" fill="none" stroke="#7a4dd8" stroke-width="5" stroke-linecap="round"/></g>`
+          + `<g transform="translate(290 70)">${MC_EMOTE['!']}</g><g transform="translate(118 80)">${MC_EMOTE.sweat}</g>`
+          + spBubble(250, 120, 140, 48, awT(o, 'Uh-oh!', '¡Ay, no!'), { size: 26, color: '#7a4dd8', tail: 'left' }));
+      },
+    });
+  })();
+
+  // ---- bike-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Bike safety: Alex and a little red bike. The helmet is drawn on the rig
+    // (inside the actor's transform) so it always sits on Alex's head, with the
+    // ears poking out through the vents.
+    function bkHelmet(pose, strapUp){
+      const rot = pose && pose.head ? ` transform="rotate(${pose.head} 0 -136)"` : '';
+      return `<g${rot}>`
+        + (strapUp ? '' : `<path d="M-46 -182 Q-42 -138 4 -128 Q38 -132 50 -182" fill="none" stroke="${SP_INK}" stroke-width="7" stroke-linecap="round"/><path d="M-46 -182 Q-42 -138 4 -128 Q38 -132 50 -182" fill="none" stroke="#2f6fd8" stroke-width="3.5" stroke-linecap="round"/><rect x="-4" y="-135" width="16" height="12" rx="3" fill="#ffd23f" ${spS(2.5)}/>`)
+        + `<path d="M-58 -180 C-60 -246 60 -248 60 -180 Z" fill="#ff4f5e" ${spS(4)}/>`
+        + `<path d="M-40 -222 q40 -26 80 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/>`
+        + `<path d="M52 -196 q26 -2 30 12 l-32 2 z" fill="#d93646" ${spS(3)}/>`
+        + `<path d="M-58 -180 h118" ${spS(4)}/></g>`;
+    }
+    function bkBike(color){
+      const c = color || '#ff4f5e';
+      const wheel = (x) => `<circle cx="${x}" cy="-34" r="34" fill="none" stroke="${SP_INK}" stroke-width="9"/><circle cx="${x}" cy="-34" r="34" fill="none" stroke="#4a4f5c" stroke-width="5"/>`
+        + `<g stroke="#b8bec9" stroke-width="2">${[0, 45, 90, 135].map(a => `<path d="M${x - 30 * Math.cos(a * Math.PI / 180)} ${-34 - 30 * Math.sin(a * Math.PI / 180)} L${x + 30 * Math.cos(a * Math.PI / 180)} ${-34 + 30 * Math.sin(a * Math.PI / 180)}"/>`).join('')}</g>`
+        + `<circle cx="${x}" cy="-34" r="5" fill="#dfe6ee" ${spS(2.5)}/>`;
+      return wheel(-64) + wheel(66)
+        + `<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-64 -34 L0 -38 L-16 -94 Z M0 -38 L48 -96 L-16 -94 M48 -96 L66 -34" stroke="${SP_INK}" stroke-width="10"/><path d="M-64 -34 L0 -38 L-16 -94 Z M0 -38 L48 -96 L-16 -94 M48 -96 L66 -34" stroke="${c}" stroke-width="5.5"/></g>`
+        + `<path d="M48 -96 L42 -124 L60 -128" fill="none" stroke="${SP_INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 -96 L42 -124 L60 -128" fill="none" stroke="#8d939e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`
+        + `<rect x="52" y="-133" width="16" height="9" rx="4" fill="#2b2b2b"/>`
+        + `<path d="M-36 -104 h34 q4 0 2 6 h-34 q-6 -6 -2 -6 z" fill="#2b2b2b"/>`
+        + `<circle cx="0" cy="-38" r="9" fill="#dfe6ee" ${spS(2.5)}/>`;
+    }
+    // Alex riding: bike + rider in one group. look: pupils; legsDown: feet on the ground (stopped).
+    function bkRider(x, y, s, opts){
+      const o = opts || {};
+      const pose = Object.assign({ hipF: -80, kneeF: 92, hipB: -40, kneeB: 64, mouth: [0.3, 0.9], look: [1, 0], brows: 0.6 }, o.pose || {});
+      if (o.legsDown) Object.assign(pose, { hipF: -20, kneeF: 10, hipB: 14, kneeB: 0 });
+      if (typeof MOVIE_CAST !== 'undefined' && !o.armUp){
+        // reach the handlebar grip
+        const rig = MOVIE_CAST.alex(); let best = null;
+        for (let a = -100; a <= 0; a += 2) for (let e = -60; e <= 20; e += 4){
+          const h = spHandAt(rig, Object.assign({}, pose, { shF: a, elF: e }), 'F');
+          const err = Math.hypot(h[0] - 78, h[1] + 86);
+          if (!best || err < best.err) best = { err, a, e };
+        }
+        pose.shF = best.a; pose.elF = best.e; pose.shB = best.a + 6; pose.elB = best.e;
+      }
+      if (o.armUp) Object.assign(pose, { shF: -98, elF: -12, shB: -50, elB: -20 });
+      const rigDy = o.legsDown ? -20 : -40;
+      const alex = spActor('alex', 0, 0, 1, 1, pose, bkHelmet(pose));
+      const f = o.face || 1;
+      const h = alex.rig ? spHandAt(alex.rig, pose, 'F') : [0, 0];
+      return { svg: `<g transform="translate(${x} ${y}) scale(${(s * f).toFixed(3)} ${s})">${bkBike(o.color)}<g transform="translate(-18 ${rigDy})">${alex.svg}</g></g>`, pose,
+        hand: [x + (-18 + h[0]) * s * f, y + (rigDy + h[1]) * s] };
+    }
+    const bkBadge = (x, y, s, label) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pulse" style="transform-origin:0px 0px"><path d="M0 -34 L10 -12 L34 -10 L16 6 L22 30 L0 18 L-22 30 L-16 6 L-34 -10 L-10 -12 Z" fill="#ffd23f" ${spS(3.5)}/>${kText(0, 12, label, 26, '#ff4f5e', 4)}</g></g>`;
+    const bkBurst = (x, y, word, col) => `<g class="sp-pop"><path d="M${x} ${y - 40} l12 22 24 -10 -6 24 24 8 -22 12 12 22 -24 -4 -4 24 -16 -18 -16 18 -4 -24 -24 4 12 -22 -22 -12 24 -8 -6 -24 24 10 z" fill="${col || '#fff36b'}" ${spS(3)}/>${kText(x, y + 8, word, 22, '#ff4f5e', 4)}</g>`;
+    // Alex standing with the helmet on.
+    function bkAlexHelmet(x, y, s, pose){ return spActor('alex', x, y, s, 1, pose, bkHelmet(pose)); }
+
+    addPics({
+      // Alex rides along the park path, helmet on.
+      'bike-ride': (o) => {
+        const u = kU();
+        const r = bkRider(176, 270, 0.62, {});
+        return spStage(spPark(u) + `<path d="M0 262 Q200 248 400 260 V284 Q200 272 0 286 Z" fill="#e9dcc0" ${spS(2)}/>` + r.svg + spSpeedLines(70, 190));
+      },
+      // "Helmet on first!": Alex, helmet on, hands on the helmet, a big gold "1".
+      'bike-helmet': (o) => {
+        const u = kU();
+        const pose = { shF: -125, elF: -20, shB: -125, elB: -20, happy: true, mouth: [0.6, 1] };
+        const alex = bkAlexHelmet(150, 276, 0.66, pose);
+        const bike = `<g transform="translate(300 268) scale(0.5)">${bkBike()}</g>`;
+        return spStage(spPark(u, { trees: false }) + bike + alex.svg + bkBadge(300, 96, 1.5, '1') + spSparkles([[60, 70, 1], [250, 40, 0.8], [360, 170, 0.9]]));
+      },
+      // Alex puts the helmet on and buckles the strap (bike waiting behind).
+      'bike-buckle': (o) => {
+        const u = kU();
+        const pose = { shF: -20, elF: -150, shB: -10, elB: -140, mouth: [0.1, 0.6], look: [0.4, 0.6], brows: 0.6 };
+        const alex = bkAlexHelmet(160, 276, 0.66, pose);
+        const bike = `<g transform="translate(310 268) scale(0.5)">${bkBike()}</g>`;
+        return spStage(spPark(u, { trees: false }) + bike + alex.svg + spSparkles([[256, 100, 0.8], [70, 80, 0.9]]));
+      },
+      // Close-up: the buckle goes CLICK.
+      'bike-click': (o) => {
+        const u = kU();
+        const pose = { shF: -20, elF: -150, mouth: [0.5, 0.9], look: [0.4, 0.9], brows: 0.8 };
+        const alex = bkAlexHelmet(170, 336, 1.0, pose);
+        return spStage(spPark(u, { trees: false }) + alex.svg + bkBurst(310, 200, kL(o, 'CLICK!', '¡CLIC!')) + spSparkles([[330, 90, 1], [60, 120, 0.9]]));
+      },
+      // Close-up: a little tug on the strap. Snug! (green check)
+      'bike-tug': (o) => {
+        const u = kU();
+        const pose = { shF: -14, elF: -140, mouth: [0.3, 1], happy: true };
+        const alex = bkAlexHelmet(170, 336, 1.0, pose);
+        return spStage(spPark(u, { trees: false }) + alex.svg + kCheck(310, 200, 1.5) + spSparkles([[330, 90, 1], [60, 120, 0.9]]));
+      },
+      // A short ride: just down the street, from home to the corner. Helmet still on.
+      'bike-short-ride': (o) => {
+        const u = kU();
+        const r = bkRider(184, 246, 0.5, {});
+        const house = `<g ${spS(3)}><rect x="16" y="150" width="88" height="70" fill="#ffd6a8"/><path d="M8 152 L60 112 L112 152 Z" fill="#ff7a6b"/><rect x="48" y="182" width="24" height="38" fill="#a8693f"/></g>`;
+        return spStage(spStreet(u) + house
+          + `<g class="sp-float">${kText(316, 96, kL(o, 'short ride', 'paseo corto'), 26, '#fff', 5)}</g>`
+          + `<path d="M120 236 H360" stroke="#fff" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M352 226 l14 10 l-14 10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`
+          + r.svg);
+      },
+      // Short ride or long ride: the helmet goes on for both.
+      'bike-short-long': (o) => {
+        const u = kU();
+        const short = bkRider(110, 132, 0.34, {}), long = bkRider(110, 270, 0.34, {});
+        const road = (y, len) => `<path d="M60 ${y} H${60 + len}" stroke="#fff" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round"/>`;
+        return spStage(`<rect width="400" height="300" fill="#dff4ff"/><rect y="0" width="400" height="148" fill="#c9f0c0"/><path d="M0 148 H400" ${spS(3)}/>`
+          + `<rect x="40" y="128" width="190" height="14" rx="7" fill="#8d939e"/>${road(135, 150)}`
+          + `<rect x="40" y="266" width="340" height="14" rx="7" fill="#8d939e"/>${road(273, 310)}`
+          + short.svg + long.svg
+          + kText(250, 74, kL(o, 'short', 'corto'), 28, '#fff', 5) + kCheck(340, 66, 1.1)
+          + kText(250, 214, kL(o, 'long', 'largo'), 28, '#fff', 5) + kCheck(340, 206, 1.1));
+      },
+      // A car is coming down the street. Alex sees it.
+      'bike-car': (o) => {
+        const u = kU();
+        const r = bkRider(110, 246, 0.5, { pose: { look: [1, 0.2], brows: 1, mouth: [0.2, 0] } });
+        const car = typeof mcCar === 'function' ? `<g transform="translate(318 292) scale(-0.42 0.42)">${mcCar('#8ec5ff')}</g>` : '';
+        return spStage(spStreet(u) + r.svg + car + spQuestion(150, 92, 0.8));
+      },
+      // "Stop! A car!": feet down, hand up, the car goes by.
+      'bike-stop': (o) => {
+        const u = kU();
+        const r = bkRider(106, 248, 0.5, { legsDown: true, armUp: true, pose: { mouth: [0.7, 0.1], brows: 0.3, look: [1, 0] } });
+        const car = typeof mcCar === 'function' ? `<g transform="translate(300 292) scale(-0.42 0.42)">${mcCar('#8ec5ff')}</g>` : '';
+        return spStage(spStreet(u) + car + `<g opacity=".9">${spSpeedLines(400, 226)}</g>` + r.svg
+          + `<g class="sp-pulse" style="transform-origin:${r.hand[0] + 8}px ${r.hand[1] - 6}px">${spPalm(r.hand[0] + 8, r.hand[1] - 6, 0.75, '#ffe0e0')}</g>`
+          + spBubble(196, 18, 160, 56, kL(o, 'STOP!', '¡ALTO!'), { size: 34, color: '#d7263d', tail: 'left' }));
+      },
+      // Alex stops and looks both ways for cars.
+      'bike-look': (o) => {
+        const u = kU();
+        const r = bkRider(150, 248, 0.5, { legsDown: true, pose: { look: [1, 0], brows: 0.9, mouth: [0.05, 0.3], head: -6 } });
+        const eyes = (x, y, d) => `<g transform="translate(${x} ${y}) scale(${d} 1)"><g class="sp-float"><path d="M-20 0 h40 v-10 l18 16 l-18 16 v-10 h-40 z" fill="#ffd23f" ${spS(3)}/></g></g>`;
+        return spStage(spStreet(u) + r.svg + eyes(310, 120, 1) + eyes(60, 120, -1));
+      },
+    });
+  })();
+
+  // ---- body-boundaries-safety.pics.js
+  (function(){
+    // My body belongs to me: Alex in a soft "my space" bubble; saying stop to
+    // tickles; a high-five instead of a hug; telling Dad.
+    const bbU = () => 'sp' + (++spUid);
+    const bbL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const bbText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // Auntie: a grown-up bunny (Dad's rig in a pink striped top + flower hat band)
+    function bbAuntie(x, y, s, face, pose){
+      const a = spActor('dad', x, y, s, face, pose);
+      a.svg = a.svg.replace(/#3fae6a/g, '#ff7aa8').replace(/#2f8c53/g, '#e0558a').replace(/#8a6a4f/g, '#6a6fd8').replace(/#d9cfe8/g, '#f3e6d8').replace(/#e05d5d/g, '#8a6fd1');
+      return a;
+    }
+    // soft "this is my space" bubble around a spot
+    const bbAura = (cx, cy, rx, ry) => `<g class="sp-pulse" style="transform-origin:${cx}px ${cy}px"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#ffe3f1" opacity=".55" stroke="#ff7aa8" stroke-width="5" stroke-dasharray="14 9"/></g>`;
+    const bbHome = () => `<rect width="400" height="300" fill="#fff0e0"/><rect x="0" y="238" width="400" height="62" fill="#e7b98a"/><path d="M0 238 H400" ${spS(2.5)}/>`
+      + `<rect x="300" y="46" width="76" height="66" rx="6" fill="#bfe6ff" ${spS(3)}/><path d="M338 46 v66 M300 79 h76" ${spS(3)}/>`;
+    const bbArrow = (x, y, rot, col) => `<g transform="translate(${x} ${y}) rotate(${rot})"><path d="M-26 -9 h22 v-12 l24 21 l-24 21 v-12 h-22 z" fill="${col}" ${spS(3)}/></g>`;
+
+    addPics({
+      // "My body belongs to me!" Alex stands proud in their own space.
+      'body-mine': (o) => {
+        const u = bbU();
+        const alex = spActor('alex', 200, 272, 0.58, 1, { shF: -60, elF: -90, shB: -50, elB: -90, mouth: [0.6, 1], brows: 0.9, look: [0, 0] });
+        return spStage(spPark(u, { sky1: '#ffd6ec', sky2: '#fff4d6' }) + bbAura(200, 170, 110, 120) + alex.svg + spHeart(200, 200, 0.6)
+          + spSparkles([[60, 70, 1], [340, 70, 1.1], [70, 220, 0.8], [330, 220, 0.9]]));
+      },
+      // Head to toes: arrows to the head and the feet.
+      'body-head-toes': (o) => {
+        const u = bbU();
+        const alex = spActor('alex', 200, 272, 0.56, 1, { shF: -20, shB: 20, mouth: [0.5, 1], brows: 0.9, look: [0, 0] });
+        return spStage(spPark(u, { trees: false }) + alex.svg + bbArrow(120, 172, 0, '#ff7aa8') + bbArrow(120, 258, 0, '#4f9bff')
+          + bbText(70, 142, bbL(o, 'HEAD', 'CABEZA'), 22, '#ff7aa8', 4) + bbText(70, 236, bbL(o, 'TOES', 'PIES'), 22, '#4f9bff', 4)
+          + spSparkles([[320, 90, 1], [300, 220, 0.9]]));
+      },
+      // Every part of me: Alex inside the soft bubble, hugging themself.
+      'body-every-part': (o) => {
+        const u = bbU();
+        const alex = spActor('alex', 200, 272, 0.58, 1, { shF: -80, elF: -110, shB: -70, elB: -110, happy: true, mouth: [0.5, 1] });
+        return spStage(spPark(u, { sky1: '#ffd6ec', sky2: '#fff4d6' }) + bbAura(200, 170, 120, 126) + alex.svg
+          + spHeart(80, 110, 0.9) + spHeart(320, 110, 0.9) + spSparkles([[90, 220, 0.9], [310, 220, 0.9]]));
+      },
+      // It belongs to me! Big heart, arms up.
+      'body-belongs': (o) => {
+        const u = bbU();
+        const alex = spActor('alex', 200, 272, 0.58, 1, { shF: -165, elF: -10, shB: -160, elB: 10, happy: true, mouth: [0.7, 1] });
+        return spStage(spPark(u, { sky1: '#ffd6ec', sky2: '#fff4d6' }) + bbAura(200, 170, 120, 126) + alex.svg + spHeart(200, 222, 0.8)
+          + spSparkles([[60, 60, 1.2], [340, 60, 1.1], [80, 200, 0.9], [320, 200, 0.9]]));
+      },
+      // Tickling is not fun anymore.
+      'body-tickle': (o) => {
+        const alex = spActor('alex', 150, 272, 0.54, 1, { shF: -20, shB: 30, mouth: [0.3, -0.7], brows: 0.1, look: [1, 0.2], head: -6 });
+        const nutty = spActor('nutty', 232, 250, 0.68, -1, { shF: -100, elF: -20, shB: -80, mouth: [0.6, 1], happy: true });
+        const lines = `<g class="sp-wiggle" stroke="#e8433b" stroke-width="4" stroke-linecap="round" fill="none"><path d="M186 176 q-6 -6 -12 0 t-12 0"/><path d="M190 196 q-6 -6 -12 0 t-12 0"/></g>`;
+        return spStage(bbHome() + alex.svg + nutty.svg + lines + bbText(250, 110, bbL(o, 'TICKLE!', '¡COSQUILLAS!'), 26, '#ff9a3d', 5));
+      },
+      // "Stop! I don't like that!"
+      'body-stop': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.6, 0.1], brows: 0.2, look: [1, 0] };
+        const alex = spActor('alex', 130, 272, 0.56, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 170];
+        const nutty = spActor('nutty', 320, 250, 0.62, -1, { shF: -20, mouth: [0.1, 0.2], brows: 1, look: [1, 0] });
+        return spStage(bbHome() + nutty.svg + alex.svg + spPalm(hand[0] + 16, hand[1] - 4, 1, '#ffe0e0')
+          + spBubble(10, 16, 290, 54, bbL(o, 'Stop! I don’t like that!', '¡Basta! No me gusta.'), { size: bbL(o, 22, 24), color: '#d7263d', tail: 'left' }));
+      },
+      // Auntie wants a big hug.
+      'body-hug': (o) => {
+        const aunt = bbAuntie(290, 270, 0.44, -1, { shF: -95, elF: -25, shB: -80, elB: -25, mouth: [0.4, 1], brows: 1, look: [1, 0.4] });
+        const alex = spActor('alex', 130, 272, 0.54, 1, { shF: -10, shB: 10, mouth: [0.1, -0.2], brows: 0.6, look: [1, -0.3] });
+        return spStage(bbHome() + aunt.svg + alex.svg + spHeart(300, 60, 0.8) + spQuestion(176, 90, 0.8));
+      },
+      // "High-five, please!" Alex and Auntie high-five instead.
+      'body-high-five': (o) => {
+        const ap = { shF: -150, elF: -6, mouth: [0.6, 1], brows: 1, look: [1, -0.6] };
+        const alex = spActor('alex', 150, 272, 0.54, 1, ap);
+        const ha = alex.rig ? alex.at(...spHandAt(alex.rig, ap, 'F')) : [200, 120];
+        const auP = { shF: -146, elF: -8, mouth: [0.6, 1], happy: true };
+        const aunt = bbAuntie(262, 270, 0.44, -1, auP);
+        const hb = aunt.rig ? aunt.at(...spHandAt(aunt.rig, auP, 'F')) : [230, 110];
+        const bx = (ha[0] + hb[0]) / 2, by = Math.min(ha[1], hb[1]) - 26;
+        const burst = `<g class="sp-pop" transform="translate(${bx} ${by}) scale(0.7)"><path d="M0 -30 l8 18 l20 -8 l-10 18 l18 10 l-20 4 l4 20 l-16 -12 l-14 14 l0 -20 l-20 -2 l16 -12 l-12 -16 l20 4 z" fill="#ffd23f" ${spS(2.5)}/></g>`;
+        return spStage(bbHome() + aunt.svg + alex.svg + burst + spSparkles([[60, 80, 1], [100, 200, 0.8]]));
+      },
+      // "Something happened. I didn't like it." Alex tells Dad; Dad listens.
+      'body-tell': (o) => {
+        const alex = spActor('alex', 140, 272, 0.54, 1, { shF: -110, elF: -40, mouth: [0.5, -0.1], brows: 0.6, look: [1, -0.6] });
+        const dad = spActor('dad', 280, 272, 0.46, -1, { shF: -30, elF: -40, head: 12, mouth: [0.05, 0.6], brows: 0.9, look: [1, 0.7] });
+        return spStage(bbHome() + dad.svg + alex.svg + spHeart(214, 140, 0.6)
+          + spBubble(10, 16, 250, 54, bbL(o, 'Something happened.', 'Pasó algo.'), { size: bbL(o, 24, 28), tail: 'left' }));
+      },
+    });
+  })();
+
+  // ---- bullying-safety.pics.js
+  (function(){
+    // Pictures for "Stop! I Don't Like That!" (bullying-safety). The mean kid is
+    // never drawn: meanness comes in from off-screen as words and pokes, so no
+    // cast member becomes "the bully".
+    const blT = (o, en, es) => (o.lang === 'es' ? es : en);
+    const blSchool = () => `<rect width="400" height="300" fill="#fff1c9"/>`
+      + `<rect x="60" y="34" width="280" height="120" rx="6" fill="#2f6b4f" stroke="#9a6a3f" stroke-width="10"/>`
+      + `<g stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85" fill="none"><path d="M90 70 h40 M90 90 h60"/><path d="M250 64 l10 14 l10 -14 M290 70 q10 -10 20 0 q-10 14 0 20"/><text x="180" y="96" font-family="Fredoka, sans-serif" font-size="30" fill="#fff" stroke="none">ABC</text></g>`
+      + `<rect x="0" y="232" width="400" height="68" fill="#c9b8e8"/><path d="M0 232 h400" ${spS(3)}/>`;
+    // an angry scribble bubble coming in from the left edge
+    const blMean = (x, y, w, text) => `<g class="sp-wiggle"><path d="M${x} ${y} q${w / 2} -40 ${w} 0 q20 30 -10 50 q-${w / 2} 26 -${w} 0 q-26 -20 10 -50 z" fill="#ffd6d6" ${spS(3)}/>`
+      + (text ? `<text x="${x + w / 2}" y="${y + 24}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="26" fill="#b3122a">${escapeSvg(text)}</text>` : `<path d="M${x + 20} ${y + 16} l12 -12 l12 16 l12 -16 l12 16 l12 -16 l12 12" fill="none" stroke="#b3122a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`) + `</g>`;
+    // a pointy finger poking in from the edge
+    const blFinger = (x, y, flip) => `<g transform="translate(${x} ${y}) scale(${flip ? -1 : 1} 1)"><path d="M-80 -16 h56 q10 -10 22 -6 h40 q10 0 10 9 q0 9 -10 9 h-30 v14 q0 12 -12 12 h-76 z" fill="#f0c9a8" ${spS(3)}/></g>`;
+    const blSad = { look: [-0.4, 0.5], brows: 0, mouth: [0.2, -0.8], head: 6 };
+
+    addPics({
+      // Mean names flying at a sad Alex.
+      'bully-names': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 270, 274, 0.56, -1, Object.assign({ shF: -20, elF: -40 }, blSad));
+        return spStage(spPark(u, { trees: false, sky1: '#c9d6e8', sky2: '#eef3fa' }) + alex.svg
+          + blMean(16, 70, 120, '') + blMean(30, 170, 110, blT(o, 'Ugh!', '¡Feo!')) + `<g transform="translate(338 96)">${MC_EMOTE.sweat}</g>`);
+      },
+      // Laughing at Alex: HA HA from off-screen.
+      'bully-laugh': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 270, 274, 0.56, -1, Object.assign({ shF: -40, elF: -100, shB: -30, elB: -90 }, blSad));
+        return spStage(spPark(u, { trees: false, sky1: '#c9d6e8', sky2: '#eef3fa' }) + alex.svg
+          + blMean(20, 60, 120, blT(o, 'HA HA!', '¡JA, JA!')) + blMean(40, 160, 120, blT(o, 'HA HA!', '¡JA, JA!')));
+      },
+      // A finger pokes Alex in line.
+      'bully-poke': (o) => {
+        const alex = spActor('alex', 250, 272, 0.56, -1, { look: [1, 0.2], brows: 0.2, mouth: [0.5, -0.6], head: -8 });
+        return spStage(blSchool() + alex.svg + `<g class="sp-dash">${blFinger(80, 196)}</g>`
+          + `<g transform="translate(170 150)">${MC_EMOTE['!']}</g>` + spBubble(270, 20, 120, 50, blT(o, 'Ow!', '¡Ay!'), { size: 28, color: '#d7263d', tail: 'left' }));
+      },
+      // Pushing: a push arrow and Alex wobbling.
+      'bully-push': (o) => {
+        const alex = spActor('alex', 260, 272, 0.56, -1, { shF: -120, elF: 0, shB: -120, look: [1, 0], brows: 0.2, mouth: [0.6, -0.5], head: 14 });
+        return spStage(blSchool() + `<g transform="rotate(10 260 272)">${alex.svg}</g>`
+          + `<g class="sp-dash"><path d="M40 190 h80" stroke="${SP_INK}" stroke-width="18" stroke-linecap="round"/><path d="M40 190 h80" stroke="#ff6b6b" stroke-width="10" stroke-linecap="round"/><path d="M118 168 l34 22 l-34 22 z" fill="#ff6b6b" ${spS(3)}/></g>`
+          + spBubble(270, 20, 120, 50, blT(o, 'Ow!', '¡Ay!'), { size: 28, color: '#d7263d', tail: 'left' }));
+      },
+      // STOP! Alex holds up a hand, strong and calm.
+      'bully-stop': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -98, elF: -12, mouth: [0.75, 0.1], brows: 0.2, look: [1, -0.1] };
+        const alex = spActor('alex', 150, 274, 0.62, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [250, 180];
+        return spStage(spPark(u, { trees: false }) + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 16}px ${hand[1] - 6}px">${spPalm(hand[0] + 16, hand[1] - 6, 1.2, '#ffe0e0')}</g>`
+          + spBubble(220, 24, 170, 60, blT(o, 'STOP!', '¡BASTA!'), { size: blT(o, 40, 34), color: '#d7263d', tail: 'left' }));
+      },
+      // "I don't like that!" — arms crossed, firm face.
+      'bully-dont-like': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 276, 0.6, 1, { shF: -70, elF: -95, shB: -65, elB: -95, brows: 0.1, mouth: [0.5, -0.3], look: [1, 0] });
+        return spStage(spPark(u, { trees: false }) + alex.svg
+          + spBubble(20, 20, 360, 58, blT(o, 'I don’t like that!', '¡No me gusta!'), { size: 30, color: '#d7263d', tail: 'right' })
+          + `<g transform="translate(110 150) rotate(-10)"><circle r="30" fill="#fff" ${spS(3)}/><circle r="30" fill="none" stroke="#d7263d" stroke-width="7"/><path d="M-20 20 L20 -20" stroke="#d7263d" stroke-width="7"/></g>`);
+      },
+      // Walk away: Alex walks off calmly toward the teacher.
+      'bully-walk-away': (o) => {
+        const alex = spActor('alex', 130, 272, 0.54, 1, { hipF: -30, kneeF: 30, hipB: 25, kneeB: 30, shF: 30, shB: -30, mouth: [0.2, 0.6], look: [1, 0], brows: 0.6 });
+        const teacher = spActor('goat', 340, 272, 0.48, -1, { shF: -55, elF: -30, mouth: [0.3, 1], brows: 1, look: [1, 0.4] });
+        return spStage(blSchool() + teacher.svg + `<g class="sp-dash">${alex.svg}${spSpeedLines(90, 160)}</g>`
+          + `<g class="sp-float"><path d="M206 196 h40" stroke="${SP_INK}" stroke-width="11" stroke-linecap="round"/><path d="M206 196 h40" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/><path d="M244 182 l20 14 l-20 14 z" fill="#ffd23f" ${spS(3)}/></g>`);
+      },
+      // Tell the teacher. She listens.
+      'bully-tell': (o) => {
+        const alex = spActor('alex', 150, 272, 0.54, 1, { shF: -120, elF: -40, mouth: [0.6, 0.3], brows: 0.8, look: [1, -0.6] });
+        const teacher = spActor('goat', 290, 272, 0.5, -1, { shF: -12, elF: -30, head: 10, mouth: [0.1, 0.7], brows: 0.9, look: [1, 0.6] });
+        return spStage(blSchool() + teacher.svg + alex.svg
+          + spBubble(10, 40, 180, 56, blT(o, 'Teacher, help!', '¡Profe, ayuda!'), { size: 24, color: '#1f5fc7', tail: 'right' }) + spHeart(220, 120, 0.8));
+      },
+      // Mean every day: a calendar full of sad faces.
+      'bully-every-day': (o) => {
+        let cells = '';
+        for (let r = 0; r < 2; r++) for (let c = 0; c < 5; c++){
+          const x = 92 + c * 48, y = 112 + r * 52;
+          cells += `<rect x="${x - 20}" y="${y - 20}" width="40" height="40" rx="6" fill="#fff" ${spS(2)}/><circle cx="${x}" cy="${y}" r="13" fill="#9fc3ff" ${spS(2)}/><circle cx="${x - 4}" cy="${y - 3}" r="1.8" fill="${SP_INK}"/><circle cx="${x + 4}" cy="${y - 3}" r="1.8" fill="${SP_INK}"/><path d="M${x - 5} ${y + 7} q5 -5 10 0" fill="none" ${spS(2)}/>`;
+        }
+        const alex = spActor('alex', 360, 280, 0.4, -1, blSad);
+        return spStage(blSchool().replace('#2f6b4f', '#2f6b4f') + `<rect x="54" y="60" width="292" height="150" rx="14" fill="#ffe0e0" ${spS(3)}/><rect x="54" y="60" width="292" height="28" rx="12" fill="#ff6b6b" ${spS(3)}/>` + cells + alex.svg);
+      },
+      // Not my fault: Alex stands tall, heart on chest.
+      'bully-not-my-fault': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 276, 0.62, 1, { shF: -40, elF: -110, mouth: [0.5, 1], brows: 1, look: [1, -0.2] });
+        return spStage(spPark(u, { sky1: '#ffe7a8', sky2: '#fff8e6' }) + alex.svg + spHeart(224, 222, 0.8)
+          + `<g class="sp-pop"><rect x="70" y="18" width="260" height="46" rx="14" fill="#3fc46f" ${spS(3)}/><text x="200" y="50" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${blT(o, 26, 24)}" fill="#fff">${blT(o, 'NOT MY FAULT', 'NO ES MI CULPA')}</text></g>`
+          + spSparkles([[60, 110, 1.1], [340, 110, 1.1], [80, 220, 0.8], [330, 220, 0.8]]));
+      },
+    });
+  })();
+
+  // ---- citizenship-safety.pics.js
+  (function(){
+    // Pictures for "Be a Helper" (citizenship-safety). Nutty the squirrel is the
+    // friend who needs help.
+    const ctT = (o, en, es) => (o.lang === 'es' ? es : en);
+    const ctTears = (x, y) => `<g class="sp-float" fill="#9fdcff" ${spS(2)}><path d="M${x} ${y} q6 9 0 13 q-6 -4 0 -13 z"/><path d="M${x + 22} ${y + 6} q6 9 0 13 q-6 -4 0 -13 z"/></g>`;
+    const ctSlide = (x, y) => `<g transform="translate(${x} ${y})"><path d="M0 0 v-130 M44 0 v-130" ${spS(4)}/><path d="M0 -110 h44 M0 -80 h44 M0 -50 h44 M0 -20 h44" ${spS(3)}/>`
+      + `<path d="M44 -130 q60 24 100 130 h-20 q-40 -96 -80 -110 z" fill="#ff7a8a" ${spS(3)}/><rect x="-6" y="-138" width="56" height="12" rx="4" fill="#4f9bff" ${spS(2.5)}/></g>`;
+    const ctBlock = (x, y, col, rot) => `<rect x="${x - 16}" y="${y - 16}" width="32" height="32" rx="4" fill="${col}" ${spS(2.5)} transform="rotate(${rot || 0} ${x} ${y})"/>`;
+    const ctTag = (x, y, w, text, col) => `<g class="sp-pop"><rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="46" rx="14" fill="${col}" ${spS(3)}/><text x="${x}" y="${y + 9}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="26" fill="#fff">${escapeSvg(text)}</text></g>`;
+    const ctNuttySad = { shF: -30, elF: -40, mouth: [0.3, -0.8], brows: 0, look: [0, 0.6] };
+
+    addPics({
+      // A friend fell down and is crying.
+      'citizen-fell': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 260, 262, 1.15, -1, Object.assign({ hipF: -80, kneeF: 0, hipB: -70, kneeB: 0 }, ctNuttySad));
+        const alex = spActor('alex', 100, 272, 0.5, 1, { look: [1, 0.4], brows: 1, mouth: [0.4, -0.2] });
+        return spStage(spPark(u) + alex.svg + `<g transform="translate(0 26)">${nutty.svg}</g>` + ctTears(236, 196)
+          + spBubble(250, 30, 120, 50, ctT(o, 'Ouch!', '¡Ay!'), { size: 30, color: '#d7263d', tail: 'left' }));
+      },
+      // "Are you okay?" Alex kneels down to the friend.
+      'citizen-okay': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 290, 268, 1.1, -1, { shF: -30, elF: -40, mouth: [0.2, 0.3], brows: 0.6, look: [1, -0.4] });
+        const alex = spActor('alex', 150, 276, 0.56, 1, { hipF: -40, kneeF: 80, shF: -70, elF: -20, mouth: [0.5, 0.7], brows: 1, look: [1, 0.3], head: 8 });
+        return spStage(spPark(u) + nutty.svg + `<g transform="translate(0 14)">${alex.svg}</g>` + spHeart(224, 140, 0.9)
+          + spBubble(14, 18, 230, 56, ctT(o, 'Are you okay?', '¿Estás bien?'), { size: 28, color: '#1f5fc7', tail: 'right' }));
+      },
+      // Stuck and scared at the top of the slide.
+      'citizen-stuck': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 236, 132, 0.85, 1, ctNuttySad);
+        return spStage(spPark(u, { trees: false }) + ctSlide(214, 264) + nutty.svg + `<g transform="translate(286 54)">${MC_EMOTE['!']}</g><g transform="translate(196 66)">${MC_EMOTE.sweat}</g>`
+          + spBubble(20, 40, 150, 54, ctT(o, 'Help!', '¡Ayuda!'), { size: 30, color: '#d7263d', tail: 'right' }));
+      },
+      // Alex calls out: someone needs help! (points at the slide)
+      'citizen-needs-help': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 100, 272, 0.56, 1, { shF: -110, elF: -10, mouth: [0.8, 0.2], brows: 1, look: [1, -0.6] });
+        const nutty = spActor('nutty', 258, 158, 0.7, -1, ctNuttySad);
+        return spStage(spPark(u, { trees: false }) + ctSlide(280, 264).replace('translate(280 264)', 'translate(280 264) scale(-0.8 0.8)') + nutty.svg + alex.svg
+          + spBubble(8, 16, 220, 56, ctT(o, 'Someone needs help!', '¡Necesita ayuda!'), { size: 22, color: '#d7263d', tail: 'left' }));
+      },
+      // Sitting all alone.
+      'citizen-alone': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 290, 236, 0.95, -1, Object.assign({ hipF: -80, kneeF: 80, hipB: -80, kneeB: 80 }, ctNuttySad));
+        return spStage(spPark(u, { sky1: '#c9d6e8', sky2: '#eef3fa' })
+          + `<g><rect x="230" y="226" width="130" height="12" rx="4" fill="#b5835a" ${spS(2.5)}/><path d="M244 238 v28 M346 238 v28" ${spS(4)}/></g>` + nutty.svg
+          + `<g transform="translate(90 220)"><circle r="16" fill="#ff6b5a" ${spS(2.5)}/></g>`
+          + `<g class="sp-float"><g fill="#fff" ${spS(2)}><ellipse cx="300" cy="70" rx="34" ry="16"/></g><g stroke="#7fb3ff" stroke-width="3" stroke-linecap="round"><path d="M288 92 l-4 10 M304 92 l-4 10 M318 90 l-4 10"/></g></g>`);
+      },
+      // "Come and play with us!"
+      'citizen-come-play': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: -100, elF: -20, mouth: [0.7, 1], brows: 1, look: [1, 0] });
+        const nutty = spActor('nutty', 300, 268, 1.05, -1, { shF: -30, elF: -40, mouth: [0.5, 1], brows: 1, look: [1, -0.2] });
+        return spStage(spPark(u) + alex.svg + nutty.svg + `<g transform="translate(210 250)"><circle r="16" fill="#ff6b5a" ${spS(2.5)}/><path d="M-16 0 q16 -10 32 0 M0 -16 q-8 16 0 32" fill="none" stroke="#fff" stroke-width="3"/></g>`
+          + spBubble(14, 18, 230, 56, ctT(o, 'Come play with us!', '¡Ven a jugar!'), { size: ctT(o, 24, 28), color: '#1e8a47', tail: 'right' }) + spHeart(330, 110, 0.8));
+      },
+      // Blocks get knocked down — crash!
+      'citizen-blocks-fall': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 300, 268, 1.05, -1, Object.assign({}, ctNuttySad, { mouth: [0.6, -0.6], brows: 0.2 }));
+        return spStage(spPark(u, { trees: false }) + nutty.svg
+          + ctBlock(150, 254, '#ff6b6b', 10) + ctBlock(186, 256, '#4f9bff', -15) + ctBlock(120, 220, '#ffd23f', 35) + ctBlock(200, 210, '#3fc46f', -40) + ctBlock(160, 176, '#b388ff', 60)
+          + `<g class="sp-pop"><path d="M60 110 l20 20 l10 -24 l14 26 l20 -16 l-4 28 l26 4 l-24 14" fill="#ffd23f" ${spS(3)}/><text x="80" y="90" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="34" fill="#d7263d">${ctT(o, 'CRASH!', '¡PUM!')}</text></g>`);
+      },
+      // "Stop! That's not kind!"
+      'citizen-not-kind': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -98, elF: -12, mouth: [0.75, 0.1], brows: 0.2, look: [1, -0.1] };
+        const alex = spActor('alex', 140, 274, 0.6, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [240, 180];
+        return spStage(spPark(u, { trees: false }) + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 16}px ${hand[1] - 6}px">${spPalm(hand[0] + 16, hand[1] - 6, 1.1, '#ffe0e0')}</g>`
+          + spBubble(170, 20, 220, 60, ctT(o, 'Not kind!', '¡No es amable!'), { size: ctT(o, 34, 24), color: '#d7263d', tail: 'left' }));
+      },
+      // Helping build the tower back up.
+      'citizen-help-up': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 110, 272, 0.52, 1, { shF: -80, elF: -30, mouth: [0.6, 1], brows: 1, look: [1, 0.3] });
+        const nutty = spActor('nutty', 310, 268, 1.05, -1, { shF: -30, elF: -40, mouth: [0.6, 1], happy: true });
+        return spStage(spPark(u, { trees: false }) + alex.svg + nutty.svg
+          + ctBlock(210, 252, '#ff6b6b') + ctBlock(210, 220, '#4f9bff') + ctBlock(210, 188, '#ffd23f') + spHeart(210, 130, 1) + spSparkles([[160, 90, 0.8], [262, 90, 0.8]]));
+      },
+      // Don't just watch: Alex steps up, eyes become helping hands.
+      'citizen-dont-watch': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 276, 0.6, 1, { hipF: -30, kneeF: 30, shF: -90, elF: -10, shB: 20, mouth: [0.6, 1], brows: 1, look: [1, 0] });
+        const eye = `<g transform="translate(80 140)"><path d="M-30 0 Q0 -26 30 0 Q0 26 -30 0 Z" fill="#fff" ${spS(3)}/><circle r="10" fill="#3d7be0"/><circle r="5" fill="${SP_INK}"/></g>`;
+        return spStage(spPark(u) + eye
+          + `<g class="sp-float"><path d="M118 140 h36" stroke="${SP_INK}" stroke-width="11" stroke-linecap="round"/><path d="M118 140 h36" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/><path d="M150 126 l20 14 l-20 14 z" fill="#ffd23f" ${spS(3)}/></g>`
+          + alex.svg + spHeart(320, 120, 1.3));
+      },
+      // A helper! Alex with a shiny helper badge.
+      'citizen-helper': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 276, 0.6, 1, { shF: -125, elF: -25, shB: -140, elB: 20, happy: true, mouth: [0.7, 1] });
+        return spStage(spPark(u, { sky1: '#ffd6ec', sky2: '#fff4d6' }) + alex.svg
+          + `<g transform="translate(214 212)"><circle r="14" fill="#ffd23f" ${spS(2.5)}/><path d="M0 -7 l2 5 5 1 -4 3 1 5 -4 -3 -4 3 1 -5 -4 -3 5 -1z" fill="#fff"/></g>`
+          + ctTag(200, 40, 200, ctT(o, 'HELPER!', '¡AMIGO!'), '#3fc46f') + spSparkles([[60, 90, 1.1], [340, 90, 1.1], [80, 220, 0.9], [330, 220, 0.9]]));
+      },
+    });
+  })();
+
+  // ---- cyberbullying-safety.pics.js
+  (function(){
+    // Pictures for "I Won't Be Mean Back" (cyberbullying-safety)
+    const cbT = (o, en, es) => (o.lang === 'es' ? es : en);
+    const cbHome = (wall) => `<rect width="400" height="300" fill="${wall || '#e3f1ff'}"/><rect x="250" y="40" width="110" height="80" rx="6" fill="#bfe6ff" ${spS(3)}/><path d="M305 40 v80 M250 80 h110" ${spS(2.5)}/>`
+      + `<rect x="0" y="232" width="400" height="68" fill="#b9d98c"/><path d="M0 232 h400" ${spS(3)}/>`;
+    const cbTablet = (x, y, s, glow) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-28" y="-22" width="56" height="44" rx="7" fill="#4a4f5c" ${spS(2.5)}/><rect x="-22" y="-16" width="44" height="32" rx="3" fill="${glow || '#9fdcff'}"/>`
+      + `<circle cx="-8" cy="0" r="5" fill="#ffd23f"/><rect x="0" y="-4" width="14" height="8" rx="4" fill="#fff"/></g>`;
+    const cbScreen = (inner) => `<rect width="400" height="300" fill="#dfe9f7"/><rect x="40" y="22" width="320" height="236" rx="22" fill="#4a4f5c" ${spS(4)}/><rect x="56" y="38" width="288" height="204" rx="10" fill="#f4f8ff"/>` + inner;
+    const cbAvatar = (x, y, col) => `<g transform="translate(${x} ${y})"><circle r="20" fill="${col || '#c9ccd6'}" ${spS(3)}/><text y="10" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="28" fill="#fff">?</text></g>`;
+    const cbMsg = (x, y, w, text, opts) => {
+      const o = opts || {};
+      return `<g class="sp-pop"><rect x="${x}" y="${y}" width="${w}" height="46" rx="16" fill="${o.fill || '#ffd6d6'}" ${spS(3)}/>`
+        + (text ? `<text x="${x + w / 2}" y="${y + 31}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${o.size || 24}" fill="${o.color || '#b3122a'}">${escapeSvg(text)}</text>`
+          : `<path d="M${x + 22} ${y + 26} l10 -10 l10 14 l10 -14 l10 14 l10 -14 l10 10" fill="none" stroke="#b3122a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`) + `</g>`;
+    };
+    const cbHold = { shF: -55, elF: -55, head: 8 };
+    const cbWithTablet = (x, s, pose, glow, flip) => {
+      const alex = spActor('alex', x, 272, s, flip ? -1 : 1, pose);
+      const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [x + 50, 190];
+      return alex.svg + cbTablet(hand[0] + (flip ? -16 : 16), hand[1] + 2, 1.2, glow);
+    };
+
+    addPics({
+      // Playing a game on the tablet, happy.
+      'cyber-gaming': (o) => spStage(cbHome() + cbWithTablet(170, 0.6, Object.assign({ mouth: [0.5, 1], brows: 0.8, look: [1, 0.6] }, cbHold)) + spSparkles([[280, 170, 1], [90, 90, 0.8]])),
+      // Alex feels sad after a mean message.
+      'cyber-sad': (o) => spStage(cbHome('#d7d3ea') + cbWithTablet(180, 0.6, Object.assign({ mouth: [0.2, -0.8], brows: 0, look: [0.4, 0.8] }, cbHold), '#ffb3b3')
+        + `<g transform="translate(120 90)">${MC_EMOTE.sweat}</g>`),
+      // "You play bad!" on screen.
+      'cyber-mean-msg': (o) => spStage(cbScreen(cbAvatar(92, 92) + cbMsg(124, 70, 200, cbT(o, 'You play bad!', '¡Juegas mal!'))
+        + `<g transform="translate(200 190)"><circle r="32" fill="#ff8a8a" ${spS(3)}/><path d="M-16 -12 l10 6 M16 -12 l-10 6" ${spS(3.5)}/><path d="M-12 14 q12 -10 24 0" fill="none" ${spS(3.5)}/></g>`)),
+      // A chat full of mean words.
+      'cyber-mean-words': (o) => spStage(cbScreen(cbAvatar(92, 80) + cbMsg(124, 58, 180, '') + cbAvatar(92, 140) + cbMsg(124, 118, 150, '') + cbAvatar(92, 200) + cbMsg(124, 178, 200, ''))),
+      // "Go away!" on screen.
+      'cyber-go-away': (o) => spStage(cbScreen(cbAvatar(92, 92) + cbMsg(124, 70, 180, cbT(o, 'Go away!', '¡Vete ya!'), { size: 28 })
+        + `<g transform="translate(200 190)"><circle r="32" fill="#ff8a8a" ${spS(3)}/><path d="M-16 -12 l10 6 M16 -12 l-10 6" ${spS(3.5)}/><path d="M-12 14 q12 -10 24 0" fill="none" ${spS(3.5)}/></g>`)),
+      // I won't be mean back: a mean bubble crossed out, Alex calm with a heart.
+      'cyber-not-back': (o) => {
+        const alex = spActor('alex', 120, 274, 0.6, 1, { shF: -40, elF: -110, mouth: [0.3, 0.9], brows: 0.8, look: [1, -0.2] });
+        return spStage(cbHome() + alex.svg + spHeart(146, 222, 0.7)
+          + `<g transform="translate(290 140)">${cbMsg(-90, -24, 180, '')}<g stroke="#e5484d" stroke-width="10" stroke-linecap="round"><path d="M-80 -50 L80 50"/><path d="M80 -50 L-80 50"/></g></g>`
+          + spBubble(196, 220, 190, 50, cbT(o, 'Not me!', '¡Yo no!'), { size: 28, color: '#1e8a47', tail: 'left' }));
+      },
+      // Block: a big BLOCK button gets pressed, Dad helps.
+      'cyber-block': (o) => {
+        const dad = spActor('dad', 330, 272, 0.48, -1, { shF: -60, elF: -40, head: 12, mouth: [0.3, 1], brows: 1, look: [1, 0.8] });
+        const alex = spActor('alex', 90, 272, 0.48, 1, { shF: -90, elF: -20, mouth: [0.5, 0.7], brows: 0.8, look: [1, 0.2] });
+        return spStage(cbHome() + dad.svg + alex.svg
+          + `<g transform="translate(205 160)"><rect x="-70" y="-60" width="140" height="110" rx="14" fill="#4a4f5c" ${spS(3)}/><rect x="-60" y="-50" width="120" height="90" rx="6" fill="#f4f8ff"/>`
+          + `<g class="sp-pulse"><rect x="-50" y="-22" width="100" height="40" rx="12" fill="#e5484d" ${spS(3)}/><text y="6" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${cbT(o, 20, 15)}" fill="#fff">${cbT(o, 'BLOCK', 'BLOQUEAR')}</text></g>`
+          + `<g transform="translate(40 30) rotate(-20)"><circle r="9" fill="#f6f1ff" ${spS(2.5)}/></g></g>`);
+      },
+      // Tell a grown-up: Alex shows Dad the screen.
+      'cyber-tell': (o) => {
+        const pose = { shF: -90, elF: -20, mouth: [0.5, 0.6], brows: 0.8, look: [1, -0.6] };
+        const alex = spActor('alex', 140, 272, 0.54, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [200, 180];
+        const dad = spActor('dad', 300, 272, 0.5, -1, { shF: -20, elF: -40, head: 14, mouth: [0.2, 0.8], brows: 1, look: [1, 0.9] });
+        return spStage(cbHome() + dad.svg + alex.svg + cbTablet(hand[0] + 12, hand[1] - 10, 1.2, '#ffd6d6')
+          + spBubble(14, 18, 200, 54, cbT(o, 'Look, Dad!', '¡Mira, papá!'), { size: 28, color: '#1f5fc7', tail: 'right' }) + spHeart(220, 110, 0.8));
+      },
+      // A friend's message: "Let's be mean!"
+      'cyber-friend': (o) => spStage(cbScreen(cbAvatar(92, 92, '#7cc95a') + cbMsg(124, 70, 200, cbT(o, 'Let’s be mean!', '¡Sé malo!'), { fill: '#fff4b8', color: '#8a5a00', size: 26 })
+        + `<g transform="translate(200 186)">${spQuestion(0, 20, 1.3, '#ff7a1a')}</g>`)),
+      // No! That's mean! Alex says no firmly.
+      'cyber-thats-mean': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.3, look: [1, -0.1] };
+        const alex = spActor('alex', 130, 274, 0.6, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 180];
+        return spStage(cbHome() + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 14}px ${hand[1] - 6}px">${spPalm(hand[0] + 14, hand[1] - 6, 1.05, '#ffe0e0')}</g>`
+          + spBubble(150, 20, 230, 56, cbT(o, 'No! That’s mean!', '¡Eso es cruel!'), { size: 26, color: '#d7263d', tail: 'left' }));
+      },
+      // Mean again and again: messages pile up.
+      'cyber-again': (o) => spStage(cbScreen([0, 1, 2, 3].map(i => cbMsg(70 + i * 20, 50 + i * 46, 200, '')).join('') + `<g transform="translate(320 60)">${MC_EMOTE['!']}</g>`)),
+      // Log off: tablet off, Alex walks away happier.
+      'cyber-log-off': (o) => {
+        const alex = spActor('alex', 250, 272, 0.54, 1, { hipF: -30, kneeF: 30, hipB: 25, kneeB: 30, shF: 30, shB: -30, mouth: [0.3, 0.8], look: [1, 0], brows: 0.6 });
+        return spStage(cbHome() + `<g transform="translate(90 210)"><rect x="-40" y="-30" width="80" height="60" rx="8" fill="#4a4f5c" ${spS(3)}/><rect x="-32" y="-22" width="64" height="44" rx="4" fill="#2b2b2b"/>`
+          + `<path d="M0 -12 v12" stroke="#e5484d" stroke-width="5" stroke-linecap="round"/><path d="M-9 -7 a12 12 0 1 0 18 0" fill="none" stroke="#e5484d" stroke-width="5" stroke-linecap="round"/></g>`
+          + `<g class="sp-dash">${alex.svg}</g>` + spHeart(320, 90, 0.9));
+      },
+    });
+  })();
+
+  // ---- dating-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Is this okay? Alex and a friend (same kid rig, blue hoodie) ask before
+    // holding hands or hugging, and listen to the answer. Gentle and kind.
+    const dtPalm = (a, pose, dx, dy, s) => { const h = kHand(a, pose); return `<g class="sp-pulse" style="transform-origin:${h[0] + dx}px ${h[1] + dy}px">${spPalm(h[0] + dx, h[1] + dy, s || 0.9, '#ffe0e0')}</g>`; };
+    const dtBg = (u) => spPark(u, { sky1: '#d9efff', sky2: '#fff7e6', trees: false });
+    const dtAsk = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="30" fill="#fff" ${spS(3)}/>${kText(0, 15, '?', 42, '#2f7fe0', 4)}</g></g>`;
+    // A small "hug" sign: two hearts side by side.
+    const dtHug = (x, y) => spHeart(x - 14, y, 0.7) + spHeart(x + 14, y + 4, 0.7);
+    const DT_OK = { mouth: [0.5, 1], happy: true };
+    const DT_CALM = { mouth: [0.2, 0.5], brows: 0.6, look: [1, 0] };
+
+    addPics({
+      // "Do you want to hold my hand?" Alex holds out a hand to the friend.
+      'date-hand': (o) => {
+        const u = kU();
+        const pa = { shF: -78, elF: -6, mouth: [0.5, 0.8], brows: 0.8, look: [1, -0.2] };
+        const alex = spActor('alex', 128, 274, 0.54, 1, pa);
+        const friend = kFriend(292, 274, 0.54, -1, { mouth: [0.2, 0.4], brows: 0.9, look: [1, 0] });
+        const h = kHand(alex, pa);
+        return spStage(dtBg(u) + friend.svg + alex.svg + `<circle cx="${h[0]}" cy="${h[1]}" r="18" fill="none" stroke="#ff7aa5" stroke-width="4" stroke-dasharray="6 6"/>`
+          + dtAsk(206, 70, 1) + spHeart(150, 60, 0.6));
+      },
+      // "No, not yet, I'm not ready." The friend answers kindly, a gentle hand.
+      'date-not-yet': (o) => {
+        const u = kU();
+        const pf = { shF: -86, elF: -6, ...DT_CALM };
+        const friend = kFriend(270, 274, 0.54, -1, pf);
+        const alex = spActor('alex', 110, 274, 0.54, 1, { mouth: [0.2, 0.6], brows: 0.8, look: [1, 0], head: 6 });
+        return spStage(dtBg(u) + alex.svg + friend.svg + dtPalm(friend, pf, -26, 0, 0.8)
+          + `<g transform="translate(320 70)"><circle r="34" fill="#fff" ${spS(3)}/><path d="M0 -20 v20 l13 9" fill="none" stroke="${SP_INK}" stroke-width="5" stroke-linecap="round"/></g>`);
+      },
+      // "My body, my choice": hand on heart, a big green check.
+      'date-my-choice': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 150, 276, 0.64, 1, { shF: 0, elF: -150, mouth: [0.5, 1], happy: true });
+        return spStage(spPark(u, { sky1: '#ffe2f1', sky2: '#fff7d6', trees: false }) + alex.svg + kCheck(300, 120, 2) + spHeart(286, 210, 1.1)
+          + spSparkles([[60, 60, 1], [360, 40, 0.9], [240, 50, 0.7], [370, 230, 0.8]]));
+      },
+      // "Can I hug you now?" Alex asks first, arms ready, not touching yet.
+      'date-ask-hug': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 128, 274, 0.54, 1, { shF: -70, elF: -30, shB: -84, elB: -30, mouth: [0.6, 0.8], brows: 0.8, look: [1, -0.2] });
+        const friend = kFriend(296, 274, 0.54, -1, { mouth: [0.2, 0.4], brows: 0.9, look: [1, 0] });
+        return spStage(dtBg(u) + friend.svg + alex.svg + dtAsk(210, 66, 1) + dtHug(150, 64));
+      },
+      // "No, thanks, not now." The friend says no; Alex listens.
+      'date-no-thanks': (o) => {
+        const u = kU();
+        const pf = { shF: -86, elF: -6, ...DT_CALM };
+        const friend = kFriend(276, 274, 0.54, -1, pf);
+        const alex = spActor('alex', 108, 274, 0.54, 1, { mouth: [0.1, 0.4], brows: 0.8, look: [1, 0], head: 6 });
+        return spStage(dtBg(u) + alex.svg + friend.svg + dtPalm(friend, pf, -26, 0, 0.8)
+          + spBubble(196, 22, 190, 54, kL(o, 'No, thanks.', 'No, gracias.'), { size: 28, color: '#d7263d', tail: 'right' }));
+      },
+      // "Okay. Thanks for telling me." Alex smiles and steps back; both happy.
+      'date-ok-thanks': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 100, 274, 0.54, 1, { shF: -30, elF: -20, ...DT_OK });
+        const friend = kFriend(296, 274, 0.54, -1, { shF: -30, elF: -20, ...DT_OK });
+        return spStage(dtBg(u) + alex.svg + friend.svg
+          + spBubble(16, 22, 150, 54, 'OK!', { size: 30, color: '#1e8a47', tail: 'left' }) + kCheck(200, 150, 1) + spHeart(200, 82, 0.9));
+      },
+      // "Your body, your choice": the friend, hand on heart; Alex nods.
+      'date-your-choice': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 110, 274, 0.5, 1, { ...DT_OK, head: 8 });
+        const friend = kFriend(260, 276, 0.62, -1, { shF: 0, elF: -150, mouth: [0.5, 1], happy: true });
+        return spStage(spPark(u, { sky1: '#ffe2f1', sky2: '#fff7d6', trees: false }) + alex.svg + friend.svg + kCheck(350, 90, 1.3) + spHeart(352, 170, 0.9)
+          + spSparkles([[40, 50, 0.8], [200, 40, 0.8]]));
+      },
+      // "I said yes, but now it's no": a check turns into a hand.
+      'date-changed': (o) => {
+        const u = kU();
+        const pa = { shF: -98, elF: -12, mouth: [0.4, 0.4], brows: 0.5, look: [1, 0] };
+        const alex = spActor('alex', 120, 274, 0.54, 1, pa);
+        const friend = kFriend(304, 274, 0.52, -1, { mouth: [0.2, 0.5], brows: 0.8, look: [1, 0] });
+        return spStage(dtBg(u) + friend.svg + alex.svg + dtPalm(alex, pa, 14, -6, 0.85)
+          + `<g transform="translate(160 62)">${kCheck(0, 0, 0.9)}<path d="M34 0 h44 m-12 -12 l14 12 l-14 12" fill="none" stroke="${SP_INK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>${kCross(112, 0, 0.9)}</g>`);
+      },
+      // "Changing my mind is okay": the friend smiles, OK!
+      'date-mind-ok': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 120, 274, 0.54, 1, { ...DT_OK, shF: -20 });
+        const friend = kFriend(290, 274, 0.54, -1, { ...DT_OK, head: 8 });
+        return spStage(dtBg(u) + alex.svg + friend.svg + kCheck(206, 90, 1.4) + spHeart(150, 56, 0.7) + spHeart(262, 50, 0.7));
+      },
+      // They ask again, and again: lots of question marks. Alex feels unsure.
+      'date-again': (o) => {
+        const u = kU();
+        const friend = kFriend(290, 274, 0.54, -1, { shF: -70, elF: -60, shB: -70, elB: -60, mouth: [0.5, 0.6], brows: 1, look: [1, 0.1] });
+        const alex = spActor('alex', 104, 274, 0.54, 1, { look: [1, -0.3], brows: 0.2, mouth: [0.1, -0.6] });
+        return spStage(dtBg(u) + alex.svg + friend.svg + dtAsk(220, 60, 0.8) + dtAsk(286, 44, 0.9) + dtAsk(352, 70, 0.8)
+          + `<g transform="translate(150 112)">${MC_EMOTE.sweat}</g>`);
+      },
+      // "Please stop asking." Alex, calm and sure, holds up a hand.
+      'date-stop': (o) => {
+        const u = kU();
+        const pa = { shF: -98, elF: -12, mouth: [0.6, 0.2], brows: 0.3, look: [1, 0] };
+        const alex = spActor('alex', 130, 274, 0.58, 1, pa);
+        const friend = kFriend(320, 274, 0.5, -1, { mouth: [0.1, 0.2], brows: 1, look: [1, 0] });
+        return spStage(dtBg(u) + friend.svg + alex.svg + dtPalm(alex, pa, 14, -6, 1.0)
+          + spBubble(14, 14, 220, 54, kL(o, 'Please stop!', '¡Ya, por favor!'), { size: 28, color: '#d7263d', tail: 'right' }));
+      },
+    });
+  })();
+
+  // ---- earthquake-safety.pics.js
+  (function(){
+    // Earthquake: a classroom that shakes; drop, get under the table, cover the
+    // head and neck, hold on until the shaking stops.
+    const eqU = () => 'sp' + (++spUid);
+    const eqL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const eqText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    function eqRoom(u){
+      return `<rect width="400" height="300" fill="#fff3cf"/><rect x="0" y="240" width="400" height="60" fill="#cfa77c"/><path d="M0 240 H400" ${spS(2.5)}/>`
+        + `<rect x="120" y="40" width="160" height="80" rx="6" fill="#2f6b4f" ${spS(3)}/><path d="M140 70 q20 -14 40 0 M200 66 h50 M140 96 h80" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>`;
+    }
+    // a shelf with books + a plant that wobble
+    function eqShelf(x, y, wobble){
+      return `<g transform="translate(${x} ${y})"><rect x="0" y="0" width="90" height="10" fill="#b07a4a" ${spS(2.5)}/>`
+        + `<g class="${wobble ? 'sp-wiggle' : ''}"><rect x="6" y="-34" width="12" height="34" fill="#ff6b6b" ${spS(2)}/><rect x="20" y="-30" width="12" height="30" fill="#4f9bff" ${spS(2)}/><rect x="34" y="-36" width="12" height="36" fill="#ffd84d" ${spS(2)}/>`
+        + `<path d="M62 0 l4 -18 h18 l4 18 z" fill="#ff9a3d" ${spS(2)}/><circle cx="75" cy="-28" r="12" fill="#3fc46f" ${spS(2)}/></g></g>`;
+    }
+    const eqShakes = (pts) => pts.map(([x, y]) => `<g class="sp-wiggle"><path d="M${x} ${y} l6 -8 l6 8 l6 -8 l6 8" fill="none" stroke="#e8433b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`).join('');
+    // a sturdy table (top at y = top)
+    function eqTable(x, w, top){
+      return `<g><rect x="${x}" y="${top}" width="${w}" height="16" rx="4" fill="#d98a3d" ${spS(3)}/><rect x="${x + 10}" y="${top + 16}" width="14" height="${240 - top - 14}" fill="#b56f2c" ${spS(3)}/><rect x="${x + w - 24}" y="${top + 16}" width="14" height="${240 - top - 14}" fill="#b56f2c" ${spS(3)}/></g>`;
+    }
+    // Alex low on hands and knees (rig turned 62 degrees; hands + knees on the floor)
+    function eqCrouch(x, floorY, s, face, extra){
+      const pose = Object.assign({ hipF: -62, kneeF: 90, hipB: -58, kneeB: 90, shF: -58, elF: 0, shB: -66, elB: 0, head: -42, mouth: [0.2, 0.1], brows: 0.6, look: [1, -0.4] }, extra || {});
+      const a = spActor('alex', 0, 0, 1, 1, pose);
+      // cover: both arms wrapped over the back of the neck and head (drawn in rig coords)
+      const arm = (dx) => `<path d="M${14 + dx} -128 Q${-34 + dx} -150 ${-16 + dx} -214" fill="none" stroke="${SP_INK}" stroke-width="29" stroke-linecap="round"/><path d="M${14 + dx} -128 Q${-34 + dx} -150 ${-16 + dx} -214" fill="none" stroke="#ffc928" stroke-width="21" stroke-linecap="round"/><circle cx="${-12 + dx}" cy="-222" r="13" fill="#f6f1ff" ${mcS(4)}/>`;
+      const cover = extra && extra.cover ? arm(-8) + arm(8) : '';
+      return `<g class="sp-actor"><g transform="translate(${x} ${floorY - 18 * s}) scale(${(face || 1) * s} ${s}) rotate(62)">${a.svg.replace(/<ellipse class="mc-shadow"[^>]*\/>/, '')}${cover}</g></g>`;
+    }
+    // Alex kneeling with both hands over the head and neck
+    function eqCover(x, floorY, s, face){
+      const pose = { hipF: 4, kneeF: 92, hipB: 0, kneeB: 92, shF: -168, elF: -120, shB: -172, elB: -110, head: 14, mouth: [0.1, 0.2], brows: 0.5, look: [0.6, 0.8] };
+      const a = spActor('alex', x, floorY + 30 * s, s, face, pose);
+      return a.svg.replace(/<ellipse class="mc-shadow"[^>]*\/>/, '');
+    }
+    const eqCheck = (x, y) => `<g class="sp-pop"><circle cx="${x}" cy="${y}" r="26" fill="#3fc46f" ${spS(3)}/><path d="M${x - 12} ${y} l9 9 l16 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+
+    addPics({
+      // The ground is shaking!
+      'quake-shake': (o) => {
+        const u = eqU();
+        const alex = spActor('alex', 200, 272, 0.54, 1, { shF: -130, elF: -40, shB: -130, elB: -40, mouth: [0.7, -0.3], brows: 1, look: [0, -0.6] });
+        return spStage(eqRoom(u) + eqShelf(10, 150, true) + eqShelf(300, 150, true) + `<g class="sp-wiggle">${alex.svg}</g>`
+          + eqShakes([[100, 262], [280, 262], [150, 286], [240, 286]]));
+      },
+      // Rumble, boom!
+      'quake-rumble': (o) => {
+        const u = eqU();
+        const alex = spActor('alex', 110, 272, 0.5, 1, { shF: -150, elF: -140, shB: -150, elB: -140, mouth: [0.7, -0.5], brows: 1, look: [1, -0.4] });
+        return spStage(eqRoom(u) + eqShelf(290, 150, true) + alex.svg
+          + `<g class="sp-wiggle">${eqText(270, 106, eqL(o, 'RUMBLE', 'BUM'), 34, '#ff9a3d', 5)}${eqText(290, 230, eqL(o, 'BOOM!', '¡BUM!'), 40, '#e8433b', 5)}</g>`
+          + eqShakes([[200, 262], [330, 270], [60, 286]]));
+      },
+      // DROP / COVER / HOLD ON tiles (they light up with the words).
+      'quake-tiles': (o) => {
+        const words = (o.song && o.song.tiles && (o.song.tiles[o.lang] || o.song.tiles.en)) || ['DROP', 'COVER', 'HOLD ON'];
+        const cols = [['#ff9a3d', '#c2620f'], ['#4f9bff', '#1f5fc7'], ['#3fc46f', '#1e8a47']];
+        const icons = [
+          `<path d="M-24 -40 v26 h-12 l36 34 l36 -34 h-12 v-26 z" transform="scale(0.8)" fill="#fff" ${spS(3)}/><path d="M-34 26 h68" stroke="#fff" stroke-width="6" stroke-linecap="round"/>`,
+          `<rect x="-40" y="-36" width="80" height="12" rx="4" fill="#fff" ${spS(3)}/><rect x="-34" y="-24" width="9" height="46" fill="#fff" ${spS(2.5)}/><rect x="25" y="-24" width="9" height="46" fill="#fff" ${spS(2.5)}/><circle cx="0" cy="6" r="12" fill="#fff" ${spS(2.5)}/><path d="M-12 0 q12 -14 24 0" fill="none" ${spS(4)}/>`,
+          `<rect x="-44" y="-2" width="88" height="14" rx="4" fill="#fff" ${spS(3)}/><rect x="-20" y="-24" width="40" height="44" rx="14" fill="#fff" ${spS(3)}/><path d="M-20 -10 h30 M-20 2 h30 M-20 14 h28" ${spS(2.5)}/><path d="M18 -18 q10 6 4 22" fill="none" ${spS(3)}/>`,
+        ];
+        let tiles = '';
+        [0, 1, 2].forEach(i => {
+          const x = 70 + i * 130, w = words[i], fs = w.length > 6 ? 19 : w.length > 4 ? 24 : 30;
+          tiles += `<g class="song-tile" data-tile="${i}" style="transform-origin:${x}px 150px">`
+            + `<rect x="${x - 58}" y="62" width="116" height="176" rx="22" fill="${cols[i][0]}" ${spS(3.5)}/>`
+            + `<rect x="${x - 50}" y="70" width="100" height="40" rx="14" fill="#fff" opacity=".22"/>`
+            + `<g transform="translate(${x} 136)">${icons[i]}</g>`
+            + `<text x="${x}" y="220" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${fs}" fill="#fff" stroke="${cols[i][1]}" stroke-width="5" paint-order="stroke">${escapeSvg(w)}</text></g>`;
+        });
+        return spStage(`<rect width="400" height="300" fill="#fff6dd"/><g opacity=".5">${spSparkles([[30, 30, 0.8], [372, 34, 0.9], [200, 274, 0.8]])}</g>` + tiles);
+      },
+      // Hold on tight: Alex under the table, holding a leg.
+      'quake-hold': (o) => {
+        const u = eqU();
+        return spStage(eqRoom(u) + eqShelf(300, 150, true) + eqTable(90, 220, 120) + eqCrouch(140, 252, 0.54, 1, { shF: -100, elF: -30, mouth: [0.1, 0.3] })
+          + eqShakes([[40, 270], [350, 276]]));
+      },
+      // ...till it stops: the shaking is over, Alex is safe.
+      'quake-stops': (o) => {
+        const u = eqU();
+        return spStage(eqRoom(u) + eqShelf(300, 150, false) + eqTable(90, 220, 120) + eqCrouch(140, 252, 0.54, 1, { shF: -100, elF: -30, mouth: [0.3, 0.8] })
+          + eqCheck(360, 80));
+      },
+      // Find a table.
+      'quake-table': (o) => {
+        const u = eqU();
+        const alex = spActor('alex', 80, 272, 0.5, 1, { shF: -96, elF: -6, mouth: [0.5, 0.4], brows: 0.9, look: [1, 0.3] });
+        return spStage(eqRoom(u) + eqTable(190, 190, 140) + alex.svg + `<g class="sp-pulse" style="transform-origin:285px 148px"><rect x="184" y="134" width="202" height="28" rx="10" fill="none" stroke="#ffd23f" stroke-width="5"/></g>` + eqShakes([[130, 286], [300, 286]]));
+      },
+      // Crawl under it.
+      'quake-under': (o) => {
+        const u = eqU();
+        return spStage(eqRoom(u) + eqTable(150, 230, 120) + eqCrouch(140, 252, 0.54, 1) + `<g transform="translate(250 216)"><path d="M-30 -10 h30 v-14 l28 24 l-28 24 v-14 h-30 z" fill="#3fc46f" ${spS(3)}/></g>`);
+      },
+      // No table near? (an empty room)
+      'quake-no-table': (o) => {
+        const u = eqU();
+        const alex = spActor('alex', 200, 272, 0.54, 1, { shF: -150, elF: -130, mouth: [0.2, -0.3], brows: 1, look: [-1, -0.2], head: -6 });
+        return spStage(eqRoom(u) + alex.svg + spQuestion(110, 170, 1) + spQuestion(296, 160, 0.9, '#ff7a1a') + eqShakes([[60, 286], [320, 286]]));
+      },
+      // Cover my head and neck: kneel down low, hands over the head.
+      'quake-cover-head': (o) => {
+        const u = eqU();
+        return spStage(eqRoom(u) + eqShelf(300, 150, true) + eqCrouch(150, 252, 0.62, 1, { shF: -10, shB: -10, head: -10, cover: true, mouth: [0.1, 0.2], look: [1, 0.3] })
+          + `<g class="sp-pulse" style="transform-origin:250px 150px"><circle cx="250" cy="150" r="64" fill="none" stroke="#ffd23f" stroke-width="5" stroke-dasharray="12 8"/></g>`);
+      },
+    });
+  })();
+
+  // ---- elopement-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Staying with my grown-up: Alex and Dad at the park and a busy market.
+    const elWalk = { hipF: -28, kneeF: 24, hipB: 22, kneeB: 22 };
+    const elMarket = (u) => `<rect width="400" height="300" fill="#ffe9c7"/>`
+      + `<g ${spS(3)}><rect x="10" y="70" width="110" height="120" fill="#ffd0a0"/><path d="M4 76 h122 l-10 -30 h-102 z" fill="#ff6b6b"/><rect x="150" y="80" width="110" height="110" fill="#c9e6ff"/><path d="M144 86 h122 l-10 -30 h-102 z" fill="#3fc46f"/><rect x="290" y="70" width="110" height="120" fill="#ffe08a"/><path d="M284 76 h122 l-10 -30 h-102 z" fill="#4f9bff"/></g>`
+      + `<g fill="#fff" opacity=".7"><path d="M14 50 h10 l-5 22z M34 50 h10 l-5 22z M54 50 h10 l-5 22z M74 50 h10 l-5 22z M94 50 h10 l-5 22z"/></g>`
+      + `<rect y="190" width="400" height="110" fill="#d9cbb5"/><path d="M0 190 H400" ${spS(3)}/>`;
+
+    addPics({
+      // Alex spots a shiny red balloon and points. Dad is right there.
+      'elope-balloon': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 150, 272, 0.5, 1, { shF: -105, elF: -10, mouth: [0.7, 1], brows: 1, look: [1, -0.6], head: -6 });
+        const dad = spActor('dad', 60, 272, 0.44, 1, { mouth: [0.2, 0.8], look: [1, 0], brows: 0.6 });
+        return spStage(spPark(u, { trees: false }) + dad.svg + alex.svg + kBalloon(310, 90, 1.3) + kBalloon(350, 120, 0.9, '#4f9bff') + spSparkles([[290, 40, 0.8], [380, 70, 0.7]]));
+      },
+      // Stop. A big breath in (eyes closed, hand on tummy).
+      'elope-breathe': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 170, 276, 0.62, 1, { shF: 10, elF: -110, happy: true, mouth: [0.05, 0.3] });
+        return spStage(spPark(u, { trees: false }) + alex.svg + kBalloon(340, 110, 0.9)
+          + `<g class="sp-float" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M250 120 q20 -14 40 0 t40 0"/><path d="M250 146 q20 -14 40 0 t30 0"/></g>`
+          + kText(80, 90, kL(o, 'STOP', 'ALTO'), 34, '#ff4d4d', 5));
+      },
+      // "I stay with my grown-up": hand in hand with Dad.
+      'elope-stay': (o) => {
+        const u = kU();
+        const h = kHold(150, 262, 274, 0.5, 0.5, { mouth: [0.5, 1], happy: true }, { mouth: [0.3, 1], brows: 1, look: [1, 0.6], head: 8 });
+        return spStage(spPark(u) + h.grown.svg + h.alex.svg + spHeart(200, 90, 1.1));
+      },
+      // "Before I go, I ask": Alex looks up at Dad with a question (and the balloon).
+      'elope-ask': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 140, 274, 0.5, 1, { shF: -100, elF: -20, mouth: [0.5, 0.5], brows: 0.9, look: [1, -0.8], head: -8 });
+        const dad = spActor('dad', 268, 274, 0.5, -1, { shF: -12, elF: -30, head: 12, mouth: [0.2, 0.9], brows: 0.9, look: [1, 0.7] });
+        return spStage(spPark(u) + dad.svg + alex.svg
+          + `<g class="sp-pop"><path d="M104 88 l-6 20 l22 -12" fill="#fff" ${spS(3)}/><rect x="40" y="20" width="110" height="74" rx="24" fill="#fff" ${spS(3)}/><path d="M104 88 l-6 20 l22 -12" fill="#fff"/></g>`
+          + kBalloon(78, 50, 0.55) + spQuestion(124, 80, 0.75));
+      },
+      // "Not without my grown-up!": Alex and Dad go see it together.
+      'elope-not-without': (o) => {
+        const u = kU();
+        const a = spActor('alex', 190, 274, 0.48, 1, Object.assign({ shB: 20, mouth: [0.5, 1], happy: true }, elWalk, { shF: 20, elF: -10 }));
+        const d = spActor('dad', 110, 274, 0.48, 1, Object.assign({ shF: -46, elF: -20, mouth: [0.3, 1], brows: 0.8, look: [1, 0.4] }, elWalk));
+        return spStage(spPark(u, { trees: false }) + d.svg + a.svg + kBalloon(330, 110, 1.1) + kCheck(300, 220, 1.2) + spHeart(160, 80, 0.9));
+      },
+      // Dad walks on ahead (back turned, walking right). Alex is behind.
+      'elope-ahead': (o) => {
+        const u = kU();
+        const d = spActor('dad', 300, 274, 0.46, 1, Object.assign({ shF: 20, shB: -20, mouth: [0.2, 0.6], look: [1, 0] }, elWalk));
+        const a = spActor('alex', 90, 274, 0.46, 1, { mouth: [0.3, -0.2], brows: 1, look: [1, -0.2] });
+        return spStage(elMarket(u) + d.svg + a.svg + `<path d="M150 250 H230" stroke="#fff" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>` + spQuestion(70, 130, 0.8));
+      },
+      // "Wait for me!": Alex calls out, Dad turns around.
+      'elope-wait': (o) => {
+        const u = kU();
+        const d = spActor('dad', 312, 274, 0.46, -1, { shF: -40, elF: -30, mouth: [0.4, 0.8], brows: 1, look: [1, 0] });
+        const a = spActor('alex', 100, 274, 0.5, 1, { shF: -150, elF: -40, shB: -110, elB: -30, mouth: [0.8, 0.3], brows: 0.8, look: [1, 0] });
+        return spStage(elMarket(u) + d.svg + a.svg + spBubble(130, 20, 200, 56, kL(o, 'Wait for me!', '¡Espérame!'), { size: 30, color: '#1f5fc7', tail: 'left' }));
+      },
+      // A busy place: lots of people. Alex holds Dad's hand.
+      'elope-crowd': (o) => {
+        const u = kU();
+        const crowd = spActor('goat', 50, 236, 0.3, 1, { mouth: [0.1, 0.5] }).svg + kGrownup('bear', 360, 236, 0.3, -1, { mouth: [0.1, 0.5] }, ['#ec3b2e']).svg
+          + kGrownup('goat', 300, 232, 0.28, -1, { mouth: [0.1, 0.5] }, ['#ff8a5c', '#e06a3c']).svg + kFriend(100, 232, 0.3, 1, { mouth: [0.2, 0.8] }, 'mint').svg;
+        const h = kHold(160, 262, 286, 0.48, 0.48, { mouth: [0.4, 1], look: [1, -0.4], brows: 0.7 }, { mouth: [0.3, 1], brows: 1, look: [1, 0.6], head: 8 });
+        return spStage(elMarket(u) + crowd + h.grown.svg + h.alex.svg + spHeart(210, 96, 0.9));
+      },
+      // Dad holds up a hand: "Stop!"
+      'elope-told-stop': (o) => {
+        const u = kU();
+        const pose = { shF: -86, elF: -6, mouth: [0.6, 0.2], brows: 0.6, look: [1, 0.4] };
+        const d = spActor('dad', 310, 274, 0.46, -1, pose);
+        const hand = kHand(d, pose);
+        const a = spActor('alex', 110, 274, 0.48, 1, Object.assign({ mouth: [0.3, 0.2], brows: 1, look: [1, -0.2] }, elWalk));
+        return spStage(spPark(u, { trees: false }) + a.svg + d.svg + `<g class="sp-pulse" style="transform-origin:${hand[0] - 22}px ${hand[1] - 2}px">${spPalm(hand[0] - 22, hand[1] - 2, 0.9, '#fff')}</g>`
+          + spBubble(250, 16, 130, 54, kL(o, 'Stop!', '¡Alto!'), { size: 32, color: '#d7263d', tail: 'right' }));
+      },
+      // Freeze! Alex stops still as a statue.
+      'elope-freeze': (o) => {
+        const u = kU();
+        const a = spActor('alex', 190, 276, 0.62, 1, { shF: 0, shB: 0, mouth: [0.05, 0.1], brows: 0.8, look: [0, 0] });
+        const stopSign = `<g transform="translate(336 150)"><rect x="-4" y="0" width="8" height="120" fill="#8d939e" ${spS(2.5)}/><path d="M-26 -62 h22 l18 18 v26 l-18 18 h-22 l-18 -18 v-26 z" transform="translate(4 0)" fill="#ff4d4d" ${spS(3)}/>${kText(0, -26, kL(o, 'STOP', 'ALTO'), 17, '#fff', 0)}</g>`;
+        return spStage(spPark(u, { trees: false }) + stopSign + a.svg
+          + `<g stroke="#2f9ae0" stroke-width="5" stroke-linecap="round"><path d="M110 120 l-18 -10 M106 160 h-22 M112 200 l-18 10 M270 120 l18 -10 M274 160 h22 M268 200 l18 10"/></g>`);
+      },
+      // "I wait right here": standing still on the spot, Dad close by.
+      'elope-still': (o) => {
+        const u = kU();
+        const a = spActor('alex', 150, 268, 0.52, 1, { mouth: [0.3, 1], look: [1, 0], brows: 0.6 });
+        const d = spActor('dad', 300, 270, 0.48, -1, { shF: -30, elF: -30, mouth: [0.4, 1], brows: 1, look: [1, 0.5] });
+        return spStage(spPark(u, { trees: false }) + `<ellipse cx="150" cy="270" rx="46" ry="12" fill="#ffd23f" ${spS(3)}/>` + d.svg + a.svg + kCheck(76, 120, 1.1));
+      },
+    });
+  })();
+
+  // ---- emergency-safety.pics.js
+  (function(){
+    // Emergency: Dad fell at home; Alex calls 9-1-1, says what happened, stays
+    // on the phone, and help comes.
+    const soU = () => 'sp' + (++spUid);
+    const soL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const soText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // living room: wall, window, couch, wooden floor
+    function soRoom(u){
+      return `<rect width="400" height="300" fill="#fde9c9"/><rect x="0" y="232" width="400" height="68" fill="#d9a066"/>`
+        + `<g stroke="#b9824c" stroke-width="2">${[60, 140, 220, 300, 380].map(x => `<path d="M${x} 232 l${(x - 200) * 0.25} 68"/>`).join('')}</g><path d="M0 232 H400" ${spS(2.5)}/>`
+        + `<rect x="24" y="44" width="96" height="80" rx="6" fill="#bfe6ff" ${spS(3)}/><path d="M72 44 v80 M24 84 h96" ${spS(3)}/>`
+        + `<g ${spS(3)}><rect x="270" y="172" width="126" height="56" rx="14" fill="#7fb6e8"/><rect x="262" y="160" width="20" height="70" rx="8" fill="#6aa3d8"/><rect x="386" y="160" width="20" height="70" rx="8" fill="#6aa3d8"/></g>`;
+    }
+    // a phone; screen() draws on a 40x64 screen centered at 0,0
+    function soPhone(x, y, s, screen, rot){
+      return `<g transform="translate(${x} ${y}) rotate(${rot || 0}) scale(${s})"><rect x="-26" y="-44" width="52" height="88" rx="10" fill="#2f3340" ${spS(3)}/><rect x="-20" y="-34" width="40" height="64" rx="4" fill="#bfe6ff"/>${screen || ''}<circle cx="0" cy="37" r="3.5" fill="#888"/></g>`;
+    }
+    // Alex holding the phone to their ear: the back hand holds it at the side
+    // of the head, so the face stays clear.
+    function soAlexOnPhone(x, y, s, face, extra){
+      const pose = Object.assign({ shB: -165, elB: -110, mouth: [0.5, 0.4], brows: 0.8, look: [1, 0] }, extra || {});
+      const alex = spActor('alex', x, y, s, face, pose);
+      const h = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'B')) : [x, y - 150];
+      return alex.svg + soPhone(h[0], h[1] - 2, s * 0.55, '', 16 * (face || 1));
+    }
+    // Dad sitting on the floor, holding his leg, can't get up
+    function soDadDown(x, y, s, face){
+      const pose = { hipF: -88, kneeF: 4, hipB: -80, kneeB: 6, shF: -50, elF: -30, shB: -40, elB: -20, mouth: [0.4, -0.6], brows: 0.2, look: [0.4, 0.6], head: 8 };
+      const d = spActor('dad', x, y + 118 * s, s, face, pose);
+      d.svg = d.svg.replace(/<ellipse class="mc-shadow"[^>]*\/>/, '');
+      return d.svg + `<ellipse cx="${x}" cy="${y + 4}" rx="${70 * s / 0.4}" ry="10" fill="#7a4a24" opacity=".2"/>`;
+    }
+    const soPulse = (x, y, r, col) => `<g class="sp-pulse" style="transform-origin:${x}px ${y}px"><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${col || '#ffd23f'}" stroke-width="6"/></g>`;
+    // the big 9-1-1 sign
+    function soBig911(cx, cy){
+      return ['9', '1', '1'].map((d, i) => `<g transform="translate(${cx + (i - 1) * 84} ${cy})"><circle r="38" fill="#e8433b" ${spS(3.5)}/><circle r="30" fill="#ff6b5f"/>${soText(0, 17, d, 48, '#fff', 0)}</g>`).join('');
+    }
+    function soAmbulance(x, y, s){
+      return `<g transform="translate(${x} ${y}) scale(${s})">`
+        + `<path d="M-150 -20 v-90 q0 -10 10 -10 h170 q10 0 10 10 v90 z" fill="#fff" ${spS(5)}/>`
+        + `<path d="M40 -20 v-70 h50 q14 0 22 14 l26 40 v16 z" fill="#fff" ${spS(5)}/><path d="M52 -80 h34 q8 0 12 8 l16 26 h-62 z" fill="#bfe6ff" ${spS(4)}/>`
+        + `<rect x="-150" y="-60" width="290" height="14" fill="#e8433b"/><path d="M-70 -100 h20 v-20 h-20 v20 h-20 v20 h20 v20 h20 v-20 h20 v-20 h-20 z" fill="#e8433b" ${spS(3)} transform="translate(0 30) scale(0.8)"/>`
+        + `<g class="sp-pulse" style="transform-origin:0px -128px"><rect x="-16" y="-138" width="32" height="18" rx="6" fill="#4f9bff" ${spS(3)}/></g>`
+        + `<circle cx="-90" cy="-16" r="26" fill="#3a3a44" ${spS(4)}/><circle cx="-90" cy="-16" r="11" fill="#dfe6ee"/><circle cx="90" cy="-16" r="26" fill="#3a3a44" ${spS(4)}/><circle cx="90" cy="-16" r="11" fill="#dfe6ee"/></g>`;
+    }
+
+    addPics({
+      // Dad fell and can't get up. Alex sees it.
+      'sos-dad-fell': (o) => {
+        const u = soU();
+        const alex = spActor('alex', 90, 270, 0.5, 1, { shF: -150, elF: -140, shB: -150, elB: -140, mouth: [0.7, -0.6], brows: 0.2, look: [1, 0.5] });
+        return spStage(soRoom(u) + soDadDown(250, 266, 0.42, -1) + alex.svg
+          + `<g transform="translate(296 108)" class="sp-float">${MC_EMOTE.sweat}</g>` + soText(214, 120, soL(o, 'OW!', '¡AY!'), 30, '#ff7a1a', 5));
+      },
+      // 9-1-1: the number to call.
+      'sos-911': (o) => {
+        return spStage(`<rect width="400" height="300" fill="#fff6dd"/>` + spSparkles([[30, 40, 0.9], [370, 50, 1], [40, 260, 0.8], [360, 262, 0.9]])
+          + soPhone(200, 52, 0.7, `<path d="M-10 -12 q4 -6 8 -2 l4 6 q2 4 -2 6 q4 8 10 10 q2 -4 6 -2 l6 4 q4 4 -2 8 q-20 4 -30 -30 z" fill="#3fc46f" ${spS(2)}/>`)
+          + soBig911(200, 168) + soText(200, 268, soL(o, 'nine - one - one', 'nueve - uno - uno'), 26, '#e8433b', 5));
+      },
+      // Get the phone.
+      'sos-phone': (o) => {
+        const u = soU();
+        const pose = { shF: -80, elF: -40, mouth: [0.4, 0.2], brows: 0.8, look: [1, 0.6], head: 6 };
+        const alex = spActor('alex', 150, 270, 0.52, 1, pose);
+        const h = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [200, 160];
+        return spStage(soRoom(u) + soDadDown(320, 266, 0.36, -1) + alex.svg + soPhone(h[0] + 6, h[1] - 10, 0.5, '') + soPulse(h[0] + 6, h[1] - 10, 30));
+      },
+      // Dial 9-1-1: a big keypad, the 9 and the 1 light up.
+      'sos-dial': (o) => {
+        let keys = '';
+        ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', ''].forEach((k, i) => {
+          if (!k) return;
+          const x = 130 + (i % 3) * 70, y = 60 + Math.floor(i / 3) * 58, on = k === '9' || k === '1';
+          keys += `<g><circle cx="${x}" cy="${y}" r="25" fill="${on ? '#e8433b' : '#fff'}" ${spS(3)}/>${soText(x, y + 11, k, 30, on ? '#fff' : SP_INK, 0)}</g>`;
+        });
+        const alex = spActor('alex', 46, 300, 0.46, 1, { shF: -120, elF: -20, mouth: [0.4, 0.6], brows: 0.8, look: [1, -0.4] });
+        return spStage(`<rect width="400" height="300" fill="#e7f4ff"/><rect x="88" y="20" width="224" height="270" rx="28" fill="#2f3340" ${spS(4)}/><rect x="100" y="30" width="200" height="252" rx="18" fill="#dff1ff"/>`
+          + keys + soPulse(270, 176, 31, '#ffd23f') + alex.svg);
+      },
+      // I can do it!
+      'sos-can-do': (o) => {
+        const u = soU();
+        const pose = { shF: -170, elF: -10, shB: -40, elB: -60, happy: true, mouth: [0.6, 1] };
+        const alex = spActor('alex', 200, 272, 0.58, 1, pose);
+        const h = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [220, 60];
+        return spStage(spPark(u, { sky1: '#ffd6ec', sky2: '#fff4d6' }) + alex.svg + soPhone(h[0], h[1] - 10, 0.45, soText(0, 8, '911', 13, '#e8433b', 0))
+          + spSparkles([[70, 70, 1.2], [330, 80, 1.1], [90, 200, 0.9], [320, 210, 1]]));
+      },
+      // Tell the helper what is wrong: Alex on the phone, the 9-1-1 helper (headset) listens.
+      'sos-talk': (o) => {
+        const u = soU();
+        const helper = `<g transform="translate(300 96)"><circle r="62" fill="#fff" ${spS(3)}/><clipPath id="${u}c"><circle r="58"/></clipPath><g clip-path="url(#${u}c)">`
+          + (typeof MOVIE_CAST !== 'undefined' ? `<g transform="translate(6 150) scale(0.5)">${spPose(MOVIE_CAST.bear(), { mouth: [0.2, 0.8], brows: 0.9, look: [-1, 0] })}</g>` : '')
+          + `<path d="M-44 -30 q44 -60 88 0" fill="none" stroke="${SP_INK}" stroke-width="7"/><rect x="-52" y="-36" width="16" height="26" rx="6" fill="#2f3340"/><path d="M-44 -10 q0 26 26 30" fill="none" stroke="#2f3340" stroke-width="5"/><circle cx="-16" cy="20" r="6" fill="#2f3340"/></g></g>`;
+        return spStage(soRoom(u) + helper + `<path d="M196 150 q30 -20 46 -40" fill="none" stroke="#2f7fe0" stroke-width="5" stroke-dasharray="6 8"/>` + soAlexOnPhone(130, 270, 0.54, 1));
+      },
+      // "Someone is hurt!" (Dad on the floor behind Alex)
+      'sos-hurt': (o) => {
+        const u = soU();
+        return spStage(soRoom(u) + soDadDown(300, 266, 0.36, -1) + soAlexOnPhone(130, 270, 0.52, 1, { mouth: [0.7, 0.1] })
+          + spBubble(150, 14, 238, 56, soL(o, 'Someone is hurt!', '¡Alguien está lastimado!'), { size: soL(o, 26, 19), tail: 'left' }));
+      },
+      // Stay on the phone: don't hang up.
+      'sos-stay-on': (o) => {
+        const u = soU();
+        const hangup = `<g transform="translate(300 110)"><circle r="44" fill="#fff" ${spS(3)}/><circle r="30" fill="#e8433b" ${spS(3)}/><g transform="rotate(135) scale(1.6) translate(-3 -2)"><path d="M-10 -12 q4 -6 8 -2 l4 6 q2 4 -2 6 q4 8 10 10 q2 -4 6 -2 l6 4 q4 4 -2 8 q-20 4 -30 -30 z" fill="#fff"/></g><circle r="44" fill="none" stroke="#e8433b" stroke-width="7"/><path d="M-31 -31 L31 31" stroke="#e8433b" stroke-width="7" stroke-linecap="round"/></g>`;
+        return spStage(soRoom(u) + soAlexOnPhone(140, 270, 0.56, 1, { mouth: [0.2, 0.6], look: [1, -0.2] }) + hangup
+          + `<g class="sp-pop"><circle cx="300" cy="210" r="0"/></g>`);
+      },
+      // Help is coming: the ambulance arrives.
+      'sos-help-coming': (o) => {
+        const u = soU();
+        const alex = spActor('alex', 70, 262, 0.46, 1, { shF: -165, elF: -10, mouth: [0.6, 1], happy: true });
+        return spStage(spStreet(u) + `<g class="sp-dash">${soAmbulance(270, 282, 0.62)}</g>` + alex.svg
+          + soText(270, 70, soL(o, 'WEE-OO!', '¡UIU-UIU!'), 30, '#e8433b', 5) + spSparkles([[150, 60, 0.9]]));
+      },
+    });
+  })();
+
+  // ---- fire-safety.pics.js
+  (function(){
+    // Fire safety: the smoke alarm, smoke near the ceiling (crawl low under it),
+    // never hide, get out to the meeting spot and never go back in.
+    const feU = () => 'sp' + (++spUid);
+    const feL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const feText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // a bedroom/hall with a door on the right (green exit sign)
+    function feRoom(u, opts){
+      const o = opts || {};
+      return `<rect width="400" height="300" fill="${o.wall || '#e9e1ff'}"/><rect x="0" y="236" width="400" height="64" fill="#c9a27a"/><path d="M0 236 H400" ${spS(2.5)}/>`
+        + (o.door === false ? '' : `<rect x="318" y="96" width="70" height="140" rx="4" fill="#b07a4a" ${spS(3)}/><circle cx="330" cy="170" r="5" fill="#ffd84d" ${spS(2)}/>`
+          + `<rect x="318" y="66" width="70" height="24" rx="5" fill="#2fae5a" ${spS(2.5)}/>` + feText(353, 85, o.lang === 'es' ? 'SALIDA' : 'EXIT', o.lang === 'es' ? 14 : 18, '#fff', 0));
+    }
+    // grey smoke hanging near the ceiling (top `h` pixels)
+    function feSmoke(h){
+      let puffs = '';
+      for (let i = 0; i < 9; i++) puffs += `<ellipse cx="${i * 50}" cy="${h - 8 + (i % 2) * 10}" rx="40" ry="26" fill="#9aa0a8" opacity=".9"/>`;
+      return `<g class="sp-float"><rect x="0" y="0" width="400" height="${h}" fill="#9aa0a8" opacity=".92"/>${puffs}</g>`;
+    }
+    const feAlarm = (x, y, on) => `<g transform="translate(${x} ${y})"><ellipse cx="0" cy="0" rx="30" ry="10" fill="#fff" ${spS(3)}/><path d="M-30 0 v-6 h60 v6" fill="#fff" ${spS(3)}/>`
+      + (on ? `<g class="sp-pulse" style="transform-origin:0px 6px"><circle cx="0" cy="6" r="6" fill="#e8433b" ${spS(2)}/></g><g fill="none" stroke="#e8433b" stroke-width="4" stroke-linecap="round"><path d="M-40 10 q-8 10 -4 22"/><path d="M40 10 q8 10 4 22"/><path d="M-52 6 q-12 16 -6 34"/><path d="M52 6 q12 16 6 34"/></g>` : '') + `</g>`;
+    // Alex crawling low on hands and knees: the rig turned 62 degrees so the
+    // hands and knees both reach the floor (y = feet line).
+    function feCrawl(x, floorY, s, face){
+      const f = face || 1;
+      const pose = { hipF: -62, kneeF: 90, hipB: -58, kneeB: 90, shF: -58, elF: 0, shB: -66, elB: 0, head: -42, mouth: [0.2, 0.1], brows: 0.6, look: [1, -0.4] };
+      const a = spActor('alex', 0, 0, 1, 1, pose);
+      return `<g transform="translate(${x} ${floorY - 18 * s}) scale(${f * s} ${s}) rotate(62)">${a.svg.replace(/<ellipse class="mc-shadow"[^>]*\/>/, '')}</g>`;
+    }
+    const feArrow = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-30 -10 h30 v-14 l28 24 l-28 24 v-14 h-30 z" fill="${col || '#3fc46f'}" ${spS(3)}/></g>`;
+    // outside: the house with smoke from a window, the meeting-spot tree
+    function feOutside(u, smoke){
+      return spPark(u, { trees: false })
+        + `<g transform="translate(250 0)"><path d="M0 230 V130 L70 76 L140 130 V230 Z" fill="#ffd8b8" ${spS(3)}/><path d="M-10 136 L70 70 L150 136" fill="none" stroke="#c94f3b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`
+        + `<rect x="54" y="168" width="32" height="62" fill="#b07a4a" ${spS(3)}/><rect x="16" y="142" width="28" height="26" fill="#bfe6ff" ${spS(2.5)}/><rect x="98" y="142" width="28" height="26" fill="#ffb067" ${spS(2.5)}/>`
+        + (smoke ? `<g class="sp-float" fill="#9aa0a8" opacity=".9"><circle cx="112" cy="128" r="14"/><circle cx="122" cy="106" r="18"/><circle cx="110" cy="80" r="20"/></g>` : '') + `</g>`
+        + spTree(30, 236, 0.8);
+    }
+
+    addPics({
+      // Beep! The smoke alarm is on.
+      'fire-alarm': (o) => {
+        const u = feU();
+        const alex = spActor('alex', 150, 272, 0.56, 1, { shF: -150, elF: -140, shB: -150, elB: -140, mouth: [0.7, 0], brows: 1, look: [0.6, -1], head: -8 });
+        return spStage(feRoom(u, { lang: o.lang }) + feAlarm(170, 26, true) + alex.svg + feText(262, 72, feL(o, 'BEEP!', '¡BIP!'), 36, '#e8433b', 5));
+      },
+      // Leave the toys and go: Alex walks to the door, toys stay behind.
+      'fire-leave-toys': (o) => {
+        const u = feU();
+        const toys = `<g transform="translate(70 252)"><rect x="-20" y="-24" width="26" height="24" fill="#4f9bff" ${spS(2.5)}/><rect x="8" y="-20" width="22" height="20" fill="#ffd84d" ${spS(2.5)}/><circle cx="-34" cy="-12" r="12" fill="#ff6b6b" ${spS(2.5)}/>` + `<rect x="-6" y="-46" width="22" height="22" fill="#3fc46f" ${spS(2.5)}/></g>`;
+        const alex = spActor('alex', 230, 272, 0.54, 1, { hipF: -30, kneeF: 30, hipB: 24, kneeB: 20, shF: -30, shB: 30, mouth: [0.3, 0.4], brows: 0.8, look: [1, 0] });
+        return spStage(feRoom(u, { lang: o.lang }) + feAlarm(170, 26, true) + toys + alex.svg + feArrow(296, 176, 0.9));
+      },
+      // Get out and stay out: outside at the meeting spot, the house behind.
+      'fire-get-out': (o) => {
+        const u = feU();
+        const dad = spActor('dad', 100, 262, 0.42, 1, { shF: -40, elF: -20, mouth: [0.3, 0.9], brows: 0.8, look: [1, 0.4] });
+        const alex = spActor('alex', 170, 266, 0.5, 1, { shF: -165, elF: -10, mouth: [0.5, 0.8], brows: 1, look: [1, 0] });
+        return spStage(feOutside(u, true) + dad.svg + alex.svg
+          + `<g class="sp-pop"><circle cx="200" cy="64" r="26" fill="#3fc46f" ${spS(3)}/><path d="M188 64 l9 9 l16 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+      },
+      // Smoke! (smoke near the ceiling; Alex sees it)
+      'fire-smoke': (o) => {
+        const u = feU();
+        const alex = spActor('alex', 160, 272, 0.56, 1, { shF: -130, elF: -60, mouth: [0.6, -0.2], brows: 1, look: [0.6, -1], head: -6 });
+        return spStage(feRoom(u, { lang: o.lang }) + feSmoke(70) + alex.svg + feText(200, 50, feL(o, 'SMOKE!', '¡HUMO!'), 34, '#fff', 6));
+      },
+      // Get low and go: crawl under the smoke to the door.
+      'fire-crawl': (o) => {
+        const u = feU();
+        return spStage(feRoom(u, { lang: o.lang }) + feSmoke(120) + feCrawl(150, 262, 0.56, 1) + feArrow(290, 220, 0.9)
+          + `<path d="M20 150 H300" stroke="#fff" stroke-width="4" stroke-dasharray="10 8"/>` + feText(90, 186, feL(o, 'LOW', 'ABAJO'), 26, '#3fc46f', 5));
+      },
+      // Never hide under the bed: hiding is crossed out; Alex goes to the door.
+      'fire-no-hide': (o) => {
+        const u = feU();
+        const bed = `<g transform="translate(20 0)"><rect x="0" y="178" width="150" height="44" rx="8" fill="#ff9de0" ${spS(3)}/><rect x="0" y="152" width="14" height="84" rx="4" fill="#b07a4a" ${spS(2.5)}/><rect x="136" y="164" width="14" height="72" rx="4" fill="#b07a4a" ${spS(2.5)}/><rect x="16" y="166" width="40" height="16" rx="8" fill="#fff" ${spS(2.5)}/></g>`;
+        const ears = `<g transform="translate(96 232)"><path d="M-12 0 q-4 -18 2 -18 q6 0 4 18 M6 0 q-2 -18 4 -18 q6 0 2 18" fill="#f6f1ff" ${spS(2.5)}/></g>`;
+        const no = `<g transform="translate(96 210)"><circle r="44" fill="none" stroke="#e8433b" stroke-width="7"/><path d="M-31 -31 L31 31" stroke="#e8433b" stroke-width="7" stroke-linecap="round"/></g>`;
+        const alex = spActor('alex', 262, 272, 0.52, 1, { hipF: -30, kneeF: 30, hipB: 24, kneeB: 20, shF: -40, shB: 30, mouth: [0.3, 0.4], brows: 0.8, look: [1, 0] });
+        return spStage(feRoom(u, { lang: o.lang }) + bed + ears + no + alex.svg + feArrow(316, 150, 0.7));
+      },
+      // The meeting spot: Alex and Dad by the tree, safe outside.
+      'fire-meet-spot': (o) => {
+        const u = feU();
+        const dad = spActor('dad', 96, 262, 0.42, 1, { shF: -60, elF: -30, mouth: [0.3, 0.9], brows: 0.9, look: [1, 0.4], head: 6 });
+        const alex = spActor('alex', 162, 266, 0.5, 1, { shF: -10, shB: 20, mouth: [0.3, 0.7], brows: 0.6, look: [-1, -0.4] });
+        return spStage(feOutside(u, true) + `<ellipse cx="134" cy="268" rx="86" ry="14" fill="#ffd23f" opacity=".7" ${spS(2.5)}/>` + dad.svg + alex.svg + spHeart(130, 70, 0.8));
+      },
+      // Don't go back in, not for toys: Alex says no to the house.
+      'fire-no-back': (o) => {
+        const u = feU();
+        const pose = { shF: -98, elF: -12, mouth: [0.6, 0.1], brows: 0.3, look: [1, 0] };
+        const alex = spActor('alex', 140, 266, 0.52, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [200, 160];
+        const teddy = `<g transform="translate(362 156)"><circle r="9" fill="#b5743f" ${spS(2)}/><circle cx="-7" cy="-7" r="4" fill="#b5743f" ${spS(1.5)}/><circle cx="7" cy="-7" r="4" fill="#b5743f" ${spS(1.5)}/></g>`;
+        return spStage(feOutside(u, true) + teddy + alex.svg + spPalm(hand[0] + 16, hand[1] - 4, 0.95, '#ffe0e0')
+          + `<g transform="translate(258 100)"><circle r="30" fill="#fff" ${spS(3)}/><path d="M-14 0 h22 m-8 -9 l9 9 l-9 9" fill="none" ${spS(4)}/><circle r="30" fill="none" stroke="#e8433b" stroke-width="6"/><path d="M-21 -21 L21 21" stroke="#e8433b" stroke-width="6" stroke-linecap="round"/></g>`);
+      },
+    });
+  })();
+
+  // ---- firstaid-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // First aid: someone gets hurt -> get a grown-up, quick. A friend (blue
+    // hoodie) sits on the grass; the kitchen has a stove and a sink.
+    const faSitOut = { hipF: -90, kneeF: 0, hipB: -86, kneeB: 0 };
+    const faFriendDown = (x, ground, s, pose) => kFriend(x, ground + 64 * s, s, 1, Object.assign({}, faSitOut, pose));
+    const faTears = (x, y) => `<g class="sp-float" fill="#7cc8ff" ${spS(2)}><path d="M${x} ${y} q6 9 0 14 q-6 -5 0 -14 z"/><path d="M${x + 26} ${y + 4} q6 9 0 14 q-6 -5 0 -14 z"/></g>`;
+    const faKitchen = () => kRoom('#fff4d6', '#d9c3a3')
+      + `<g ${spS(3)}><rect x="200" y="150" width="200" height="78" fill="#f2f2f2"/><rect x="200" y="140" width="200" height="14" fill="#b88a5a"/><rect x="220" y="166" width="70" height="50" rx="4" fill="#d9dde3"/><rect x="310" y="166" width="70" height="50" rx="4" fill="#d9dde3"/></g>`;
+    const faPan = (x, y) => `<g transform="translate(${x} ${y})"><rect x="-40" y="-18" width="80" height="22" rx="8" fill="#4a4f5c" ${spS(3)}/><rect x="38" y="-14" width="50" height="10" rx="5" fill="#2b2b2b"/><g class="sp-float" fill="none" stroke="#ff7a5a" stroke-width="5" stroke-linecap="round"><path d="M-20 -26 q-8 -12 0 -24 t0 -24"/><path d="M0 -30 q-8 -12 0 -24 t0 -24"/><path d="M20 -26 q-8 -12 0 -24 t0 -24"/></g></g>`;
+    const faDrop = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M0 -30 q22 28 0 40 q-22 -12 0 -40 z" fill="#e5383b" ${spS(3)}/></g>`;
+    const faPhone = (x, y, s, label) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-40" y="-70" width="80" height="140" rx="14" fill="#4a4f5c" ${spS(4)}/><rect x="-32" y="-56" width="64" height="104" rx="6" fill="#9fdcff"/>${kText(0, 4, label, 26, '#d7263d', 4)}<circle cx="0" cy="58" r="6" fill="#dfe6ee"/></g>`;
+
+    addPics({
+      // Someone gets hurt: a friend sits on the grass, crying. Alex sees.
+      'fa-hurt': (o) => {
+        const u = kU();
+        const f = faFriendDown(220, 262, 0.48, { shF: -50, elF: -40, mouth: [0.5, -0.9], brows: 0, look: [0, 0.6] });
+        const [tx, ty] = f.at(-6, -168);
+        const alex = spActor('alex', 110, 268, 0.48, 1, { mouth: [0.4, -0.3], brows: 1, look: [1, 0.6] });
+        return spStage(spPark(u) + alex.svg + f.svg + faTears(tx, ty) + spQuestion(140, 96, 0.7, '#ff7a1a'));
+      },
+      // A friend falls and gets a cut on the knee.
+      'fa-cut': (o) => {
+        const u = kU();
+        const f = faFriendDown(170, 262, 0.56, { shF: -60, elF: -10, mouth: [0.5, -0.9], brows: 0, look: [1, 0.8], head: 8 });
+        const k = f.at(50, -64);
+        return spStage(spPark(u, { trees: false }) + f.svg + `<ellipse cx="${k[0]}" cy="${k[1] - 6}" rx="11" ry="7" fill="#e5383b" ${spS(2.5)}/>` + faDrop(k[0] + 4, k[1] + 22, 0.4)
+          + `<g class="sp-pulse" style="transform-origin:${k[0]}px ${k[1]}px" fill="none" stroke="#e5383b" stroke-width="4" stroke-linecap="round"><path d="M${k[0] - 16} ${k[1] - 26} l-8 -10 M${k[0]} ${k[1] - 30} v-12 M${k[0] + 16} ${k[1] - 26} l8 -10"/></g>`);
+      },
+      // Don't touch the blood: Alex keeps hands back; a big "no" over a drop.
+      'fa-no-touch': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 130, 274, 0.58, 1, { shF: 30, elF: -20, shB: 30, mouth: [0.3, -0.2], brows: 0.6, look: [1, 0.3] });
+        return spStage(spPark(u, { trees: false }) + alex.svg + faDrop(292, 160, 1.6) + kNo(292, 150, 56));
+      },
+      // "Come quick! Someone is hurt!": Alex calls, Dad hurries over.
+      'fa-come-quick': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 110, 272, 0.5, 1, { shF: -60, elF: -120, shB: -110, elB: -20, mouth: [0.9, 0.2], brows: 0.6, look: [1, 0] });
+        const dad = spActor('dad', 310, 272, 0.46, -1, { hipF: -45, kneeF: 55, hipB: 40, kneeB: 50, shF: 50, elF: -80, shB: -60, elB: -50, mouth: [0.5, 0.2], brows: 1, look: [1, 0] });
+        return spStage(spPark(u) + `<g class="sp-dash">${dad.svg}</g>` + `<g transform="translate(400 0) scale(-1 1)">${spSpeedLines(30, 150)}</g>` + alex.svg
+          + spBubble(140, 16, 236, 56, kL(o, 'Come quick!', '¡Vengan rápido!'), { size: 28, color: '#d7263d', tail: 'left' }));
+      },
+      // A hot, hot pan on the stove: Alex pulls a hand back.
+      'fa-hot-pan': (o) => {
+        const alex = spActor('alex', 130, 276, 0.56, 1, { shF: -40, elF: -100, shB: 30, mouth: [0.8, -0.3], brows: 1, look: [1, 0] });
+        return spStage(faKitchen() + `<rect x="230" y="130" width="120" height="12" rx="4" fill="#2b2b2b"/>` + faPan(290, 128) + alex.svg + `<g transform="translate(206 110)">${MC_EMOTE['!']}</g>`);
+      },
+      // "Ouch! That was hot!"
+      'fa-ouch': (o) => {
+        const pose = { shF: -70, elF: -40, mouth: [0.8, -0.6], brows: 0.1, look: [1, 0.6], head: 6 };
+        const alex = spActor('alex', 160, 278, 0.58, 1, pose);
+        const h = kHand(alex, pose);
+        return spStage(faKitchen() + alex.svg + `<circle cx="${h[0]}" cy="${h[1]}" r="18" fill="#ff4d4d" opacity=".4" class="sp-pulse" style="transform-origin:${h[0]}px ${h[1]}px"/>`
+          + spBubble(210, 20, 170, 58, kL(o, 'Ouch!', '¡Ay!'), { size: 34, color: '#d7263d', tail: 'left' }));
+      },
+      // Cool running water on the burn, with a grown-up. Not ice!
+      'fa-cool-water': (o) => {
+        const pose = { shF: -62, elF: 0, mouth: [0.2, 0.4], brows: 0.6, look: [1, 0.7], head: 4 };
+        const alex = spActor('alex', 100, 278, 0.54, 1, pose);
+        const h = kHand(alex, pose);
+        const dad = spActor('dad', 330, 278, 0.46, -1, { shF: -80, elF: -20, mouth: [0.3, 0.8], brows: 1, look: [1, 0.8], head: 10 });
+        const tap = `<g ${spS(3)}><rect x="${h[0] + 30}" y="140" width="14" height="40" fill="#c9ccd6"/><path d="M${h[0] - 6} 140 h50 v14 h-36 v10 h-14 z" fill="#c9ccd6"/></g><rect x="${h[0] - 4}" y="164" width="10" height="${h[1] - 164}" rx="5" fill="#7cc8ff" opacity=".9"/>`;
+        const ice = `<g transform="translate(232 60)"><rect x="-20" y="-20" width="40" height="40" rx="8" fill="#e6f7ff" ${spS(3)}/></g>` + kNo(232, 60, 30);
+        return spStage(faKitchen() + `<rect x="${h[0] - 30}" y="${h[1] + 10}" width="70" height="18" rx="6" fill="#dfe6ee" ${spS(3)}/>` + dad.svg + alex.svg + tap + ice);
+      },
+      // Choking: a friend holds their throat, can't breathe or talk.
+      'fa-choking': (o) => {
+        const u = kU();
+        const f = kFriend(240, 274, 0.56, -1, { shF: -40, elF: -140, shB: -40, elB: -140, mouth: [0.5, -0.4], brows: 1, look: [0, 0] });
+        const alex = spActor('alex', 90, 274, 0.48, 1, { mouth: [0.6, -0.3], brows: 1, look: [1, 0] });
+        return spStage(spPark(u, { trees: false }) + alex.svg + f.svg + `<g class="sp-pulse" style="transform-origin:${f.at(30, -136)[0]}px ${f.at(30, -136)[1]}px" fill="none" stroke="#ff4d4d" stroke-width="4" stroke-linecap="round"><circle cx="${f.at(30, -136)[0]}" cy="${f.at(30, -136)[1]}" r="22"/></g>` + `<g transform="translate(300 96)">${MC_EMOTE.sweat}</g>` + `<g transform="translate(130 100)">${MC_EMOTE['!']}</g>`);
+      },
+      // "Help! My friend is choking!": Alex runs to Dad.
+      'fa-choking-help': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 130, 272, 0.48, 1, { hipF: -45, kneeF: 55, hipB: 40, kneeB: 50, shF: -100, elF: -20, shB: -60, elB: -50, mouth: [0.9, 0.2], brows: 0.8, look: [1, 0] });
+        const dad = spActor('dad', 310, 272, 0.48, -1, { shF: -20, elF: -40, mouth: [0.4, 0.2], brows: 1, look: [1, 0.3] });
+        return spStage(spPark(u) + dad.svg + `<g class="sp-dash">${alex.svg}${spSpeedLines(74, 150)}</g>` + spBubble(30, 16, 150, 56, kL(o, 'Help!', '¡Ayuda!'), { size: 32, color: '#d7263d', tail: 'right' }));
+      },
+      // "Please call 911 now!": Dad calls on the phone.
+      'fa-911': (o) => {
+        const u = kU();
+        const pose = { shF: -150, elF: -60, mouth: [0.5, 0.3], brows: 1, look: [1, 0] };
+        const dad = spActor('dad', 160, 272, 0.48, 1, pose);
+        const h = kHand(dad, pose);
+        const small = `<g transform="translate(${h[0] + 2} ${h[1] - 4}) rotate(14)"><rect x="-9" y="-16" width="18" height="32" rx="4" fill="#4a4f5c" ${spS(2.5)}/><rect x="-6" y="-11" width="12" height="20" rx="2" fill="#9fdcff"/></g>`;
+        const alex = spActor('alex', 70, 272, 0.42, 1, { mouth: [0.3, 0.3], brows: 1, look: [1, -0.5] });
+        return spStage(spPark(u, { trees: false }) + alex.svg + dad.svg + small + faPhone(310, 140, 1.1, '911')
+          + `<g class="sp-pulse" style="transform-origin:250px 100px" fill="none" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round"><path d="M244 80 q12 16 0 34"/><path d="M232 72 q18 26 0 52"/></g>`);
+      },
+    });
+  })();
+
+  // ---- home-safety.pics.js
+  (function(){
+    // Pictures for "Safe at Home" (home-safety). Dad is the grown-up at home.
+    const hmT = (o, en, es) => (o.lang === 'es' ? es : en);
+    const hmRoom = (wall) => `<rect width="400" height="300" fill="${wall || '#ffeacc'}"/>`
+      + `<rect x="0" y="232" width="400" height="68" fill="#c9965f"/><path d="M0 232 h400" ${spS(3)}/><g stroke="#b07f4c" stroke-width="2"><path d="M0 262 h400 M80 232 v30 M220 232 v30 M340 232 v30 M150 262 v38 M290 262 v38"/></g>`;
+    // front door (x = left edge), with a small window; shadow = a stranger's shape behind the glass
+    const hmDoor = (x, shadow) => `<g><rect x="${x}" y="80" width="80" height="152" rx="4" fill="#4f9bff" ${spS(4)}/>`
+      + `<rect x="${x + 18}" y="96" width="44" height="38" rx="5" fill="${shadow ? '#d6e4f0' : '#dff4ff'}" ${spS(3)}/>`
+      + (shadow ? `<g fill="#59606e"><circle cx="${x + 40}" cy="114" r="10"/><path d="M${x + 24} 134 q16 -16 32 0 z"/></g>` : '')
+      + `<circle cx="${x + 66}" cy="164" r="6" fill="#ffd23f" ${spS(2.5)}/><rect x="${x + 16}" y="186" width="48" height="30" rx="4" fill="none" stroke="#3b7fdb" stroke-width="3"/></g>`;
+    const hmNo = (x, y, r) => `<g class="sp-pop"><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#d7263d" stroke-width="8"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#d7263d" stroke-width="8" stroke-linecap="round"/></g>`;
+    const hmTag = (x, y, w, text, col, size) => `<g class="sp-pop"><rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="46" rx="14" fill="${col}" ${spS(3)}/><text x="${x}" y="${y + 9}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size || 26}" fill="#fff">${escapeSvg(text)}</text></g>`;
+    const hmWord = (x, y, text, col, size) => `<g class="sp-pop"><text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size || 30}" fill="${col}" stroke="${SP_INK}" stroke-width="1.5" paint-order="stroke">${escapeSvg(text)}</text></g>`;
+    // stove with a steaming pot (x = left edge); red = hot burner
+    const hmStove = (x) => `<g><rect x="${x}" y="140" width="120" height="92" rx="6" fill="#f4f6fa" ${spS(4)}/><rect x="${x + 14}" y="168" width="92" height="52" rx="5" fill="#3a3f4b" ${spS(3)}/>`
+      + `<rect x="${x - 4}" y="132" width="128" height="12" rx="4" fill="#d9dde6" ${spS(3)}/><ellipse cx="${x + 34}" cy="132" rx="22" ry="5" fill="#ff4d4d" ${spS(2)}/>`
+      + `<path d="M${x + 64} 132 v-34 h48 v34 z" fill="#8a93a6" ${spS(3.5)}/><path d="M${x + 58} 104 h60" ${spS(4)}/>`
+      + `<g class="sp-float" fill="none" stroke="#b9c3d3" stroke-width="5" stroke-linecap="round"><path d="M${x + 78} 90 q-8 -12 0 -24 q8 -12 0 -24"/><path d="M${x + 98} 90 q-8 -12 0 -24 q8 -12 0 -24"/></g>`
+      + `<g class="sp-pulse" style="transform-origin:${x + 34}px 120px" fill="none" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round"><path d="M${x + 24} 122 q-5 -8 0 -16 q5 -8 0 -16 M${x + 44} 122 q-5 -8 0 -16 q5 -8 0 -16"/></g></g>`;
+    // bathroom counter with pill bottles
+    const hmPills = (x) => `<g><rect x="${x}" y="170" width="150" height="62" fill="#9fd8c4" ${spS(4)}/><rect x="${x - 6}" y="160" width="162" height="14" rx="4" fill="#f4f6fa" ${spS(3)}/>`
+      + `<g transform="translate(${x + 40} 160)"><rect x="-14" y="-40" width="28" height="40" rx="5" fill="#ff9d1c" ${spS(3)}/><rect x="-16" y="-50" width="32" height="12" rx="3" fill="#fff" ${spS(3)}/><rect x="-10" y="-30" width="20" height="14" fill="#fff"/></g>`
+      + `<g transform="translate(${x + 84} 160)"><rect x="-12" y="-52" width="24" height="52" rx="5" fill="#8a5ad8" ${spS(3)}/><rect x="-6" y="-62" width="12" height="12" fill="#fff" ${spS(2.5)}/></g>`
+      + `<g fill="#fff" ${spS(2)}><ellipse cx="${x + 116}" cy="156" rx="7" ry="4"/><ellipse cx="${x + 130}" cy="157" rx="7" ry="4"/></g></g>`;
+    // staircase rising to the right, with a railing; steps 30 wide x 22 high
+    const hmStairs = () => {
+      let p = 'M160 232';
+      for (let i = 0; i < 6; i++) p += ` v-22 h40`;
+      return `<path d="${p} V232 Z" fill="#b5835a" ${spS(3.5)}/>`;
+    };
+
+    addPics({
+      // Ding-dong! The doorbell rings.
+      'home-doorbell': (o) => {
+        const alex = spActor('alex', 110, 272, 0.56, 1, { mouth: [0.6, 0.2], brows: 1, look: [1, -0.3] });
+        return spStage(hmRoom() + hmDoor(280) + alex.svg + `<g transform="translate(60 120)">${MC_EMOTE['!']}</g>`
+          + hmWord(236, 60, hmT(o, 'DING-DONG!', '¡DIN, DON!'), '#ffd23f', 28)
+          + `<g class="sp-pulse" style="transform-origin:280px 164px" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round"><path d="M268 150 q-10 14 0 28"/><path d="M254 140 q-16 24 0 48"/></g>`);
+      },
+      // Someone is at the door! (a shape behind the glass)
+      'home-someone-door': (o) => {
+        const alex = spActor('alex', 110, 272, 0.56, 1, { mouth: [0.4, -0.2], brows: 0.6, look: [1, -0.4] });
+        return spStage(hmRoom() + hmDoor(280, true) + alex.svg
+          + spBubble(8, 14, 250, 56, hmT(o, 'Someone is at the door!', '¡Hay alguien en la puerta!'), { size: hmT(o, 21, 18), color: '#1f5fc7', tail: 'left' }));
+      },
+      // Don't open! Stay inside.
+      'home-dont-open': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.5, look: [1, 0] };
+        const alex = spActor('alex', 100, 272, 0.56, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [200, 180];
+        return spStage(hmRoom() + hmDoor(280, true) + hmNo(346, 164, 26) + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 16}px ${hand[1] - 6}px">${spPalm(hand[0] + 16, hand[1] - 6, 1, '#fff1c9')}</g>`
+          + spBubble(10, 14, 220, 56, hmT(o, 'I won’t open!', '¡No abro!'), { size: hmT(o, 26, 30), color: '#d7263d', tail: 'left' }));
+      },
+      // Go and tell a grown-up: "Dad! Come see!"
+      'home-tell-dad': (o) => {
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: -120, elF: -40, mouth: [0.7, 0.3], brows: 0.8, look: [1, -0.6] });
+        const dad = spActor('dad', 290, 272, 0.5, -1, { mouth: [0.3, 0.8], brows: 1, look: [1, 0.4] });
+        return spStage(hmRoom() + alex.svg + dad.svg
+          + spBubble(10, 14, 200, 56, hmT(o, 'Dad! Come see!', '¡Papá, ven!'), { size: 26, color: '#1f5fc7', tail: 'left' }));
+      },
+      // Safe at home: a big hug with Dad.
+      'home-safe': (o) => {
+        const alex = spActor('alex', 170, 272, 0.54, 1, { shF: -60, elF: -20, shB: -50, elB: -20, happy: true, mouth: [0.7, 1] });
+        const dad = spActor('dad', 250, 272, 0.5, -1, { shF: -45, elF: -30, shB: -40, elB: -30, happy: true, mouth: [0.7, 1] });
+        return spStage(hmRoom('#ffe1ec') + alex.svg + dad.svg + spHeart(90, 160, 1.1)
+          + hmTag(200, 40, hmT(o, 220, 260), hmT(o, 'SAFE AT HOME!', '¡ME CUIDO!'), '#3fc46f', 26)
+          + spSparkles([[50, 90, 1], [340, 130, 1]]));
+      },
+      // In the kitchen.
+      'home-kitchen': (o) => {
+        const alex = spActor('alex', 90, 272, 0.54, 1, { mouth: [0.5, 0.8], brows: 1, look: [1, 0] });
+        return spStage(hmRoom('#fff6d6') + `<rect x="300" y="40" width="80" height="70" rx="6" fill="#bfe6ff" ${spS(3)}/><path d="M340 40 v70 M300 75 h80" ${spS(3)}/>` + hmStove(170) + alex.svg);
+      },
+      // Hot, hot, hot!
+      'home-hot': (o) => {
+        return spStage(hmRoom('#fff6d6') + hmStove(140) + hmWord(200, 50, hmT(o, 'HOT! HOT!', '¡CALIENTE!'), '#ff4d4d', 34)
+          + `<g class="sp-pulse" style="transform-origin:330px 150px"><rect x="318" y="100" width="24" height="80" rx="12" fill="#fff" ${spS(3)}/><circle cx="330" cy="186" r="18" fill="#ff4d4d" ${spS(3)}/><rect x="324" y="120" width="12" height="60" fill="#ff4d4d"/></g>`);
+      },
+      // Hot! Stay back.
+      'home-stay-back': (o) => {
+        const alex = spActor('alex', 90, 272, 0.54, 1, { hipF: 20, kneeF: 10, hipB: -10, kneeB: 10, shF: -70, elF: -60, mouth: [0.6, -0.2], brows: 0.4, look: [1, 0] });
+        return spStage(hmRoom('#fff6d6') + hmStove(250) + alex.svg + `<g transform="translate(40 120)">${MC_EMOTE.sweat}</g>`
+          + `<g class="sp-float"><path d="M220 210 h-40" stroke="${SP_INK}" stroke-width="11" stroke-linecap="round"/><path d="M220 210 h-40" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/><path d="M182 196 l-20 14 l20 14 z" fill="#ffd23f" ${spS(3)}/></g>`
+          + spBubble(8, 14, 230, 56, hmT(o, 'Hot! Stay back.', '¡Caliente! Me alejo.'), { size: hmT(o, 26, 22), color: '#d7263d', tail: 'left' }));
+      },
+      // Don't touch hot pots: a crossed-out hand.
+      'home-hot-pot': (o) => {
+        return spStage(hmRoom('#fff6d6') + hmStove(200) + spPalm(130, 130, 1.3, '#fff1c9') + hmNo(130, 130, 52)
+          + hmWord(140, 284, hmT(o, 'DON’T TOUCH!', '¡NO SE TOCA!'), '#d7263d', 30));
+      },
+      // Pills and bottles in the bathroom.
+      'home-pills': (o) => {
+        const alex = spActor('alex', 90, 272, 0.54, 1, { mouth: [0.4, 0.2], brows: 0.8, look: [1, 0.3] });
+        return spStage(hmRoom('#e3f6f0') + `<rect x="230" y="40" width="110" height="80" rx="8" fill="#dff4ff" ${spS(3.5)}/>` + hmPills(210) + alex.svg + spQuestion(160, 110, 0.8));
+      },
+      // Not for me! Grown-up stuff.
+      'home-not-for-me': (o) => {
+        const alex = spActor('alex', 100, 272, 0.56, 1, { shF: 20, shB: -20, mouth: [0.6, -0.2], brows: 0.6, look: [1, 0], head: -8 });
+        return spStage(hmRoom('#e3f6f0') + hmPills(210) + hmNo(274, 128, 50) + alex.svg
+          + hmTag(150, 40, hmT(o, 220, 220), hmT(o, 'GROWN-UP STUFF', 'DE ADULTOS'), '#8a5ad8', 24));
+      },
+      // "Don't touch. Tell a grown-up!"
+      'home-dont-touch': (o) => {
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: 30, elF: -30, shB: 30, elB: -30, mouth: [0.7, 0.3], brows: 1, look: [1, 0] });
+        return spStage(hmRoom('#e3f6f0') + hmPills(220) + alex.svg
+          + spBubble(8, 14, 300, 56, hmT(o, 'Don’t touch. Tell a grown-up!', '¡Eso no se toca!'), { size: hmT(o, 20, 26), color: '#1f5fc7', tail: 'left' }));
+      },
+      // The hallway and the stairs.
+      'home-stairs': (o) => {
+        const alex = spActor('alex', 90, 272, 0.54, 1, { mouth: [0.5, 0.8], brows: 1, look: [1, -0.3] });
+        return spStage(hmRoom() + hmStairs() + `<path d="M170 170 L410 38" stroke="${SP_INK}" stroke-width="9" stroke-linecap="round"/><path d="M170 170 L410 38" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>`
+          + alex.svg);
+      },
+      // Walk, don't run.
+      'home-walk': (o) => {
+        const alex = spActor('alex', 170, 274, 0.56, 1, { hipF: -20, kneeF: 20, hipB: 15, kneeB: 20, shF: 15, shB: -15, mouth: [0.5, 1], brows: 1, look: [1, 0.2] });
+        return spStage(hmRoom() + alex.svg + hmTag(200, 50, 200, hmT(o, 'WALK', 'CAMINO'), '#3fc46f', 28)
+          + `<g transform="translate(320 200)">${hmNo(0, 0, 40)}<g transform="scale(-1 1)">${spSpeedLines(-20, -10)}</g></g>`);
+      },
+      // Hold the railing, slow and safe, step by step.
+      'home-railing': (o) => {
+        const pose = { hipF: -40, kneeF: 40, shF: -60, elF: -50, mouth: [0.5, 1], brows: 1, look: [1, -0.2] };
+        const alex = spActor('alex', 226, 188, 0.5, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [260, 150];
+        // railing parallel to the stairs (slope -22/40), passing through the hand
+        const rail = (x) => hand[1] - (x - hand[0]) * 0.55;
+        return spStage(hmRoom() + hmStairs() + alex.svg
+          + `<path d="M150 ${rail(150)} L410 ${rail(410)}" stroke="${SP_INK}" stroke-width="9" stroke-linecap="round"/><path d="M150 ${rail(150)} L410 ${rail(410)}" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>`
+          + hmTag(100, 50, 160, hmT(o, 'SLOW', 'DESPACIO'), '#3fc46f', 26));
+      },
+    });
+  })();
+
+  // ---- lost-safety.pics.js
+  (function(){
+    // Lost: a store aisle, the zoo, a crowd, and a help desk with a worker
+    // (the goat grown-up in a red work apron with a name tag).
+    const loU = () => 'sp' + (++spUid);
+    const loL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const loText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // store aisle: shelves full of colorful boxes, tiled floor
+    function loStore(u){
+      const box = (x, y, w, h, c) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="${c}" ${spS(2)}/>`;
+      const cols = ['#ff6b6b', '#ffd84d', '#4f9bff', '#3fc46f', '#ff9de0', '#ff9a3d'];
+      let shelves = '';
+      [70, 132, 194].forEach((y, r) => {
+        shelves += `<rect x="-4" y="${y + 40}" width="408" height="8" fill="#b9a48a" ${spS(2)}/>`;
+        for (let i = 0; i < 12; i++){ const w = 22 + (i * 7 + r * 5) % 12, h = 26 + (i * 5 + r * 3) % 12; shelves += box(6 + i * 33, y + 40 - h, w, h, cols[(i + r * 2) % cols.length]); }
+      });
+      return `<rect width="400" height="300" fill="#fff1d6"/><rect x="0" y="40" width="400" height="200" fill="#efe0c4" ${spS(2)}/>` + shelves
+        + `<rect x="0" y="240" width="400" height="60" fill="#dfe8ef"/>`
+        + `<g stroke="#c4d0da" stroke-width="2">${[40, 100, 160, 220, 280, 340].map(x => `<path d="M${x} 240 L${x + (x - 200) * 0.3} 300"/>`).join('')}<path d="M0 262 H400"/></g>`
+        + `<path d="M0 240 H400" ${spS(2.5)}/>`;
+    }
+    // a help desk: counter + "i" sign (works in a store, at the zoo, at a fair)
+    function loDesk(u, x){
+      return `<rect width="400" height="300" fill="#e7f4ff"/><rect x="0" y="236" width="400" height="64" fill="#cfe3d4"/><path d="M0 236 H400" ${spS(2.5)}/>`
+        + `<g transform="translate(${x} 0)"><rect x="-6" y="40" width="12" height="70" fill="#7a7f88" ${spS(2)}/><circle cx="0" cy="40" r="30" fill="#2f7fe0" ${spS(3)}/>${loText(0, 54, 'i', 40, '#fff', 0)}</g>`;
+    }
+    const loCounter = (x, w) => `<rect x="${x}" y="196" width="${w}" height="72" rx="6" fill="#ffb27a" ${spS(3)}/><rect x="${x - 6}" y="188" width="${w + 12}" height="14" rx="5" fill="#ffd8b8" ${spS(3)}/>`;
+    // the worker: goat grown-up + red work apron + name tag (under the front arm)
+    function loWorker(x, y, s, face, pose){
+      const a = spActor('goat', x, y, s, face, pose);
+      const apron = `<path d="M-30 -214 h60 l8 104 q-38 10 -76 0 z" fill="#e8433b" ${mcS(4)}/><path d="M-30 -214 q30 -22 60 0" fill="none" stroke="#b52a24" stroke-width="5"/>`
+        + `<g class="mc-flipfix"><rect x="-4" y="-200" width="30" height="20" rx="4" fill="#fff" ${mcS(3)}/><path d="M2 -190 h18" stroke="#2f7fe0" stroke-width="4" stroke-linecap="round"/></g>`;
+      a.svg = a.svg.replace('<g class="mc-head"', apron + '<g class="mc-head"');
+      return a;
+    }
+    const loTagGlow = (x, y) => `<g class="sp-pulse" style="transform-origin:${x}px ${y}px"><circle cx="${x}" cy="${y}" r="18" fill="none" stroke="#ffd23f" stroke-width="5"/></g>`;
+    const loNo = (x, y, r, inner) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="#fff" ${spS(3)}/>${inner}<circle r="${r}" fill="none" stroke="#e8433b" stroke-width="7"/><path d="M${-r * 0.7} ${-r * 0.7} L${r * 0.7} ${r * 0.7}" stroke="#e8433b" stroke-width="7" stroke-linecap="round"/></g>`;
+    // a happy Dad
+    const loDad = (x, y, s, face, pose) => spActor('dad', x, y, s, face, Object.assign({ mouth: [0.4, 1], brows: 1, look: [1, 0.3] }, pose || {}));
+
+    addPics({
+      // In the store: where's my grown-up?
+      'lost-where': (o) => {
+        const u = loU();
+        const alex = spActor('alex', 200, 272, 0.56, 1, { shF: -150, elF: -130, mouth: [0.2, -0.4], brows: 1, look: [-1, -0.3], head: -6 });
+        return spStage(loStore(u) + alex.svg + spQuestion(110, 80, 1) + spQuestion(300, 70, 0.9, '#ff7a1a'));
+      },
+      // I won't run out the door and I won't hide in the clothes rack.
+      'lost-no-hide': (o) => {
+        const u = loU();
+        const alex = spActor('alex', 200, 276, 0.54, 1, { shF: -10, shB: 10, mouth: [0.1, 0.4], brows: 0.6, look: [0, 0] });
+        const rack = `<path d="M-22 -18 h44" ${spS(3)}/><g ${spS(2)}><rect x="-20" y="-18" width="12" height="28" fill="#ff9de0"/><rect x="-6" y="-18" width="12" height="28" fill="#4f9bff"/><rect x="8" y="-18" width="12" height="28" fill="#ffd84d"/></g><g fill="#f6f1ff" ${spS(2)}><ellipse cx="-6" cy="16" rx="5" ry="4"/><ellipse cx="6" cy="16" rx="5" ry="4"/></g>`;
+        const door = `<rect x="-16" y="-24" width="32" height="44" rx="3" fill="#8fd3ff" ${spS(3)}/><path d="M-6 0 h14 m-6 -6 l6 6 l-6 6" fill="none" ${spS(3)}/>`;
+        return spStage(loStore(u) + alex.svg + loNo(78, 110, 44, rack) + loNo(322, 110, 44, door));
+      },
+      // Find a worker: the grown-up at the help desk with a name tag.
+      'lost-worker': (o) => {
+        const u = loU();
+        const worker = loWorker(300, 266, 0.54, -1, { shF: -172, elF: 20, mouth: [0.3, 0.9], brows: 0.8, look: [1, 0.3] });
+        const alex = spActor('alex', 104, 268, 0.5, 1, { hipF: -26, kneeF: 26, hipB: 20, kneeB: 16, shF: -110, elF: -20, mouth: [0.3, 0.6], brows: 0.8, look: [1, -0.4] });
+        const tag = worker.at(11, -190);
+        return spStage(loDesk(u, 372) + loCounter(316, 100) + loText(356, 240, loL(o, 'HELP', 'AYUDA'), 17, '#fff', 4) + worker.svg + loTagGlow(tag[0], tag[1]) + alex.svg);
+      },
+      // "I'm lost. Please help me."
+      'lost-ask': (o) => {
+        const u = loU();
+        const worker = loWorker(290, 266, 0.54, -1, { shF: -20, elF: -40, head: 10, mouth: [0.1, 0.8], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 150, 268, 0.52, 1, { shF: -120, elF: -40, mouth: [0.6, 0.2], brows: 0.9, look: [1, -0.6] });
+        return spStage(loDesk(u, 372) + loCounter(316, 100) + worker.svg + alex.svg
+          + spBubble(8, 14, 214, 56, loL(o, 'I’m lost. Please help me.', 'Me perdí. Ayúdeme.'), { size: loL(o, 18, 21), tail: 'right' }));
+      },
+      // I stay right here (on the spot by the desk) while the worker calls.
+      'lost-stay': (o) => {
+        const u = loU();
+        const wp = { shF: -70, elF: -80, mouth: [0.4, 0.6], brows: 0.6, look: [1, 0.2] };
+        const worker = loWorker(290, 266, 0.54, -1, wp);
+        const ph = worker.rig ? worker.at(...spHandAt(worker.rig, wp, 'F')) : [250, 160];
+        const phone = `<rect x="${ph[0] - 9}" y="${ph[1] - 20}" width="18" height="30" rx="4" fill="#2f3340" ${spS(2.5)}/><rect x="${ph[0] - 5}" y="${ph[1] - 15}" width="10" height="14" rx="2" fill="#8fd3ff"/>`
+          + `<g class="sp-float" fill="none" stroke="#2f7fe0" stroke-width="4" stroke-linecap="round"><path d="M${ph[0] - 16} ${ph[1] - 34} q-8 8 0 16"/><path d="M${ph[0] - 26} ${ph[1] - 40} q-12 14 0 28"/></g>`;
+        const alex = spActor('alex', 130, 266, 0.52, 1, { shF: -5, shB: 5, mouth: [0.2, 0.7], brows: 0.6, look: [1, -0.2] });
+        return spStage(loDesk(u, 372) + loCounter(316, 100) + `<ellipse cx="130" cy="268" rx="56" ry="14" fill="#3fc46f" opacity=".8" ${spS(2.5)}/>` + worker.svg + phone + alex.svg
+          + `<g class="sp-pop"><circle cx="130" cy="62" r="26" fill="#3fc46f" ${spS(3)}/><path d="M118 62 l9 9 l16 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+      },
+      // Dad is here! Hugs.
+      'lost-family': (o) => {
+        const u = loU();
+        const dad = loDad(250, 266, 0.46, -1, { shF: -110, elF: -30, shB: -110, elB: -30, happy: true, mouth: [0.5, 1] });
+        const alex = spActor('alex', 168, 268, 0.5, 1, { shF: -110, elF: -20, shB: -100, elB: -20, happy: true, mouth: [0.6, 1] });
+        const worker = loWorker(360, 262, 0.4, -1, { shF: -175, elF: 20, mouth: [0.4, 1], happy: true });
+        return spStage(loDesk(u, 40) + worker.svg + loCounter(318, 100) + dad.svg + alex.svg
+          + spHeart(210, 70, 1.1) + spHeart(150, 104, 0.6) + spHeart(270, 96, 0.7) + spSparkles([[60, 150, 1], [110, 60, 0.8]]));
+      },
+      // At the zoo: where did they go?
+      'lost-zoo': (o) => {
+        const u = loU();
+        const giraffe = `<g transform="translate(330 232)"><path d="M-20 0 v-40 q0 -14 14 -14 h30 q12 0 12 14 v40" fill="#ffd27a" ${spS(3)}/><path d="M14 -50 l10 -100 h16 l-6 104 z" fill="#ffd27a" ${spS(3)}/><ellipse cx="38" cy="-156" rx="22" ry="13" fill="#ffd27a" ${spS(3)}/><circle cx="42" cy="-160" r="3" fill="${SP_INK}"/><path d="M26 -168 v-10 M36 -170 v-10" ${spS(3)}/><g fill="#c98a3a"><circle cx="0" cy="-30" r="6"/><circle cx="20" cy="-90" r="5"/><circle cx="26" cy="-120" r="4"/></g></g>`;
+        const fence = `<g ${spS(2.5)} fill="#c98a5a">${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<rect x="${230 + i * 22}" y="200" width="10" height="44"/>`).join('')}<rect x="226" y="210" width="178" height="8"/></g>`;
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: -150, elF: -130, mouth: [0.2, -0.4], brows: 1, look: [1, -0.3], head: -6 });
+        return spStage(spPark(u, { trees: false }) + giraffe + fence + alex.svg + spQuestion(200, 90, 1) + spQuestion(56, 80, 0.8, '#ff7a1a'));
+      },
+      // I won't wander off: Alex stays on the spot; walking away is crossed out.
+      'lost-stay-put': (o) => {
+        const u = loU();
+        const alex = spActor('alex', 130, 266, 0.54, 1, { shF: -5, shB: 5, mouth: [0.2, 0.6], brows: 0.6, look: [0, 0] });
+        const steps = `<g fill="#9a6a3f" opacity=".75">${[0, 1, 2, 3].map(i => `<ellipse cx="${230 + i * 38}" cy="${262 - (i % 2) * 14}" rx="10" ry="6"/>`).join('')}</g>`;
+        return spStage(spPark(u, { trees: false }) + `<ellipse cx="130" cy="268" rx="58" ry="14" fill="#3fc46f" opacity=".85" ${spS(2.5)}/>` + steps + alex.svg
+          + loNo(300, 150, 46, `<g transform="scale(0.9)"><circle cx="2" cy="-22" r="7" fill="${SP_INK}"/><path d="M0 -12 l-8 16 m8 -16 l4 18 l-8 16 m8 -16 l10 14 M-2 -6 l-12 8 m14 -8 l12 6" fill="none" stroke="${SP_INK}" stroke-width="5" stroke-linecap="round"/></g>`));
+      },
+      // So many people! Where's Dad?
+      'lost-crowd': (o) => {
+        const u = loU();
+        const person = (x, c, h) => `<g transform="translate(${x} 280)"><rect x="-12" y="${-h * 0.45}" width="10" height="${h * 0.45}" fill="#5a6070" ${spS(2)}/><rect x="2" y="${-h * 0.45}" width="10" height="${h * 0.45}" fill="#5a6070" ${spS(2)}/><rect x="-18" y="${-h}" width="36" height="${h * 0.58}" rx="10" fill="${c}" ${spS(2.5)}/><circle cx="0" cy="${-h - 14}" r="14" fill="#f2d2b6" ${spS(2.5)}/></g>`;
+        const crowd = [[30, '#ff9a3d', 190], [80, '#8a6fd1', 210], [300, '#3fc46f', 200], [352, '#4f9bff', 220], [250, '#ff6b6b', 180]].map(p => person(...p)).join('');
+        const alex = spActor('alex', 170, 276, 0.52, 1, { shF: -150, elF: -130, mouth: [0.2, -0.5], brows: 1, look: [-0.6, -0.8], head: -6 });
+        return spStage(spPark(u, { trees: false }) + crowd + alex.svg + spQuestion(176, 92, 1));
+      },
+      // Take a breath: hand on tummy, eyes closed, slow breaths 1-2-3.
+      'lost-breathe': (o) => {
+        const u = loU();
+        const alex = spActor('alex', 200, 272, 0.58, 1, { shF: -20, elF: -115, shB: -10, elB: -60, happy: true, mouth: [0.3, 0.4] });
+        const puff = (x, y, n) => `<g class="sp-float"><ellipse cx="${x}" cy="${y}" rx="26" ry="20" fill="#e3f4ff" ${spS(2.5)}/>${loText(x, y + 9, n, 24, '#2f7fe0', 0)}</g>`;
+        return spStage(spPark(u, { sky1: '#c9ecff', sky2: '#f2fbff' }) + alex.svg + puff(300, 120, '1') + puff(340, 76, '2') + puff(370, 34, '3') + spHeart(110, 120, 0.8));
+      },
+    });
+  })();
+
+  // ---- medical-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // At the doctor: a clinic room, the doctor (the goat, in a white coat with a
+    // stethoscope). Alex uses words: asks, takes a break, shows where it hurts.
+    const mdRoom = (noChart) => kRoom('#dff1ff', '#cfe3d6')
+      + (noChart ? '' : `<g transform="translate(330 60)"><rect x="-30" y="-36" width="60" height="84" rx="4" fill="#fff" ${spS(3)}/>`
+      + `<text x="0" y="-6" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="${SP_INK}">E</text><text x="0" y="16" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="14" fill="${SP_INK}">F P</text><text x="0" y="32" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="9" fill="${SP_INK}">T O Z</text></g>`)
+      + `<g ${spS(3)}><rect x="16" y="168" width="120" height="22" rx="6" fill="#9fd8c2"/><rect x="24" y="190" width="10" height="40" fill="#8d939e"/><rect x="118" y="190" width="10" height="40" fill="#8d939e"/><rect x="16" y="160" width="40" height="14" rx="6" fill="#fff"/></g>`;
+    const mdSteth = `<g fill="none" stroke-linecap="round"><path d="M-20 -224 q-8 44 14 64 M20 -224 q6 34 -10 60" stroke="${SP_INK}" stroke-width="7"/><path d="M-20 -224 q-8 44 14 64 M20 -224 q6 34 -10 60" stroke="#5a6478" stroke-width="3.5"/></g><circle cx="0" cy="-158" r="9" fill="#c9ccd6" ${spS(3)}/>`;
+    const mdDoc = (x, y, s, face, pose) => kGrownup('goat', x, y, s, face, pose, ['#ffffff', '#dfe6ee'], mdSteth);
+    const mdBottle = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-22" y="-50" width="44" height="14" rx="3" fill="#fff" ${spS(3)}/><rect x="-20" y="-38" width="40" height="56" rx="8" fill="#e8962e" ${spS(3)}/><rect x="-14" y="-24" width="28" height="26" rx="3" fill="#fff" ${spS(2)}/><path d="M0 -19 v16 M-8 -11 h16" stroke="#ff4d4d" stroke-width="4" stroke-linecap="round"/></g>`;
+    const mdSpoon = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1}) rotate(-30)"><rect x="-4" y="0" width="8" height="44" rx="4" fill="#c9ccd6" ${spS(2.5)}/><ellipse cx="0" cy="-6" rx="13" ry="10" fill="#c9ccd6" ${spS(2.5)}/><ellipse cx="0" cy="-6" rx="8" ry="5" fill="#ff7a9a"/></g>`;
+    const mdTalk = (x, y, w, h, tailLeft, inner) => `<g class="sp-pop"><path d="M${x + (tailLeft ? 22 : w - 22)} ${y + h - 2} l${tailLeft ? -12 : 12} 22 l${tailLeft ? 28 : -28} -18" fill="#fff" ${spS(3)}/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff" ${spS(3)}/><path d="M${x + (tailLeft ? 22 : w - 22)} ${y + h - 2} l${tailLeft ? -12 : 12} 22 l${tailLeft ? 28 : -28} -18" fill="#fff"/>${inner}</g>`;
+
+    addPics({
+      // At the doctor: the doctor says hello.
+      'med-doctor': (o) => {
+        const doc = mdDoc(286, 278, 0.5, -1, { shB: -150, elB: -20, mouth: [0.4, 1], brows: 0.8, look: [1, 0.5] });
+        const alex = spActor('alex', 150, 278, 0.48, 1, { mouth: [0.3, 0.6], brows: 0.8, look: [1, -0.5] });
+        return spStage(mdRoom() + doc.svg + alex.svg);
+      },
+      // "I can ask": Alex talks, the doctor listens.
+      'med-ask': (o) => {
+        const doc = mdDoc(290, 278, 0.5, -1, { shF: -12, elF: -30, head: 10, mouth: [0.1, 0.8], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 150, 278, 0.48, 1, { shF: -100, elF: -20, mouth: [0.6, 0.5], brows: 0.8, look: [1, -0.6] });
+        return spStage(mdRoom() + doc.svg + alex.svg + mdTalk(70, 30, 110, 66, true, `<g transform="translate(125 82)">${kText(0, 0, '?', 50, '#2f7fe0', 4)}</g>`));
+      },
+      // "What will happen today?": a stethoscope, a thermometer, a question.
+      'med-what': (o) => {
+        const doc = mdDoc(300, 278, 0.5, -1, { mouth: [0.3, 1], brows: 0.8, look: [1, 0.5] });
+        const alex = spActor('alex', 150, 278, 0.48, 1, { mouth: [0.4, 0.3], brows: 1, look: [1, -0.8], head: -6 });
+        const therm = `<g transform="translate(142 62) rotate(30)"><rect x="-6" y="-26" width="12" height="44" rx="6" fill="#fff" ${spS(2.5)}/><circle cx="0" cy="20" r="9" fill="#ff4d4d" ${spS(2.5)}/><rect x="-2" y="-6" width="4" height="24" fill="#ff4d4d"/></g>`;
+        const steth = `<g transform="translate(92 58)"><path d="M-14 -20 q-6 30 12 40 q18 -10 14 -40" fill="none" stroke="${SP_INK}" stroke-width="6"/><path d="M-14 -20 q-6 30 12 40 q18 -10 14 -40" fill="none" stroke="#5a6478" stroke-width="3"/><circle cx="-2" cy="24" r="8" fill="#c9ccd6" ${spS(2.5)}/></g>`;
+        return spStage(mdRoom() + doc.svg + alex.svg + mdTalk(56, 18, 150, 80, true, steth + therm + `<g transform="translate(184 84)">${kText(0, 0, '?', 40, '#2f7fe0', 4)}</g>`));
+      },
+      // "Use my words!": Alex speaks up, a big speech bubble.
+      'med-words': (o) => {
+        const alex = spActor('alex', 130, 280, 0.6, 1, { shF: -100, elF: -30, shB: -60, elB: -30, mouth: [0.7, 0.8], brows: 0.8, look: [1, -0.2] });
+        return spStage(mdRoom(true) + alex.svg + mdTalk(200, 40, 180, 100, true, `<g ${spS(7)} fill="none"><path d="M226 74 h90"/><path d="M226 104 h60"/></g>` + spHeart(342, 108, 0.9))
+          + spSparkles([[60, 60, 0.9], [380, 190, 0.8]]));
+      },
+      // Too much: bright light, loud beeps. Alex squeezes eyes shut.
+      'med-too-much': (o) => {
+        const alex = spActor('alex', 170, 280, 0.56, 1, { shF: -60, elF: -80, shB: -60, elB: -80, happy: true, mouth: [0.3, -0.8], brows: 0 });
+        const zig = (x, y) => `<path d="M${x} ${y} l10 -10 l10 10 l10 -10 l10 10" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+        return spStage(mdRoom(true) + alex.svg + `<g class="sp-wiggle">${zig(70, 90)}${zig(270, 80)}${zig(290, 150)}${zig(60, 150)}</g>`
+          + `<g transform="translate(330 50)"><circle r="22" fill="#fff36b" ${spS(3)}/><g stroke="#ffb400" stroke-width="5" stroke-linecap="round"><path d="M0 30 v14 M-22 22 l-10 10 M22 22 l10 10 M-30 0 h-12 M30 0 h12"/></g></g>`
+          + `<g transform="translate(232 118)">${MC_EMOTE.sweat}</g>`);
+      },
+      // "Wait, I need a break, please!": a big pause sign, the doctor waits.
+      'med-break': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.5, 0.3], brows: 0.5, look: [1, 0] };
+        const alex = spActor('alex', 130, 278, 0.5, 1, pose);
+        const doc = mdDoc(310, 278, 0.48, -1, { shF: -20, elF: -60, shB: -20, elB: -60, mouth: [0.2, 0.9], brows: 1, look: [1, 0.6], head: 6 });
+        const hand = kHand(alex, pose);
+        return spStage(mdRoom() + doc.svg + alex.svg + `<g class="sp-pulse" style="transform-origin:${hand[0] + 12}px ${hand[1] - 6}px">${spPalm(hand[0] + 12, hand[1] - 6, 0.85, '#ffe0e0')}</g>`
+          + `<g transform="translate(210 70)"><circle r="40" fill="#4f9bff" ${spS(3.5)}/><rect x="-16" y="-20" width="11" height="40" rx="3" fill="#fff"/><rect x="5" y="-20" width="11" height="40" rx="3" fill="#fff"/></g>`);
+      },
+      // It hurts: an ouch on Alex's arm (red spot, little pulse lines).
+      'med-hurts': (o) => {
+        const pose = { shF: -20, elF: -40, shB: 20, mouth: [0.3, -0.8], brows: 0.1, look: [0.6, 1], head: 8 };
+        const alex = spActor('alex', 170, 280, 0.6, 1, pose);
+        const [kx, ky] = alex.rig ? alex.at(...alex.rig.P.kneeF) : [180, 260];
+        return spStage(mdRoom() + alex.svg + `<circle cx="${kx}" cy="${ky}" r="8" fill="#ff4d4d" ${spS(2.5)}/>`
+          + `<g class="sp-pulse" style="transform-origin:${kx}px ${ky}px" fill="none" stroke="#ff4d4d" stroke-width="4" stroke-linecap="round"><path d="M${kx + 16} ${ky - 14} l10 -8 M${kx + 20} ${ky} h13 M${kx + 16} ${ky + 14} l10 8"/></g>`
+          + `<g transform="translate(220 118)">${MC_EMOTE.sweat}</g>`);
+      },
+      // "It hurts right here!": Alex points to the sore knee; the doctor looks.
+      'med-point': (o) => {
+        const pa = { shF: -40, elF: 0, mouth: [0.6, 0.2], brows: 0.6, look: [0.6, 1], head: 6 };
+        const alex = spActor('alex', 140, 280, 0.56, 1, pa);
+        const [kx, ky] = alex.rig ? alex.at(...alex.rig.P.kneeF) : [150, 262];
+        const h = kHand(alex, pa);
+        const doc = mdDoc(310, 280, 0.5, -1, { shF: -12, elF: -30, head: 12, mouth: [0.1, 0.8], brows: 1, look: [1, 0.8] });
+        return spStage(mdRoom() + doc.svg + alex.svg + `<circle cx="${kx}" cy="${ky}" r="8" fill="#ff4d4d" ${spS(2.5)}/>`
+          + `<path d="M${h[0] + 10} ${h[1] + 12} Q${kx + 40} ${ky - 10} ${kx + 14} ${ky - 4}" fill="none" stroke="#ff4d4d" stroke-width="4" stroke-dasharray="6 5" stroke-linecap="round"/>`
+          + spBubble(20, 20, 150, 54, kL(o, 'Right here!', '¡Aquí!'), { size: 28, color: '#d7263d', tail: 'right' }));
+      },
+      // Medicine time? A bottle and a spoon.
+      'med-medicine': (o) => {
+        const alex = spActor('alex', 120, 278, 0.5, 1, { mouth: [0.2, 0.1], brows: 1, look: [1, 0] });
+        return spStage(mdRoom() + alex.svg + `<rect x="210" y="190" width="150" height="16" rx="5" fill="#c99b6a" ${spS(3)}/>` + mdBottle(256, 172, 1.3) + mdSpoon(320, 160, 1.1) + spQuestion(176, 100, 0.9));
+      },
+      // "I need to ask Mom / Dad first": Alex asks Dad, who is right there.
+      'med-ask-grownup': (o) => {
+        const alex = spActor('alex', 140, 278, 0.48, 1, { shF: -100, elF: -20, mouth: [0.6, 0.5], brows: 0.9, look: [1, -0.8], head: -8 });
+        const dad = spActor('dad', 280, 278, 0.48, -1, { shF: -12, elF: -30, head: 12, mouth: [0.2, 0.9], brows: 0.9, look: [1, 0.7] });
+        return spStage(mdRoom() + dad.svg + alex.svg + mdTalk(40, 26, 120, 76, true, mdBottle(84, 82, 0.6) + `<g transform="translate(132 84)">${kText(0, 0, '?', 40, '#2f7fe0', 4)}</g>`));
+      },
+    });
+  })();
+
+  // ---- money-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Money: someone asks for money or a password, a new toy, a "prize" on the
+    // tablet. Every time, Alex first asks a grown-up (Dad).
+    const mnTalk = (x, y, w, h, tailLeft, inner) => `<g class="sp-pop"><path d="M${x + (tailLeft ? 22 : w - 22)} ${y + h - 2} l${tailLeft ? -12 : 12} 22 l${tailLeft ? 28 : -28} -18" fill="#fff" ${spS(3)}/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="#fff" ${spS(3)}/><path d="M${x + (tailLeft ? 22 : w - 22)} ${y + h - 2} l${tailLeft ? -12 : 12} 22 l${tailLeft ? 28 : -28} -18" fill="#fff"/>${inner}</g>`;
+    const mnCoin = (x, y, r) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="#ffd23f" ${spS(3)}/><circle r="${r * 0.72}" fill="none" stroke="#e0a400" stroke-width="2.5"/><text y="${r * 0.36}" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="${r * 1.05}" fill="#b07800">$</text></g>`;
+    const mnBill = (x, y, s, rot) => `<g transform="translate(${x} ${y}) scale(${s || 1}) rotate(${rot || 0})"><rect x="-30" y="-16" width="60" height="32" rx="4" fill="#8fdc8a" ${spS(3)}/><circle r="10" fill="none" stroke="#3a9a3a" stroke-width="3"/><text y="5" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="14" fill="#2e7d2e">$</text></g>`;
+    const mnLock = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M-16 -8 v-14 a16 16 0 0 1 32 0 v14" fill="none" stroke="${SP_INK}" stroke-width="11"/><path d="M-16 -8 v-14 a16 16 0 0 1 32 0 v14" fill="none" stroke="#c9ccd6" stroke-width="6"/><rect x="-26" y="-10" width="52" height="42" rx="8" fill="#ffc928" ${spS(3)}/><circle cx="0" cy="6" r="6" fill="${SP_INK}"/><rect x="-2.5" y="8" width="5" height="12" rx="2" fill="${SP_INK}"/></g>`;
+    const mnStars = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><text x="0" y="0" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="${SP_INK}" letter-spacing="2">* * * *</text></g>`;
+    // A tablet (screen content drawn in a 120x84 box centred on 0,0).
+    const mnTablet = (x, y, s, screen, rot) => `<g transform="translate(${x} ${y}) scale(${s || 1}) rotate(${rot || 0})"><rect x="-70" y="-52" width="140" height="104" rx="14" fill="#3b3f4d" ${spS(3)}/><rect x="-60" y="-42" width="120" height="84" rx="6" fill="${screen ? '#e8f6ff' : '#9fd3ff'}"/>${screen || ''}</g>`;
+    const mnPassScreen = `<rect x="-46" y="-6" width="92" height="26" rx="5" fill="#fff" ${spS(2.5)}/><g fill="${SP_INK}"><circle cx="-30" cy="7" r="4.5"/><circle cx="-12" cy="7" r="4.5"/><circle cx="6" cy="7" r="4.5"/><circle cx="24" cy="7" r="4.5"/></g>` + mnLockMini(0, -24);
+    function mnLockMini(x, y){ return `<g transform="translate(${x} ${y}) scale(0.42)"><path d="M-16 -8 v-14 a16 16 0 0 1 32 0 v14" fill="none" stroke="${SP_INK}" stroke-width="9"/><rect x="-24" y="-10" width="48" height="38" rx="8" fill="#ffc928" ${spS(4)}/></g>`; }
+    const mnGift = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-22" y="-14" width="44" height="34" rx="3" fill="#ff5d8f" ${spS(3)}/><rect x="-26" y="-24" width="52" height="12" rx="3" fill="#ff7aa5" ${spS(3)}/><rect x="-5" y="-24" width="10" height="44" fill="#ffd23f" ${spS(2)}/><path d="M0 -24 q-16 -18 -18 -4 q0 6 18 4 q16 -18 18 -4 q0 6 -18 4" fill="#ffd23f" ${spS(2.5)}/></g>`;
+    const mnPrizeScreen = `<rect x="-60" y="-42" width="120" height="84" rx="6" fill="#fff36b"/><g fill="#ff7a1a"><path d="M-48 -30 l4 8 l8 1 l-6 6 l2 8 l-8 -4 l-8 4 l2 -8 l-6 -6 l8 -1 z"/><path d="M40 -30 l4 8 l8 1 l-6 6 l2 8 l-8 -4 l-8 4 l2 -8 l-6 -6 l8 -1 z"/><path d="M-44 18 l3 6 l6 1 l-4 4 l1 6 l-6 -3 l-6 3 l1 -6 l-4 -4 l6 -1 z"/><path d="M44 18 l3 6 l6 1 l-4 4 l1 6 l-6 -3 l-6 3 l1 -6 l-4 -4 l6 -1 z"/></g>` + mnGift(0, 4, 1);
+    // A toy robot.
+    const mnRobot = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M0 -62 v-10" stroke="${SP_INK}" stroke-width="4"/><circle cx="0" cy="-74" r="5" fill="#ff4d4d" ${spS(2.5)}/><rect x="-20" y="-62" width="40" height="30" rx="7" fill="#7fc8ff" ${spS(3)}/><circle cx="-8" cy="-48" r="5" fill="#fff" ${spS(2)}/><circle cx="8" cy="-48" r="5" fill="#fff" ${spS(2)}/><rect x="-24" y="-30" width="48" height="30" rx="6" fill="#4f9bff" ${spS(3)}/><circle cx="0" cy="-15" r="6" fill="#ffd23f" ${spS(2)}/><rect x="-34" y="-28" width="10" height="20" rx="4" fill="#7fc8ff" ${spS(2.5)}/><rect x="24" y="-28" width="10" height="20" rx="4" fill="#7fc8ff" ${spS(2.5)}/></g>`;
+    // A toy store: wall, shelves, a few boxes.
+    const mnStore = (robot) => kRoom('#fff1d6', '#d9c3a5')
+      + `<g ${spS(3)}><rect x="196" y="40" width="190" height="186" fill="#f3d3a8"/><rect x="196" y="112" width="190" height="10" fill="#c99b6a"/><rect x="196" y="186" width="190" height="10" fill="#c99b6a"/></g>`
+      + `<rect x="214" y="78" width="34" height="34" rx="3" fill="#ff8fb4" ${spS(2.5)}/><rect x="334" y="72" width="38" height="40" rx="3" fill="#9fe3b0" ${spS(2.5)}/><circle cx="234" cy="166" r="20" fill="#ff6b5a" ${spS(2.5)}/><rect x="326" y="150" width="44" height="36" rx="3" fill="#c8b1ff" ${spS(2.5)}/>`
+      + (robot === false ? '' : mnRobot(292, 112, 1));
+    const mnTag = (x, y, s, text) => `<g transform="translate(${x} ${y}) scale(${s || 1}) rotate(-12)"><path d="M-26 -22 h42 l18 22 l-18 22 h-42 z" fill="#fff" ${spS(3)}/><circle cx="18" cy="0" r="5" fill="#fff" ${spS(2.5)}/>${kText(-6, 10, text, 28, '#1e8a47', 0)}</g>`;
+    const MN_UNSURE = { look: [1, -0.3], brows: 1, mouth: [0.05, -0.2] };
+    const mnPalm = (a, pose, dx, dy, s) => { const h = kHand(a, pose); return `<g class="sp-pulse" style="transform-origin:${h[0] + dx}px ${h[1] + dy}px">${spPalm(h[0] + dx, h[1] + dy, s || 0.9, '#ffe0e0')}</g>`; };
+
+    addPics({
+      // Someone holds out a hand: "Give me money!" Alex isn't sure.
+      'money-asks': (o) => {
+        const u = kU();
+        const pk = { shF: -78, elF: -6, mouth: [0.5, 0.2], brows: 0.3, look: [1, 0] };
+        const kid = kFriend(286, 274, 0.56, -1, pk, 'mint');
+        const alex = spActor('alex', 104, 274, 0.5, 1, MN_UNSURE);
+        return spStage(spPark(u, { trees: false }) + kid.svg + alex.svg + spQuestion(136, 96, 0.8)
+          + mnTalk(226, 22, 150, 70, false, mnCoin(266, 57, 20) + mnBill(326, 57, 1, -8)));
+      },
+      // "I need to ask a grown-up": Alex asks Dad; Dad listens.
+      'money-first-ask': (o) => {
+        const alex = spActor('alex', 130, 278, 0.48, 1, { shF: -100, elF: -20, mouth: [0.6, 0.5], brows: 0.9, look: [1, -0.8], head: -8 });
+        const dad = spActor('dad', 280, 278, 0.48, -1, { shF: -12, elF: -30, head: 12, mouth: [0.2, 0.9], brows: 0.9, look: [1, 0.7] });
+        return spStage(kRoom() + dad.svg + alex.svg + mnTalk(30, 26, 134, 76, true, mnCoin(70, 64, 18) + `<g transform="translate(128 84)">${kText(0, 0, '?', 40, '#2f7fe0', 4)}</g>`));
+      },
+      // "What's your password?" A friend asks; the tablet shows the hidden dots.
+      'money-password': (o) => {
+        const u = kU();
+        const kid = kFriend(300, 274, 0.5, -1, { shF: -40, elF: -30, mouth: [0.5, 0.6], brows: 0.8, look: [1, -0.2] }, 'mint');
+        const pa = { shF: -58, elF: -50, ...MN_UNSURE };
+        const alex = spActor('alex', 110, 274, 0.5, 1, pa);
+        const h = kHand(alex, pa);
+        return spStage(spPark(u, { trees: false }) + kid.svg + alex.svg + mnTablet(h[0] + 26, h[1] - 4, 0.44, mnPassScreen, -6)
+          + mnTalk(210, 18, 150, 96, false, mnTablet(285, 64, 0.5, mnPassScreen) + `<g transform="translate(344 104)">${kText(0, 0, '?', 34, '#2f7fe0', 4)}</g>`));
+      },
+      // "My password is just mine": Alex, hand on heart, next to a big lock.
+      'money-zip': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 140, 276, 0.6, 1, { shF: 0, elF: -150, mouth: [0.4, 0.6], brows: 0.5, look: [1, 0] });
+        return spStage(spPark(u, { sky1: '#e4f0ff', sky2: '#fff7d6', trees: false }) + alex.svg + `<g class="sp-pop">${mnLock(300, 130, 2)}</g>` + spHeart(300, 230, 0.9)
+          + spSparkles([[250, 50, 0.8], [370, 70, 0.7]]));
+      },
+      // Want a new toy? Alex sees a robot on the store shelf.
+      'money-toy': (o) => {
+        const alex = spActor('alex', 110, 278, 0.52, 1, { shF: -50, elF: -20, mouth: [0.6, 1], brows: 0.8, look: [1, -0.6], happy: false });
+        return spStage(mnStore() + alex.svg + spHeart(160, 96, 0.8) + spSparkles([[262, 30, 0.8], [330, 44, 0.6]]));
+      },
+      // "How much does it cost?" A price tag with a question mark.
+      'money-price': (o) => {
+        const pa = { shF: -96, elF: 0, mouth: [0.5, 0.5], brows: 0.9, look: [1, -0.4] };
+        const alex = spActor('alex', 100, 278, 0.52, 1, pa);
+        return spStage(mnStore() + alex.svg + `<g class="sp-pop">${mnTag(330, 150, 1.3, '$?')}</g>`);
+      },
+      // "Can I buy this one, please?" Alex holds the robot up to Dad.
+      'money-buy-ask': (o) => {
+        const pa = { shF: -78, elF: -20, mouth: [0.6, 0.5], brows: 0.9, look: [1, -0.8], head: -8 };
+        const alex = spActor('alex', 120, 278, 0.48, 1, pa);
+        const h = kHand(alex, pa);
+        const dad = spActor('dad', 300, 278, 0.48, -1, { shF: -12, elF: -30, head: 12, mouth: [0.2, 0.9], brows: 0.9, look: [1, 0.7] });
+        return spStage(mnStore(false) + dad.svg + alex.svg + mnRobot(h[0] + 8, h[1] + 18, 0.8)
+          + mnTag(150, 60, 0.8, '$') + `<g transform="translate(96 86)">${kText(0, 0, '?', 44, '#2f7fe0', 4)}</g>`);
+      },
+      // On the tablet: "You won a prize!" Flashing stars and a gift.
+      'money-prize': (o) => {
+        const alex = spActor('alex', 96, 278, 0.5, 1, { look: [1, -0.4], brows: 1, mouth: [0.5, 0.4] });
+        return spStage(kRoom('#e9f3ff', '#d6c6b0') + alex.svg
+          + `<g transform="translate(270 140)"><g class="sp-pulse">${mnTablet(0, 0, 1.3, mnPrizeScreen)}</g></g>`
+          + `<g transform="translate(134 96)">${MC_EMOTE['!']}</g>` + spSparkles([[200, 40, 0.8], [370, 50, 0.8], [380, 230, 0.7]]));
+      },
+      // "Wait! I stop." Alex holds up a hand at the tablet; a big pause sign.
+      'money-wait': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.5, 0.3], brows: 0.5, look: [1, 0] };
+        const alex = spActor('alex', 100, 278, 0.5, 1, pose);
+        return spStage(kRoom('#e9f3ff', '#d6c6b0') + alex.svg + mnPalm(alex, pose, 12, -6, 0.85)
+          + `<rect x="220" y="200" width="160" height="14" rx="5" fill="#c99b6a" ${spS(3)}/>` + mnTablet(300, 158, 0.8, mnPrizeScreen)
+          + `<g transform="translate(300 56)"><circle r="38" fill="#4f9bff" ${spS(3.5)}/><rect x="-15" y="-19" width="11" height="38" rx="3" fill="#fff"/><rect x="4" y="-19" width="11" height="38" rx="3" fill="#fff"/></g>`);
+      },
+      // "Can you look at this with me?" Alex and Dad look at the tablet together.
+      'money-look-together': (o) => {
+        const pa = { shF: -60, elF: -50, mouth: [0.5, 0.6], brows: 0.8, look: [1, 0.4], head: 6 };
+        const alex = spActor('alex', 150, 278, 0.5, 1, pa);
+        const h = kHand(alex, pa);
+        const dad = spActor('dad', 262, 278, 0.5, -1, { shF: -30, elF: -40, head: 14, mouth: [0.3, 0.9], brows: 0.9, look: [1, 0.9] });
+        return spStage(kRoom('#e9f3ff', '#d6c6b0') + dad.svg + alex.svg + mnTablet(h[0] + 22, h[1] - 14, 0.5, mnPrizeScreen, -8)
+          + spHeart(206, 60, 0.9));
+      },
+    });
+  })();
+
+  // ---- online-safety.pics.js
+  (function(){
+    // Pictures for "That's Private!" (online-safety)
+    const onT = (o, en, es) => (o.lang === 'es' ? es : en);
+    const onHome = () => `<rect width="400" height="300" fill="#e3f1ff"/><rect x="250" y="40" width="110" height="80" rx="6" fill="#bfe6ff" ${spS(3)}/><path d="M305 40 v80 M250 80 h110" ${spS(2.5)}/>`
+      + `<rect x="0" y="232" width="400" height="68" fill="#b9d98c"/><path d="M0 232 h400" ${spS(3)}/>`;
+    // small tablet held in a hand
+    const onTablet = (x, y, s, glow) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-28" y="-22" width="56" height="44" rx="7" fill="#4a4f5c" ${spS(2.5)}/><rect x="-22" y="-16" width="44" height="32" rx="3" fill="${glow || '#9fdcff'}"/>`
+      + `<rect x="-16" y="-10" width="22" height="8" rx="4" fill="#fff"/><rect x="-6" y="2" width="22" height="8" rx="4" fill="#ffd23f"/></g>`;
+    // a big screen filling the picture, with a chat message from someone unknown
+    const onScreen = (inner, frame) => `<rect width="400" height="300" fill="#dfe9f7"/><rect x="40" y="22" width="320" height="236" rx="22" fill="${frame || '#4a4f5c'}" ${spS(4)}/><rect x="56" y="38" width="288" height="204" rx="10" fill="#f4f8ff"/>` + inner;
+    const onStranger = (x, y) => `<g transform="translate(${x} ${y})"><circle r="24" fill="#c9ccd6" ${spS(3)}/><text y="12" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="34" fill="#fff">?</text></g>`;
+    const onMsg = (x, y, w, text, size) => `<g class="sp-pop"><path d="M${x + 6} ${y + 40} l-14 10 l26 -6" fill="#fff" ${spS(3)}/><rect x="${x}" y="${y}" width="${w}" height="48" rx="16" fill="#fff" ${spS(3)}/><path d="M${x + 6} ${y + 40} l-14 10 l26 -6" fill="#fff"/>`
+      + `<text x="${x + w / 2}" y="${y + 32}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size || 24}" fill="${SP_INK}">${escapeSvg(text)}</text></g>`;
+    const onHouse = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-30" y="-40" width="60" height="40" fill="#ffe08a" ${spS(2.5)}/><path d="M-38 -38 L0 -66 L38 -38 Z" fill="#e85d5d" ${spS(2.5)}/><rect x="-8" y="-22" width="16" height="22" fill="#9a6a3f" ${spS(2)}/></g>`;
+    const onSchool = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-44" y="-44" width="88" height="44" fill="#ff9a7a" ${spS(2.5)}/><path d="M-50 -42 L0 -66 L50 -42 Z" fill="#c0504d" ${spS(2.5)}/><rect x="-8" y="-24" width="16" height="24" fill="#9a6a3f" ${spS(2)}/><path d="M0 -66 v-20" ${spS(2.5)}/><path d="M0 -86 h16 v10 h-16" fill="#4f9bff" ${spS(2)}/><rect x="-36" y="-36" width="14" height="12" fill="#d9f1ff" ${spS(1.5)}/><rect x="22" y="-36" width="14" height="12" fill="#d9f1ff" ${spS(1.5)}/></g>`;
+    const onLock = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M-14 -6 v-12 a14 14 0 0 1 28 0 v12" fill="none" stroke="${SP_INK}" stroke-width="9"/><path d="M-14 -6 v-12 a14 14 0 0 1 28 0 v12" fill="none" stroke="#c9ccd6" stroke-width="4"/><rect x="-22" y="-8" width="44" height="36" rx="8" fill="#ffd23f" ${spS(3)}/><circle cx="0" cy="6" r="5" fill="${SP_INK}"/></g>`;
+    const onHoldPose = { shF: -70, elF: -50, look: [1, 0.6], head: 8 };
+
+    addPics({
+      // Alex on a tablet at home.
+      'online-tablet': (o) => {
+        const pose = Object.assign({ mouth: [0.3, 0.8], brows: 0.6 }, onHoldPose);
+        const alex = spActor('alex', 170, 272, 0.6, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [220, 190];
+        return spStage(onHome() + alex.svg + onTablet(hand[0] + 16, hand[1] + 2, 1.3) + spSparkles([[300, 170, 0.8]]));
+      },
+      // Chat from someone unknown: "What's your name?"
+      'online-name-q': (o) => spStage(onScreen(onStranger(96, 90) + onMsg(130, 66, 200, onT(o, 'What’s your name?', '¿Tu nombre?'), onT(o, 22, 26))
+        + `<g transform="translate(200 186)">${spQuestion(0, 20, 1.3, '#ff7a1a')}</g>`)),
+      // That's private! Lock + stop hand.
+      'online-private': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.3, look: [1, -0.1] };
+        const alex = spActor('alex', 130, 274, 0.6, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 180];
+        return spStage(onHome() + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 14}px ${hand[1] - 6}px">${spPalm(hand[0] + 14, hand[1] - 6, 1.05, '#ffe0e0')}</g>`
+          + onLock(330, 190, 1.3) + spBubble(150, 20, 220, 56, onT(o, 'That’s private!', '¡Es privado!'), { size: 28, color: '#8a5ad8', tail: 'left' }));
+      },
+      // Alex shows Dad the tablet.
+      'online-show-dad': (o) => {
+        const pose = { shF: -90, elF: -20, mouth: [0.5, 0.6], brows: 0.8, look: [1, -0.6] };
+        const alex = spActor('alex', 140, 272, 0.54, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [200, 180];
+        const dad = spActor('dad', 300, 272, 0.5, -1, { shF: -20, elF: -40, head: 14, mouth: [0.2, 0.8], brows: 1, look: [1, 0.9] });
+        return spStage(onHome() + dad.svg + alex.svg + onTablet(hand[0] + 12, hand[1] - 10, 1.2)
+          + spBubble(14, 18, 190, 54, onT(o, 'Look, Dad!', '¡Mira, papá!'), { size: 28, color: '#1f5fc7', tail: 'right' }));
+      },
+      // Stop and ask: a stop sign next to a big question mark.
+      'online-stop-ask': (o) => {
+        const oct = (r) => Array.from({ length: 8 }, (_, i) => { const a = Math.PI / 8 + i * Math.PI / 4; return `${(Math.cos(a) * r).toFixed(1)},${(Math.sin(a) * r).toFixed(1)}`; }).join(' ');
+        const word = onT(o, 'STOP', 'ALTO');
+        const alex = spActor('alex', 290, 276, 0.56, -1, { shF: -125, elF: -25, mouth: [0.5, 0.6], brows: 1, look: [1, -0.4] });
+        return spStage(onHome() + `<g transform="translate(110 130)"><g class="sp-pulse"><polygon points="${oct(70)}" fill="#e5484d" ${spS(4)}/><polygon points="${oct(60)}" fill="none" stroke="#fff" stroke-width="4"/>`
+          + `<text y="14" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="38" fill="#fff">${word}</text></g></g><rect x="104" y="200" width="12" height="40" fill="#8a8f99" ${spS(2)}/>`
+          + alex.svg + spQuestion(230, 90, 1.3, '#1f5fc7'));
+      },
+      // A game with a chat box.
+      'online-game': (o) => spStage(onScreen(`<rect x="56" y="38" width="288" height="204" rx="10" fill="#8fd3ff"/><path d="M56 200 h288 v42 h-288 z" fill="#7cc95a"/>`
+        + `<g transform="translate(120 196)"><rect x="-14" y="-34" width="28" height="34" rx="8" fill="#ff7a8a" ${spS(2.5)}/><circle cy="-44" r="12" fill="#ffe0bd" ${spS(2.5)}/></g>`
+        + spSparkles([[200, 120, 1], [250, 160, 0.8]]) + `<g transform="translate(290 196)"><circle r="12" fill="#ffd23f" ${spS(2.5)}/></g>`
+        + `<rect x="190" y="54" width="140" height="56" rx="10" fill="#fff" opacity=".92" ${spS(2)}/><text x="260" y="76" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="14" fill="${SP_INK}">CHAT</text>${onStranger(214, 94).replace('r="24"', 'r="12"').replace('font-size="34"', 'font-size="17"').replace('y="12"', 'y="6"')}<rect x="232" y="88" width="84" height="12" rx="6" fill="#c9ccd6"/>`)),
+      // "Where's your house?"
+      'online-house-q': (o) => spStage(onScreen(onStranger(96, 90) + onMsg(130, 66, 200, onT(o, 'Where’s your house?', '¿Tu casa?'), onT(o, 20, 26))
+        + onHouse(200, 220, 1.3) + spQuestion(268, 200, 1, '#ff7a1a'))),
+      // "What's your school?"
+      'online-school-q': (o) => spStage(onScreen(onStranger(96, 90) + onMsg(130, 66, 200, onT(o, 'What’s your school?', '¿Tu escuela?'), onT(o, 20, 24))
+        + onSchool(200, 226, 1.2) + spQuestion(276, 200, 1, '#ff7a1a'))),
+      // A pop-up box.
+      'online-popup': (o) => spStage(onScreen(`<g class="sp-pop"><rect x="96" y="70" width="208" height="140" rx="14" fill="#fff4b8" ${spS(3)}/><rect x="96" y="70" width="208" height="28" rx="12" fill="#ffb02e" ${spS(3)}/>`
+        + `<g transform="translate(286 84)"><circle r="9" fill="#fff" ${spS(2)}/><path d="M-4 -4 l8 8 M4 -4 l-8 8" ${spS(2)}/></g>`
+        + `<text x="200" y="150" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="44" fill="#ff7a1a">!!!</text></g>`)),
+      // "Win a prize! Tap here!" — a shiny trophy and a button.
+      'online-prize': (o) => spStage(onScreen(`<g class="sp-pop"><rect x="86" y="60" width="228" height="164" rx="14" fill="#fff4b8" ${spS(3)}/>`
+        + `<text x="200" y="98" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${onT(o, 30, 30)}" fill="#d7263d">${onT(o, 'WIN A PRIZE!', '¡GANA YA!')}</text>`
+        + `<g transform="translate(200 150)"><path d="M-22 -26 h44 v14 q0 24 -22 30 q-22 -6 -22 -30 z" fill="#ffd23f" ${spS(3)}/><path d="M-22 -18 q-16 0 -14 12 q2 10 14 8 M22 -18 q16 0 14 12 q-2 10 -14 8" fill="none" ${spS(3)}/><rect x="-14" y="18" width="28" height="10" fill="#ffd23f" ${spS(2.5)}/></g>`
+        + `<rect x="140" y="186" width="120" height="30" rx="15" fill="#3fc46f" ${spS(3)}/><text x="200" y="208" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="18" fill="#fff">${onT(o, 'TAP!', '¡TOCA!')}</text></g>`
+        + spSparkles([[90, 60, 1], [316, 60, 1]]))),
+      // Wait! I need to ask first.
+      'online-wait-ask': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.6, 0.2], brows: 0.8, look: [1, -0.1] };
+        const alex = spActor('alex', 130, 274, 0.6, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 180];
+        return spStage(onHome() + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 14}px ${hand[1] - 6}px">${spPalm(hand[0] + 14, hand[1] - 6, 1.05, '#fff')}</g>`
+          + spBubble(170, 20, 210, 56, onT(o, 'Ask first!', '¡Primero pregunto!'), { size: onT(o, 30, 22), color: '#1f5fc7', tail: 'left' }) + spQuestion(330, 170, 1.1, '#1f5fc7'));
+      },
+      // A yucky picture on the screen (a grumpy blob, scribbled out).
+      'online-yucky': (o) => spStage(onScreen(`<rect x="56" y="38" width="288" height="204" rx="10" fill="#5b4a6b"/>`
+        + `<g transform="translate(200 150)"><path d="M-60 30 q-20 -60 20 -80 q40 -20 70 10 q30 30 10 70 z" fill="#7bd36a" ${spS(3)}/><circle cx="-14" cy="-20" r="8" fill="#fff" ${spS(2)}/><circle cx="18" cy="-20" r="8" fill="#fff" ${spS(2)}/><path d="M-20 14 q16 -14 32 0" fill="none" ${spS(3)}/></g>`
+        + `<g stroke="#e5484d" stroke-width="12" stroke-linecap="round"><path d="M110 70 L290 220"/><path d="M290 70 L110 220"/></g>`)),
+      // I feel bad: Alex looks sad holding the tablet.
+      'online-feel-bad': (o) => {
+        const pose = Object.assign({ mouth: [0.2, -0.8], brows: 0, look: [0.4, 0.8] }, { shF: -60, elF: -50, head: 10 });
+        const alex = spActor('alex', 180, 274, 0.6, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [220, 190];
+        return spStage(onHome().replace('#e3f1ff', '#d7d3ea') + alex.svg + onTablet(hand[0] + 16, hand[1] + 2, 1.2, '#5b4a6b')
+          + `<g transform="translate(120 90)">${MC_EMOTE.sweat}</g>`);
+      },
+      // I don't like this! Turn it off.
+      'online-dont-like': (o) => {
+        const pose = { shF: -80, elF: -40, mouth: [0.6, -0.3], brows: 0.2, look: [1, 0.3] };
+        const alex = spActor('alex', 130, 274, 0.58, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [190, 190];
+        return spStage(onHome() + alex.svg + onTablet(hand[0] + 14, hand[1] - 10, 1.2, '#2b2b2b')
+          + `<g transform="translate(300 160)"><circle r="34" fill="#fff" ${spS(3)}/><path d="M0 -18 v18" stroke="#e5484d" stroke-width="7" stroke-linecap="round"/><path d="M-14 -10 a18 18 0 1 0 28 0" fill="none" stroke="#e5484d" stroke-width="7" stroke-linecap="round"/></g>`
+          + spBubble(10, 16, 260, 54, onT(o, 'I don’t like this!', '¡No me gusta esto!'), { size: onT(o, 26, 24), color: '#d7263d', tail: 'right' }));
+      },
+    });
+  })();
+
+  // ---- peer-pressure-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Peer pressure: a friend (same kid rig, blue hoodie) asks Alex to do
+    // something; Alex answers kindly and makes the choice.
+    const ppWall = (x, y, w, h) => {
+      let b = '';
+      for (let r = 0; r < h / 22; r++) for (let c = -1; c < w / 40 + 1; c++){
+        const bx = x + c * 40 + (r % 2 ? 20 : 0), by = y + r * 22;
+        if (bx + 40 <= x || bx >= x + w) continue;
+        const x0 = Math.max(x, bx), x1 = Math.min(x + w, bx + 40);
+        b += `<rect x="${x0}" y="${by}" width="${x1 - x0}" height="22" fill="${(r + c) % 3 ? '#e0805a' : '#d36f4a'}" stroke="#9b4a2e" stroke-width="2"/>`;
+      }
+      return `<g>${b}<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" ${spS(3.5)}/></g>`;
+    };
+    const ppTeddy = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><circle cx="-14" cy="-44" r="9" fill="#c8874f" ${spS(2.5)}/><circle cx="14" cy="-44" r="9" fill="#c8874f" ${spS(2.5)}/><ellipse cx="0" cy="-10" rx="20" ry="18" fill="#c8874f" ${spS(3)}/><circle cx="0" cy="-34" r="17" fill="#c8874f" ${spS(3)}/><ellipse cx="0" cy="-29" rx="8" ry="6" fill="#f0cfa0"/><circle cx="-6" cy="-38" r="2.5" fill="${SP_INK}"/><circle cx="6" cy="-38" r="2.5" fill="${SP_INK}"/><circle cx="0" cy="-31" r="2.5" fill="${SP_INK}"/></g>`;
+    const ppBall = (x, y, r) => `<g transform="translate(${x} ${y})"><g class="sp-float"><circle r="${r}" fill="#ff6b5a" ${spS(3)}/><path d="M${-r} 0 q${r} ${-r * 0.6} ${2 * r} 0 M0 ${-r} q${-r * 0.5} ${r} 0 ${2 * r}" fill="none" stroke="#fff" stroke-width="4"/></g></g>`;
+    const ppPalm = (a, pose, dx, dy, s) => { const h = kHand(a, pose); return `<g class="sp-pulse" style="transform-origin:${h[0] + dx}px ${h[1] + dy}px">${spPalm(h[0] + dx, h[1] + dy, s || 0.9, '#ffe0e0')}</g>`; };
+    const PP_UNSURE = { look: [1, -0.3], brows: 1, mouth: [0.05, -0.2] };
+
+    addPics({
+      // A friend points up at a tall wall: "Climb up!" Alex isn't sure.
+      'pp-wall': (o) => {
+        const u = kU();
+        const friend = kFriend(276, 272, 0.5, -1, { shF: -128, elF: -8, mouth: [0.6, 0.8], brows: 0.8, look: [1, -0.6] });
+        const alex = spActor('alex', 88, 272, 0.5, 1, PP_UNSURE);
+        return spStage(spPark(u, { trees: false }) + ppWall(150, 96, 80, 170) + friend.svg + alex.svg + spQuestion(124, 92, 0.8)
+          + `<g class="sp-float"><path d="M190 80 v-28 m-12 12 l12 -14 l12 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+      },
+      // Alex holds up a hand, kind but sure: "No, thank you!"
+      'pp-no-thanks': (o) => {
+        const u = kU();
+        const pose = { shF: -98, elF: -12, mouth: [0.6, 0.4], brows: 0.4, look: [1, -0.1] };
+        const alex = spActor('alex', 130, 272, 0.58, 1, pose);
+        const friend = kFriend(320, 272, 0.48, -1, { mouth: [0.1, 0.1], brows: 1, look: [1, 0] });
+        return spStage(spPark(u, { trees: false }) + friend.svg + alex.svg + ppPalm(alex, pose, 14, -6, 1.0)
+          + spBubble(14, 14, 200, 54, kL(o, 'No, thank you!', '¡No, gracias!'), { size: 28, color: '#d7263d', tail: 'right' }));
+      },
+      // "I can make my own choice": Alex, hand on heart, proud; a big green check.
+      'pp-choice': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 150, 276, 0.64, 1, { shF: 0, elF: -150, shB: -150, elB: -20, mouth: [0.5, 1], happy: true });
+        return spStage(spPark(u, { sky1: '#ffe2f1', sky2: '#fff7d6', trees: false }) + alex.svg + kCheck(300, 120, 2) + spHeart(286, 210, 1.1)
+          + spSparkles([[60, 60, 1], [360, 40, 0.9], [240, 50, 0.7], [370, 230, 0.8]]));
+      },
+      // A friend whispers: "Go grab that toy!" (another kid is playing with it).
+      'pp-toy': (o) => {
+        const u = kU();
+        const kid = kFriend(326, 272, 0.44, -1, { shF: -60, elF: -40, shB: -60, elB: -40, mouth: [0.3, 1], happy: true }, 'mint');
+        const friend = kFriend(196, 272, 0.46, -1, { shB: 80, elB: 0, mouth: [0.4, 0.8], brows: 0.6, look: [1, 0] });
+        const alex = spActor('alex', 76, 272, 0.46, 1, PP_UNSURE);
+        return spStage(spPark(u, { trees: false }) + kid.svg + ppTeddy(292, 228, 0.9) + alex.svg + friend.svg + spQuestion(104, 104, 0.7));
+      },
+      // "Come on, just this once!" The friend begs, hands together; a big "1".
+      'pp-once': (o) => {
+        const u = kU();
+        const friend = kFriend(256, 272, 0.5, -1, { shF: -70, elF: -60, shB: -70, elB: -60, mouth: [0.5, 0.6], brows: 1, look: [1, 0.1], head: 6 });
+        const alex = spActor('alex', 96, 272, 0.5, 1, PP_UNSURE);
+        return spStage(spPark(u, { trees: false }) + friend.svg + alex.svg
+          + `<g class="sp-pop"><circle cx="330" cy="76" r="38" fill="#fff" ${spS(3)}/>${kText(330, 94, '1', 50, '#ff7a1a', 5)}</g>`
+          + spQuestion(130, 96, 0.8));
+      },
+      // Real friends: Alex and a friend side by side, happy, hearts.
+      'pp-real-friends': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 150, 272, 0.52, 1, { shF: -30, elF: -20, mouth: [0.5, 1], happy: true });
+        const friend = kFriend(250, 272, 0.52, -1, { shF: -30, elF: -20, mouth: [0.5, 1], happy: true });
+        return spStage(spPark(u) + friend.svg + alex.svg + spHeart(200, 70, 1.2) + spHeart(150, 40, 0.7) + spHeart(256, 44, 0.7));
+      },
+      // "No, not today!" The friend nods: OK!
+      'pp-not-today': (o) => {
+        const u = kU();
+        const pose = { shF: -98, elF: -12, mouth: [0.5, 0.6], brows: 0.5, look: [1, 0] };
+        const alex = spActor('alex', 128, 272, 0.54, 1, pose);
+        const friend = kFriend(300, 272, 0.5, -1, { mouth: [0.4, 1], happy: true, head: 8 });
+        return spStage(spPark(u, { trees: false }) + friend.svg + alex.svg + ppPalm(alex, pose, 14, -6, 0.9)
+          + spBubble(250, 30, 120, 50, 'OK!', { size: 30, color: '#1e8a47', tail: 'left' }) + kCheck(352, 140, 0.9));
+      },
+      // "Play something else!" Alex and the friend toss a ball together.
+      'pp-play': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 100, 272, 0.5, 1, { shF: -120, elF: -20, shB: -110, elB: -20, mouth: [0.6, 1], happy: true });
+        const friend = kFriend(300, 272, 0.5, -1, { shF: -120, elF: -20, shB: -110, elB: -20, mouth: [0.6, 1], happy: true });
+        return spStage(spPark(u) + friend.svg + alex.svg + ppBall(200, 110, 22)
+          + `<path d="M120 120 Q200 40 280 120" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="8 8"/>` + spSparkles([[200, 50, 0.8], [60, 70, 0.8]]));
+      },
+    });
+  })();
+
+  // ---- plan-safety.pics.js
+  (function(){
+    // Pictures for "Ask Before I Go" (plan-safety). Nutty the squirrel plays the friend.
+    const plT = (o, en, es) => (o.lang === 'es' ? es : en);
+    // a simple house: x = centre, y = ground, s = scale
+    const plHouse = (x, y, s, wall, roof) => `<g transform="translate(${x} ${y}) scale(${s || 1})">`
+      + `<rect x="-70" y="-100" width="140" height="100" fill="${wall || '#ffe08a'}" ${spS(3)}/>`
+      + `<path d="M-84 -96 L0 -160 L84 -96 Z" fill="${roof || '#e85d5d'}" ${spS(3)}/>`
+      + `<rect x="-18" y="-58" width="36" height="58" rx="4" fill="#9a6a3f" ${spS(3)}/><circle cx="10" cy="-28" r="3" fill="#ffd23f"/>`
+      + `<rect x="-58" y="-80" width="28" height="26" fill="#d9f1ff" ${spS(2.5)}/><rect x="30" y="-80" width="28" height="26" fill="#d9f1ff" ${spS(2.5)}/></g>`;
+    const plPhone = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-13" y="-24" width="26" height="46" rx="6" fill="#4a4f5c" ${spS(2.5)}/><rect x="-9" y="-18" width="18" height="32" rx="2" fill="#9fdcff"/>`
+      + `<path d="M-4 -6 l4 -4 l4 4 v8 h-8 z" fill="#fff"/></g>`;
+    const plBall = (x, y, r) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="#ff6b5a" ${spS(2.5)}/><path d="M${-r} 0 q${r} ${-r * 0.6} ${2 * r} 0 M0 ${-r} q${-r * 0.5} ${r} 0 ${2 * r}" fill="none" stroke="#fff" stroke-width="3"/></g>`;
+    const plSlide = (x, y) => `<g transform="translate(${x} ${y})"><path d="M0 0 v-110 M40 0 v-110" ${spS(4)}/><path d="M0 -100 h40 M0 -70 h40 M0 -40 h40" ${spS(3)}/>`
+      + `<path d="M40 -110 q50 20 90 110 h-18 q-36 -80 -72 -92 z" fill="#ff7a8a" ${spS(3)}/><rect x="-4" y="-118" width="48" height="10" rx="4" fill="#4f9bff" ${spS(2.5)}/></g>`;
+
+    addPics({
+      // Nutty the friend: "Come and play!" with a ball.
+      'plan-invite': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 280, 268, 1.05, -1, { shF: -30, elF: -40, mouth: [0.7, 1], brows: 1, look: [1, 0] });
+        const alex = spActor('alex', 110, 270, 0.5, 1, { look: [1, 0.1], brows: 0.8, mouth: [0.3, 0.8] });
+        return spStage(spPark(u) + alex.svg + nutty.svg + plBall(330, 258, 14)
+          + spBubble(214, 26, 172, 54, plT(o, 'Come play!', '¡Ven a jugar!'), { size: plT(o, 28, 24), color: '#e9772b', tail: 'right' }));
+      },
+      // WAIT: Alex stops with a hand up, thinking about asking.
+      'plan-wait': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -98, elF: -12, mouth: [0.6, 0.2], brows: 0.8, look: [1, -0.1] };
+        const alex = spActor('alex', 130, 272, 0.56, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 180];
+        const nutty = spActor('nutty', 330, 270, 0.9, 1, { hipF: -40, kneeF: 40, hipB: 30, kneeB: 40, shF: 60, shB: -60, mouth: [0.5, 1], look: [1, 0] });
+        return spStage(spPark(u, { trees: false }) + nutty.svg + spSpeedLines(300, 200) + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 14}px ${hand[1] - 6}px">${spPalm(hand[0] + 14, hand[1] - 6, 1.0, '#fff')}</g>`
+          + spBubble(10, 14, 150, 54, plT(o, 'WAIT!', '¡ESPERA!'), { size: plT(o, 34, 28), color: '#d7263d', tail: 'right' }));
+      },
+      // Alex asks Dad: "Can I go?"
+      'plan-ask-dad': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 130, 272, 0.5, 1, { shF: -60, elF: -60, shB: -50, elB: -60, mouth: [0.5, 0.6], brows: 1, look: [1, -0.7] });
+        const dad = spActor('dad', 280, 272, 0.5, -1, { shF: -12, elF: -30, head: 12, mouth: [0.1, 0.8], brows: 0.9, look: [1, 0.7] });
+        return spStage(spPark(u) + dad.svg + alex.svg
+          + spBubble(20, 22, 196, 56, plT(o, 'Can I go?', '¿Puedo ir?'), { size: 30, color: '#1f5fc7', tail: 'right' }) + spHeart(232, 60, 0.7));
+      },
+      // ASK: Alex raises a hand and asks; a big question mark.
+      'plan-ask': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 140, 272, 0.54, 1, { shF: -125, elF: -25, mouth: [0.55, 0.7], brows: 1, look: [1, -0.6] });
+        const dad = spActor('dad', 300, 272, 0.48, -1, { shF: -10, elF: -40, head: 10, mouth: [0.2, 1], brows: 1, look: [1, 0.6] });
+        return spStage(spPark(u, { sky1: '#ffe7a8', sky2: '#fff8e6' }) + dad.svg + alex.svg
+          + `<g transform="translate(222 120)">${spQuestion(0, 0, 1.3, '#1f5fc7')}</g>`
+          + spBubble(178, 20, 150, 52, plT(o, 'ASK!', '¡PREGUNTA!'), { size: plT(o, 32, 24), color: '#1f5fc7', tail: 'left' }));
+      },
+      // Where will I be? A thought bubble with the friend's house.
+      'plan-where': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 108, 272, 0.5, 1, { shF: -120, elF: -40, mouth: [0.5, 0.6], brows: 1, look: [1, -0.6] });
+        const dad = spActor('dad', 330, 272, 0.46, -1, { shF: -10, elF: -40, head: 10, mouth: [0.1, 0.8], brows: 1, look: [1, 0.5] });
+        return spStage(spPark(u, { trees: false }) + dad.svg + alex.svg
+          + `<g class="sp-pop"><circle cx="160" cy="118" r="7" fill="#fff" ${spS(2.5)}/><circle cx="176" cy="96" r="11" fill="#fff" ${spS(2.5)}/>`
+          + `<ellipse cx="236" cy="62" rx="74" ry="52" fill="#fff" ${spS(3)}/>${plHouse(236, 96, 0.4, '#bde3a2', '#8a5ad8')}`
+          + `<g transform="translate(236 24)"><path d="M0 22 C-12 6 -12 -6 0 -6 C12 -6 12 6 0 22 Z" fill="#e5484d" ${spS(2.5)}/><circle cy="2" r="4" fill="#fff"/></g></g>`);
+      },
+      // At my friend's house: Nutty waves from the door.
+      'plan-friend-house': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 250, 262, 0.9, -1, { shF: -30, elF: -40, mouth: [0.6, 1], brows: 1, look: [1, 0] });
+        const alex = spActor('alex', 100, 270, 0.48, 1, { shF: -125, elF: -25, mouth: [0.5, 1], happy: true });
+        return spStage(spPark(u, { trees: false }) + plHouse(270, 262, 0.95, '#bde3a2', '#8a5ad8') + nutty.svg + alex.svg + spHeart(176, 96, 0.8));
+      },
+      // Coming back home.
+      'plan-come-home': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 120, 270, 0.48, 1, { hipF: -30, kneeF: 30, hipB: 25, kneeB: 30, shF: 30, shB: -30, mouth: [0.4, 1], look: [1, 0], brows: 0.6 });
+        return spStage(spPark(u, { trees: false }) + plHouse(300, 262, 1.0) + `<g class="sp-dash">${alex.svg}</g>` + spHeart(300, 70, 0.9)
+          + `<g class="sp-float"><path d="M184 188 h40" stroke="${SP_INK}" stroke-width="11" stroke-linecap="round"/><path d="M184 188 h40" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/><path d="M222 174 l20 14 l-20 14 z" fill="#ffd23f" ${spS(3)}/></g>`);
+      },
+      // "Let's go to the park!" Nutty points at the slide.
+      'plan-park': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 160, 268, 1.0, 1, { shF: -100, elF: 0, mouth: [0.7, 1], brows: 1, look: [1, -0.2] });
+        const alex = spActor('alex', 70, 270, 0.44, 1, { look: [1, 0], brows: 1, mouth: [0.2, 0.3] });
+        return spStage(spPark(u, { trees: false }) + plSlide(250, 262) + alex.svg + nutty.svg
+          + spBubble(10, 20, 200, 54, plT(o, 'To the park!', '¡Al parque!'), { size: 28, color: '#e9772b', tail: 'right' }));
+      },
+      // Call home first: Alex on the phone, a house in the bubble.
+      'plan-call-home': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -70, elF: -60, mouth: [0.5, 0.6], brows: 0.8, look: [1, 0.3] };
+        const alex = spActor('alex', 150, 272, 0.58, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [190, 150];
+        return spStage(spPark(u) + alex.svg + plPhone(hand[0] + 4, hand[1] - 4, 0.9)
+          + `<g class="sp-pop"><path d="M236 120 l-16 18 l28 -10" fill="#fff" ${spS(3)}/><rect x="220" y="24" width="160" height="104" rx="24" fill="#fff" ${spS(3)}/><path d="M236 120 l-16 18 l28 -10" fill="#fff"/>`
+          + `${plHouse(300, 116, 0.5)}</g>` + `<g class="sp-wiggle"><path d="M212 98 q8 -8 0 -16 M222 104 q14 -14 0 -28" fill="none" stroke="#1f5fc7" stroke-width="4" stroke-linecap="round"/></g>`);
+      },
+      // "Hi! I'm home!" at the front door, Dad waves back.
+      'plan-im-home': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 120, 272, 0.5, 1, { shF: -125, elF: -25, mouth: [0.7, 1], brows: 1, look: [1, -0.2] });
+        const dad = spActor('dad', 300, 262, 0.4, -1, { shF: -125, elF: -25, mouth: [0.5, 1], brows: 1, look: [1, 0.4] });
+        return spStage(spPark(u, { trees: false }) + plHouse(300, 262, 1.05) + dad.svg + alex.svg
+          + spBubble(10, 18, 200, 56, plT(o, 'I’m home!', '¡Ya llegué!'), { size: 30, color: '#1e8a47', tail: 'right' }) + spSparkles([[230, 40, 0.9], [380, 120, 0.8]]));
+      },
+    });
+  })();
+
+  // ---- privacy-safety.pics.js
+  (function(){
+    // Pictures for "Knock and Wait" (privacy-safety)
+    const pvT = (o, en, es) => (o.lang === 'es' ? es : en);
+    // indoors: a hallway wall + wooden floor
+    const pvRoom = (wall) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/>`
+      + `<g opacity=".35" fill="#fff">${[40, 120, 200, 280, 360].map(x => `<circle cx="${x}" cy="40" r="5"/><circle cx="${x + 40}" cy="90" r="5"/>`).join('')}</g>`
+      + `<rect x="0" y="232" width="400" height="68" fill="#d9a066"/><path d="M0 232 h400" ${spS(3)}/>`
+      + `<g stroke="#b97f45" stroke-width="2">${[60, 150, 250, 340].map(x => `<path d="M${x} 236 v64"/>`).join('')}</g>`;
+    // a door: x = left edge, y = floor; open 0..1 swings it inward (shows the dark gap)
+    const pvDoor = (x, y, open, sign) => {
+      const w = 96, h = 176, ow = w * (1 - (open || 0) * 0.75);
+      return `<g><rect x="${x - 8}" y="${y - h - 8}" width="${w + 16}" height="${h + 8}" fill="#f5f5f5" ${spS(3)}/>`
+        + `<rect x="${x}" y="${y - h}" width="${w}" height="${h}" fill="#5b4a6b"/>`
+        + `<path d="M${x} ${y - h} h${ow} v${h} h-${ow} z" fill="#b5835a" ${spS(3)}/>`
+        + (open ? '' : `<rect x="${x + 14}" y="${y - h + 16}" width="${w - 28}" height="60" rx="6" fill="none" stroke="#8a5a34" stroke-width="3"/><rect x="${x + 14}" y="${y - 84}" width="${w - 28}" height="64" rx="6" fill="none" stroke="#8a5a34" stroke-width="3"/>`)
+        + `<circle cx="${x + ow - 12}" cy="${y - 84}" r="6" fill="#ffd23f" ${spS(2)}/>`
+        + (sign ? `<g transform="translate(${x + w / 2} ${y - h + 50}) rotate(-4)"><path d="M-30 -32 l30 -14 l30 14" fill="none" ${spS(2)}/><rect x="-44" y="-30" width="88" height="40" rx="8" fill="#fff" ${spS(3)}/><text x="0" y="-3" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${sign.length > 8 ? 15 : 18}" fill="#d7263d">${escapeSvg(sign)}</text></g>` : '')
+        + `</g>`;
+    };
+    const pvKnocks = (x, y) => `<g class="sp-pulse" style="transform-origin:${x}px ${y}px" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round"><path d="M${x} ${y - 22} q10 22 0 44"/><path d="M${x + 12} ${y - 32} q16 32 0 64"/></g>`;
+    const pvLock = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M-14 -6 v-12 a14 14 0 0 1 28 0 v12" fill="none" stroke="${SP_INK}" stroke-width="9"/><path d="M-14 -6 v-12 a14 14 0 0 1 28 0 v12" fill="none" stroke="#c9ccd6" stroke-width="4"/>`
+      + `<rect x="-22" y="-8" width="44" height="36" rx="8" fill="#ffd23f" ${spS(3)}/><circle cx="0" cy="6" r="5" fill="${SP_INK}"/><path d="M0 8 v10" ${spS(4)}/></g>`;
+    const pvTablet = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-26" y="-20" width="52" height="40" rx="7" fill="#4a4f5c" ${spS(2.5)}/><rect x="-20" y="-14" width="40" height="28" rx="3" fill="#9fdcff"/><circle cx="0" cy="0" r="8" fill="#fff" ${spS(2)}/><circle cx="0" cy="0" r="3.5" fill="#4a4f5c"/></g>`;
+    const pvTag = (x, y, w, text, col) => `<g class="sp-pop"><rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="46" rx="14" fill="${col || '#8a5ad8'}" ${spS(3)}/><text x="${x}" y="${y + 9}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="26" fill="#fff">${escapeSvg(text)}</text></g>`;
+
+    addPics({
+      // Alex knocks on a closed door.
+      'priv-knock': (o) => {
+        const pose = { shF: -95, elF: -50, mouth: [0.3, 0.6], brows: 0.8, look: [1, -0.2] };
+        const alex = spActor('alex', 160, 270, 0.58, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 170];
+        return spStage(pvRoom() + pvDoor(232, 232, 0) + alex.svg + pvKnocks(hand[0] + 16, hand[1])
+          + spBubble(14, 20, 200, 54, pvT(o, 'Knock, knock!', '¡Toc, toc!'), { size: 26, color: '#ff7a1a', tail: 'right' }));
+      },
+      // Alex waits patiently by the door.
+      'priv-wait': (o) => {
+        const alex = spActor('alex', 150, 270, 0.58, 1, { shF: 10, elF: -20, shB: 10, mouth: [0.1, 0.8], brows: 0.6, look: [1, -0.1] });
+        return spStage(pvRoom() + pvDoor(232, 232, 0) + alex.svg
+          + `<g class="sp-float" transform="translate(70 80)"><circle r="30" fill="#fff" ${spS(3)}/><path d="M0 0 v-18 M0 0 l12 8" ${spS(4)}/><circle r="3" fill="${SP_INK}"/></g>`
+          + spBubble(120, 16, 120, 50, pvT(o, 'Wait...', 'Espero...'), { size: 26, color: '#1f5fc7', tail: 'left' }));
+      },
+      // "May I come in?" — the door opens a little.
+      'priv-may-i': (o) => {
+        const alex = spActor('alex', 150, 270, 0.58, 1, { shF: -60, elF: -40, mouth: [0.55, 0.7], brows: 1, look: [1, -0.3] });
+        return spStage(pvRoom() + pvDoor(232, 232, 0.35) + alex.svg + spQuestion(250, 110, 1.1, '#1f5fc7')
+          + spBubble(10, 14, 220, 54, pvT(o, 'May I come in?', '¿Puedo pasar?'), { size: 26, color: '#1f5fc7', tail: 'right' }));
+      },
+      // Close the door.
+      'priv-close-door': (o) => {
+        const pose = { shF: -90, elF: -10, mouth: [0.3, 0.7], brows: 0.6, look: [1, 0] };
+        const alex = spActor('alex', 150, 270, 0.58, 1, pose);
+        return spStage(pvRoom('#d8ecff') + pvDoor(232, 232, 0.25) + alex.svg
+          + `<g class="sp-float"><path d="M330 140 h-50" stroke="${SP_INK}" stroke-width="12" stroke-linecap="round"/><path d="M330 140 h-50" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/><path d="M286 124 l-24 16 l24 16 z" fill="#ffd23f" ${spS(3)}/></g>`);
+      },
+      // Changing behind a closed door: "Please wait!"
+      'priv-changing': (o) => {
+        return spStage(pvRoom('#d8ecff') + pvDoor(150, 232, 0, pvT(o, 'Changing!', '¡Me cambio!'))
+          + `<g transform="translate(320 150)"><g class="sp-wiggle"><path d="M-30 -20 l16 -12 h28 l16 12 l-10 14 l-8 -6 v40 h-24 v-40 l-8 6 z" fill="#ffc928" ${spS(3)}/></g></g>`
+          + spBubble(250, 40, 140, 54, pvT(o, 'Please wait!', '¡Espera!'), { size: pvT(o, 24, 28), color: '#d7263d', tail: 'left' })
+          + spPalm(80, 160, 1.1, '#ffe0e0'));
+      },
+      // Alex asks a friend before taking a picture.
+      'priv-ask-friend': (o) => {
+        const pose = { shF: -80, elF: -30, mouth: [0.5, 0.7], brows: 1, look: [1, -0.1] };
+        const alex = spActor('alex', 120, 270, 0.54, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [170, 190];
+        const nutty = spActor('nutty', 300, 268, 1.05, -1, { shF: -30, elF: -40, mouth: [0.2, 0.9], brows: 1, look: [1, 0] });
+        return spStage(spPark('sp' + (++spUid)) + nutty.svg + alex.svg + pvTablet(hand[0] + 6, hand[1] - 10, 1.0) + spQuestion(214, 110, 1.0, '#1f5fc7'));
+      },
+      // "Can I take your picture?" — friend says yes.
+      'priv-picture': (o) => {
+        const pose = { shF: -80, elF: -30, mouth: [0.5, 0.7], brows: 1, look: [1, -0.1] };
+        const alex = spActor('alex', 110, 270, 0.54, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [160, 190];
+        const nutty = spActor('nutty', 310, 268, 1.05, -1, { shF: -30, elF: -40, mouth: [0.7, 1], happy: true });
+        return spStage(spPark('sp' + (++spUid)) + nutty.svg + alex.svg + pvTablet(hand[0] + 6, hand[1] - 10, 1.0)
+          + spBubble(10, 14, 240, 54, pvT(o, 'Can I take your picture?', '¿Te tomo una foto?'), { size: pvT(o, 20, 24), color: '#1f5fc7', tail: 'left' })
+          + spBubble(262, 80, 100, 48, pvT(o, 'Yes!', '¡Sí!'), { size: 28, color: '#1e8a47', tail: 'right' }));
+      },
+      // Covering up: Alex wraps up in a big towel after swimming.
+      'priv-cover-up': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 272, 0.6, 1, { shF: -50, elF: -80, shB: -40, elB: -80, mouth: [0.3, 1], brows: 0.6, look: [1, 0] });
+        return spStage(`<rect width="400" height="300" fill="#bfe9ff"/><rect y="200" width="400" height="100" fill="#4fc3f7"/><path d="M0 200 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#fff" stroke-width="4"/><rect x="0" y="228" width="400" height="72" fill="#f1e3c4"/>`
+          + alex.svg
+          + `<path d="M160 256 q-4 -40 4 -60 q36 -8 72 0 q8 22 4 60 q-40 10 -80 0 z" fill="#ff7a8a" ${spS(3)}/><g stroke="#fff" stroke-width="6" opacity=".8"><path d="M166 214 h70"/><path d="M164 238 h74"/></g>`
+          + spSparkles([[80, 70, 1], [330, 80, 1]]));
+      },
+      // Private parts = the parts a swimsuit covers.
+      'priv-private-parts': (o) => {
+        const suitA = `<g transform="translate(120 150)"><path d="M-30 -60 v20 q0 10 -6 20 l-8 40 q34 18 88 0 l-8 -40 q-6 -10 -6 -20 v-20 l-12 0 q-8 30 -24 30 q-16 0 -24 -30 z" fill="#ff5d8f" ${spS(3)}/></g>`;
+        const suitB = `<g transform="translate(280 150)"><path d="M-46 -20 h92 l-6 56 h-30 l-10 -26 l-10 26 h-30 z" fill="#4f9bff" ${spS(3)}/><path d="M-46 -8 h92" stroke="#fff" stroke-width="4"/></g>`;
+        return spStage(`<rect width="400" height="300" fill="#f3ecff"/>` + suitA + suitB + pvLock(200, 120, 1.2)
+          + pvTag(200, 250, 220, pvT(o, 'PRIVATE', 'PRIVADO'), '#8a5ad8') + spSparkles([[40, 40, 0.8], [360, 40, 0.8]]));
+      },
+      // Private is just for me: Alex hugs themself, a lock and a heart.
+      'priv-just-me': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 276, 0.6, 1, { shF: -70, elF: -90, shB: -60, elB: -90, happy: true, mouth: [0.4, 1] });
+        return spStage(spPark(u, { sky1: '#e5d8ff', sky2: '#fff4fb' }) + alex.svg + pvLock(84, 120, 1.2) + spHeart(318, 110, 1.4)
+          + pvTag(200, 40, 200, pvT(o, 'JUST FOR ME', 'SOLO PARA MÍ'), '#8a5ad8'));
+      },
+      // My body is mine: Alex stands tall and proud, hand on chest.
+      'priv-my-body': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 200, 276, 0.62, 1, { shF: -40, elF: -110, shB: 30, elB: -20, mouth: [0.6, 1], brows: 1, look: [1, -0.2] });
+        return spStage(spPark(u, { sky1: '#ffd6ec', sky2: '#fff4d6' }) + alex.svg + spHeart(222, 222, 0.8)
+          + pvTag(200, 40, 220, pvT(o, 'MY BODY', 'MI CUERPO'), '#ff5d8f') + spSparkles([[60, 90, 1.1], [340, 90, 1.1], [90, 200, 0.8], [320, 210, 0.8]]));
+      },
+    });
+  })();
+
+  // ---- rainyweather-safety.pics.js
+  (function(){
+    // Rainy weather: thunder means go indoors; never shelter under a tree; slow
+    // feet on wet, slippery ground.
+    const rwU = () => 'sp' + (++spUid);
+    const rwL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const rwText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // a grey, rainy park (rain = slanted lines)
+    function rwStorm(u, opts){
+      const o = opts || {};
+      let rain = '';
+      if (o.rain !== false) for (let i = 0; i < 26; i++){ const x = (i * 53) % 420, y = 40 + (i * 37) % 200; rain += `<path d="M${x} ${y} l-6 14" stroke="#7fb6e8" stroke-width="3" stroke-linecap="round"/>`; }
+      return `<defs><linearGradient id="${u}sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8796"/><stop offset="1" stop-color="#c3cbd6"/></linearGradient></defs>`
+        + `<rect width="400" height="300" fill="url(#${u}sky)"/>`
+        + `<path d="M0 214 Q90 178 190 204 T400 196 V300 H0 Z" fill="#86b86a"/><path d="M0 236 Q120 214 230 232 T400 226 V300 H0 Z" fill="#6fa955"/>`
+        + `<g class="sp-cloud" fill="#5d6673" ${spS(2.5)}><path d="M20 70 q0 -30 34 -30 q14 -26 46 -14 q30 -10 40 18 q30 4 26 26 z"/><path d="M240 60 q0 -28 32 -28 q14 -24 44 -12 q28 -8 38 16 q28 4 24 24 z"/></g>`
+        + `<g class="sp-rain">${rain}</g>`;
+    }
+    const rwBolt = (x, y, s) => `<g class="sp-pulse" style="transform-origin:${x}px ${y}px"><path transform="translate(${x} ${y}) scale(${s || 1})" d="M6 -40 L-14 4 h14 l-10 36 l30 -48 h-15 l12 -32 z" fill="#ffe14d" ${spS(3)}/></g>`;
+    // a house with an open door (go indoors)
+    function rwHouse(x, open){
+      return `<g transform="translate(${x} 0)"><path d="M0 238 V130 L70 76 L140 130 V238 Z" fill="#ffd8b8" ${spS(3)}/><path d="M-10 136 L70 70 L150 136" fill="none" stroke="#c94f3b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`
+        + `<rect x="50" y="164" width="40" height="74" fill="${open ? '#fff3b0' : '#b07a4a'}" ${spS(3)}/>` + (open ? `<path d="M50 164 l-18 10 v70 l18 -6 z" fill="#b07a4a" ${spS(3)}/>` : '')
+        + `<rect x="14" y="140" width="26" height="24" fill="#fff3b0" ${spS(2.5)}/><rect x="100" y="140" width="26" height="24" fill="#fff3b0" ${spS(2.5)}/></g>`;
+    }
+    function rwTree(x, y, s){
+      return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-10 0 V-90 H10 V0 Z" fill="#9a6a3f" ${spS(3)}/><circle cx="0" cy="-120" r="50" fill="#3f8f3c" ${spS(3)}/><circle cx="-30" cy="-96" r="30" fill="#4a9e45" ${spS(3)}/><circle cx="30" cy="-94" r="28" fill="#4a9e45" ${spS(3)}/></g>`;
+    }
+    const rwNo = (x, y, r) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="none" stroke="#e8433b" stroke-width="8"/><path d="M${-r * 0.7} ${-r * 0.7} L${r * 0.7} ${r * 0.7}" stroke="#e8433b" stroke-width="8" stroke-linecap="round"/></g>`;
+    const rwPuddle = (x, y, w) => `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="${w * 0.22}" fill="#7fb6e8" ${spS(2.5)}/><path d="M${x - w * 0.5} ${y - 2} q${w * 0.3} -4 ${w * 0.6} 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+    const rwBall = (x, y) => `<g transform="translate(${x} ${y})"><circle r="16" fill="#ff5d8f" ${spS(3)}/><path d="M-16 0 q16 -10 32 0 M0 -16 q-10 16 0 32" fill="none" stroke="#fff" stroke-width="3.5"/></g>`;
+    const rwArrow = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M-30 -10 h30 v-14 l28 24 l-28 24 v-14 h-30 z" fill="#3fc46f" ${spS(3)}/></g>`;
+
+    addPics({
+      // Rumble, rumble, boom! Thunder and lightning; Alex looks up.
+      'rain-thunder': (o) => {
+        const u = rwU();
+        const alex = spActor('alex', 150, 266, 0.52, 1, { shF: -150, elF: -140, shB: -150, elB: -140, mouth: [0.7, -0.3], brows: 1, look: [0.6, -1], head: -6 });
+        return spStage(rwStorm(u, { rain: false }) + rwBall(236, 262) + alex.svg + rwBolt(300, 100, 1.4) + rwText(300, 186, rwL(o, 'BOOM!', '¡BUM!'), 40, '#ffe14d', 5));
+      },
+      // Dark clouds, big clouds
+      'rain-clouds': (o) => {
+        const u = rwU();
+        const alex = spActor('alex', 200, 268, 0.5, 1, { shF: -110, elF: -30, mouth: [0.3, -0.2], brows: 1, look: [0, -1] });
+        return spStage(rwStorm(u, { rain: false }) + `<g class="sp-cloud" fill="#4b525d" ${spS(3)}><path d="M70 96 q0 -36 42 -36 q20 -32 60 -18 q40 -12 52 24 q40 6 34 30 z"/></g>` + alex.svg + rwBolt(330, 140, 0.9));
+      },
+      // Stop my game and go: Alex leaves the ball and heads to the house.
+      'rain-stop-play': (o) => {
+        const u = rwU();
+        const alex = spActor('alex', 150, 266, 0.5, 1, { hipF: -30, kneeF: 30, hipB: 24, kneeB: 20, shF: -30, shB: 30, mouth: [0.3, 0.4], brows: 0.8, look: [1, 0] });
+        return spStage(rwStorm(u, { rain: false }) + rwHouse(256, true) + rwBall(60, 262) + alex.svg + rwArrow(222, 220, 0.8) + rwBolt(80, 110, 0.8));
+      },
+      // When thunder roars, go indoors: Dad holds the door, Alex goes in.
+      'rain-go-in': (o) => {
+        const u = rwU();
+        const dad = spActor('dad', 330, 262, 0.4, -1, { shF: -120, elF: -20, mouth: [0.3, 0.9], brows: 0.9, look: [1, 0.4] });
+        const alex = spActor('alex', 210, 266, 0.5, 1, { hipF: -30, kneeF: 30, hipB: 24, kneeB: 20, shF: -40, shB: 30, mouth: [0.4, 0.6], brows: 0.8, look: [1, 0] });
+        return spStage(rwStorm(u) + rwHouse(200, true) + dad.svg + alex.svg + rwBolt(70, 100, 1.1) + rwText(84, 190, rwL(o, 'BOOM!', '¡BUM!'), 30, '#ffe14d', 5));
+      },
+      // Not under trees: lightning + a tall tree, crossed out.
+      'rain-no-tree': (o) => {
+        const u = rwU();
+        return spStage(rwStorm(u) + rwTree(200, 246, 1.05) + rwBolt(300, 70, 1.1) + rwNo(200, 150, 108));
+      },
+      // Safe inside I stay: cozy indoors, rain on the window.
+      'rain-inside': (o) => {
+        let rain = '';
+        for (let i = 0; i < 10; i++) rain += `<path d="M${226 + (i * 23) % 130} ${60 + (i * 31) % 90} l-5 12" stroke="#7fb6e8" stroke-width="3" stroke-linecap="round"/>`;
+        const dad = spActor('dad', 110, 270, 0.42, 1, { shF: -40, elF: -30, mouth: [0.3, 1], happy: true });
+        const alex = spActor('alex', 170, 272, 0.48, 1, { shF: -165, elF: -10, mouth: [0.6, 1], happy: true });
+        return spStage(`<rect width="400" height="300" fill="#fde9c9"/><rect x="0" y="236" width="400" height="64" fill="#d9a066"/><path d="M0 236 H400" ${spS(2.5)}/>`
+          + `<rect x="216" y="44" width="150" height="120" rx="6" fill="#8d98a8" ${spS(3)}/>${rain}<path d="M291 44 v120 M216 104 h150" ${spS(3)}/>`
+          + dad.svg + alex.svg + spHeart(150, 70, 0.9) + spSparkles([[60, 60, 0.9], [380, 210, 0.8]]));
+      },
+      // Splish! Splash! Here comes the rain.
+      'rain-rain': (o) => {
+        const u = rwU();
+        const alex = spActor('alex', 200, 268, 0.52, 1, { shF: -120, elF: -10, shB: -120, elB: -10, mouth: [0.5, 0.6], brows: 1, look: [0, -1] });
+        return spStage(rwStorm(u) + rwPuddle(110, 276, 40) + rwPuddle(310, 280, 46) + alex.svg + rwText(300, 120, rwL(o, 'SPLASH!', '¡PLIC!'), 32, '#bfe6ff', 5));
+      },
+      // A big, tall tree.
+      'rain-tree': (o) => {
+        const u = rwU();
+        const alex = spActor('alex', 90, 268, 0.5, 1, { shF: -100, elF: -10, mouth: [0.2, 0.2], brows: 0.9, look: [1, -0.6] });
+        return spStage(rwStorm(u) + rwTree(270, 250, 1.1) + alex.svg + spQuestion(150, 90, 0.8));
+      },
+      // A friend says, "Let's hide under the tree!"
+      'rain-friend-tree': (o) => {
+        const u = rwU();
+        const nutty = spActor('nutty', 270, 248, 0.7, -1, { shF: -160, elF: -10, mouth: [0.6, 0.8], brows: 1 });
+        const alex = spActor('alex', 90, 268, 0.5, 1, { shF: -10, mouth: [0.1, -0.2], brows: 1, look: [1, -0.2] });
+        return spStage(rwStorm(u) + rwTree(280, 250, 1.1) + nutty.svg + alex.svg
+          + spBubble(150, 14, 236, 52, rwL(o, 'Let’s hide here!', '¡Vamos bajo el árbol!'), { size: rwL(o, 26, 19), tail: 'right' }));
+      },
+      // "Not under a tree!" Alex says no.
+      'rain-not-tree': (o) => {
+        const u = rwU();
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.2, look: [1, 0] };
+        const alex = spActor('alex', 110, 268, 0.52, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [200, 160];
+        return spStage(rwStorm(u) + rwTree(300, 250, 1) + rwNo(300, 160, 96) + alex.svg + spPalm(hand[0] + 16, hand[1] - 4, 0.95, '#ffe0e0')
+          + spBubble(10, 14, 230, 52, rwL(o, 'Not under a tree!', '¡Bajo un árbol no!'), { size: 24, color: '#d7263d', tail: 'right' }));
+      },
+      // Drip, drop: puddles on the sidewalk.
+      'rain-puddles': (o) => {
+        const u = rwU();
+        const alex = spActor('alex', 150, 262, 0.5, 1, { shF: -20, mouth: [0.3, 0.2], brows: 0.9, look: [1, 0.8], head: 8 });
+        return spStage(rwStorm(u) + `<rect x="0" y="244" width="400" height="56" fill="#b9bec6" ${spS(2.5)}/>` + rwPuddle(250, 272, 44) + rwPuddle(350, 286, 30) + rwPuddle(60, 284, 30) + alex.svg);
+      },
+      // Slow feet: tiny steps on the slippery ground (a snail shows "slow").
+      'rain-slow-feet': (o) => {
+        const u = rwU();
+        const alex = spActor('alex', 170, 262, 0.5, 1, { hipF: -14, kneeF: 14, hipB: 10, kneeB: 8, shF: -50, elF: -10, shB: 40, mouth: [0.2, 0.4], brows: 0.8, look: [1, 0.7], head: 6 });
+        const snail = `<g transform="translate(300 268)"><path d="M-30 0 q-4 -10 6 -12 h40 q8 0 10 -8 l4 -14 m-8 14 l-2 -14" fill="#ffd27a" ${spS(3)}/><circle cx="-2" cy="-22" r="20" fill="#ff9a3d" ${spS(3)}/><path d="M-2 -22 m-10 0 a10 10 0 1 1 10 10" fill="none" ${spS(2.5)}/></g>`;
+        return spStage(rwStorm(u) + `<rect x="0" y="244" width="400" height="56" fill="#b9bec6" ${spS(2.5)}/>` + rwPuddle(80, 280, 34) + snail + alex.svg
+          + rwText(300, 216, rwL(o, 'SLOW', 'DESPACIO'), 26, '#ffd27a', 5));
+      },
+    });
+  })();
+
+  // ---- reporting-safety.pics.js
+  (function(){
+    // Reporting: someone is hurt or might get hurt -> tell a grown-up.
+    // Small stuff (a swing turn) -> ask nicely first; still stuck -> ask a grown-up to help.
+    const rpL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const rpU = () => 'sp' + (++spUid);
+    // playground grown-up: the goat with a red lanyard + badge
+    function rpTeacher(x, y, s, face, pose){
+      const a = spActor('goat', x, y, s, face, pose);
+      const lan = `<path d="M-16 -224 L2 -176 L20 -224" fill="none" stroke="#e8433b" stroke-width="5"/><g class="mc-flipfix"><rect x="-10" y="-180" width="24" height="28" rx="4" fill="#fff" ${mcS(3)}/><circle cx="2" cy="-170" r="5" fill="#ffd84d"/></g>`;
+      a.svg = a.svg.replace('<g class="mc-head"', lan + '<g class="mc-head"');
+      return a;
+    }
+    const rpPark = () => spPark(rpU(), { trees: false });
+    // slide: ladder at x, platform, guard rail, chute down to the right. gy = ground line.
+    function rpSlide(x, gy, s){
+      const k = s || 1;
+      return `<g transform="translate(${x} ${gy}) scale(${k})">`
+        + `<path d="M0 0 V-130 M34 0 V-130" ${spS(5)}/><path d="M0 0 V-130 M34 0 V-130" stroke="#3d7be0" stroke-width="2"/>`
+        + [-24, -50, -76, -102].map(yy => `<path d="M0 ${yy} H34" ${spS(4)}/>`).join('')
+        + `<rect x="-6" y="-138" width="72" height="12" rx="4" fill="#ffd84d" ${spS(3)}/>`
+        + `<path d="M-2 -138 V-176 M62 -138 V-176 M-2 -176 H62" fill="none" ${spS(6)}/><path d="M-2 -138 V-176 M62 -138 V-176 M-2 -176 H62" fill="none" stroke="#e8433b" stroke-width="3"/>`
+        + `<path d="M62 -136 Q110 -120 140 -40 Q150 -12 186 -12 L186 2 Q138 4 124 -36 Q100 -108 62 -120 Z" fill="#ff7a59" ${spS(3)}/>`
+        + `<path d="M180 -10 V0" ${spS(4)}/></g>`;
+    }
+    // swing frame centred at x; returns svg and the seat point
+    function rpSwing(x, gy, s){
+      const k = s || 1, seatY = gy - 52 * k;
+      const svg = `<g transform="translate(${x} ${gy}) scale(${k})">`
+        + `<path d="M-90 0 L-60 -180 L-30 0 M90 0 L60 -180 L30 0 M-66 -178 H66" fill="none" ${spS(7)}/><path d="M-90 0 L-60 -180 L-30 0 M90 0 L60 -180 L30 0 M-66 -178 H66" fill="none" stroke="#3d7be0" stroke-width="3.5"/>`
+        + `<path d="M-22 -178 V-52 M22 -178 V-52" stroke="#8d98a8" stroke-width="3" stroke-dasharray="5 3"/>`
+        + `<rect x="-30" y="-56" width="60" height="10" rx="4" fill="#e8433b" ${spS(3)}/></g>`;
+      return { svg, seat: [x, seatY - 4 * k] };
+    }
+    // Nutty sitting (on the ground or a swing seat): legs forward.
+    const rpSit = { hipF: -82, kneeF: 70, hipB: -78, kneeB: 74 };
+    function rpNuttySit(x, seatY, s, face, pose){
+      return spActor('nutty', x, seatY + 30 * s, s, face, Object.assign({}, rpSit, pose || {}));
+    }
+    const rpTears = (x, y) => `<g class="sp-float"><path d="M${x} ${y} q8 12 0 17 q-8 -5 0 -17 z" fill="#9fdcff" ${spS(2)}/><path d="M${x + 30} ${y + 4} q8 12 0 17 q-8 -5 0 -17 z" fill="#9fdcff" ${spS(2)}/></g>`;
+    const rpOuch = (x, y) => `<g class="sp-pop"><path d="M${x} ${y - 16} l5 10 11 -3 -6 10 9 7 -11 2 1 11 -9 -6 -9 6 1 -11 -11 -2 9 -7 -6 -10 11 3 z" fill="#ffd84d" ${spS(2.5)}/></g>`;
+    const rpBang = (x, y, s) => `<g class="sp-pop" transform="translate(${x} ${y}) scale(${s || 1})">${MC_EMOTE['!']}</g>`;
+    const rpClock = (x, y, r) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="#fff" ${spS(3)}/><g class="sp-spin"><path d="M0 0 V${-r * 0.7}" ${spS(4)}/></g><path d="M0 0 L${r * 0.45} ${r * 0.2}" ${spS(4)}/><circle r="3.5" fill="${SP_INK}"/></g>`;
+
+    addPics({
+      // Friend fell off the slide and cried.
+      'report-fall': (o) => {
+        const nutty = rpNuttySit(248, 262, 0.72, 1, { mouth: [0.5, -0.9], brows: 0.1, look: [0, -0.2], shF: -40, elF: -40 });
+        const alex = spActor('alex', 340, 272, 0.5, -1, { shF: -150, elF: -20, shB: 150, elB: 20, mouth: [0.6, -0.5], brows: 0.1, look: [1, 0.4] });
+        return spStage(rpPark() + rpSlide(40, 262, 1) + nutty.svg + rpTears(247, 246) + alex.svg + rpBang(388, 132, 0.8));
+      },
+      // Someone's hurt!
+      'report-hurt': (o) => {
+        const nutty = rpNuttySit(200, 262, 0.95, 1, { mouth: [0.6, -1], brows: 0, look: [0, -0.4], shF: -60, elF: -50, shB: -50, elB: -50 });
+        return spStage(rpPark() + nutty.svg + rpTears(190, 238) + rpOuch(258, 238));
+      },
+      // "Help! Someone's hurt!" Alex runs to the grown-up.
+      'report-help': (o) => {
+        const t = rpTeacher(320, 268, 0.46, -1, { shF: -30, elF: -30, mouth: [0.3, 0], brows: 0.6, look: [1, 0.5], head: 8 });
+        const alex = spActor('alex', 150, 272, 0.54, 1, { hipF: -40, kneeF: 40, hipB: 30, kneeB: 30, shF: -120, elF: -20, shB: 60, mouth: [0.8, -0.2], brows: 0.3, look: [1, -0.3] });
+        return spStage(rpPark() + t.svg + alex.svg + spSpeedLines(80, 180)
+          + spBubble(14, 14, 290, 54, rpL(o, 'Help! Someone’s hurt!', '¡Ayuda! ¡Se lastimó!'), { size: 26, color: '#d7263d', tail: 'left' }));
+      },
+      // Tell a grown-up! The grown-up listens and comes along.
+      'report-tell': (o) => {
+        const t = rpTeacher(290, 268, 0.46, -1, { shF: -25, elF: -40, mouth: [0.2, 0.7], brows: 1, look: [1, 0.6], head: 12 });
+        const alex = spActor('alex', 150, 272, 0.54, 1, { shF: -110, elF: -30, shB: 40, mouth: [0.6, 0.4], brows: 0.9, look: [1, -0.5] });
+        return spStage(rpPark() + t.svg + alex.svg
+          + `<g class="sp-pop"><rect x="70" y="40" width="96" height="56" rx="22" fill="#fff" ${spS(3)}/><path d="M112 94 l-8 18 l22 -16" fill="#fff" ${spS(3)}/><rect x="104" y="90" width="22" height="8" fill="#fff"/>`
+          + `<g ${spS(5)} fill="none"><path d="M90 60 h40"/><path d="M90 76 h26"/></g><text x="146" y="82" font-family="Fredoka, sans-serif" font-weight="700" font-size="34" fill="#d7263d" text-anchor="middle">!</text></g>`
+          + spHeart(220, 90, 0.7));
+      },
+      // Climbing on the rail up high!
+      'report-rail': (o) => {
+        const nutty = spActor('nutty', 106, 262 - 0.82 * 176, 0.52, 1, { shF: -100, elF: 0, shB: 100, elB: 0, mouth: [0.4, 0.6], brows: 0.6 });
+        const alex = spActor('alex', 320, 272, 0.5, -1, { shF: -40, elF: -90, shB: -40, elB: -90, mouth: [0.5, -0.6], brows: 0.1, look: [1, -0.8] });
+        return spStage(rpPark() + `<g transform="translate(80 262) scale(0.82) translate(-80 -262)">${rpSlide(80, 262, 1)}</g>` + nutty.svg + alex.svg + rpBang(190, 100, 0.9) + rpBang(380, 150, 0.7));
+      },
+      // "Someone might get hurt!" Alex tells the grown-up and points.
+      'report-might': (o) => {
+        const nutty = spActor('nutty', 52, 262 - 0.7 * 176, 0.42, 1, { shF: -100, elF: 0, shB: 100, elB: 0, mouth: [0.4, 0.6], brows: 0.6 });
+        const t = rpTeacher(330, 268, 0.42, -1, { shF: -25, elF: -40, mouth: [0.2, 0.2], brows: 0.4, look: [1, 0.3], head: 6 });
+        const alex = spActor('alex', 220, 272, 0.5, -1, { shF: -150, elF: 0, shB: 30, mouth: [0.7, 0.1], brows: 0.5, look: [1, -0.2] });
+        return spStage(rpPark() + `<g transform="translate(30 262) scale(0.7) translate(-30 -262)">${rpSlide(30, 262, 1)}</g>` + nutty.svg + t.svg + alex.svg
+          + spBubble(84, 14, 306, 54, rpL(o, 'Someone might get hurt!', '¡Se puede lastimar!'), { size: 23, color: '#d7263d', tail: 'right' }));
+      },
+      // Someone's had the swing so long.
+      'report-swing': (o) => {
+        const sw = rpSwing(150, 262, 1);
+        const nutty = rpNuttySit(sw.seat[0] - 6, sw.seat[1], 0.66, 1, { shF: -170, elF: 0, shB: -170, elB: 0, mouth: [0.5, 1], happy: true });
+        const alex = spActor('alex', 320, 272, 0.5, -1, { mouth: [0.1, -0.3], brows: 0.4, look: [1, 0] });
+        return spStage(rpPark() + sw.svg + nutty.svg + alex.svg + rpClock(330, 70, 28));
+      },
+      // Wait, wait, wait.
+      'report-wait': (o) => {
+        const alex = spActor('alex', 160, 272, 0.56, 1, { shF: 10, shB: -10, mouth: [0.2, 0.2], brows: 0.8, look: [1, 0] });
+        const dots = [0, 1, 2].map(i => `<circle class="sp-twinkle" style="animation-delay:${i * 0.3}s" cx="${236 + i * 36}" cy="150" r="10" fill="#3d7be0" ${spS(2.5)}/>`).join('');
+        return spStage(rpPark() + alex.svg + rpClock(290, 80, 34) + dots);
+      },
+      // "Can I have my turn now, please?"
+      'report-my-turn': (o) => {
+        const sw = rpSwing(290, 262, 0.9);
+        const nutty = rpNuttySit(sw.seat[0] + 6, sw.seat[1], 0.6, -1, { mouth: [0.2, 0.4], brows: 0.8, look: [1, 0] });
+        const alex = spActor('alex', 120, 272, 0.52, 1, { shF: -100, elF: -30, mouth: [0.6, 0.8], brows: 1, look: [1, 0] });
+        return spStage(rpPark() + sw.svg + nutty.svg + alex.svg
+          + spBubble(10, 14, 300, 54, rpL(o, 'My turn now, please?', '¿Ya me toca, por favor?'), { size: 25, tail: 'left' }));
+      },
+      // Asked two times, they still won't share.
+      'report-wont-share': (o) => {
+        const sw = rpSwing(290, 262, 0.9);
+        const nutty = rpNuttySit(sw.seat[0] + 6, sw.seat[1], 0.6, -1, { mouth: [0.3, -0.4], brows: 0.2, look: [1, 0], head: -10 });
+        const alex = spActor('alex', 120, 272, 0.52, 1, { mouth: [0.2, -0.5], brows: 0.3, look: [1, 0] });
+        const two = `<g class="sp-pop"><rect x="70" y="40" width="96" height="56" rx="22" fill="#fff" ${spS(3)}/><text x="118" y="80" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="32" fill="${SP_INK}">1, 2</text></g>`;
+        return spStage(rpPark() + sw.svg + nutty.svg + alex.svg + two
+          + spBubble(236, 14, 110, 54, rpL(o, 'No!', '¡No!'), { size: 30, color: '#d7263d', tail: 'right' }));
+      },
+      // "Can you help us take turns, please?"
+      'report-take-turns': (o) => {
+        const t = rpTeacher(300, 268, 0.46, -1, { shF: -25, elF: -40, mouth: [0.3, 0.9], brows: 1, look: [1, 0.6], head: 10 });
+        const alex = spActor('alex', 140, 272, 0.54, 1, { shF: -110, elF: -30, mouth: [0.6, 0.6], brows: 1, look: [1, -0.5] });
+        return spStage(rpPark() + t.svg + alex.svg
+          + spBubble(10, 14, 330, 54, rpL(o, 'Help us take turns, please?', '¿Nos ayuda a tomar turnos?'), { size: 23, tail: 'left' }));
+      },
+    });
+  })();
+
+  // ---- rights-safety.pics.js
+  (function(){
+    // Pictures for "My Voice Is Heard" (rights-safety). Nutty the squirrel is the
+    // classmate, the goat is the teacher who listens.
+    const rtT = (o, en, es) => (o.lang === 'es' ? es : en);
+    const rtClass = () => `<rect width="400" height="300" fill="#e3f1ff"/>`
+      + `<rect x="70" y="30" width="260" height="110" rx="6" fill="#2f6b4f" stroke="#9a6a3f" stroke-width="10"/>`
+      + `<g stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85" fill="none"><path d="M100 64 h40 M100 84 h56"/><text x="200" y="98" font-family="Fredoka, sans-serif" font-size="30" fill="#fff" stroke="none">1 2 3</text></g>`
+      + `<rect x="0" y="232" width="400" height="68" fill="#ffd9a8"/><path d="M0 232 h400" ${spS(3)}/>`;
+    const rtTag = (x, y, w, text, col, size) => `<g class="sp-pop"><rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="46" rx="14" fill="${col}" ${spS(3)}/><text x="${x}" y="${y + 9}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size || 26}" fill="#fff">${escapeSvg(text)}</text></g>`;
+    // sound waves coming out of a mouth, facing right
+    const rtWaves = (x, y, col) => `<g class="sp-pulse" style="transform-origin:${x}px ${y}px" fill="none" stroke="${col || '#ff7a1a'}" stroke-width="5" stroke-linecap="round"><path d="M${x} ${y - 14} q10 14 0 28"/><path d="M${x + 14} ${y - 24} q16 24 0 48"/><path d="M${x + 28} ${y - 34} q22 34 0 68"/></g>`;
+    const rtSwing = (x) => `<g><path d="M${x - 70} 266 L${x - 50} 92 L${x + 50} 92 L${x + 70} 266" fill="none" stroke="${SP_INK}" stroke-width="10" stroke-linejoin="round"/><path d="M${x - 70} 266 L${x - 50} 92 L${x + 50} 92 L${x + 70} 266" fill="none" stroke="#4f9bff" stroke-width="5" stroke-linejoin="round"/>`
+      + `<path d="M${x - 24} 94 v120 M${x + 24} 94 v120" stroke="#8a8f9c" stroke-width="3"/><rect x="${x - 32}" y="212" width="64" height="10" rx="4" fill="#ff7a8a" ${spS(2.5)}/></g>`;
+    const rtNutty = { shF: -30, elF: -40 };
+
+    addPics({
+      // Alex is talking, but a classmate talks right over them.
+      'rights-talk-over': (o) => {
+        const alex = spActor('alex', 110, 272, 0.54, 1, { mouth: [0.5, -0.2], brows: 0.3, look: [1, 0], head: 6 });
+        const nutty = spActor('nutty', 300, 268, 1.05, -1, Object.assign({ mouth: [1, 0.6], brows: 1, look: [1, 0] }, rtNutty));
+        return spStage(rtClass() + alex.svg + nutty.svg
+          + spBubble(30, 50, 90, 40, rtT(o, 'I…', 'Yo…'), { size: 22, color: '#1f5fc7', tail: 'right' })
+          + spBubble(150, 14, 236, 72, rtT(o, 'BLAH BLAH BLAH!', '¡BLA BLA BLA!'), { size: 26, color: '#d7263d', tail: 'right' }));
+      },
+      // Wait! I'm not finished yet.
+      'rights-not-done': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.4, look: [1, -0.1] };
+        const alex = spActor('alex', 130, 274, 0.58, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 180];
+        const nutty = spActor('nutty', 320, 268, 1.0, -1, Object.assign({ mouth: [0.2, 0], brows: 0.6, look: [1, 0] }, rtNutty));
+        return spStage(rtClass() + alex.svg + nutty.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 16}px ${hand[1] - 6}px">${spPalm(hand[0] + 16, hand[1] - 6, 1, '#fff1c9')}</g>`
+          + spBubble(14, 14, 230, 56, rtT(o, 'Wait! Not done!', '¡No terminé!'), { size: 26, color: '#1f5fc7', tail: 'right' }));
+      },
+      // "Can I finish, please?" The classmate listens.
+      'rights-can-finish': (o) => {
+        const alex = spActor('alex', 110, 272, 0.56, 1, { shF: -70, elF: -40, mouth: [0.6, 0.6], brows: 1, look: [1, -0.1] });
+        const nutty = spActor('nutty', 300, 268, 1.05, -1, Object.assign({ mouth: [0.2, 0.8], brows: 1, look: [1, 0.1] }, rtNutty));
+        return spStage(rtClass() + alex.svg + nutty.svg + spHeart(226, 170, 0.8)
+          + spBubble(10, 14, 280, 60, rtT(o, 'Can I finish, please?', '¿Puedo terminar, por favor?'), { size: rtT(o, 24, 19), color: '#1f5fc7', tail: 'left' }));
+      },
+      // Speak up! Alex stands tall and talks with a strong voice.
+      'rights-speak-up': (o) => {
+        const alex = spActor('alex', 140, 276, 0.62, 1, { shF: 20, shB: -20, mouth: [1, 0.8], brows: 1, look: [1, -0.2] });
+        const head = alex.rig ? alex.at(...alex.rig.P.head) : [190, 120];
+        return spStage(rtClass() + alex.svg + rtWaves(head[0] + 50, head[1] + 10)
+          + rtTag(310, 196, 160, rtT(o, 'SPEAK UP!', '¡HABLA!'), '#ff7a1a', 24));
+      },
+      // My voice is heard: the teacher leans in and listens.
+      'rights-heard': (o) => {
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: -60, elF: -40, mouth: [0.8, 0.6], brows: 1, look: [1, -0.2] });
+        const teacher = spActor('goat', 300, 272, 0.5, -1, { mouth: [0.3, 1], brows: 1, look: [1, 0.4], head: -8 });
+        const head = alex.rig ? alex.at(...alex.rig.P.head) : [140, 170];
+        return spStage(rtClass() + alex.svg + teacher.svg + rtWaves(head[0] + 44, head[1] + 10, '#1f5fc7') + spHeart(236, 200, 0.9));
+      },
+      // Every kid has rights: safe, respected, heard.
+      'rights-every-kid': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 130, 276, 0.56, 1, { shF: -125, elF: -25, shB: -140, elB: 20, happy: true, mouth: [0.7, 1] });
+        const nutty = spActor('nutty', 290, 270, 1.05, -1, { shF: -30, elF: -40, happy: true, mouth: [0.7, 1] });
+        return spStage(spPark(u, { sky1: '#ffd6ec', sky2: '#fff4d6' }) + alex.svg + nutty.svg
+          + rtTag(200, 40, rtT(o, 230, 300), rtT(o, 'MY RIGHTS!', '¡MIS DERECHOS!'), '#8a5ad8')
+          + spHeart(210, 150, 1) + spSparkles([[50, 100, 1], [360, 110, 1], [210, 210, 0.8]]));
+      },
+      // Hand up high in class.
+      'rights-hand-up': (o) => {
+        const alex = spActor('alex', 150, 274, 0.58, 1, { shF: -125, elF: -25, mouth: [0.4, 0.8], brows: 1, look: [1, -0.4] });
+        const teacher = spActor('goat', 330, 272, 0.48, -1, { mouth: [0.2, 0.8], brows: 1, look: [1, 0.3] });
+        return spStage(rtClass() + alex.svg + teacher.svg + spSparkles([[240, 160, 0.8]]));
+      },
+      // "I want to say something!"
+      'rights-say-something': (o) => {
+        const alex = spActor('alex', 120, 274, 0.56, 1, { shF: -80, elF: -30, mouth: [0.8, 0.6], brows: 1, look: [1, -0.2] });
+        const teacher = spActor('goat', 320, 272, 0.48, -1, { mouth: [0.3, 1], brows: 1, look: [1, 0.3] });
+        return spStage(rtClass() + alex.svg + teacher.svg
+          + spBubble(10, 14, 290, 60, rtT(o, 'I want to say something!', '¡Quiero decir algo!'), { size: rtT(o, 22, 26), color: '#1f5fc7', tail: 'left' }));
+      },
+      // Everyone gets a swing turn but Alex.
+      'rights-swings': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 290, 224, 0.85, -1, Object.assign({ hipF: -80, kneeF: 70, hipB: -80, kneeB: 70, mouth: [0.6, 1], happy: true }, rtNutty));
+        const alex = spActor('alex', 100, 274, 0.52, 1, { mouth: [0.2, -0.7], brows: 0, look: [1, -0.1], head: 6 });
+        return spStage(spPark(u, { trees: false }) + rtSwing(290) + nutty.svg + alex.svg
+          + `<g transform="translate(146 150)">${MC_EMOTE.sweat}</g>`);
+      },
+      // "Can I have a turn?"
+      'rights-my-turn': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 290, 224, 0.85, -1, Object.assign({ hipF: -80, kneeF: 70, hipB: -80, kneeB: 70, mouth: [0.3, 0.8], brows: 1, look: [1, 0.2] }, rtNutty));
+        const alex = spActor('alex', 110, 274, 0.54, 1, { shF: -70, elF: -40, mouth: [0.6, 0.6], brows: 1, look: [1, -0.2] });
+        return spStage(spPark(u, { trees: false }) + rtSwing(290) + nutty.svg + alex.svg
+          + spBubble(8, 14, 240, 56, rtT(o, 'Can I have a turn?', '¿Puedo tener un turno?'), { size: rtT(o, 24, 21), color: '#1f5fc7', tail: 'left' }));
+      },
+      // A big surprise hug that Alex did not ask for.
+      'rights-hug': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 120, 274, 0.54, -1, { mouth: [0.4, -0.5], brows: 0.1, look: [-1, 0], head: -8 });
+        const nutty = spActor('nutty', 222, 268, 1.05, -1, { shF: -80, elF: -10, shB: -70, elB: -10, mouth: [0.8, 1], happy: true });
+        return spStage(spPark(u) + nutty.svg + alex.svg
+          + `<g transform="translate(66 140)">${MC_EMOTE.sweat}</g><g transform="translate(160 96)">${MC_EMOTE['!']}</g>`);
+      },
+      // Not okay! Ask me first.
+      'rights-not-okay': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.3, look: [1, -0.1] };
+        const alex = spActor('alex', 120, 274, 0.58, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [220, 180];
+        const nutty = spActor('nutty', 320, 268, 1.0, -1, Object.assign({ mouth: [0.2, 0.2], brows: 0.6, look: [1, 0] }, rtNutty));
+        return spStage(spPark(u) + alex.svg + nutty.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 16}px ${hand[1] - 6}px">${spPalm(hand[0] + 16, hand[1] - 6, 1.1, '#ffe0e0')}</g>`
+          + spBubble(10, 14, 230, 56, rtT(o, 'Ask me first!', '¡Pregunta primero!'), { size: rtT(o, 28, 24), color: '#d7263d', tail: 'right' }));
+      },
+      // "I don't like that." The friend says okay and gives space.
+      'rights-dont-like': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 110, 274, 0.56, 1, { shF: 20, shB: -20, mouth: [0.6, -0.2], brows: 0.6, look: [1, 0] });
+        const nutty = spActor('nutty', 320, 268, 1.0, -1, Object.assign({ mouth: [0.3, 0.6], brows: 1, look: [1, 0.2] }, rtNutty));
+        return spStage(spPark(u) + alex.svg + nutty.svg
+          + spBubble(8, 14, 230, 56, rtT(o, 'I don’t like that.', 'No me gusta eso.'), { size: rtT(o, 24, 26), color: '#1f5fc7', tail: 'left' })
+          + spBubble(250, 70, 140, 50, rtT(o, 'Okay!', '¡Está bien!'), { size: rtT(o, 26, 20), color: '#1e8a47', tail: 'right' }));
+      },
+    });
+  })();
+
+  // ---- safehelper-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Finding a safe helper: a store (shelves) with a worker who wears a name
+    // tag (the goat, in a red work shirt) and a police officer (the bear, in blue
+    // with a cap and a gold badge).
+    const hpStore = () => {
+      let boxes = '';
+      const cols = ['#ff6b6b', '#4f9bff', '#ffd23f', '#3fc46f', '#c58bff', '#ff9d4d'];
+      [70, 120, 170].forEach((y, r) => { for (let i = 0; i < 9; i++) boxes += `<rect x="${12 + i * 42}" y="${y - 30}" width="30" height="30" rx="3" fill="${cols[(i + r * 2) % 6]}" ${spS(2)}/>`; });
+      return `<rect width="400" height="300" fill="#eaf4ff"/><rect x="4" y="20" width="392" height="180" fill="#f4e2c6" ${spS(3)}/>`
+        + `<g ${spS(3)} fill="#c99b6a"><rect x="4" y="70" width="392" height="8"/><rect x="4" y="120" width="392" height="8"/><rect x="4" y="170" width="392" height="8"/></g>${boxes}`
+        + `<rect y="200" width="400" height="100" fill="#d8dde6"/><path d="M0 200 H400" ${spS(3)}/><g stroke="#c3c9d4" stroke-width="2"><path d="M0 240 H400 M0 276 H400 M80 200 L60 300 M200 200 V300 M320 200 L340 300"/></g>`;
+    };
+    // name tag on the goat's chest (rig coords)
+    const hpTag = `<g><rect x="2" y="-206" width="34" height="22" rx="4" fill="#fff" ${spS(3)}/><path d="M8 -199 h22 M8 -191 h14" stroke="#2f6fd8" stroke-width="3" stroke-linecap="round"/></g>`;
+    const hpWorker = (x, y, s, face, pose, glow) => kGrownup('goat', x, y, s, face, pose, ['#e0623d', '#c04a2a'], hpTag + (glow ? `<circle cx="19" cy="-195" r="30" fill="none" stroke="#ffd23f" stroke-width="6" class="sp-pulse" style="transform-origin:19px -195px"/>` : ''));
+    // police officer: blue shirt, cap, gold badge
+    const hpCop = `<g><path d="M-48 -298 C-48 -342 52 -342 52 -298 Z" fill="#1f3f8f" ${spS(3.5)}/><path d="M36 -300 q30 0 40 8 h-44 z" fill="#14285c" ${spS(3)}/><path d="M-48 -298 h100" ${spS(3.5)}/><path d="M2 -332 l4 8 h8 l-6 5 l2 8 l-8 -5 l-8 5 l2 -8 l-6 -5 h8 z" fill="#ffd23f" ${spS(1.5)}/></g>`
+      + `<path d="M22 -206 l5 10 h11 l-9 7 l3 11 l-10 -6 l-10 6 l3 -11 l-9 -7 h11 z" fill="#ffd23f" ${spS(2.5)}/>`;
+    const hpOfficer = (x, y, s, face, pose) => kGrownup('bear', x, y, s, face, pose, ['#3d6fd8'], hpCop);
+    const HP_WORRY = { mouth: [0.2, -0.6], brows: 0.2, look: [1, -0.2] };
+
+    addPics({
+      // Lost in the store: Alex alone, worried. Where are Mom and Dad?
+      'help-lost': (o) => {
+        const alex = spActor('alex', 200, 280, 0.56, 1, { shF: -20, elF: -60, shB: -20, elB: -60, mouth: [0.3, -0.7], brows: 0.1, look: [-0.8, -0.3], head: -6 });
+        return spStage(hpStore() + alex.svg + spQuestion(110, 110, 1) + spQuestion(300, 96, 0.9, '#ff7a1a'));
+      },
+      // Stop, then look: Alex stands still and looks around for helpers.
+      'help-look': (o) => {
+        const alex = spActor('alex', 200, 280, 0.56, 1, { mouth: [0.05, 0.2], brows: 0.9, look: [1, 0] });
+        const arrow = (x, y, d) => `<g transform="translate(${x} ${y}) scale(${d} 1)"><path d="M-20 0 h40 v-10 l18 16 l-18 16 v-10 h-40 z" fill="#ffd23f" ${spS(3)}/></g>`;
+        return spStage(hpStore() + `<ellipse cx="200" cy="282" rx="44" ry="11" fill="#ffd23f" ${spS(3)}/>` + alex.svg + arrow(320, 150, 1) + arrow(80, 150, -1));
+      },
+      // Who can help? A worker with a name tag... and a grown-up with no tag.
+      'help-who': (o) => {
+        const plain = kGrownup('goat', 64, 276, 0.42, 1, { mouth: [0.1, 0.5], look: [1, 0] }, ['#9aa3b5', '#7d869a']);
+        const worker = hpWorker(340, 276, 0.42, -1, { mouth: [0.3, 0.9], brows: 0.6, look: [1, 0.2] });
+        const alex = spActor('alex', 200, 280, 0.5, 1, { shF: -10, elF: -140, mouth: [0.05, 0.2], brows: 1, look: [1, -0.5], head: -6 });
+        return spStage(hpStore() + plain.svg + worker.svg + alex.svg + spQuestion(240, 100, 0.9));
+      },
+      // "Helper, find a helper": the worker with the glowing name tag.
+      'help-helper': (o) => {
+        const worker = hpWorker(270, 280, 0.54, -1, { shB: -150, elB: -20, mouth: [0.4, 1], brows: 0.8, look: [1, 0.4] }, true);
+        const alex = spActor('alex', 100, 280, 0.48, 1, { mouth: [0.5, 1], brows: 0.8, look: [1, -0.5] });
+        return spStage(hpStore() + alex.svg + worker.svg + spSparkles([[190, 60, 1], [360, 70, 0.9], [210, 170, 0.8]]));
+      },
+      // A name tag or a badge: the two things to look for, big.
+      'help-tags': (o) => {
+        const tag = `<g transform="translate(96 150)"><g class="sp-wiggle"><rect x="-80" y="-56" width="160" height="112" rx="16" fill="#fff" ${spS(4)}/><rect x="-80" y="-56" width="160" height="40" rx="16" fill="#e0623d" ${spS(4)}/>${kText(0, -27, kL(o, 'HELLO', 'HOLA'), 24, '#fff', 0)}<path d="M-50 10 h100 M-50 34 h64" stroke="#2f6fd8" stroke-width="7" stroke-linecap="round"/></g></g>`;
+        const badge = `<g transform="translate(306 150) scale(2.4)"><g class="sp-wiggle"><path d="M0 -30 l9 18 h20 l-16 13 l6 20 l-19 -12 l-19 12 l6 -20 l-16 -13 h20 z" fill="#ffd23f" ${spS(2)}/><circle r="9" fill="#3d6fd8" ${spS(1.5)}/></g></g>`;
+        return spStage(`<rect width="400" height="300" fill="#fff6dd"/>` + tag + badge + kText(200, 164, kL(o, 'or', 'o'), 38, '#2b2b2b', 0) + spSparkles([[30, 40, 0.8], [370, 40, 0.8]]));
+      },
+      // Walk right up to the helper.
+      'help-walk-up': (o) => {
+        const worker = hpWorker(300, 280, 0.52, -1, { mouth: [0.3, 1], brows: 0.8, look: [1, 0.6], head: 8 });
+        const alex = spActor('alex', 140, 280, 0.5, 1, { hipF: -30, kneeF: 26, hipB: 24, kneeB: 22, shF: 24, shB: -24, mouth: [0.4, 0.8], brows: 0.6, look: [1, -0.3] });
+        return spStage(hpStore() + worker.svg + alex.svg + `<path d="M60 262 h40" stroke="#fff" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>`);
+      },
+      // "Excuse me, I need help!"
+      'help-excuse-me': (o) => {
+        const worker = hpWorker(300, 280, 0.52, -1, { shF: -12, elF: -30, head: 10, mouth: [0.1, 0.8], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 150, 280, 0.5, 1, { shF: -100, elF: -20, mouth: [0.6, 0.4], brows: 0.8, look: [1, -0.6] });
+        return spStage(hpStore() + worker.svg + alex.svg + spBubble(10, 14, 250, 64, kL(o, 'Excuse me, I need help!', '¡Ayúdeme, por favor!'), { size: 22, color: '#1f5fc7', tail: 'left' }));
+      },
+      // Store workers: they work right here (stacking a shelf).
+      'help-store': (o) => {
+        const wp = { shF: -62, elF: -40, mouth: [0.3, 1], look: [1, 0.2] };
+        const worker = hpWorker(250, 280, 0.54, 1, wp);
+        const wh = kHand(worker, wp);
+        const alex = spActor('alex', 90, 280, 0.46, 1, { mouth: [0.4, 0.6], brows: 0.8, look: [1, -0.3] });
+        return spStage(hpStore() + alex.svg + worker.svg + `<rect x="${wh[0] - 4}" y="${wh[1] - 26}" width="30" height="30" rx="3" fill="#3fc46f" ${spS(2.5)}/>`);
+      },
+      // See the name tag? That one! (an arrow points right at it)
+      'help-name-tag': (o) => {
+        const worker = hpWorker(260, 340, 0.8, -1, { mouth: [0.4, 1], brows: 0.8, look: [1, 0.5] }, true);
+        const alex = spActor('alex', 80, 286, 0.46, 1, { shF: -95, elF: -5, mouth: [0.6, 1], brows: 1, look: [1, -0.4] });
+        return spStage(hpStore() + worker.svg + alex.svg + `<g class="sp-float"><path d="M156 172 h36 v-14 l26 22 l-26 22 v-14 h-36 z" fill="#ffd23f" ${spS(3)}/></g>`);
+      },
+      // "Can you call my mom or dad?": the worker phones; Alex waits close by.
+      'help-call': (o) => {
+        const pose = { shF: -150, elF: -60, mouth: [0.5, 0.8], brows: 0.8, look: [1, 0] };
+        const worker = hpWorker(270, 280, 0.52, -1, pose);
+        const h = kHand(worker, pose);
+        const phone = `<g transform="translate(${h[0] + 2} ${h[1] - 4}) rotate(-14)"><rect x="-9" y="-16" width="18" height="32" rx="4" fill="#4a4f5c" ${spS(2.5)}/><rect x="-6" y="-11" width="12" height="20" rx="2" fill="#9fdcff"/></g>`;
+        const alex = spActor('alex', 120, 280, 0.48, 1, { mouth: [0.4, 0.9], brows: 0.9, look: [1, -0.5] });
+        return spStage(hpStore() + alex.svg + worker.svg + phone + spHeart(150, 86, 0.9)
+          + `<g class="sp-pulse" style="transform-origin:300px 90px" fill="none" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round"><path d="M296 70 q12 16 0 34"/><path d="M308 62 q18 26 0 52"/></g>`);
+      },
+      // A police officer: uniform, cap and badge.
+      'help-officer': (o) => {
+        const u = kU();
+        const cop = hpOfficer(270, 270, 0.5, -1, { shB: -150, elB: -20, mouth: [0.4, 1], brows: 0.8, look: [1, 0.4] });
+        const alex = spActor('alex', 110, 270, 0.48, 1, { mouth: [0.4, 0.8], brows: 0.8, look: [1, -0.4] });
+        return spStage(spPark(u, { trees: false }) + alex.svg + cop.svg + spSparkles([[200, 70, 0.9], [360, 60, 0.8]]));
+      },
+      // "Officer, I need help!"
+      'help-officer-talk': (o) => {
+        const u = kU();
+        const cop = hpOfficer(290, 270, 0.5, -1, { shF: -12, elF: -30, head: 10, mouth: [0.1, 0.8], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 140, 270, 0.48, 1, { shF: -100, elF: -20, mouth: [0.6, 0.4], brows: 0.8, look: [1, -0.6] });
+        return spStage(spPark(u, { trees: false }) + cop.svg + alex.svg + spBubble(10, 14, 236, 60, kL(o, 'Officer, I need help!', '¡Oficial, ayuda!'), { size: 22, color: '#1f5fc7', tail: 'left' }));
+      },
+    });
+  })();
+
+  // ---- secrets-safety.pics.js
+  (function(){
+    // Secrets: a fun surprise (a present for Mom) is OK to keep for a little
+    // while; a yucky secret that makes your tummy hurt gets told to a grown-up.
+    const scU = () => 'sp' + (++spUid);
+    const scL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const scText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // Mom: a grown-up bunny (Dad's rig in a purple top, pink sun hat)
+    function scMom(x, y, s, face, pose){
+      const a = spActor('dad', x, y, s, face, pose);
+      a.svg = a.svg.replace(/#3fae6a/g, '#8a6fd1').replace(/#2f8c53/g, '#6d55b3').replace(/#8a6a4f/g, '#3d7be0').replace(/#d9cfe8/g, '#f7eef6').replace(/#f4d58d/g, '#ff9de0').replace(/#e05d5d/g, '#ffd84d');
+      return a;
+    }
+    const scHome = () => `<rect width="400" height="300" fill="#fff0e0"/><rect x="0" y="238" width="400" height="62" fill="#e7b98a"/><path d="M0 238 H400" ${spS(2.5)}/>`
+      + `<rect x="24" y="46" width="76" height="66" rx="6" fill="#bfe6ff" ${spS(3)}/><path d="M62 46 v66 M24 79 h76" ${spS(3)}/>`;
+    // a wrapped present
+    const scGift = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-30" y="-44" width="60" height="44" rx="4" fill="${col || '#ff6b9a'}" ${spS(3)}/><rect x="-34" y="-54" width="68" height="14" rx="4" fill="${col || '#ff6b9a'}" ${spS(3)}/><rect x="-6" y="-54" width="12" height="54" fill="#ffd84d" ${spS(2)}/><path d="M0 -54 q-22 -22 -24 -4 q0 6 24 4 q22 2 24 -4 q-2 -18 -24 4" fill="#ffd84d" ${spS(2.5)}/></g>`;
+    // "shh" finger at the mouth (a little hand + finger drawn near a point)
+    const scShh = (x, y) => `<g transform="translate(${x} ${y})"><rect x="-3" y="-20" width="7" height="22" rx="3.5" fill="#fff" ${spS(2)}/><circle cx="0" cy="6" r="8" fill="#fff" ${spS(2)}/></g>`;
+    const scCheck = (x, y) => `<g class="sp-pop"><circle cx="${x}" cy="${y}" r="24" fill="#3fc46f" ${spS(3)}/><path d="M${x - 11} ${y} l8 8 l15 -16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+    const scTummy = (x, y) => `<g class="sp-wiggle"><path d="M${x - 10} ${y} q5 -10 10 0 t10 0" fill="none" stroke="#3fae6a" stroke-width="4" stroke-linecap="round"/><path d="M${x - 10} ${y + 10} q5 -10 10 0 t10 0" fill="none" stroke="#3fae6a" stroke-width="4" stroke-linecap="round"/></g>`;
+    const scCloud = (x, y) => `<g class="sp-float"><path d="M${x - 40} ${y} q0 -24 26 -24 q10 -20 34 -10 q22 -6 28 14 q20 2 18 20 z" fill="#8d98a8" ${spS(2.5)}/></g>`;
+
+    addPics({
+      // Here's a present (a fun surprise), shh!
+      'secret-present': (o) => {
+        const nutty = spActor('nutty', 270, 252, 0.66, -1, { mouth: [0.3, 1], happy: true });
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: -100, elF: -20, mouth: [0.5, 1], brows: 1, look: [1, 0.4] });
+        return spStage(scHome() + nutty.svg + scGift(200, 270, 1) + alex.svg + spSparkles([[200, 180, 0.9], [340, 120, 0.8]]));
+      },
+      // Just for Mom!
+      'secret-for-mom': (o) => {
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: -80, elF: -60, shB: -70, elB: -60, mouth: [0.5, 1], happy: true });
+        const momHead = typeof MOVIE_CAST !== 'undefined' ? (() => { const m = scMom(0, 0, 1, -1, { mouth: [0.4, 1], happy: true }); return `<g transform="translate(286 270) scale(0.5)">${m.svg}</g>`; })() : '';
+        return spStage(scHome() + scGift(160, 250, 0.8)
+          + `<g class="sp-pop"><circle cx="196" cy="150" r="7" fill="#fff" ${spS(2.5)}/><circle cx="212" cy="126" r="11" fill="#fff" ${spS(2.5)}/><ellipse cx="292" cy="96" rx="86" ry="78" fill="#fff" ${spS(3)}/>`
+          + `<clipPath id="scm${spUid}"><ellipse cx="292" cy="96" rx="82" ry="74"/></clipPath><g clip-path="url(#scm${spUid})">${momHead}</g></g>`
+          + alex.svg + spHeart(150, 160, 0.6));
+      },
+      // "That's a fun surprise!"
+      'secret-surprise': (o) => {
+        const alex = spActor('alex', 130, 272, 0.56, 1, { shF: -165, elF: -10, shB: -160, elB: 10, mouth: [0.7, 1], happy: true });
+        return spStage(scHome() + scGift(290, 270, 1.2, '#4f9bff') + alex.svg
+          + spBubble(170, 20, 220, 54, scL(o, 'Fun surprise!', '¡Qué sorpresa!'), { size: 28, color: '#1e8a47', tail: 'left' })
+          + spSparkles([[60, 150, 1], [240, 150, 0.9], [360, 140, 0.8]]));
+      },
+      // Soon she'll know: Mom opens the present, everyone is happy.
+      'secret-soon': (o) => {
+        const mom = scMom(280, 270, 0.46, -1, { shF: -150, elF: -20, shB: -150, elB: 20, mouth: [0.7, 1], happy: true });
+        const alex = spActor('alex', 120, 272, 0.54, 1, { shF: -165, elF: -10, mouth: [0.6, 1], happy: true });
+        return spStage(scHome() + mom.svg + alex.svg + scGift(200, 272, 0.8) + spHeart(200, 170, 0.9) + spSparkles([[160, 110, 1], [340, 60, 1], [60, 160, 0.8]]));
+      },
+      // "Don't tell your mom." Someone whispers a yucky secret.
+      'secret-dont-tell': (o) => {
+        const gp = { shF: -150, elF: -150, mouth: [0.2, 0.3], brows: 0.3, look: [1, 0.6], head: 10 };
+        const goat = spActor('goat', 290, 270, 0.48, -1, gp);
+        const alex = spActor('alex', 130, 272, 0.54, 1, { mouth: [0.2, -0.6], brows: 0.1, look: [1, -0.3] });
+        return spStage(scHome() + goat.svg + alex.svg
+          + spBubble(170, 18, 210, 52, scL(o, 'Don’t tell!', '¡No le digas!'), { size: 28, tail: 'right' }));
+      },
+      // Yucky! My tummy hurts.
+      'secret-yucky': (o) => {
+        const alex = spActor('alex', 200, 272, 0.58, 1, { shF: -40, elF: -90, shB: -30, elB: -90, mouth: [0.3, -0.8], brows: 0.1, look: [0, 0.6], head: 6 });
+        return spStage(scHome() + scCloud(200, 70) + alex.svg + scTummy(206, 210) + MC_EMOTE.sweat.replace('<path', '<path transform="translate(262 136)"'));
+      },
+      // "No! No yucky secrets!"
+      'secret-no-yucky': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.2, look: [1, 0] };
+        const alex = spActor('alex', 130, 272, 0.56, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 170];
+        const goat = spActor('goat', 340, 270, 0.42, -1, { shF: -20, mouth: [0.05, -0.1], brows: 1, look: [1, 0.2], head: 6 });
+        return spStage(scHome() + goat.svg + alex.svg + spPalm(hand[0] + 16, hand[1] - 4, 1, '#ffe0e0')
+          + spBubble(150, 18, 240, 52, scL(o, 'No yucky secrets!', '¡Secretos feos no!'), { size: 24, color: '#d7263d', tail: 'left' }));
+      },
+      // I will tell! Alex tells Mom.
+      'secret-will-tell': (o) => {
+        const mom = scMom(280, 270, 0.46, -1, { shF: -30, elF: -40, head: 12, mouth: [0.05, 0.7], brows: 0.9, look: [1, 0.7] });
+        const alex = spActor('alex', 140, 272, 0.54, 1, { shF: -120, elF: -40, mouth: [0.6, 0.3], brows: 0.8, look: [1, -0.6] });
+        return spStage(scHome() + mom.svg + alex.svg
+          + `<g class="sp-pop"><path d="M108 104 l-10 22 l26 -14" fill="#fff" ${spS(3)}/><rect x="60" y="50" width="110" height="58" rx="22" fill="#fff" ${spS(3)}/><path d="M108 104 l-10 22 l26 -14" fill="#fff"/>`
+          + `<g ${spS(5)} fill="none"><path d="M82 70 h40"/><path d="M82 86 h28"/></g><text x="146" y="92" font-family="Fredoka, sans-serif" font-weight="700" font-size="36" fill="#d7263d" text-anchor="middle">!</text></g>` + spHeart(214, 120, 0.6));
+      },
+      // Here's my grown-up: Mom comes in.
+      'secret-see-mom': (o) => {
+        const mom = scMom(290, 270, 0.46, -1, { shF: -120, elF: -20, shB: -110, elB: -20, mouth: [0.4, 1], brows: 1, look: [1, 0.3] });
+        const alex = spActor('alex', 130, 272, 0.54, 1, { hipF: -26, kneeF: 26, hipB: 20, kneeB: 16, shF: -110, elF: -20, mouth: [0.4, 0.6], brows: 1, look: [1, -0.4] });
+        return spStage(scHome() + mom.svg + alex.svg + spHeart(214, 100, 0.8));
+      },
+      // I can say... Mom bends down to listen.
+      'secret-say': (o) => {
+        const mom = scMom(270, 270, 0.46, -1, { shF: -60, elF: -30, head: 14, mouth: [0.2, 0.9], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 150, 272, 0.54, 1, { shF: -10, mouth: [0.2, 0.1], brows: 0.6, look: [1, -0.6] });
+        return spStage(scHome() + mom.svg + alex.svg + spHeart(210, 130, 0.7));
+      },
+      // "I have a yucky secret."
+      'secret-tell-mom': (o) => {
+        const mom = scMom(290, 270, 0.46, -1, { shF: -30, elF: -40, head: 12, mouth: [0.05, 0.7], brows: 0.9, look: [1, 0.7] });
+        const alex = spActor('alex', 140, 272, 0.54, 1, { shF: -120, elF: -40, mouth: [0.6, -0.1], brows: 0.6, look: [1, -0.6] });
+        return spStage(scHome() + mom.svg + alex.svg
+          + spBubble(10, 18, 260, 52, scL(o, 'I have a yucky secret.', 'Tengo un secreto feo.'), { size: 21, tail: 'left' }));
+      },
+      // "Keep a secret?" a kid asks.
+      'secret-keep': (o) => {
+        const nutty = spActor('nutty', 270, 252, 0.66, -1, { shF: -150, elF: -130, mouth: [0.3, 0.5], brows: 0.8 });
+        const alex = spActor('alex', 130, 272, 0.54, 1, { mouth: [0.1, 0], brows: 0.9, look: [1, 0] });
+        return spStage(scHome() + nutty.svg + alex.svg
+          + spBubble(190, 30, 200, 52, scL(o, 'Keep a secret?', '¿Un secreto?'), { size: 26, tail: 'right' }));
+      },
+      // First I ask...
+      'secret-ask': (o) => {
+        const alex = spActor('alex', 160, 272, 0.56, 1, { shF: -150, elF: -130, mouth: [0.2, 0.2], brows: 1, look: [1, -0.6], head: -6 });
+        return spStage(scHome() + alex.svg + spQuestion(250, 120, 1.2) + spQuestion(290, 76, 0.8, '#ff7a1a'));
+      },
+      // "Is it a surprise?"
+      'secret-is-surprise': (o) => {
+        const nutty = spActor('nutty', 290, 252, 0.66, -1, { mouth: [0.2, 0.6], brows: 0.8 });
+        const alex = spActor('alex', 130, 272, 0.54, 1, { shF: -110, elF: -40, mouth: [0.6, 0.4], brows: 1, look: [1, -0.2] });
+        return spStage(scHome() + nutty.svg + alex.svg
+          + spBubble(10, 18, 250, 52, scL(o, 'Is it a surprise?', '¿Es una sorpresa?'), { size: 26, tail: 'left' }) + scGift(220, 160, 0.5) + spQuestion(250, 140, 0.6));
+      },
+      // A fun surprise? I'll wait (a present + a check + a little clock).
+      'secret-fun-wait': (o) => {
+        const alex = spActor('alex', 110, 272, 0.54, 1, { shF: -60, elF: -60, mouth: [0.5, 1], happy: true });
+        const clock = `<g transform="translate(300 90)"><circle r="34" fill="#fff" ${spS(3)}/><path d="M0 0 v-22 M0 0 l14 8" ${spS(4)}/><circle r="4" fill="${SP_INK}"/></g>`;
+        return spStage(scHome() + scGift(250, 260, 1.1) + clock + scCheck(330, 190) + alex.svg + spSparkles([[200, 150, 0.9]]));
+      },
+    });
+  })();
+
+  // ---- seizure-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Seizure: a friend (blue hoodie) lying on the floor, drawn kindly. Alex
+    // stays calm, moves hard things away, nothing goes in the mouth, times it.
+    const szRoom = () => kRoom('#fff1d6', '#e9c89e');
+    // friend lying on the floor, head to the left (x = feet, y = floor)
+    const szLying = (x, y, s, pose) => {
+      const f = kFriend(0, 0, 1, 1, Object.assign({ mouth: [0.2, 0], look: [0, -0.4] }, pose || {}));
+      return `<g transform="translate(${x} ${y - 34 * s}) scale(${s}) rotate(-90)">${f.svg}</g>`;
+    };
+    const szHeadAt = (x, y, s) => [x - 186 * s, y - 34 * s];
+    const szShake = (x, y) => `<g class="sp-wiggle" fill="none" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round"><path d="M${x - 70} ${y - 40} q-8 -10 0 -20"/><path d="M${x - 50} ${y - 50} q-8 -10 0 -20"/><path d="M${x + 40} ${y - 40} q8 -10 0 -20"/><path d="M${x + 60} ${y - 50} q8 -10 0 -20"/></g>`;
+    const szChair = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g ${spS(3)}><rect x="-26" y="-50" width="52" height="10" rx="3" fill="#ff9d4d"/><rect x="-26" y="-100" width="10" height="56" fill="#ff9d4d"/><path d="M-22 -40 v40 M22 -40 v40" stroke-width="6"/></g></g>`;
+    const szWatch = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><rect x="-10" y="-58" width="20" height="12" rx="3" fill="#8d939e" ${spS(3)}/><circle r="46" fill="#fff" ${spS(5)}/><circle r="38" fill="#e8f6ff"/>`
+      + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(i => `<path d="M${(Math.sin(i * Math.PI / 6) * 32).toFixed(1)} ${(-Math.cos(i * Math.PI / 6) * 32).toFixed(1)} L${(Math.sin(i * Math.PI / 6) * 37).toFixed(1)} ${(-Math.cos(i * Math.PI / 6) * 37).toFixed(1)}" stroke="${SP_INK}" stroke-width="3"/>`).join('')
+      + `<path d="M0 0 V-28" stroke="#ff4d4d" stroke-width="5" stroke-linecap="round" class="sp-spin" style="transform-origin:0px 0px"/><circle r="5" fill="${SP_INK}"/></g>`;
+    const szPillow = (x, y) => `<g transform="translate(${x} ${y})"><path d="M-34 -4 q0 -16 34 -16 q34 0 34 16 q0 12 -34 12 q-34 0 -34 -12 z" fill="#ffd6ec" ${spS(3)}/></g>`;
+
+    addPics({
+      // A friend falls down, shaking. Alex is surprised.
+      'seiz-fall': (o) => {
+        const alex = spActor('alex', 90, 270, 0.48, 1, { shF: -40, elF: -30, shB: -40, elB: -30, mouth: [0.6, -0.3], brows: 1, look: [1, 0.6] });
+        return spStage(szRoom() + szLying(340, 262, 0.5) + szShake(290, 246) + alex.svg + `<g transform="translate(128 100)">${MC_EMOTE['!']}</g>`);
+      },
+      // "Come quick, please! My friend needs help!"
+      'seiz-call': (o) => {
+        const alex = spActor('alex', 90, 270, 0.5, 1, { shF: -60, elF: -120, shB: -110, elB: -20, mouth: [0.9, 0.2], brows: 0.6, look: [1, 0] });
+        return spStage(szRoom() + szLying(384, 262, 0.56) + szShake(290, 246) + alex.svg
+          + spBubble(118, 14, 268, 56, kL(o, 'Come quick, please!', '¡Vengan rápido!'), { size: 26, color: '#d7263d', tail: 'left' }));
+      },
+      // "Stop! Don't hold them down!": Alex holds up a hand.
+      'seiz-dont-hold': (o) => {
+        const pose = { shF: -98, elF: -12, mouth: [0.6, 0.2], brows: 0.5, look: [1, 0] };
+        const alex = spActor('alex', 90, 270, 0.52, 1, pose);
+        const h = kHand(alex, pose);
+        return spStage(szRoom() + szLying(384, 262, 0.56) + szShake(290, 246) + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${h[0] + 14}px ${h[1] - 6}px">${spPalm(h[0] + 14, h[1] - 6, 0.9, '#ffe0e0')}</g>`
+          + spBubble(150, 14, 236, 56, kL(o, 'Don’t hold them!', '¡No lo sujetes!'), { size: 26, color: '#d7263d', tail: 'left' }));
+      },
+      // "I'll stay here": Alex stays close by, calm, with a heart.
+      'seiz-stay': (o) => {
+        const alex = spActor('alex', 120, 270, 0.5, 1, { shF: -40, elF: -20, mouth: [0.2, 0.6], brows: 0.8, look: [1, 0.7], head: 6 });
+        return spStage(szRoom() + szLying(384, 262, 0.56) + alex.svg + spHeart(180, 110, 1));
+      },
+      // "Stay calm, get a grown-up": a calm breath, and Dad hurries in.
+      'seiz-calm': (o) => {
+        const alex = spActor('alex', 110, 270, 0.5, 1, { shF: 10, elF: -110, happy: true, mouth: [0.05, 0.4] });
+        const dad = spActor('dad', 320, 270, 0.46, -1, { hipF: -45, kneeF: 55, hipB: 40, kneeB: 50, shF: 50, elF: -80, shB: -60, elB: -50, mouth: [0.3, 0.6], brows: 1, look: [1, 0.3] });
+        return spStage(szRoom() + `<g class="sp-dash">${dad.svg}</g><g transform="translate(400 0) scale(-1 1)">${spSpeedLines(30, 150)}</g>` + alex.svg
+          + `<g class="sp-float" fill="none" stroke="#4f9bff" stroke-width="5" stroke-linecap="round"><path d="M160 120 q16 -10 32 0 t32 0"/><path d="M160 142 q16 -10 32 0 t24 0"/></g>`);
+      },
+      // Move the hard things far away (Alex slides a chair away).
+      'seiz-move': (o) => {
+        const alex = spActor('alex', 170, 270, 0.48, -1, { shF: -80, elF: -10, shB: -80, elB: -10, hipF: -20, kneeF: 10, hipB: 20, mouth: [0.3, 0.6], brows: 0.8, look: [1, 0] });
+        return spStage(szRoom() + szLying(384, 262, 0.56) + szChair(96, 262, 1) + alex.svg
+          + `<g class="sp-float"><path d="M70 150 h-36 v-12 l-22 20 l22 20 v-12 h36 z" fill="#ffd23f" ${spS(3)}/></g>`);
+      },
+      // Nothing in their mouth: a big "no" over a spoon and a finger.
+      'seiz-mouth': (o) => {
+        const mouth = `<g transform="translate(104 156)"><path d="M-64 -14 q64 -22 128 0 q-10 70 -64 70 q-54 0 -64 -70 z" fill="#7a2a3c" ${spS(4)}/><path d="M-40 30 q40 -26 80 0 q-12 22 -40 22 q-28 0 -40 -22 z" fill="#ff7a9a"/><path d="M-60 -12 q60 14 120 0 v10 q-60 12 -120 0 z" fill="#fff" ${spS(2.5)}/></g>`;
+        const spoon = `<g transform="translate(290 150) rotate(-90)"><rect x="-8" y="0" width="16" height="80" rx="8" fill="#c9ccd6" ${spS(3)}/><ellipse cx="0" cy="-18" rx="20" ry="26" fill="#c9ccd6" ${spS(3)}/></g>`;
+        return spStage(`<rect width="400" height="300" fill="#fff6dd"/>` + mouth + spoon + kNo(300, 150, 74));
+      },
+      // Time how long it lasts: a big stopwatch.
+      'seiz-timer': (o) => {
+        const alex = spActor('alex', 100, 270, 0.5, 1, { shF: -95, elF: -10, mouth: [0.2, 0.5], brows: 0.8, look: [1, -0.3] });
+        return spStage(szRoom() + alex.svg + szWatch(270, 130, 1.5));
+      },
+      // Something soft under their head.
+      'seiz-pillow': (o) => {
+        const [hx, hy] = szHeadAt(384, 262, 0.56);
+        const alex = spActor('alex', 90, 270, 0.48, 1, { shF: -60, elF: -30, shB: -60, elB: -30, mouth: [0.2, 0.7], brows: 0.8, look: [1, 0.7], head: 6 });
+        return spStage(szRoom() + szPillow(hx, hy + 22) + szLying(384, 262, 0.56) + alex.svg + spHeart(hx, hy - 60, 0.8));
+      },
+      // After: the friend rests, tired. Alex sits close by.
+      'seiz-rest': (o) => {
+        const [hx, hy] = szHeadAt(384, 262, 0.56);
+        const alex = spActor('alex', 90, 270, 0.48, 1, { mouth: [0.2, 0.7], brows: 0.8, look: [1, 0.6], head: 6 });
+        return spStage(szRoom() + szPillow(hx, hy + 22) + szLying(384, 262, 0.56, { happy: true, mouth: [0.05, 0.3] }) + alex.svg
+          + `<g class="sp-float">${kText(hx + 20, hy - 56, 'z', 26, '#4f9bff', 3)}${kText(hx + 40, hy - 80, 'Z', 32, '#4f9bff', 3)}</g>`);
+      },
+      // "You're safe. You can rest now." Kind words, a heart.
+      'seiz-safe': (o) => {
+        const [hx, hy] = szHeadAt(384, 262, 0.56);
+        const alex = spActor('alex', 100, 270, 0.5, 1, { shF: -60, elF: -20, mouth: [0.4, 1], brows: 0.9, look: [1, 0.6], head: 6 });
+        return spStage(szRoom() + szPillow(hx, hy + 22) + szLying(384, 262, 0.56, { happy: true, mouth: [0.05, 0.4] }) + alex.svg
+          + spBubble(130, 30, 190, 54, kL(o, 'You’re safe.', 'Estás a salvo.'), { size: 26, color: '#1e8a47', tail: 'left' }) + spHeart(352, 70, 1));
+      },
+    });
+  })();
+
+  // ---- selfadvocacy-safety.pics.js
+  (function(){
+    // Self-advocacy: in the classroom, Alex uses words to say what they need.
+    // The teacher is the goat grown-up with a school lanyard.
+    const vaU = () => 'sp' + (++spUid);
+    const vaL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const vaText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    function vaRoom(u, opts){
+      const o = opts || {};
+      return `<rect width="400" height="300" fill="${o.wall || '#e3f1ff'}"/><rect x="0" y="240" width="400" height="60" fill="#c9b08a"/><path d="M0 240 H400" ${spS(2.5)}/>`
+        + (o.board === false ? '' : `<rect x="${o.bx == null ? 210 : o.bx}" y="40" width="170" height="86" rx="6" fill="#2f6b4f" ${spS(3)}/><path d="M${(o.bx == null ? 210 : o.bx) + 20} 70 h50 M${(o.bx == null ? 210 : o.bx) + 20} 96 h110" stroke="#fff" stroke-width="3" opacity=".8"/>`);
+    }
+    // teacher: goat grown-up + lanyard with a school badge
+    function vaTeacher(x, y, s, face, pose){
+      const a = spActor('goat', x, y, s, face, pose);
+      const lan = `<path d="M-16 -224 L2 -176 L20 -224" fill="none" stroke="#e8433b" stroke-width="5"/><g class="mc-flipfix"><rect x="-10" y="-180" width="24" height="28" rx="4" fill="#fff" ${mcS(3)}/><circle cx="2" cy="-170" r="5" fill="#ffd84d"/></g>`;
+      a.svg = a.svg.replace('<g class="mc-head"', lan + '<g class="mc-head"');
+      return a;
+    }
+    // noise squiggles
+    const vaNoise = (pts) => pts.map(([x, y, r]) => `<g class="sp-wiggle"><path d="M${x} ${y} q8 -10 16 0 t16 0 t16 0" transform="rotate(${r || 0} ${x} ${y})" fill="none" stroke="#e8433b" stroke-width="4" stroke-linecap="round"/></g>`).join('');
+    // Alex with both hands over the ears
+    const vaEarsPose = { shF: -160, elF: 8, shB: 160, elB: -8, mouth: [0.3, -0.6], brows: 0.2, look: [0, 0.2] };
+    const vaSay = (o, en, es, opts) => spBubble(opts.x, opts.y, opts.w, opts.h || 52, vaL(o, en, es), { size: opts.size || 24, tail: opts.tail || 'left', color: opts.color });
+
+    addPics({
+      // Loud and bright: noise all around, a bright light; Alex covers their ears.
+      'voice-loud-class': (o) => {
+        const u = vaU();
+        const lamp = `<g transform="translate(110 0)"><path d="M0 0 v22" ${spS(3)}/><path d="M-22 40 q22 -30 44 0 z" fill="#ffd84d" ${spS(3)}/><g class="sp-pulse" style="transform-origin:0px 46px" stroke="#ffd84d" stroke-width="5" stroke-linecap="round"><path d="M0 52 v16 M-20 48 l-12 12 M20 48 l12 12"/></g></g>`;
+        const nutty = spActor('nutty', 330, 244, 0.6, -1, { shF: -160, elF: -10, shB: -150, mouth: [0.9, 0.6], brows: 1 });
+        const alex = spActor('alex', 170, 272, 0.54, 1, vaEarsPose);
+        return spStage(vaRoom(u) + lamp + nutty.svg + alex.svg + vaNoise([[250, 150, -10], [264, 190, 10], [40, 170, 0], [30, 120, -20]]) + MC_EMOTE.sweat.replace('<path', '<path transform="translate(226 110)"'));
+      },
+      // "It's too loud."
+      'voice-too-loud': (o) => {
+        const u = vaU();
+        const alex = spActor('alex', 150, 272, 0.56, 1, vaEarsPose);
+        return spStage(vaRoom(u, { board: false }) + alex.svg + vaNoise([[260, 190, 0], [280, 230, 10], [40, 200, -10]])
+          + vaSay(o, 'It’s too loud.', 'Hay mucho ruido.', { x: 180, y: 30, w: 210, size: vaL(o, 26, 23) }));
+      },
+      // "I need a break." A calm corner: beanbag, headphones, soft light.
+      'voice-break': (o) => {
+        const u = vaU();
+        const alex = spActor('alex', 130, 272, 0.54, 1, { shF: -110, elF: -30, mouth: [0.5, 0.4], brows: 0.6, look: [1, -0.3] });
+        const bean = `<path d="M240 270 q-10 -70 60 -76 q70 4 66 76 z" fill="#b48cff" ${spS(3)}/><path d="M276 214 q22 -10 44 0" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>`;
+        const phones = `<g transform="translate(300 170)"><path d="M-20 0 q20 -34 40 0" fill="none" ${spS(5)}/><rect x="-26" y="-4" width="12" height="20" rx="5" fill="#4f9bff" ${spS(2.5)}/><rect x="14" y="-4" width="12" height="20" rx="5" fill="#4f9bff" ${spS(2.5)}/></g>`;
+        return spStage(vaRoom(u, { wall: '#efe6ff', board: false }) + bean + phones + alex.svg
+          + vaSay(o, 'I need a break.', 'Necesito un descanso.', { x: 100, y: 28, w: 260, size: vaL(o, 26, 22) }) + spSparkles([[370, 120, 0.8]]));
+      },
+      // I can use my words: Alex speaks up, the teacher listens.
+      'voice-words': (o) => {
+        const u = vaU();
+        const teacher = vaTeacher(300, 268, 0.48, -1, { shF: -20, elF: -40, head: 10, mouth: [0.1, 0.8], brows: 1, look: [1, 0.6] });
+        const alex = spActor('alex', 140, 272, 0.54, 1, { shF: -130, elF: -30, mouth: [0.6, 0.8], brows: 0.9, look: [1, -0.4] });
+        const bubble = `<g class="sp-pop"><path d="M150 108 l-8 22 l28 -16" fill="#fff" ${spS(3)}/><rect x="96" y="40" width="130" height="74" rx="24" fill="#fff" ${spS(3)}/><path d="M150 108 l-8 22 l28 -16" fill="#fff"/>`
+          + `<g transform="translate(140 78)">${MC_EMOTE.heart}</g><g transform="translate(188 92)">${MC_EMOTE.sparkle}</g></g>`;
+        return spStage(vaRoom(u) + teacher.svg + alex.svg + bubble);
+      },
+      // The teacher says a lot of words...
+      'voice-teacher': (o) => {
+        const u = vaU();
+        const teacher = vaTeacher(300, 268, 0.5, -1, { shF: -130, elF: -20, mouth: [0.6, 0.6], brows: 0.8, look: [1, 0.2] });
+        const alex = spActor('alex', 110, 272, 0.5, 1, { mouth: [0.1, 0], brows: 0.7, look: [1, -0.3] });
+        const bubble = `<g class="sp-pop"><path d="M250 112 l10 22 l-28 -14" fill="#fff" ${spS(3)}/><rect x="40" y="20" width="230" height="96" rx="26" fill="#fff" ${spS(3)}/><path d="M250 112 l10 22 l-28 -14" fill="#fff"/>`
+          + `<g fill="none" stroke="#8a93a3" stroke-width="6" stroke-linecap="round"><path d="M64 46 h60 M136 46 h50 M198 46 h48 M64 68 h40 M116 68 h80 M208 68 h38 M64 90 h90 M166 90 h40"/></g></g>`;
+        return spStage(vaRoom(u, { board: false }) + teacher.svg + alex.svg + bubble);
+      },
+      // ...but I don't know what to do.
+      'voice-confused': (o) => {
+        const u = vaU();
+        const alex = spActor('alex', 200, 272, 0.56, 1, { shF: -150, elF: -130, mouth: [0.2, -0.3], brows: 1, look: [-0.6, -0.6], head: -6 });
+        return spStage(vaRoom(u, { bx: 20 }) + alex.svg + spQuestion(290, 120, 1.1) + spQuestion(326, 70, 0.8, '#ff7a1a') + spQuestion(110, 190, 0.8, '#8a6fd1'));
+      },
+      // "I don't understand."
+      'voice-dont-understand': (o) => {
+        const u = vaU();
+        const teacher = vaTeacher(310, 268, 0.48, -1, { shF: -20, elF: -40, head: 10, mouth: [0.1, 0.7], brows: 1, look: [1, 0.6] });
+        const alex = spActor('alex', 140, 272, 0.54, 1, { shF: -110, elF: -40, mouth: [0.6, 0.1], brows: 0.9, look: [1, -0.5] });
+        return spStage(vaRoom(u, { board: false }) + teacher.svg + alex.svg
+          + vaSay(o, 'I don’t understand.', 'No entiendo.', { x: 10, y: 26, w: 250, size: vaL(o, 24, 28), tail: 'right' }));
+      },
+      // "Can you help me?" The teacher bends down to help.
+      'voice-help': (o) => {
+        const u = vaU();
+        const teacher = vaTeacher(290, 268, 0.48, -1, { shF: -80, elF: -20, head: 14, mouth: [0.3, 1], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 150, 272, 0.54, 1, { shF: -120, elF: -40, mouth: [0.6, 0.6], brows: 0.9, look: [1, -0.5] });
+        return spStage(vaRoom(u, { board: false }) + teacher.svg + alex.svg
+          + vaSay(o, 'Can you help me?', '¿Me ayuda?', { x: 10, y: 26, w: 236, size: 26, tail: 'right' }) + spHeart(220, 120, 0.7));
+      },
+      // A kid keeps poking my arm.
+      'voice-poke': (o) => {
+        const u = vaU();
+        const nutty = spActor('nutty', 236, 250, 0.7, -1, { shF: -90, elF: 0, mouth: [0.4, 0.7], brows: 0.6 });
+        const alex = spActor('alex', 160, 272, 0.54, 1, { shF: -10, mouth: [0.2, -0.7], brows: 0.1, look: [1, 0.2] });
+        const poke = `<g class="sp-wiggle" stroke="#e8433b" stroke-width="4" stroke-linecap="round"><path d="M196 168 l-12 -8 M200 184 l-14 2 M196 200 l-12 8"/></g>`;
+        return spStage(vaRoom(u) + alex.svg + nutty.svg + poke + vaText(220, 120, vaL(o, 'POKE!', '¡PIC!'), 26, '#ff9a3d', 5));
+      },
+      // "Please stop. I don't like that."
+      'voice-stop': (o) => {
+        const u = vaU();
+        const pose = { shF: -98, elF: -12, mouth: [0.6, 0.1], brows: 0.2, look: [1, 0] };
+        const alex = spActor('alex', 130, 272, 0.56, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 170];
+        const nutty = spActor('nutty', 330, 250, 0.62, -1, { shF: -20, mouth: [0.1, 0.2], brows: 1, look: [1, 0] });
+        return spStage(vaRoom(u, { board: false }) + nutty.svg + alex.svg + spPalm(hand[0] + 16, hand[1] - 4, 1, '#ffe0e0')
+          + vaSay(o, 'Please stop.', 'Por favor, para.', { x: 170, y: 26, w: 220, size: 28, color: '#d7263d' }));
+      },
+    });
+  })();
+
+  // ---- selfregulation-safety.pics.js
+  (function(){
+    // ---- shared picture kit (the same small helpers in each of these lesson files)
+    const kU = () => 'sp' + (++spUid);
+    const kL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const kText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill || '#fff'}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    // A friend: the same kid rig as Alex, in their own colors (blue hoodie, tan fur).
+    const K_FRIENDS = {
+      sky: { hood: '#6cc8ff', dark: '#2f9ae0', fur: '#ffe3bf', pants: '#8a5ad8', shoes: '#ff5d8f' },
+      mint: { hood: '#5fd6a0', dark: '#2fae74', fur: '#fff0dc', pants: '#e0623d', shoes: '#4f6bd8' },
+    };
+    function kFriend(x, y, s, face, pose, kind, extra){
+      const a = spActor('alex', x, y, s, face, pose, extra);
+      const c = K_FRIENDS[kind || 'sky'];
+      a.svg = a.svg.replace(/#ffc928/g, c.hood).replace(/#eea600/g, c.dark).replace(/#f6f1ff/g, c.fur).replace(/#3d7be0/g, c.pants).replace(/#ff7a1a/g, c.shoes);
+      return a;
+    }
+    // Recolor a grown-up's clothes (goat cardigan / bear shirt) for a job.
+    function kGrownup(name, x, y, s, face, pose, shirt, extra){
+      const a = spActor(name, x, y, s, face, pose, extra);
+      if (shirt){
+        if (name === 'goat') a.svg = a.svg.replace(/#25a99a/g, shirt[0]).replace(/#1f8e81/g, shirt[1] || shirt[0]);
+        if (name === 'bear') a.svg = a.svg.replace(/#ec3b2e/g, shirt[0]).replace(/>GUARD</, '><');
+        if (name === 'dad') a.svg = a.svg.replace(/#3fae6a/g, shirt[0]).replace(/#2f8c53/g, shirt[1] || shirt[0]);
+      }
+      return a;
+    }
+    const kHand = (a, pose, side) => (a.rig ? a.at(...spHandAt(a.rig, pose, side || 'F')) : [0, 0]);
+    // Indoors: wall + floor.
+    const kRoom = (wall, floor) => `<rect width="400" height="300" fill="${wall || '#ffe9c7'}"/><rect y="226" width="400" height="74" fill="${floor || '#e7c39a'}"/><path d="M0 226 H400" ${spS(3)}/>`;
+    const kCheck = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#3fc46f" ${spS(3)}/><path d="M-12 0 l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+    const kCross = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-pop"><circle r="26" fill="#ff5d5d" ${spS(3)}/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g></g>`;
+    // A red "no" ring over something.
+    const kNo = (x, y, r) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#ff4d4d" stroke-width="${r * 0.3}"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="${SP_INK}" stroke-width="${r * 0.3 + 4}" stroke-linecap="round"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#ff4d4d" stroke-width="${r * 0.3}" stroke-linecap="round"/></g>`;
+    const kQ = (x, y, s, c) => spQuestion(x, y, s, c);
+    // Alex (left, facing right) holds hands with a grown-up (right, facing left):
+    // both front arms are solved so the two hands meet.
+    function kHold(ax, gx, y, sa, sg, pa, pg, who){
+      const name = who || 'dad';
+      pa = Object.assign({}, pa); pg = Object.assign({}, pg);
+      if (typeof MOVIE_CAST !== 'undefined'){
+        const ar = MOVIE_CAST.alex(), gr = MOVIE_CAST[name]();
+        let best = null;
+        for (let a = -110; a <= 0; a += 2){
+          const ha = spHandAt(ar, Object.assign({}, pa, { shF: a, elF: -10 }), 'F');
+          const hx = ax + ha[0] * sa, hy = y + ha[1] * sa;
+          for (let d = -110; d <= 0; d += 2){
+            const hg = spHandAt(gr, Object.assign({}, pg, { shF: d, elF: -10 }), 'F');
+            const err = Math.hypot(gx - hg[0] * sg - hx, y + hg[1] * sg - hy);
+            if (!best || err < best.err) best = { err, a, d };
+          }
+        }
+        pa.shF = best.a; pa.elF = -10; pg.shF = best.d; pg.elF = -10;
+      }
+      return { alex: spActor('alex', ax, y, sa, 1, pa), grown: spActor(name, gx, y, sg, -1, pg) };
+    }
+    const kBalloon = (x, y, s, col) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-float"><path d="M0 34 q-8 30 4 60" fill="none" stroke="${SP_INK}" stroke-width="2.5"/><ellipse cx="0" cy="0" rx="26" ry="32" fill="${col || '#ff4f5e'}" ${spS(3)}/><path d="M-4 31 l4 6 l4 -6 z" fill="${col || '#ff4f5e'}" ${spS(2)}/><ellipse cx="-9" cy="-12" rx="6" ry="10" fill="#fff" opacity=".5"/></g></g>`;
+
+    // Finding my calm: a cozy room. Big feelings are drawn as a storm cloud,
+    // red cheeks and squeeze lines; calm is soft blue, slow breath and sparkles.
+    const cmRoom = () => kRoom('#fff1d6', '#e9c89e') + `<g ${spS(3)}><rect x="300" y="40" width="80" height="64" rx="6" fill="#bfe6ff"/><path d="M340 40 v64 M300 72 h80" fill="none"/></g>`;
+    const cmSit = { hipF: -88, kneeF: 92, hipB: -84, kneeB: 88 };
+    const cmCloud = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><g class="sp-wiggle"><path d="M-50 10 q-24 0 -22 -20 q2 -22 26 -18 q8 -24 34 -20 q20 -18 42 0 q28 -6 30 20 q22 6 14 28 q-4 12 -20 10 z" fill="#8d939e" ${spS(3)}/><path d="M-6 14 l-10 22 h12 l-8 22 l24 -30 h-12 l8 -14 z" fill="#ffd23f" ${spS(2.5)}/></g></g>`;
+    const cmBreath = (x, y, dir, col) => `<g class="sp-float" fill="none" stroke="${col || '#4f9bff'}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">`
+      + (dir > 0 ? `<path d="M${x + 70} ${y - 16} h-50 m12 -10 l-12 10 l12 10"/><path d="M${x + 70} ${y + 16} h-40 m12 -10 l-12 10 l12 10"/>`
+        : `<path d="M${x} ${y - 16} q20 -12 40 0 t40 0 m-12 -10 l12 10 l-12 10"/><path d="M${x} ${y + 16} q20 -12 40 0 t30 0"/>`) + `</g>`;
+    const cmFlower = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><path d="M0 0 v40" stroke="#3fae4a" stroke-width="5"/>${[0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-10" rx="7" ry="11" fill="#ff8ab0" ${spS(2)} transform="rotate(${a})"/>`).join('')}<circle r="7" fill="#ffd23f" ${spS(2)}/></g>`;
+    const cmBeanbag = (x, y) => `<g transform="translate(${x} ${y})"><path d="M-70 0 q-10 -60 40 -70 q40 -8 70 10 q30 20 20 60 z" fill="#8ac4ff" ${spS(3.5)}/><path d="M-40 -46 q30 -14 60 0" fill="none" stroke="#fff" stroke-width="5" opacity=".6" stroke-linecap="round"/></g>`;
+    const cmTeacher = (x, y, s, face, pose) => kGrownup('goat', x, y, s, face, pose, ['#c58bff', '#a56fe0']);
+
+    addPics({
+      // "I have a big feeling!": a storm cloud over Alex's head.
+      'calm-big-feeling': (o) => {
+        const alex = spActor('alex', 190, 282, 0.5, 1, { shF: -20, elF: -60, shB: -20, elB: -60, mouth: [0.4, -0.8], brows: 0, look: [0, -0.3] });
+        return spStage(cmRoom() + alex.svg + cmCloud(186, 62, 0.9));
+      },
+      // Face hot and red: red cheeks, steam.
+      'calm-hot': (o) => {
+        const alex = spActor('alex', 200, 282, 0.56, 1, { mouth: [0.3, -0.7], brows: 0, look: [0, 0] });
+        const [hx, hy] = alex.at(4, -172);
+        return spStage(cmRoom() + alex.svg + `<ellipse cx="${hx}" cy="${hy}" rx="30" ry="24" fill="#ff4d4d" opacity=".35"/>`
+          + `<g class="sp-float" fill="none" stroke="#ff7a5a" stroke-width="5" stroke-linecap="round"><path d="M110 120 q-10 -14 0 -28 t0 -28"/><path d="M290 120 q-10 -14 0 -28 t0 -28"/><path d="M130 160 q-10 -14 0 -28"/><path d="M270 160 q-10 -14 0 -28"/></g>`);
+      },
+      // Hands squeezing tight: two fists with squeeze lines.
+      'calm-squeeze': (o) => {
+        const pose = { shF: -40, elF: -70, shB: -30, elB: -80, mouth: [0.2, -0.6], brows: 0, look: [1, 0.6], head: 6 };
+        const alex = spActor('alex', 190, 282, 0.6, 1, pose);
+        const h = kHand(alex, pose);
+        return spStage(cmRoom() + alex.svg + `<g class="sp-wiggle" stroke="#ff4d4d" stroke-width="4" stroke-linecap="round"><path d="M${h[0] + 14} ${h[1] - 14} l10 -10 M${h[0] + 18} ${h[1]} h14 M${h[0] + 14} ${h[1] + 14} l10 10 M${h[0] - 34} ${h[1] - 22} l-8 -10"/></g>`);
+      },
+      // Stop: eyes closed, a hand on the tummy, one big breath.
+      'calm-stop': (o) => {
+        const alex = spActor('alex', 190, 282, 0.6, 1, { shF: 10, elF: -110, happy: true, mouth: [0.05, 0.2] });
+        return spStage(cmRoom() + alex.svg + kText(80, 90, kL(o, 'STOP', 'ALTO'), 34, '#ff4d4d', 5) + cmBreath(250, 160, -1));
+      },
+      // Breathe in slowly (smell the flower).
+      'calm-in': (o) => {
+        const pose = { shF: -50, elF: -80, happy: true, mouth: [0.05, 0.4] };
+        const alex = spActor('alex', 170, 282, 0.62, 1, pose);
+        const h = kHand(alex, pose);
+        return spStage(cmRoom() + alex.svg + cmFlower(h[0] + 8, h[1] - 18, 1.1) + cmBreath(250, 150, 1) + kText(330, 210, kL(o, 'in', 'toma'), 30, '#4f9bff', 5));
+      },
+      // ...and out slowly (blow on the flower).
+      'calm-out': (o) => {
+        const pose = { shF: -50, elF: -80, happy: true, mouth: [0.45, -0.4] };
+        const alex = spActor('alex', 170, 282, 0.62, 1, pose);
+        const h = kHand(alex, pose);
+        return spStage(cmRoom() + alex.svg + cmFlower(h[0] + 8, h[1] - 18, 1.1) + cmBreath(240, 150, -1) + kText(330, 210, kL(o, 'out', 'suelta'), 30, '#4f9bff', 5));
+      },
+      // Finding calm: a soft blue glow, slow sparkles.
+      'calm-find': (o) => {
+        const alex = spActor('alex', 200, 282, 0.6, 1, { shF: -20, elF: -10, shB: -20, elB: -10, happy: true, mouth: [0.1, 0.8] });
+        return spStage(kRoom('#e2f1ff', '#c6dcee') + `<ellipse cx="200" cy="170" rx="130" ry="120" fill="#bfe0ff" opacity=".7"/>` + alex.svg
+          + spSparkles([[90, 80, 0.9], [310, 70, 1], [330, 200, 0.8], [70, 200, 0.8]]));
+      },
+      // "Ahh, I feel better now.": arms up, a sunny smile.
+      'calm-better': (o) => {
+        const u = kU();
+        const alex = spActor('alex', 180, 278, 0.6, 1, { shF: -95, elF: -40, shB: -150, elB: -10, happy: true, mouth: [0.6, 1] });
+        return spStage(spPark(u, { sky1: '#ffe2f1', sky2: '#fff7d6' }) + alex.svg + spHeart(300, 110, 1.1) + spSparkles([[70, 70, 1], [320, 190, 0.9], [250, 40, 0.8]]));
+      },
+      // So loud! Noise all around (notes, zigzags), Alex holds a hand to the head.
+      'calm-loud': (o) => {
+        const k1 = kFriend(60, 270, 0.4, 1, { shF: -100, elF: -20, mouth: [0.9, 0.4], look: [1, 0] }, 'mint').svg, k2 = kFriend(350, 270, 0.4, -1, { shB: -150, mouth: [0.9, 0.4], look: [1, 0] }).svg;
+        const alex = spActor('alex', 200, 282, 0.54, 1, { shF: -60, elF: -100, mouth: [0.3, -0.8], brows: 0, happy: true });
+        const zig = (x, y) => `<path d="M${x} ${y} l10 -10 l10 10 l10 -10 l10 10" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+        return spStage(cmRoom() + k1 + k2 + alex.svg + `<g class="sp-wiggle">${zig(110, 80)}${zig(250, 70)}${zig(120, 150)}${zig(250, 150)}</g>`
+          + `<g transform="translate(150 40)">${MC_EMOTE.notes}</g><g transform="translate(330 120)">${MC_EMOTE.notes}</g>`);
+      },
+      // "Can I go to the quiet spot?": Alex asks the teacher (bubble shows the beanbag).
+      'calm-ask-quiet': (o) => {
+        const t = cmTeacher(292, 278, 0.5, -1, { shF: -12, elF: -30, head: 10, mouth: [0.1, 0.8], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 150, 278, 0.48, 1, { shF: -100, elF: -20, mouth: [0.5, 0.4], brows: 0.9, look: [1, -0.6] });
+        return spStage(cmRoom() + t.svg + alex.svg
+          + `<g class="sp-pop"><path d="M104 96 l-6 20 l22 -12" fill="#fff" ${spS(3)}/><rect x="30" y="18" width="140" height="84" rx="24" fill="#fff" ${spS(3)}/><path d="M104 96 l-6 20 l22 -12" fill="#fff"/></g>`
+          + `<g transform="translate(100 92) scale(0.6)">${cmBeanbag(0, 0)}</g>` + `<g transform="translate(150 50)">${kText(0, 10, '?', 34, '#2f7fe0', 4)}</g>`);
+      },
+      // The quiet spot: Alex sits on the beanbag and breathes.
+      'calm-spot': (o) => {
+        const alex = spActor('alex', 186, 236, 0.56, 1, Object.assign({ shF: 10, elF: -110, happy: true, mouth: [0.05, 0.6] }, cmSit));
+        return spStage(kRoom('#e2f1ff', '#c6dcee') + `<ellipse cx="200" cy="160" rx="150" ry="120" fill="#cfe7ff" opacity=".8"/>` + cmBeanbag(200, 262) + alex.svg
+          + `<g transform="translate(340 222)"><rect x="-18" y="0" width="36" height="34" rx="4" fill="#ff9d6b" ${spS(3)}/><path d="M0 0 q-24 -40 -6 -56 M0 0 q20 -36 4 -60" fill="#4fae4a" ${spS(3)}/></g>` + cmBreath(256, 90, -1));
+      },
+      // Too hard: the block tower fell down. Frustrated.
+      'calm-hard': (o) => {
+        const alex = spActor('alex', 150, 282, 0.56, 1, { shF: -30, elF: -50, shB: -30, elB: -50, mouth: [0.3, -0.9], brows: 0, look: [1, 0.7], head: 6 });
+        const blocks = [[250, 258, '#ff6b6b', 10], [290, 266, '#4f9bff', -20], [330, 256, '#ffd23f', 30], [280, 236, '#3fc46f', 45], [356, 270, '#c58bff', 0]]
+          .map(([x, y, c, r]) => `<rect x="${x - 15}" y="${y - 15}" width="30" height="30" rx="4" fill="${c}" ${spS(3)} transform="rotate(${r} ${x} ${y})"/>`).join('');
+        return spStage(cmRoom() + alex.svg + blocks + cmCloud(150, 62, 0.7));
+      },
+      // "Can you help me calm down?": Alex asks Dad.
+      'calm-ask-help': (o) => {
+        const dad = spActor('dad', 280, 278, 0.48, -1, { shF: -30, elF: -40, head: 10, mouth: [0.2, 0.9], brows: 1, look: [1, 0.7] });
+        const alex = spActor('alex', 140, 278, 0.48, 1, { shF: -100, elF: -20, mouth: [0.5, -0.2], brows: 0.6, look: [1, -0.8], head: -8 });
+        return spStage(cmRoom() + dad.svg + alex.svg + `<g class="sp-pop"><path d="M104 96 l-6 20 l22 -12" fill="#fff" ${spS(3)}/><rect x="40" y="22" width="130" height="80" rx="24" fill="#fff" ${spS(3)}/><path d="M104 96 l-6 20 l22 -12" fill="#fff"/></g>`
+          + spHeart(88, 72, 0.9) + `<g transform="translate(136 66)">${kText(0, 12, '?', 36, '#2f7fe0', 4)}</g>`);
+      },
+      // Breathing together: Alex and Dad, eyes closed, slow breaths.
+      'calm-together': (o) => {
+        const dad = spActor('dad', 270, 278, 0.48, -1, { shF: 10, elF: -110, happy: true, mouth: [0.05, 0.6] });
+        const alex = spActor('alex', 150, 278, 0.5, 1, { shF: 10, elF: -110, happy: true, mouth: [0.05, 0.6] });
+        return spStage(kRoom('#e2f1ff', '#c6dcee') + dad.svg + alex.svg + spHeart(210, 70, 1) + spSparkles([[80, 80, 0.8], [350, 60, 0.8]]));
+      },
+    });
+  })();
+
+  // ---- street-safety.pics.js
+  (function(){
+    // Street safety: a side view of a sidewalk, the curb and the road, so the
+    // curb (where we STOP) is always easy to see.
+    const stU = () => 'sp' + (++spUid);
+    const stL = (o, en, es) => (o.lang === 'es' ? es : en);
+    const stText = (x, y, str, size, fill, sw) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size}" fill="${fill}" stroke="${SP_INK}" stroke-width="${sw == null ? 4 : sw}" paint-order="stroke">${escapeSvg(str)}</text>`;
+    const ST_CURB = 196; // x where the sidewalk ends and the road begins
+    // sky + buildings + sidewalk (left) + curb + road (right)
+    function stScene(u, o){
+      const opts = o || {};
+      const cx = opts.curb == null ? ST_CURB : opts.curb;
+      return `<defs><linearGradient id="${u}sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#e6f6ff"/></linearGradient></defs>`
+        + `<rect width="400" height="300" fill="url(#${u}sky)"/>`
+        + `<g class="sp-cloud" fill="#fff"><ellipse cx="300" cy="40" rx="30" ry="12"/><ellipse cx="318" cy="32" rx="18" ry="12"/></g>`
+        + `<g ${spS(2.5)}><rect x="-4" y="104" width="86" height="130" fill="#ffb27a"/><rect x="82" y="128" width="72" height="106" fill="#ffe08a"/><rect x="250" y="116" width="80" height="118" fill="#a8c8ff"/><rect x="330" y="140" width="74" height="94" fill="#c9b6ff"/></g>`
+        + `<g fill="#fff" ${spS(2)}><rect x="14" y="120" width="22" height="22"/><rect x="50" y="120" width="22" height="22"/><rect x="96" y="144" width="18" height="18"/><rect x="124" y="144" width="18" height="18"/><rect x="264" y="132" width="20" height="20"/><rect x="298" y="132" width="20" height="20"/><rect x="346" y="156" width="20" height="20"/></g>`
+        + `<rect x="-4" y="232" width="408" height="20" fill="#d9d4cc" ${spS(2)}/>`
+        // road (far lane) + near sidewalk + curb face
+        + `<rect x="${cx}" y="252" width="${404 - cx}" height="52" fill="#6b6f78"/>`
+        + (opts.zebra ? `<g fill="#fff">${[0, 1, 2, 3, 4, 5].map(i => `<rect x="${cx + 14 + i * 34}" y="258" width="20" height="40" rx="2"/>`).join('')}</g>` : `<g fill="#f5d33f">${[0, 1, 2].map(i => `<rect x="${cx + 26 + i * 70}" y="276" width="38" height="6" rx="3"/>`).join('')}</g>`)
+        + `<rect x="-4" y="244" width="${cx + 4}" height="60" fill="#e9e4dc" ${spS(2.5)}/>`
+        + `<rect x="${cx - 10}" y="244" width="10" height="60" fill="#cfc8bd" ${spS(2.5)}/>`
+        + (opts.redLine ? `<rect class="sp-pulse" style="transform-origin:${cx - 5}px 270px" x="${cx - 12}" y="242" width="14" height="62" rx="4" fill="#ff4d4d" ${spS(2.5)}/>` : '');
+    }
+    const stCar = (x, y, s, color, face) => (typeof mcCar === 'function' ? `<g transform="translate(${x} ${y}) scale(${s * (face || 1)} ${s})">${mcCar(color)}</g>` : '');
+    // small "walk" light on a pole
+    function stWalkSign(x, y, walk){
+      return `<g><rect x="${x - 4}" y="${y}" width="8" height="${300 - y}" fill="#7a7f88" ${spS(2.5)}/>`
+        + `<rect x="${x - 26}" y="${y - 52}" width="52" height="56" rx="8" fill="#2f3340" ${spS(3)}/>`
+        + (walk
+          ? `<g transform="translate(${x} ${y - 24})" fill="#fff"><circle cx="2" cy="-16" r="5"/><path d="M-2 -10 l-6 14 l4 2 l4 -8 v14 l-6 14 l5 2 l6 -13 l6 13 l5 -2 l-7 -16 v-10 l7 6 l3 -3 l-9 -10 z"/></g>`
+          : `<g transform="translate(${x} ${y - 24})"><path d="M-12 14 v-16 q0 -4 4 -4 v-8 q0 -4 3 -4 q3 0 3 4 v-2 q0 -4 3 -4 q3 0 3 4 v2 q0 -4 3 -4 q3 0 3 4 v14 l3 -4 q3 -3 5 0 l-6 14 z" fill="#ff7a3d"/></g>`)
+        + `</g>`;
+    }
+    function stArrow(x, y, dir, color, label){
+      const d = dir < 0 ? -1 : 1;
+      return `<g transform="translate(${x} ${y})"><path d="M${-22 * d} -9 h${22 * d} v-12 l${22 * d} 21 l${-22 * d} 21 v-12 h${-22 * d} z" fill="${color}" ${spS(3)}/>`
+        + (label ? stText(0, 40, label, 18, '#fff', 4) : '') + `</g>`;
+    }
+    // Alex (front) holding hands with Dad (a step behind, to the left). Both arm
+    // angles are solved so Dad's hand lands right on Alex's hand.
+    function stHandInHand(x, y, s, walk){
+      const ap = walk ? { hipF: -30, kneeF: 30, hipB: 26, kneeB: 20, elB: -6, shF: -20, mouth: [0.3, 0.8], look: [1, 0] } : { elB: -6, mouth: [0.2, 0.7], look: [-0.6, -0.6], brows: 0.6 };
+      const dp = walk ? { hipF: -24, kneeF: 22, hipB: 20, kneeB: 16, elF: 6, shB: 20, mouth: [0.2, 0.9], look: [1, 0.4] } : { elF: 6, mouth: [0.2, 0.9], look: [1, 0.5], head: 6 };
+      if (typeof MOVIE_CAST === 'undefined') return { svg: '', hand: [x, y] };
+      const ds = s * 0.86, dx = x - 84 * s / 0.5;
+      const arig = MOVIE_CAST.alex(), drig = MOVIE_CAST.dad();
+      let best = null;
+      for (let a = 0; a <= 130; a += 2){
+        const ha = spHandAt(arig, Object.assign({}, ap, { shB: a }), 'B');
+        const hx = x + ha[0] * s, hy = y + ha[1] * s;
+        for (let d = -90; d <= 10; d += 2){
+          const hd = spHandAt(drig, Object.assign({}, dp, { shF: d }), 'F');
+          const err = Math.hypot(dx + hd[0] * ds - hx, y + hd[1] * ds - hy);
+          if (!best || err < best.err) best = { err, a, d, hx, hy };
+        }
+      }
+      ap.shB = best.a; dp.shF = best.d;
+      const dad = spActor('dad', dx, y, ds, 1, dp);
+      const alex = spActor('alex', x, y, s, 1, ap);
+      return { svg: dad.svg + alex.svg + spHeart(best.hx + 2, best.hy - 24, 0.5), hand: [best.hx, best.hy] };
+    }
+
+    addPics({
+      // Cars zoom by on a busy street; Alex waits on the sidewalk with Dad.
+      'street-cars': (o) => {
+        const u = stU();
+        const dad = spActor('dad', 70, 252, 0.4, 1, { shF: -20, mouth: [0.1, 0.6], look: [1, 0.2] });
+        const alex = spActor('alex', 130, 252, 0.44, 1, { mouth: [0.5, 0.3], brows: 1, look: [1, 0] });
+        return spStage(stScene(u) + dad.svg + alex.svg
+          + `<g class="sp-dash">${stCar(320, 292, 0.36, '#ff6b6b', -1)}${spSpeedLines(400, 236)}</g>`
+          + stText(318, 96, stL(o, 'ZOOM!', '¡ZUM!'), 34, '#ffd84d', 5));
+      },
+      // At the edge of the street: what do I do?
+      'street-what': (o) => {
+        const u = stU();
+        const alex = spActor('alex', 150, 252, 0.5, 1, { shF: -150, elF: -130, mouth: [0.1, -0.1], brows: 1, look: [1, -0.6], head: -6 });
+        return spStage(stScene(u) + alex.svg + stCar(330, 292, 0.34, '#8ec5ff', -1) + spQuestion(218, 96, 1) + spQuestion(250, 76, 0.7, '#ff7a1a'));
+      },
+      // STOP at the curb: Alex's toes stop right at the edge (red line).
+      'street-stop-curb': (o) => {
+        const u = stU();
+        const pose = { shF: -98, elF: -12, mouth: [0.5, 0.2], brows: 0.6, look: [1, 0] };
+        const alex = spActor('alex', ST_CURB - 34, 250, 0.52, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [230, 160];
+        return spStage(stScene(u, { redLine: true }) + alex.svg + spPalm(hand[0] + 16, hand[1] - 4, 0.95, '#ffe0e0')
+          + spBubble(250, 40, 136, 54, stL(o, 'STOP!', '¡ALTO!'), { size: 32, color: '#d7263d', tail: 'left' }));
+      },
+      // Hold my hand: Alex reaches up and holds Dad's hand.
+      'street-hold-hand': (o) => {
+        const u = stU();
+        const h = stHandInHand(160, 250, 0.5, false);
+        return spStage(stScene(u, { curb: 260, redLine: true }) + h.svg);
+      },
+      // Look left, right, left (arrows 1-2-3).
+      'street-look': (o) => {
+        const u = stU();
+        const alex = spActor('alex', 200, 286, 0.52, 1, { mouth: [0.2, 0.4], brows: 0.8, look: [-1, 0], head: -4 });
+        const l = stL(o, ['LEFT', 'RIGHT', 'LEFT'], ['IZQUIERDA', 'DERECHA', 'IZQUIERDA']);
+        const tile = (x, dir, col, n, word) => `<g transform="translate(${x} 0)"><rect x="-56" y="12" width="112" height="86" rx="18" fill="#fff" opacity=".92" ${spS(3)}/>`
+          + stArrow(0, 46, dir, col) + `<circle cx="-40" cy="28" r="13" fill="${col}" ${spS(2.5)}/>` + stText(-40, 34, String(n), 17, '#fff', 0)
+          + stText(0, 90, word, word.length > 6 ? 13 : 17, col, 0) + `</g>`;
+        return spStage(stScene(u, { curb: 404 }) + stCar(40, 296, 0.22, '#ff6b6b', 1) + stCar(360, 296, 0.22, '#8ec5ff', -1) + alex.svg
+          + tile(72, -1, '#ff7a3d', 1, l[0]) + tile(200, 1, '#1e9e57', 2, l[1]) + tile(328, -1, '#ff7a3d', 3, l[2]));
+      },
+      // Walk (don't run) across the crosswalk holding hands; the walk light is on.
+      'street-walk': (o) => {
+        const u = stU();
+        const h = stHandInHand(250, 278, 0.44, true);
+        return spStage(stScene(u, { curb: 120, zebra: true }) + stWalkSign(70, 150, true) + h.svg
+          + spBubble(250, 26, 140, 50, stL(o, 'WALK', 'CAMINA'), { size: 28, color: '#1e8a47', tail: 'left' }));
+      },
+      // A friend (Nutty) waves from across the street.
+      'street-friend': (o) => {
+        const u = stU();
+        const alex = spActor('alex', 110, 252, 0.48, 1, { shF: -150, elF: -20, mouth: [0.5, 0.9], brows: 1, look: [1, -0.2] });
+        const nutty = spActor('nutty', 340, 236, 0.62, -1, { shF: -165, elF: -10, mouth: [0.5, 1], happy: true });
+        return spStage(stScene(u) + nutty.svg + alex.svg + stCar(280, 294, 0.3, '#ffd84d', 1) + spHeart(340, 120, 0.7));
+      },
+      // I want to run! (Alex leans toward the street, but stays.)
+      'street-want-run': (o) => {
+        const u = stU();
+        const alex = spActor('alex', ST_CURB - 40, 250, 0.5, 1, { hipF: -30, kneeF: 30, hipB: 20, kneeB: 20, shF: -100, elF: -10, shB: 40, mouth: [0.4, 0.5], brows: 1, look: [1, -0.2] });
+        const nutty = spActor('nutty', 350, 236, 0.56, -1, { shF: -165, elF: -10, mouth: [0.5, 1], happy: true });
+        return spStage(stScene(u, { redLine: true }) + nutty.svg + alex.svg + stCar(290, 294, 0.32, '#ff6b6b', -1)
+          + `<g class="sp-pop">${stText(ST_CURB - 10, 70, '!', 54, '#ff7a1a', 5)}</g>`);
+      },
+      // Oh no! The ball rolls into the street.
+      'street-ball': (o) => {
+        const u = stU();
+        const alex = spActor('alex', 110, 250, 0.5, 1, { shF: -100, elF: -10, shB: -60, mouth: [0.7, -0.2], brows: 1, look: [1, 0.6] });
+        const ball = `<g class="sp-dash"><g transform="translate(280 270)"><circle r="20" fill="#ff5d8f" ${spS(3)}/><path d="M-20 0 q20 -12 40 0 M0 -20 q-12 20 0 40" fill="none" stroke="#fff" stroke-width="4"/></g></g>`;
+        return spStage(stScene(u) + alex.svg + ball + spSpeedLines(250, 256));
+      },
+      // Stay on the curb: Alex stays back on the sidewalk; the ball waits in the street.
+      'street-stay-curb': (o) => {
+        const u = stU();
+        const alex = spActor('alex', ST_CURB - 50, 250, 0.5, 1, { shF: -10, shB: 10, mouth: [0.2, 0.5], brows: 0.6, look: [1, 0.5] });
+        const ball = `<g transform="translate(300 272)"><circle r="20" fill="#ff5d8f" ${spS(3)}/><path d="M-20 0 q20 -12 40 0 M0 -20 q-12 20 0 40" fill="none" stroke="#fff" stroke-width="4"/></g>`;
+        return spStage(stScene(u, { redLine: true }) + alex.svg + ball
+          + `<g class="sp-pop"><circle cx="${ST_CURB - 50}" cy="64" r="26" fill="#3fc46f" ${spS(3)}/><path d="M${ST_CURB - 62} 64 l9 9 l16 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+      },
+      // Can you get it, please? Alex asks Dad; Dad gets the ball.
+      'street-ask': (o) => {
+        const u = stU();
+        const alex = spActor('alex', 70, 250, 0.48, 1, { shF: -110, elF: -20, mouth: [0.6, 0.6], brows: 0.9, look: [1, -0.4] });
+        const dad = spActor('dad', 180, 250, 0.4, 1, { shF: -60, elF: -20, mouth: [0.3, 1], brows: 1, look: [1, 0.6], head: 8 });
+        const ball = `<g transform="translate(300 272)"><circle r="20" fill="#ff5d8f" ${spS(3)}/><path d="M-20 0 q20 -12 40 0 M0 -20 q-12 20 0 40" fill="none" stroke="#fff" stroke-width="4"/></g>`;
+        return spStage(stScene(u) + dad.svg + alex.svg + ball
+          + spBubble(196, 14, 194, 54, stL(o, 'Please?', '¿Me ayudas?'), { size: 28, tail: 'left' }));
+      },
+    });
+  })();
+
+  // ---- water-safety.pics.js
+  (function(){
+    // Pictures for "Can You Watch Me Swim?" (water-safety). Lifeguard Bruno (bear)
+    // is the grown-up who watches; Nutty is the friend in the water.
+    const wtT = (o, en, es) => (o.lang === 'es' ? es : en);
+    // sky + tiled pool deck; the pool fills the right side (x 200..400, waterline y 240)
+    const wtPool = (u, opts) => {
+      const o = opts || {};
+      return `<defs><linearGradient id="${u}sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#e6f7ff"/></linearGradient></defs>`
+        + `<rect width="400" height="300" fill="url(#${u}sky)"/><g class="sp-sun"><circle cx="350" cy="44" r="22" fill="#ffd84d"/></g>`
+        + `<rect x="0" y="200" width="400" height="100" fill="#f2e6cf"/><path d="M0 200 h400" ${spS(3)}/>`
+        + `<g stroke="#e0cfae" stroke-width="2"><path d="M0 236 h200 M0 270 h200 M50 200 v100 M110 200 v100 M170 200 v100"/></g>`
+        + (o.noPool ? '' : `<rect x="${o.poolX || 200}" y="232" width="${400 - (o.poolX || 200)}" height="68" fill="#4fc0ee" ${spS(3)}/>`
+          + `<g class="sp-float" fill="none" stroke="#c8f0ff" stroke-width="3" stroke-linecap="round"><path d="M${(o.poolX || 200) + 20} 254 q10 -6 20 0 t20 0 M${(o.poolX || 200) + 100} 276 q10 -6 20 0 t20 0 M${(o.poolX || 200) + 60} 290 q10 -6 20 0 t20 0"/></g>`);
+    };
+    // see-through water drawn over a swimmer's body below the waterline
+    const wtWater = (x0) => `<rect x="${x0 || 200}" y="240" width="${400 - (x0 || 200)}" height="60" fill="#4fc0ee" opacity=".88"/><path d="M${x0 || 200} 240 h${400 - (x0 || 200)}" stroke="#c8f0ff" stroke-width="4"/>`;
+    // tall lifeguard chair; top platform at y 150
+    const wtChair = (x) => `<g><path d="M${x - 30} 232 L${x - 18} 150 M${x + 30} 232 L${x + 18} 150 M${x - 26} 205 h52 M${x - 22} 178 h44" stroke="${SP_INK}" stroke-width="9" stroke-linecap="round"/>`
+      + `<path d="M${x - 30} 232 L${x - 18} 150 M${x + 30} 232 L${x + 18} 150 M${x - 26} 205 h52 M${x - 22} 178 h44" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`
+      + `<rect x="${x - 28}" y="142" width="56" height="12" rx="4" fill="#ec3b2e" ${spS(2.5)}/></g>`;
+    const wtRing = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s || 1})"><circle r="22" fill="none" stroke="${SP_INK}" stroke-width="17"/><circle r="22" fill="none" stroke="#fff" stroke-width="11"/>`
+      + `<circle r="22" fill="none" stroke="#ec3b2e" stroke-width="11" stroke-dasharray="17.3 17.3"/></g>`;
+    const wtBall = (x, y) => `<g transform="translate(${x} ${y})"><circle r="16" fill="#fff" ${spS(2.5)}/><path d="M0 -16 a16 16 0 0 1 16 0 L0 0 z" fill="#ff5a5a"/><path d="M-16 0 a16 16 0 0 1 8 -14 L0 0 z" fill="#4f9bff"/><path d="M0 16 a16 16 0 0 1 -14 -8 L0 0 z" fill="#ffd23f"/><circle r="16" fill="none" ${spS(2.5)}/></g>`;
+    // orange life jacket drawn over Alex's chest (hx, hy = head centre, s = scale)
+    const wtJacket = (hx, hy, s) => `<g transform="translate(${hx} ${hy}) scale(${s / 0.56})"><path d="M-25 30 h50 l4 48 h-58 z" fill="#ff7a1a" ${spS(3)}/><path d="M0 30 v48" ${spS(2.5)}/>`
+      + `<path d="M-22 48 h44 M-22 64 h44" stroke="${SP_INK}" stroke-width="2.5"/><rect x="-5" y="44" width="10" height="8" fill="#ccc" ${spS(1.5)}/><rect x="-5" y="60" width="10" height="8" fill="#ccc" ${spS(1.5)}/></g>`;
+    const wtTag = (x, y, w, text, col, size) => `<g class="sp-pop"><rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="46" rx="14" fill="${col}" ${spS(3)}/><text x="${x}" y="${y + 9}" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="${size || 26}" fill="#fff">${escapeSvg(text)}</text></g>`;
+    const wtNo = (x, y, r) => `<g class="sp-pop"><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#d7263d" stroke-width="9"/><path d="M${x - r * 0.7} ${y - r * 0.7} L${x + r * 0.7} ${y + r * 0.7}" stroke="#d7263d" stroke-width="9" stroke-linecap="round"/></g>`;
+
+    addPics({
+      // A sunny pool. Alex wants to swim!
+      'water-pool': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 110, 272, 0.56, 1, { shF: -125, elF: -25, shB: -140, elB: 20, happy: true, mouth: [0.8, 1] });
+        return spStage(wtPool(u) + wtBall(300, 250) + alex.svg + spSparkles([[250, 220, 0.8], [360, 222, 0.7]]));
+      },
+      // Stop at the edge and wait.
+      'water-wait': (o) => {
+        const u = 'sp' + (++spUid);
+        const pose = { shF: -98, elF: -12, mouth: [0.7, 0.1], brows: 0.5, look: [1, 0] };
+        const alex = spActor('alex', 100, 272, 0.56, 1, pose);
+        const hand = alex.rig ? alex.at(...spHandAt(alex.rig, pose, 'F')) : [200, 180];
+        return spStage(wtPool(u) + alex.svg
+          + `<g class="sp-pulse" style="transform-origin:${hand[0] + 16}px ${hand[1] - 6}px">${spPalm(hand[0] + 16, hand[1] - 6, 1.1, '#fff1c9')}</g>`
+          + wtTag(300, 60, 160, wtT(o, 'WAIT!', '¡ESPERA!'), '#d7263d', wtT(o, 30, 26)));
+      },
+      // Where is a grown-up? The lifeguard chair is empty.
+      'water-where-grownup': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 110, 272, 0.56, 1, { mouth: [0.4, 0], brows: 0.8, look: [1, -0.6] });
+        return spStage(wtPool(u) + wtChair(300) + alex.svg + spQuestion(176, 110) + spQuestion(300, 110));
+      },
+      // No grown-up yet: nobody is watching, so no swimming.
+      'water-no-grownup': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 100, 272, 0.56, 1, { mouth: [0.3, -0.3], brows: 0.6, look: [1, -0.3] });
+        return spStage(wtPool(u) + wtChair(300) + alex.svg + wtNo(300, 110, 46));
+      },
+      // "Can you watch me swim?" Alex asks Lifeguard Bruno.
+      'water-watch-me': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 270, 272, 0.54, -1, { shF: -70, elF: -40, mouth: [0.6, 0.6], brows: 1, look: [1, -0.3] });
+        const bear = spActor('bear', 90, 272, 0.44, 1, { mouth: [0.4, 1], brows: 1, look: [1, 0.3] });
+        return spStage(wtPool(u, { poolX: 330 }) + bear.svg + alex.svg
+          + spBubble(112, 14, 280, 56, wtT(o, 'Can you watch me swim?', '¿Me miras nadar?'), { size: wtT(o, 22, 26), color: '#1f5fc7', tail: 'right' }));
+      },
+      // Swimming while Bruno watches. Thank you!
+      'water-swim-safe': (o) => {
+        const u = 'sp' + (++spUid);
+        const bear = spActor('bear', 90, 150, 0.36, 1, { mouth: [0.4, 1], brows: 1, look: [1, 0.5] });
+        const alex = spActor('alex', 300, 292, 0.5, -1, { shF: -150, elF: -10, shB: -150, elB: -10, happy: true, mouth: [0.8, 1] });
+        return spStage(wtPool(u) + wtChair(90) + bear.svg + alex.svg + wtWater() + spHeart(190, 120, 0.9) + spSparkles([[250, 150, 0.8], [360, 160, 0.8]]));
+      },
+      // A boat ride on the lake with Dad.
+      'water-boat': (o) => {
+        const u = 'sp' + (++spUid);
+        const dad = spActor('dad', 250, 266, 0.42, -1, { mouth: [0.4, 1], brows: 1, look: [1, 0.3] });
+        const alex = spActor('alex', 150, 266, 0.5, 1, { happy: true, mouth: [0.8, 1] });
+        const hy = alex.rig ? alex.at(...alex.rig.P.head)[1] : 180;
+        const dh = dad.rig ? dad.at(...dad.rig.P.head) : [250, 170];
+        return spStage(spPark(u, { trees: false }) + `<rect x="0" y="210" width="400" height="90" fill="#4fa8e0"/><path d="M0 210 h400" ${spS(3)}/>`
+          + dad.svg + wtJacket(dh[0], dh[1] + 10, 0.62) + alex.svg + wtJacket(150, hy, 0.5)
+          + `<path d="M60 236 h280 q-20 50 -60 50 h-160 q-40 0 -60 -50 z" fill="#c9773b" ${spS(4)}/><path d="M76 252 h248" stroke="#a65d28" stroke-width="4"/>`
+          + `<g class="sp-float" fill="none" stroke="#c8f0ff" stroke-width="3" stroke-linecap="round"><path d="M20 290 q10 -6 20 0 t20 0 M340 284 q10 -6 20 0 t20 0"/></g>`);
+      },
+      // Life jacket first! Snap, click.
+      'water-jacket': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 170, 276, 0.62, 1, { shF: 0, elF: -120, shB: 0, elB: -120, happy: true, mouth: [0.7, 1] });
+        const hd = alex.rig ? alex.at(...alex.rig.P.head) : [170, 160];
+        return spStage(wtPool(u, { poolX: 300 }) + alex.svg + wtJacket(hd[0], hd[1], 0.62)
+          + `<g class="sp-pop"><text x="250" y="200" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="30" fill="#ff7a1a" stroke="${SP_INK}" stroke-width="1.5">${wtT(o, 'CLICK!', '¡CLIC!')}</text></g>`
+          + spSparkles([[90, 150, 0.8], [260, 140, 0.8]]));
+      },
+      // Wet floor, slippery! Don't run.
+      'water-wet-floor': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 110, 272, 0.56, 1, { mouth: [0.5, -0.2], brows: 0.6, look: [1, 0.6] });
+        return spStage(wtPool(u, { poolX: 320 }) + `<g fill="#9fdcff" opacity=".9"><ellipse cx="220" cy="262" rx="44" ry="10"/><ellipse cx="160" cy="288" rx="30" ry="7"/></g>`
+          + `<g transform="translate(250 230)"><path d="M-26 0 L0 -84 L26 0 z" fill="#ffd23f" ${spS(3.5)}/><path d="M-8 -26 q8 -14 8 -24 M2 -28 l12 0" ${spS(3)}/><circle cx="0" cy="-58" r="6" fill="${SP_INK}"/><path d="M-6 -48 l-4 18 M6 -48 l8 14" ${spS(3)}/></g>`
+          + alex.svg + `<g transform="translate(160 110)">${MC_EMOTE['!']}</g>`);
+      },
+      // Walking feet by the pool.
+      'water-walk': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 160, 274, 0.56, 1, { hipF: -20, kneeF: 20, hipB: 15, kneeB: 20, shF: 15, shB: -15, mouth: [0.5, 1], brows: 1, look: [1, 0.2] });
+        const step = (x, y) => `<ellipse cx="${x}" cy="${y}" rx="7" ry="11" fill="#d8c39c" transform="rotate(90 ${x} ${y})"/>`;
+        return spStage(wtPool(u, { poolX: 300 }) + step(40, 282) + step(76, 290) + step(108, 282) + alex.svg
+          + wtTag(200, 50, 200, wtT(o, 'WALK', 'DESPACIO'), '#3fc46f', 28));
+      },
+      // A friend in the water needs help.
+      'water-friend-help': (o) => {
+        const u = 'sp' + (++spUid);
+        const nutty = spActor('nutty', 300, 272, 0.95, -1, { shF: -30, elF: -40, mouth: [0.8, -0.4], brows: 0, look: [0, -0.5] });
+        const alex = spActor('alex', 90, 272, 0.54, 1, { mouth: [0.8, -0.2], brows: 0.2, look: [1, 0.2] });
+        return spStage(wtPool(u) + alex.svg + nutty.svg + wtWater()
+          + `<g class="sp-wiggle" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M250 236 l-12 -12 M350 236 l12 -12 M262 226 l-6 -16 M338 226 l6 -16"/></g>`
+          + `<g transform="translate(150 110)">${MC_EMOTE['!']}</g>`
+          + spBubble(214, 20, 150, 52, wtT(o, 'Help!', '¡Ayuda!'), { size: 30, color: '#d7263d', tail: 'right' }));
+      },
+      // Alex shouts for a grown-up: "Help! Come quick!"
+      'water-shout': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 230, 272, 0.56, -1, { shF: -120, elF: -40, mouth: [1, 0.2], brows: 0.3, look: [1, -0.3] });
+        const hd = alex.rig ? alex.at(...alex.rig.P.head) : [230, 170];
+        return spStage(wtPool(u, { poolX: 290 }) + alex.svg
+          + `<g transform="translate(${hd[0] - 44} ${hd[1] + 10}) scale(-1 1)"><g class="sp-pulse" fill="none" stroke="#d7263d" stroke-width="5" stroke-linecap="round"><path d="M0 -14 q10 14 0 28"/><path d="M14 -24 q16 24 0 48"/><path d="M28 -34 q22 34 0 68"/></g></g>`
+          + spBubble(10, 14, 250, 56, wtT(o, 'Help! Come quick!', '¡Vengan rápido!'), { size: wtT(o, 26, 26), color: '#d7263d', tail: 'right' }));
+      },
+      // Don't jump in! Stay on the deck.
+      'water-dont-jump': (o) => {
+        const u = 'sp' + (++spUid);
+        const alex = spActor('alex', 110, 272, 0.56, 1, { mouth: [0.6, 0.2], brows: 0.6, look: [1, 0.2] });
+        return spStage(wtPool(u) + alex.svg
+          + `<path d="M170 170 q60 -70 120 40" fill="none" stroke="${SP_INK}" stroke-width="11" stroke-linecap="round" stroke-dasharray="2 18"/>`
+          + `<path d="M170 170 q60 -70 120 40" fill="none" stroke="#ffd23f" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>`
+          + wtNo(240, 140, 44));
+      },
+      // Lifeguard Bruno comes quick with a float.
+      'water-lifeguard': (o) => {
+        const u = 'sp' + (++spUid);
+        const bear = spActor('bear', 180, 274, 0.44, 1, { hipF: -40, kneeF: 40, hipB: 30, kneeB: 40, shF: -80, elF: -10, mouth: [0.5, 0.6], brows: 1, look: [1, 0.3] });
+        const hand = bear.rig ? bear.at(...spHandAt(bear.rig, { hipF: -40, kneeF: 40, hipB: 30, kneeB: 40, shF: -80, elF: -10 }, 'F')) : [240, 200];
+        const nutty = spActor('nutty', 330, 274, 0.85, -1, { shF: -30, elF: -40, mouth: [0.5, 0.4], brows: 0.6, look: [1, -0.2] });
+        const alex = spActor('alex', 60, 272, 0.46, 1, { shF: -100, elF: -10, mouth: [0.6, 0.6], brows: 1, look: [1, 0] });
+        return spStage(wtPool(u, { poolX: 260 }) + alex.svg + `<g class="sp-dash">${bear.svg}</g>` + wtRing(hand[0] + 10, hand[1], 0.9) + nutty.svg + wtWater(260));
+      },
+    });
+  })();
 })();
