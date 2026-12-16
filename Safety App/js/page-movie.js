@@ -24,7 +24,7 @@ function initMoviePage(){
   const root = document.querySelector('[data-movie-root]');
   if (!root) return;
   const id = new URLSearchParams(location.search).get('id');
-  if (id && MOVIE_EPISODES[id]) movieIntro(root, id);
+  if (id && (MOVIE_EPISODES[id] || (typeof FILM_EPISODES !== 'undefined' && FILM_EPISODES[id]))) movieIntro(root, id);
   else movieShelf(root);
   window.addEventListener('safetylib:langchange', () => location.reload());
 }

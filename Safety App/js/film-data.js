@@ -113,6 +113,120 @@ const FILM_EPISODES = {
     ]
    }
   ]
+ },
+ "fire-safety": {
+  "n": 2,
+  "title": {
+   "en": "Pancake Morning",
+   "es": "Mañana de panqueques"
+  },
+  "theme": "red",
+  "base": "video/fire-safety/",
+  "start": "main1",
+  "end": "main4",
+  "rescue": "rescue",
+  "sticker": {
+   "en": "Flame Shield",
+   "es": "Escudo de Llamas"
+  },
+  "heroTip": {
+   "en": "If you smell smoke, tell a grown-up right away. In a fire, get low, get out, and stay out!",
+   "es": "Si hueles humo, avísale a un adulto enseguida. En un incendio, ¡agáchate, sal y quédate afuera!"
+  },
+  "questions": [
+   {
+    "after": "main1",
+    "q": {
+     "en": "Alex smells smoke, but the alarm isn't beeping. What should Alex do?",
+     "es": "Alex huele humo, pero la alarma no suena. ¿Qué debería hacer Alex?"
+    },
+    "choices": [
+     {
+      "icon": "🗣️",
+      "ok": true,
+      "en": "Tell Mom right away.",
+      "es": "Avisarle a mamá enseguida.",
+      "next": "main2"
+     },
+     {
+      "icon": "⏳",
+      "ok": false,
+      "en": "Wait for the alarm to beep.",
+      "es": "Esperar a que suene la alarma.",
+      "next": "w1a",
+      "tip": {
+       "en": "You don't need to wait for an alarm. If you smell smoke, tell a grown-up right away!",
+       "es": "No necesitas esperar a la alarma. Si hueles humo, ¡avísale a un adulto enseguida!"
+      }
+     },
+     {
+      "icon": "🔍",
+      "ok": false,
+      "en": "Go look at the stove.",
+      "es": "Ir a mirar la estufa.",
+      "next": "w1b",
+      "tip": {
+       "en": "Checking a fire yourself isn't safe. Let a grown-up check it.",
+       "es": "Revisar un fuego tú solo no es seguro. Deja que un adulto lo revise."
+      }
+     }
+    ]
+   },
+   {
+    "after": "main2",
+    "q": {
+     "en": "The alarm is beeping and the door is closed. What should Alex do first?",
+     "es": "La alarma suena y la puerta está cerrada. ¿Qué debería hacer Alex primero?"
+    },
+    "choices": [
+     {
+      "icon": "✋",
+      "ok": true,
+      "en": "Feel the door with the back of a hand.",
+      "es": "Tocar la puerta con el dorso de la mano.",
+      "next": "main3"
+     },
+     {
+      "icon": "🚪",
+      "ok": false,
+      "en": "Open the door fast and run.",
+      "es": "Abrir la puerta rápido y correr.",
+      "next": "w2",
+      "tip": {
+       "en": "Feel the door first. If it's hot, keep it closed and use another way out.",
+       "es": "Primero toca la puerta. Si está caliente, déjala cerrada y usa otra salida."
+      }
+     }
+    ]
+   },
+   {
+    "after": "main3",
+    "q": {
+     "en": "Alex's toy is still inside. What should Alex do?",
+     "es": "El juguete de Alex se quedó adentro. ¿Qué debería hacer Alex?"
+    },
+    "choices": [
+     {
+      "icon": "🌳",
+      "ok": true,
+      "en": "Stay out at the meeting spot.",
+      "es": "Quedarse afuera en el punto de encuentro.",
+      "next": "main4"
+     },
+     {
+      "icon": "🧸",
+      "ok": false,
+      "en": "Run back in to get the toy.",
+      "es": "Volver a entrar por el juguete.",
+      "next": "w3",
+      "tip": {
+       "en": "Once you're out, stay out. Toys can wait!",
+       "es": "Cuando ya saliste, quédate afuera. ¡Los juguetes pueden esperar!"
+      }
+     }
+    ]
+   }
+  ]
  }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = { FILM_EPISODES };

@@ -71,9 +71,9 @@
     });
   })();
 
-  // ---- bike-safety.js (no audio yet)
+  // ---- bike-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Old MacDonald Had a Farm" (traditional; earliest printed form 1917). In G
     // so it sits in a child's range (D4 to B4). The "E-I-E-I-O" line comes back
     // three times a verse, which is where the song's one rule goes; the
@@ -137,9 +137,9 @@
     });
   })();
 
-  // ---- body-boundaries-safety.js (no audio yet)
+  // ---- body-boundaries-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // Tune: "Mary Had a Little Lamb" (defined in tools/songs/lessons/fire-safety.js).
     addSong({
       id: 'body-boundaries-safety',
@@ -358,9 +358,9 @@
     });
   })();
 
-  // ---- earthquake-safety.js (no audio yet)
+  // ---- earthquake-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // Tune: "Frère Jacques" (defined in js/song-tunes.js).
     addSong({
       id: 'earthquake-safety',
@@ -402,9 +402,9 @@
     });
   })();
 
-  // ---- elopement-safety.js (no audio yet)
+  // ---- elopement-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Los pollitos dicen" (traditional Spanish-language children's song). In G
     // (F#4 to C5). Four short phrases, sung twice: the first four lines tell the
     // verse's situation, the last four are the refrain.
@@ -459,9 +459,9 @@
     });
   })();
 
-  // ---- emergency-safety.js (no audio yet)
+  // ---- emergency-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "London Bridge Is Falling Down" (traditional English, 17th century or older).
     // In F major (F4 to D5). Lines: the phrase, the echo, the phrase again, the tag.
     addTune('london-bridge', {
@@ -513,9 +513,9 @@
     });
   })();
 
-  // ---- fire-safety.js (no audio yet)
+  // ---- fire-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Mary Had a Little Lamb" (words 1830; tune traditional, as set by Lowell
     // Mason). In F major (F4 to C5). Lines: the phrase, the echo, the phrase again
     // with a pick-up word, the tag.
@@ -568,9 +568,9 @@
     });
   })();
 
-  // ---- firstaid-safety.js (no audio yet)
+  // ---- firstaid-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'firstaid-safety',
       tune: 'old-macdonald',
@@ -609,9 +609,9 @@
     });
   })();
 
-  // ---- home-safety.js (no audio yet)
+  // ---- home-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'home-safety',
       tune: 'frere-jacques',
@@ -651,9 +651,9 @@
     });
   })();
 
-  // ---- lost-safety.js (no audio yet)
+  // ---- lost-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Twinkle, Twinkle, Little Star" = "Ah! vous dirai-je, maman" (French
     // folk tune, 1761) = "Estrellita, ¿dónde estás?". In D major (D4 to B4).
     // Shape: A A B B A A (lines 0-1 = lines 4-5, line 2 = line 3).
@@ -709,9 +709,9 @@
     });
   })();
 
-  // ---- medical-safety.js (no audio yet)
+  // ---- medical-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'medical-safety',
       tune: 'frere-jacques',
@@ -1141,9 +1141,9 @@
     });
   })();
 
-  // ---- safehelper-safety.js (no audio yet)
+  // ---- safehelper-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Oh My Darling, Clementine" (Percy Montrose, 1884). In F, 3/4 (C4 to C5).
     // The melody is sung twice a verse: the first time tells the situation, the
     // second time is the refrain. The "Oh my" / "You are" pickups are left out so
@@ -1356,9 +1356,9 @@
     });
   })();
 
-  // ---- street-safety.js (no audio yet)
+  // ---- street-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Row, Row, Row Your Boat" (traditional; first printed 1852). The 6/8 lilt is
     // written as a dotted (swung) 4/4 so it sits on the band's straight beat:
     // each 6/8 bar = 2 beats, "row your" = .75 + .25, "mer-ri-ly" = .5 + .25 + .25.
@@ -1417,9 +1417,9 @@
     });
   })();
 
-  // ---- water-safety.js (no audio yet)
+  // ---- water-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'water-safety',
       tune: 'skip-to-my-lou',
