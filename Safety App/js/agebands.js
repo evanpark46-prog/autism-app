@@ -50,8 +50,8 @@ function initAgeGate(){
     const current = getAgeBand();
     const tabs = AGE_BANDS.concat([{ code: ALL_BANDS_CODE, icon: '📚', titleKey: 'ageband_all', subtitleKey: null }]);
     wrap.innerHTML = `
-      <div class="age-gate">
-        <h2 class="age-gate__heading">${escapeHtml(t('ageband_gate_heading'))}</h2>
+      <div class="age-gate ${chosen ? 'age-gate--compact' : ''}">
+        <h2 class="age-gate__heading">${escapeHtml(chosen ? t('hq_age_label') : t('ageband_gate_heading'))}</h2>
         <div class="age-gate__grid" role="tablist" aria-label="${escapeHtml(t('ageband_gate_heading'))}">
           ${tabs.map(b => `
             <button type="button" class="age-gate__card" role="tab"

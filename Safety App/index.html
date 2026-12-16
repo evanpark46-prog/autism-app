@@ -90,7 +90,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" class="hq">
     <section class="hero">
       <div class="page-flyhero" id="hero-flyhero" aria-hidden="true">
         <svg viewBox="0 0 160 90" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
@@ -123,49 +123,60 @@
           </g>
         </svg>
       </div>
+      <p class="hq-kicker"><span data-i18n="hq_kicker">Hero HQ</span></p>
       <h1 data-i18n="home_title">A calm place to practice staying safe</h1>
       <p data-i18n="home_lead">Pick a topic below.</p>
     </section>
 
-    <div data-today-plan></div>
+    <!-- Hero HQ: today's mission on the left, "you" (profile, feelings, a hero's note) on the right -->
+    <section class="hq-board" aria-labelledby="hq-board-title">
+      <h2 class="hq-caption" id="hq-board-title"><span aria-hidden="true">📡</span> <span data-i18n="hq_board_caption">Mission control</span></h2>
+      <div class="hq-board__grid">
+        <div class="hq-board__main" data-today-plan></div>
+        <aside class="hq-board__side" aria-label="Me">
+          <div data-hq-profile></div>
+          <div data-emotion-checkin></div>
+          <div class="hero-tip" data-hero-tip hidden></div>
+        </aside>
+      </div>
+    </section>
 
-    <div data-emotion-checkin></div>
+    <!-- Hero gear: every other way to practice, one tap each -->
+    <section class="hq-gear" aria-labelledby="hq-gear-title">
+      <h2 class="hq-caption hq-caption--b" id="hq-gear-title"><span aria-hidden="true">🧰</span> <span data-i18n="hq_gear_caption">Hero gear</span></h2>
+      <ul class="hq-gear__grid">
+        <li><a class="gear-tile" style="--tile:var(--blue); --tile-tint:var(--blue-tint)" href="review.html"><span class="gear-tile__icon" aria-hidden="true">⭐</span><span class="gear-tile__name" data-i18n="hq_gear_review">Quick review</span><span class="gear-tile__desc" data-i18n="hq_gear_review_d">10 questions, mixed</span></a></li>
+        <li><a class="gear-tile" style="--tile:var(--purple); --tile-tint:var(--purple-tint)" href="games.html"><span class="gear-tile__icon" aria-hidden="true">🎮</span><span class="gear-tile__name" data-i18n="hq_gear_games">Games</span><span class="gear-tile__desc" data-i18n="hq_gear_games_d">Play and practice</span></a></li>
+        <li><a class="gear-tile" style="--tile:var(--green); --tile-tint:var(--green-tint)" href="storybook.html"><span class="gear-tile__icon" aria-hidden="true">📖</span><span class="gear-tile__name" data-i18n="hq_gear_stories">Hero Stories</span><span class="gear-tile__desc" data-i18n="hq_gear_stories_d">Picture books</span></a></li>
+        <li><a class="gear-tile" style="--tile:var(--rose); --tile-tint:var(--rose-tint)" href="movie.html"><span class="gear-tile__icon" aria-hidden="true">🎬</span><span class="gear-tile__name" data-i18n="hq_gear_movies">Hero Movies</span><span class="gear-tile__desc" data-i18n="hq_gear_movies_d">Watch and choose</span></a></li>
+        <li><a class="gear-tile" style="--tile:var(--amber); --tile-tint:var(--amber-tint)" href="songs.html"><span class="gear-tile__icon" aria-hidden="true">🎵</span><span class="gear-tile__name" data-i18n="hq_gear_songs">Hero Jukebox</span><span class="gear-tile__desc" data-i18n="hq_gear_songs_d">Sing the rules</span></a></li>
+        <li><a class="gear-tile" style="--tile:var(--blue-dark); --tile-tint:var(--blue-tint)" href="words.html"><span class="gear-tile__icon" aria-hidden="true">🔤</span><span class="gear-tile__name" data-i18n="hq_gear_words">Word Builder</span><span class="gear-tile__desc" data-i18n="hq_gear_words_d">Safety words</span></a></li>
+      </ul>
+    </section>
 
-    <div class="hero-tip" data-hero-tip hidden></div>
-
-    <section>
-      <h2 class="visually-hidden" data-i18n="home_topics_heading">Choose a topic</h2>
+    <!-- Missions: pick who is learning, then every lesson as a path / cards / heroes -->
+    <section class="hq-missions" id="lessons" aria-labelledby="hq-missions-title">
+      <h2 class="hq-caption hq-caption--c" id="hq-missions-title"><span aria-hidden="true">🗺️</span> <span data-i18n="hq_missions_caption">Your missions</span></h2>
       <div data-age-gate></div>
-      <section class="practice-path mt-lg" data-practice-path hidden aria-labelledby="practice-path-heading">
-        <h2 id="practice-path-heading" data-i18n="practice_path_title">Build a practice path</h2>
-        <p class="practice-path__lead" data-i18n="practice_path_lead">Choose a goal and get a short sequence of lessons, shaped by your progress.</p>
-        <div data-practice-path-content></div>
-      </section>
       <div class="grid grid-topics" id="home-map" data-topic-grid></div>
+      <details class="hq-own-path">
+        <summary><span aria-hidden="true">🧭</span> <span data-i18n="hq_own_path">Build my own practice path</span></summary>
+        <section class="practice-path" data-practice-path hidden aria-labelledby="practice-path-heading">
+          <h2 id="practice-path-heading" class="visually-hidden" data-i18n="practice_path_title">Build a practice path</h2>
+          <p class="practice-path__lead" data-i18n="practice_path_lead">Choose a goal and get a short sequence of lessons, shaped by your progress.</p>
+          <div data-practice-path-content></div>
+        </section>
+      </details>
     </section>
 
-    <section class="hero-wall mt-lg" data-hero-wall-section hidden>
-      <h2 data-i18n="home_heroes_heading">Meet your superheroes</h2>
-      <p class="hero-wall__lead" data-i18n="home_heroes_lead">Every topic has its own hero. Tap one to start their lesson.</p>
-      <div class="hero-wall__grid" data-hero-wall></div>
-    </section>
-
-    <section class="card home-review-cta center mt-lg">
-      <h2 data-i18n="home_review_cta_title">Ready to test what you remember?</h2>
-      <p data-i18n="home_review_cta_lead">Try the cumulative review — one question from every topic, shuffled and mixed together.</p>
-      <a href="review.html" class="btn btn-primary btn-lg" data-i18n="home_review_cta_btn">Take the Cumulative Review →</a>
-    </section>
-
-    <section class="card home-review-cta center mt-lg">
-      <h2 data-i18n="home_games_cta_title">Want to practice with a game instead?</h2>
-      <p data-i18n="home_games_cta_lead">A curated list of free games from trusted organizations that reinforce safety skills in a playful way.</p>
-      <a href="games.html" class="btn btn-primary btn-lg" data-i18n="home_games_cta_btn">Browse the Safety Games →</a>
-    </section>
-
-    <p class="center mt-lg">
-      <span data-i18n="home_for_families">Looking for the parent &amp; educator resources?</span>
-      &nbsp;<a href="parents.html" data-i18n="home_for_families_link">Go to Parents &amp; Educators →</a>
-    </p>
+    <a class="hq-grownups" href="parents.html">
+      <span class="hq-grownups__icon" aria-hidden="true">👪</span>
+      <span class="hq-grownups__text">
+        <strong data-i18n="hq_grownups_title">For parents and educators</strong>
+        <span data-i18n="hq_grownups_text">Guides, worksheets, progress, and how to use the app at home or school.</span>
+      </span>
+      <span class="hq-grownups__go" aria-hidden="true">→</span>
+    </a>
   </main>
 
   <footer class="site-footer">

@@ -297,13 +297,14 @@ function applyRainbowHeadings(){
 function renderHomeGreeting(){
   const hero = document.querySelector('body[data-page="home"] .hero');
   if (!hero) return;
-  let card = hero.querySelector('[data-profile-greeting]');
+  const slot = document.querySelector('[data-hq-profile]');   // Hero HQ: the greeting sits in the "me" column
+  let card = document.querySelector('[data-profile-greeting]');
   if (!card){
     card = document.createElement('div');
     card.className = 'profile-greeting';
     card.setAttribute('data-profile-greeting', '');
-    const h1 = hero.querySelector('h1');
-    hero.insertBefore(card, h1 || hero.firstChild);
+    if (slot) slot.appendChild(card);
+    else { const h1 = hero.querySelector('h1'); hero.insertBefore(card, h1 || hero.firstChild); }
   }
   const p = getProfile();
   const name = learnerName();

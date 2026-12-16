@@ -28,7 +28,7 @@ server.listen(0, async () => {
     await page.$eval('[data-age-gate-pick="kids"], [data-age-gate-pick]', b => b.click()); await page.waitForTimeout(600);
     const first = await page.evaluate(() => planOrder(planCurrentBand())[0]);
     check(first === 'selfregulation-safety', 'path starts with Finding My Calm → ' + first);
-    const map = await page.evaluate(() => ({ titles: [...document.querySelectorAll('.map-world__title')].map(x => x.textContent.trim()), flag: document.querySelector('.map-stop.is-next .map-stop__title') && document.querySelector('.map-stop.is-next .map-stop__title').textContent }));
+    const map = await page.evaluate(() => ({ titles: [...document.querySelectorAll('.mission-step__title')].map(x => x.textContent.trim()), flag: document.querySelector('.mission.is-next .mission__title') && document.querySelector('.mission.is-next .mission__title').textContent }));
     check(map.titles.length >= 4 && /1/.test(map.titles[0]), 'map grouped in steps → ' + map.titles.join(' | '));
     check(!!map.flag, 'map flag on next lesson → ' + map.flag);
     await page.screenshot({ path: `${out}/${dev}-1-start.png`, fullPage: false });
