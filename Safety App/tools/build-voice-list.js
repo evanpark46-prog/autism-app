@@ -189,6 +189,17 @@ for (const file of ['js/villains.js', 'js/heroes.js', 'js/animal-heroes.js', 'js
   }
 }
 
+// 0: the guided tour's hero lines (js/tour.js), heard on a first visit
+{
+  const tg = loadGlobals('js/tour.js');
+  for (const lang of LANGS){
+    const out = [tg.TOUR_UI[lang].choose, tg.TOUR_UI[lang].welcome];
+    Object.values(tg.TOUR_STEPS).flat().concat(tg.TOUR_COMMON_END)
+      .forEach(st => ['kid', 'adult'].forEach(m => { if (st[m] && st[m][lang]) out.push(st[m][lang]); }));
+    out.forEach(s => add(lang, s, 0));
+  }
+}
+
 // 6: interface text
 const i18n = loadGlobals('js/i18n.js');
 for (const lang of LANGS){

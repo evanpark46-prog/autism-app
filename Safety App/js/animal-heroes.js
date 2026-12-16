@@ -212,11 +212,58 @@ function ahEyeSvg(cx, cy, lid, iris, r){
     + `</g>`;
 }
 
+// Cute style: no eye masks or brows; big glossy dark eyes with sparkles,
+// a small smile and rosy cheeks. Set false for the older masked look.
+const AH_CUTE = true;
+function ahIsDark(hex){
+  const m = /^#([0-9a-f]{6})$/i.exec(hex || '');
+  if (!m) return false;
+  const n = parseInt(m[1], 16);
+  return (0.299 * (n >> 16 & 255) + 0.587 * (n >> 8 & 255) + 0.114 * (n & 255)) < 110;
+}
+function ahLidColor(a){
+  if (a.mask === 'natural') return a.markColor;
+  if (a.animal === 'owl' || a.animal === 'monkey' || a.animal === 'hedgehog' || a.animal === 'penguin') return a.face;
+  return a.fur;
+}
+function ahCuteEye(cx, cy, iris, lid, r){
+  r = r || 1;
+  const rx = 5.5 * r, ry = 6.5 * r;
+  const ring = ahIsDark(lid) ? `<ellipse cx="${cx}" cy="${cy}" rx="${rx + 1.6 * r}" ry="${ry + 1.6 * r}" fill="#fff"/>` : '';
+  return `<g class="ah-eye">` + ring
+    + `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#241a14"/>`
+    + `<ellipse cx="${cx}" cy="${cy + 2.7 * r}" rx="${3.5 * r}" ry="${2.3 * r}" fill="${iris || '#6b4a2a'}" opacity=".9"/>`
+    + `<g class="ah-look">`
+    + `<ellipse cx="${cx - 1.5 * r}" cy="${cy - 2.3 * r}" rx="${2.4 * r}" ry="${2.7 * r}" fill="#fff"/>`
+    + `<circle cx="${cx + 2.1 * r}" cy="${cy + 1.4 * r}" r="${1.05 * r}" fill="#fff" opacity=".95"/>`
+    + `</g>`
+    + `<g class="ah-lid"><ellipse cx="${cx}" cy="${cy}" rx="${rx + 0.8 * r}" ry="${ry + 0.8 * r}" fill="${lid}"/>`
+    + `<path d="M${cx - rx * 0.8} ${cy + ry * 0.2} Q${cx} ${cy + ry * 0.75} ${cx + rx * 0.8} ${cy + ry * 0.2}" stroke="${INK}" stroke-width="${1.6 * r}" fill="none" stroke-linecap="round"/></g>`
+    + `</g>`;
+}
+function ahCuteEyesSvg(a){
+  const iris = a.iris;
+  if (a.animal === 'frog'){
+    return `<path d="M22.5 25 C23.5 15.5 46.5 15.5 47.5 25 C46.5 33 23.5 33 22.5 25 Z M52.5 25 C53.5 15.5 76.5 15.5 77.5 25 C76.5 33 53.5 33 52.5 25 Z" fill="${a.fur}" ${ahSt(2)}/>`
+      + ahCuteEye(35, 24.5, iris, a.fur, 0.95) + ahCuteEye(65, 24.5, iris, a.fur, 0.95);
+  }
+  let patch = '';
+  if (a.mask === 'natural'){
+    const m = a.markColor;
+    if (a.animal === 'raccoon') patch = `<path d="M17.5 34 C24 27.5 41 28 50 35 C59 28 76 27.5 82.5 34 C80 42 72 48 62 47.5 C56 47 53 44.5 50 41.5 C47 44.5 44 47 38 47.5 C28 48 20 42 17.5 34 Z" fill="${m}" ${ahSt(1.6)}/>`;
+    else if (a.animal === 'sloth') patch = ahSym(`<path d="M47 33.5 C45 28.5 36 28 31.5 31.5 C27 35 25 41.5 23.5 47 C22.6 50.5 25 52 28 50.5 C34 47.5 40.5 46 44.5 42.5 C47 40 47.8 36.5 47 33.5 Z" fill="${m}"/>`);
+    else patch = ahSym(`<ellipse cx="38.5" cy="39.5" rx="10" ry="11.4" transform="rotate(28 38.5 39.5)" fill="${m}"/>`);
+  }
+  const lid = ahLidColor(a), owl = a.animal === 'owl', r = owl ? 1.32 : 1.1, dx = owl ? 13 : 11.6;
+  return patch + ahCuteEye(50 - dx, owl ? 39 : 39.5, iris, lid, r) + ahCuteEye(50 + dx, owl ? 39 : 39.5, iris, lid, r);
+}
+
 // Hero mask (theme color, flared tips), goggles, visor or a natural mask,
 // with the eyes and brows. Brows tilt in a touch (determined) but stay soft
 // and high (friendly) -- never an angry V.
 function ahMaskSvg(a, accent){
   const EY = 37.5, iris = a.iris;
+  if (AH_CUTE) return ahCuteEyesSvg(a);
   if (a.animal === 'frog'){
     return `<path d="M22.5 25 C23.5 15.5 46.5 15.5 47.5 25 C46.5 33 23.5 33 22.5 25 Z M52.5 25 C53.5 15.5 76.5 15.5 77.5 25 C76.5 33 53.5 33 52.5 25 Z" fill="${accent}" ${ahSt(2)}/>`
       + `<path d="M26 21.5 C29 18.5 35 17.8 39 18.8 M56 21.5 C59 18.5 65 17.8 69 18.8" stroke="#fff" stroke-opacity=".5" stroke-width="1.5" fill="none" stroke-linecap="round"/>`
@@ -257,6 +304,7 @@ function ahMaskSvg(a, accent){
 
 // Open, happy grin: dark mouth, pink tongue, a hint of teeth.
 function ahGrin(cx, y, w, h){
+  if (AH_CUTE){ y += h * 0.12; w *= 0.66; h *= 0.66; }
   const l = cx - w, r = cx + w;
   const mouth = `M${l} ${y} Q${cx} ${y + h * 0.3} ${r} ${y} Q${r - w * 0.12} ${y + h} ${cx} ${y + h} Q${l + w * 0.12} ${y + h} ${l} ${y} Z`;
   return `<path d="${mouth}" fill="#5a1a26" ${ahSt(1.6)}/>`
@@ -471,7 +519,7 @@ function ahHeadFrontSvg(a, accent, uid){
   if (ahHas(a, 'pencil')){
     s += `<g transform="translate(100 0) scale(-1 1) rotate(-34 76 22)"><rect x="70" y="19.6" width="14" height="5" fill="#ff9a3c" ${ahSt(1.4)}/><path d="M72.6 19.8 L72.6 24.4 M77 19.8 L77 24.4" stroke="#d9701c" stroke-width="1"/><path d="M70 19.6 L65.6 22.1 L70 24.6 Z" fill="#f3d2a6" ${ahSt(1.2)}/><path d="M65.6 22.1 L67.2 21.2 L67.2 23 Z" fill="${INK}"/><rect x="84" y="19.6" width="3.6" height="5" rx="1.2" fill="#ff8fb1" ${ahSt(1.2)}/></g>`;
   }
-  if (ahHas(a, 'aviators')){
+  if (ahHas(a, 'aviators') && !AH_CUTE){
     s += `<path d="M22 24.5 C30 19.5 70 19.5 78 24.5" stroke="${INK}" stroke-width="4.6" fill="none" stroke-linecap="round"/><path d="M22 24.5 C30 19.5 70 19.5 78 24.5" stroke="#7a5230" stroke-width="2.2" fill="none" stroke-linecap="round"/>`
       + ahSym(`<circle cx="40" cy="19.5" r="6.6" fill="#ffd27a" stroke="#c7ced8" stroke-width="2.6"/><circle cx="40" cy="19.5" r="8" fill="none" stroke="${INK}" stroke-width="1.4"/><circle cx="40" cy="19.5" r="5.2" fill="none" stroke="${INK}" stroke-width="1"/><path d="M36.6 17.6 C37.4 16 38.8 15.2 40.4 15" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/>`)
       + `<path d="M47.6 19.5 L52.4 19.5" stroke="#c7ced8" stroke-width="2.4"/>`;
@@ -506,8 +554,8 @@ function ahHeadFrontSvg(a, accent, uid){
 function ahCheeksSvg(a){
   if (AH_BIRDS[a.animal] && a.animal !== 'owl') return '';
   if (a.animal === 'frog') return `<ellipse cx="25.5" cy="50" rx="4.6" ry="2.8" fill="#ff7f9a" opacity=".5"/><ellipse cx="74.5" cy="50" rx="4.6" ry="2.8" fill="#ff7f9a" opacity=".5"/>`;
-  const y = a.animal === 'owl' ? 50 : 52;
-  return `<ellipse cx="29" cy="${y}" rx="5" ry="3" fill="#ff7f9a" opacity=".5"/><ellipse cx="71" cy="${y}" rx="5" ry="3" fill="#ff7f9a" opacity=".5"/>`;
+  const y = AH_CUTE ? 49.5 : a.animal === 'owl' ? 50 : 52, rx = AH_CUTE ? 5.8 : 5, ry = AH_CUTE ? 3.4 : 3, op = AH_CUTE ? 0.62 : 0.5, x = AH_CUTE ? 28 : 29;
+  return `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#ff7f9a" opacity="${op}"/><ellipse cx="${100 - x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#ff7f9a" opacity="${op}"/>`;
 }
 
 // The whole head: back gear, ears, fur (one outline), cel shade, rim light,
@@ -707,7 +755,7 @@ function flyingHeroSvg(topicId, theme){
     + `<rect x="102.6" y="57.5" width="12.8" height="13" rx="2.6" fill="url(#${u}g)" ${ahSt(1.8)}/><rect x="105.8" y="60.6" width="6.4" height="6.8" rx="1.2" fill="${accent}" stroke="${AH_GOLD_DARK}" stroke-width="1"/>`
     + ahBadgeSvg(143, 63, 11, accent, emblem, u)
     // head
-    + (typeof kidHeroSvg === 'function' && typeof KID_HEROES !== 'undefined' && KID_HEROES[topicId]
+    + (typeof useKidHeroes === 'function' && useKidHeroes() && typeof kidHeroSvg === 'function' && typeof KID_HEROES !== 'undefined' && KID_HEROES[topicId]
       ? kidHeroSvg(topicId, theme, '', { headOnly: true }).replace(' width="100%" height="100%"', ' x="150" y="1" width="66" height="70"')
       : animalHeroSvg(topicId, theme, '', { headOnly: true }).replace(' width="100%" height="100%"', ' x="148" y="-2" width="72" height="70"'))
     // front arm under the chin, glove fist forward

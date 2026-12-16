@@ -80,12 +80,18 @@ function heroEmblemInner(emblemKey){
   return HERO_EMBLEMS[emblemKey] || HERO_EMBLEMS.star;
 }
 
+// Which hero look the portraits use: the cute animal heroes (default) or
+// the kid superheroes. localStorage 'safetylib_hero_style' = 'kids' switches.
+function useKidHeroes(){
+  try { return localStorage.getItem('safetylib_hero_style') === 'kids'; } catch (e) { return false; }
+}
+
 function heroBadgeHtml(topicId, lang, theme, size){
   const hero = heroFor(topicId);
   if (!hero) return '';
   const data = hero[lang] || hero.en;
   const px = size || 64;
-  if (typeof kidHeroSvg === 'function' && KID_HEROES[topicId]){
+  if (useKidHeroes() && typeof kidHeroSvg === 'function' && KID_HEROES[topicId]){
     return `<div class="hero-badge hero-badge--animal hero-badge--kid" data-theme="${theme}" style="width:${px}px;height:${px}px" title="${escapeHtml(data.name)}">
       ${kidHeroSvg(topicId, theme, heroEmblemInner(hero.emblem), { backdrop: true })}
     </div>`;
@@ -130,6 +136,6 @@ function heroPortraitHtml(topicId, lang, theme, size){
   const data = hero[lang] || hero.en;
   const px = size || 88;
   return `<div class="hero-portrait" data-theme="${theme}" style="width:${px}px;height:${px}px" title="${escapeHtml(data.name)}">
-    ${typeof kidHeroSvg === 'function' && KID_HEROES[topicId] ? kidHeroSvg(topicId, theme, heroEmblemInner(hero.emblem), { backdrop: true }) : typeof animalHeroSvg === 'function' && ANIMAL_HEROES[topicId] ? animalHeroSvg(topicId, theme, heroEmblemInner(hero.emblem), { backdrop: true }) : heroPortraitSvg(hero.emblem, theme)}
+    ${useKidHeroes() && typeof kidHeroSvg === 'function' && KID_HEROES[topicId] ? kidHeroSvg(topicId, theme, heroEmblemInner(hero.emblem), { backdrop: true }) : typeof animalHeroSvg === 'function' && ANIMAL_HEROES[topicId] ? animalHeroSvg(topicId, theme, heroEmblemInner(hero.emblem), { backdrop: true }) : heroPortraitSvg(hero.emblem, theme)}
   </div>`;
 }

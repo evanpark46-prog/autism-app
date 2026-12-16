@@ -124,6 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typeof initCalmModeToggle === 'function') initCalmModeToggle();
   if (typeof initSymbolModeToggle === 'function') initSymbolModeToggle();
   if (typeof initCalmSpace === 'function') initCalmSpace();
+  if (typeof initTour === 'function') initTour();
 
   const page = document.body.dataset.page;
   if (page === 'home') initHomePage();

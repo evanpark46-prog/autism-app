@@ -41,8 +41,10 @@
         <a href="storybook.html" data-i18n="nav_stories">Hero Stories</a>
         <a href="words.html" data-i18n="nav_words">Word Builder</a>
         <a href="games.html" data-i18n="nav_games">Games</a>
-        <a href="parents.html" aria-current="page" data-i18n="nav_parents">Parents &amp; Educators</a>
-        <a href="about.html" data-i18n="nav_about">About</a>
+        <span class="site-nav__grownups" data-nav-grownups>
+          <a href="parents.html" aria-current="page" data-i18n="nav_parents">Parents &amp; Educators</a>
+          <a href="about.html" data-i18n="nav_about">About</a>
+        </span>
       </nav>
       <div class="display-settings">
         <button type="button" class="display-settings__btn" data-display-toggle aria-expanded="false" aria-haspopup="true" aria-controls="display-panel">
@@ -97,12 +99,12 @@
       </p>
     </section>
 
-    <section class="section">
+    <section class="section" id="about">
       <h2 data-i18n="parents_about_heading">About Safety Superheroes</h2>
       <p data-i18n="parents_about_body"></p>
     </section>
 
-    <section class="section">
+    <section class="section" id="how-to-use">
       <h2 data-i18n="parents_how_heading">How to use it with a learner</h2>
       <p data-i18n="parents_how_body"></p>
     </section>
@@ -120,7 +122,7 @@
       <p class="note-box mt-lg" data-i18n="parents_access_closing"></p>
     </section>
 
-    <section class="section">
+    <section class="section" id="resources">
       <h2 data-i18n="parents_resources_heading">Resources &amp; further reading</h2>
       <p data-i18n="parents_resources_lead"></p>
 
@@ -175,7 +177,7 @@
       <p class="note-box mt-lg" data-i18n="parents_resources_note"></p>
     </section>
 
-    <section class="section">
+    <section class="section" id="curriculum">
       <h2 data-i18n="parents_curriculum_heading">Tentative curriculum &amp; teaching activities</h2>
       <p data-i18n="parents_curriculum_lead"></p>
       <table class="curriculum-table">
@@ -199,19 +201,19 @@
       </table>
     </section>
 
-    <section class="section">
+    <section class="section" id="feedback">
       <h2 data-i18n="parents_feedback_heading">Have feedback?</h2>
       <p data-i18n="parents_feedback_body"></p>
       <p class="note-box" data-i18n="parents_feedback_note"></p>
     </section>
 
-    <section class="section">
+    <section class="section" id="worksheets">
       <h2 data-i18n="parents_worksheets_heading">Printable worksheets</h2>
       <p data-i18n="parents_worksheets_body"></p>
       <p><a href="worksheet.html" class="btn btn-secondary" data-i18n="parents_worksheets_link">Browse printable worksheets →</a></p>
     </section>
 
-    <section class="section">
+    <section class="section" id="insights">
       <h2 data-i18n="parents_analytics_heading">Usage insights (this device only)</h2>
       <p data-i18n="parents_analytics_body"></p>
       <p><a href="analytics.html" class="btn btn-secondary" data-i18n="parents_analytics_link">Open usage insights →</a></p>
@@ -253,6 +255,7 @@
   <script src="js/animal-heroes.js"></script>
   <script src="js/kid-heroes.js"></script>
   <script src="js/hero-transition.js"></script>
+  <script src="js/tour.js"></script>
   <script src="js/boot.js"></script>
 </body>
 </html>

@@ -3604,3 +3604,183 @@ section[id]{scroll-margin-top:120px;}
   background:#fff6dd; color:var(--ink); font-weight:700; text-decoration:none; box-shadow:3px 3px 0 var(--ink);}
 .topic-song-link:hover{transform:translateY(-1px);}
 .topic-song-link:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink);}
+
+/* ==========================================================================
+   Organized header + guided tour (js/tour.js)
+   ========================================================================== */
+/* Menu: picture + word on every link; learner pages first, grown-up pages
+   grouped at the end behind a divider. Desktop: controls on row 1, menu on
+   row 2. */
+.site-nav a::before{display:inline-block; margin-right:6px; font-size:1.05em;}
+.site-nav a[href="index.html"]::before{content:"🏠";}
+.site-nav a[href="review.html"]::before{content:"⭐";}
+.site-nav a[href="storybook.html"]::before{content:"📖";}
+.site-nav a[href="words.html"]::before{content:"🔤";}
+.site-nav a[href="games.html"]::before{content:"🎮";}
+.site-nav a[href="parents.html"]::before{content:"👪";}
+.site-nav a[href="about.html"]::before{content:"ℹ️";}
+.site-nav__grownups{display:flex; gap:6px; align-items:center;}
+@media (min-width:641px){
+  .site-header__bar{flex-wrap:wrap; row-gap:4px; padding-bottom:10px;}
+  .brand{margin-right:auto;}
+  .site-nav{order:99; flex-basis:100%; margin-left:0; flex-wrap:nowrap; gap:4px;}
+  .site-nav__grownups{margin-left:auto; padding-left:12px; border-left:2px solid var(--border);}
+  .site-nav__grownups a{font-size:.9rem;}
+}
+@media (min-width:641px) and (max-width:900px){
+  .site-nav{flex-wrap:wrap;}
+  .site-nav a{padding:8px 9px;}
+}
+.help-btn{
+  display:inline-flex; align-items:center; gap:6px; min-height:44px;
+  border:2px solid var(--blue); border-radius:10px; padding:8px 12px; cursor:pointer;
+  font:inherit; font-weight:800; font-size:.9rem; color:var(--blue-dark); background:var(--blue-tint);
+}
+.help-btn:hover{background:#fff;}
+.help-btn:focus-visible{outline:none; box-shadow:var(--focus-ring);}
+@media (max-width:640px){
+  /* The header scrolls away on phones so lessons get the whole screen. */
+  .site-header{position:relative;}
+  .site-header__bar{
+    grid-template-columns:auto auto auto auto minmax(0,1fr);
+    grid-template-areas:"brand brand brand brand help" "nav nav nav nav nav" "music profile display lang .";
+  }
+  .brand{grid-area:brand;}
+  .help-btn{grid-area:help; justify-self:end; min-height:40px; padding:6px 10px; font-size:.85rem;}
+  .site-nav{grid-area:nav;}
+  .music-menu-wrap{grid-area:music;}
+  .profile-btn{grid-area:profile;}
+  .display-settings{grid-area:display;}
+  .lang-switch{grid-area:lang;}
+  .site-nav > a{flex-direction:column; gap:1px; min-height:48px;}
+  .site-nav > a::before{display:block; margin:0; font-size:1.2rem;}
+  .site-nav__grownups{grid-column:1 / -1; justify-content:center; gap:4px; border-top:1px dashed var(--border); padding-top:2px;}
+  .site-nav__grownups a{min-height:36px; padding:4px 10px; font-size:.75rem;}
+  .site-nav__grownups a::before{margin-right:4px;}
+}
+
+/* Lesson tabs are numbered steps: 1 Video, 2 Flashcards, 3 Safety Scenario. */
+.mode-tabs{counter-reset:modestep;}
+.mode-tab{counter-increment:modestep; display:inline-flex; align-items:center; gap:7px;}
+.mode-tab::before{
+  content:counter(modestep); display:inline-grid; place-items:center; flex:none;
+  width:1.55em; height:1.55em; border-radius:50%; font-size:.85em; font-weight:900;
+  background:var(--blue-tint); color:var(--blue-dark);
+}
+.mode-tab[aria-selected="true"]::before{background:rgba(255,255,255,.3); color:#fff;}
+@media (max-width:520px){ .mode-tab{padding:10px 11px; font-size:.92rem;} }
+
+/* Tour overlay */
+html.is-touring .calmspace-btn{z-index:150;}
+.tour{position:fixed; inset:0; z-index:400;}
+.tour[hidden]{display:none;}
+.tour__block{position:absolute; inset:0;}
+.tour__block.is-dim{background:rgba(12,28,58,.55);}
+.tour__spot{
+  position:fixed; border-radius:16px; pointer-events:none;
+  box-shadow:0 0 0 4px #ffd23f, 0 0 0 6px #2b2b2b, 0 0 0 200vmax rgba(12,28,58,.55);
+  transition:top .3s ease, left .3s ease, width .3s ease, height .3s ease;
+}
+.tour__spot[hidden]{display:none;}
+.tour.is-calm .tour__spot{transition:none;}
+.tour__card{
+  position:fixed; left:50%; transform:translateX(-50%); z-index:2;
+  width:min(660px, calc(100vw - 24px)); display:flex; gap:12px; align-items:flex-end;
+}
+.tour__card[data-pos="bottom"]{bottom:14px;}
+.tour__card[data-pos="top"]{top:14px;}
+.tour__card[data-pos="center"]{top:50%; transform:translate(-50%,-50%);}
+.tour__hero, .tour-welcome__hero{
+  flex:none; width:96px; height:96px; border-radius:50%; overflow:hidden;
+  border:4px solid #fff; box-shadow:0 6px 18px rgba(0,0,0,.25); background:#fff;
+}
+.tour__bubble, .tour-welcome__bubble{
+  position:relative; flex:1; min-width:0; background:#fff; color:#1d2a3a;
+  border:3px solid #2b2b2b; border-radius:22px; padding:14px 18px 12px;
+  box-shadow:0 12px 32px rgba(0,0,0,.25);
+}
+.tour__bubble::before, .tour-welcome__bubble::before{
+  content:''; position:absolute; left:-12px; bottom:30px; width:18px; height:18px; background:#fff;
+  border-left:3px solid #2b2b2b; border-bottom:3px solid #2b2b2b; transform:rotate(45deg);
+}
+.tour__name, .tour-welcome__name{margin:0 0 4px; font-weight:800; font-size:.85rem; color:#1f5aa6;}
+.tour__text{margin:0 0 12px; font-size:1.2rem; line-height:1.45; font-weight:700;}
+.tour.is-adult .tour__text{font-size:1.02rem; font-weight:600; line-height:1.5;}
+.tour__foot{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;}
+.tour__foot[hidden], .tour__choose[hidden]{display:none;}
+.tour__dots{display:flex; gap:6px; flex-wrap:wrap;}
+.tour__dots span{width:10px; height:10px; border-radius:50%; background:#d5dde8;}
+.tour__dots span.is-done{background:#8fb3e0;}
+.tour__dots span.is-on{background:#1f5aa6; transform:scale(1.25);}
+.tour__btns{display:flex; gap:8px; margin-left:auto;}
+.tour__btns .btn{min-height:48px; padding:10px 16px;}
+.tour__voice{
+  width:48px; height:48px; border-radius:50%; border:2px solid #c9d3e0; background:#f4f7fb;
+  font-size:1.3rem; cursor:pointer;
+}
+.tour__voice[aria-pressed="true"]{border-color:#1f5aa6; background:#e3eefb;}
+.tour__close{
+  position:absolute; top:-14px; right:-6px; width:42px; height:42px; border-radius:50%;
+  border:3px solid #2b2b2b; background:#fff; color:#1d2a3a; font-size:1.05rem; font-weight:900; cursor:pointer;
+}
+.tour button:focus-visible{outline:3px solid #1f5aa6; outline-offset:2px;}
+.tour__choose{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+.tour__pick{
+  display:flex; flex-direction:column; align-items:center; gap:2px; padding:12px 8px; min-height:110px;
+  border:3px solid #c9d3e0; border-radius:18px; background:#f7faff; color:#1d2a3a; cursor:pointer; font:inherit;
+}
+.tour__pick:hover{border-color:#1f5aa6; background:#e3eefb;}
+.tour__pick-ico{font-size:2.2rem; line-height:1.1;}
+.tour__pick strong{font-size:1.15rem;}
+.tour__pick small{font-size:.82rem; color:#4a5a6e;}
+@media (max-width:640px){
+  /* Phone: the hero sits on the bubble's top edge so the words get the full width. */
+  .tour__card{display:block; width:calc(100vw - 16px);}
+  .tour__card[data-pos="bottom"]{bottom:8px;}
+  .tour__card[data-pos="top"]{top:34px;}
+  .tour__card[data-pos="center"]{top:52%;}
+  .tour__hero{position:absolute; left:10px; top:-30px; z-index:1; width:58px; height:58px; border-width:3px;}
+  .tour__bubble{padding:10px 12px 10px; border-radius:18px;}
+  .tour__bubble::before{display:none;}
+  .tour__name{padding-left:62px; min-height:22px;}
+  .tour__text{font-size:1.05rem; margin-bottom:10px;}
+  .tour.is-adult .tour__text{font-size:.95rem;}
+  .tour__foot{gap:8px;}
+  .tour__dots{width:100%; justify-content:center;}
+  .tour__btns{width:100%;}
+  .tour__btns .btn{flex:1; min-height:46px; padding:8px 6px; font-size:.98rem; white-space:nowrap;}
+  .tour__voice{width:46px; height:46px;}
+  .tour__close{top:-12px; right:-4px; width:40px; height:40px;}
+  .tour__pick{min-height:92px;}
+}
+
+/* Home: one-time welcome from the guide */
+.tour-welcome{
+  display:flex; align-items:center; gap:16px; max-width:720px; margin:0 auto 22px; padding:0 4px;
+}
+.tour-welcome__text{margin:0 0 12px; font-size:1.1rem; font-weight:700; line-height:1.45;}
+.tour-welcome__btns{display:flex; flex-wrap:wrap; gap:8px;}
+@media (max-width:640px){
+  .tour-welcome{gap:8px;}
+  .tour-welcome__hero{width:64px; height:64px; border-width:3px;}
+  .tour-welcome__btns .btn{flex:1 1 auto;}
+}
+
+/* Parents page: quick start + jump links */
+.quickstart{border:3px solid var(--blue); }
+.quickstart h2{color:var(--blue-dark);}
+.quickstart__steps{list-style:none; margin:0 0 16px; padding:0; display:grid; gap:10px;}
+.quickstart__steps li{display:flex; gap:12px; align-items:flex-start; font-size:1.02rem; line-height:1.5;}
+.quickstart__n{
+  flex:none; display:inline-grid; place-items:center; width:32px; height:32px; border-radius:50%;
+  background:var(--blue); color:#fff; font-weight:900;
+}
+.jump-links{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:-8px 0 28px;}
+.jump-links__label{font-weight:800; color:var(--ink-soft); margin-right:4px;}
+.jump-links a{
+  display:inline-flex; align-items:center; min-height:40px; padding:6px 14px; border-radius:999px;
+  background:var(--panel); border:2px solid var(--border); color:var(--blue-dark); font-weight:700; text-decoration:none; font-size:.92rem;
+}
+.jump-links a:hover{border-color:var(--blue);}
+main section.section[id]{scroll-margin-top:140px;}
+@media (max-width:640px){ main section.section[id]{scroll-margin-top:12px;} }

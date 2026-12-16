@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/css/styles.css">
+<style>body{background:#fffaf0;padding:12px;font-family:sans-serif} .r{display:flex;gap:14px;margin-bottom:10px;align-items:center} .p{width:200px;height:200px;border-radius:50%;overflow:hidden;border:4px solid #2f7d5b} b{width:60px}</style></head>
+<body><div id="o"></div>
+<script src="/js/topics-index.js"></script><script src="/js/heroes.js"></script><script src="/js/animal-heroes.js"></script>
+<script>
+const ids = (new URLSearchParams(location.search).get('ids') || 'stranger-safety,lost-safety,fire-safety,citizenship-safety,peer-pressure-safety,privacy-safety').split(',');
+const th = id => (TOPICS.find(t => t.id === id) || {}).theme || 'blue';
+const row = (label) => `<div class="r"><b>${label}</b>` + ids.map(id => `<div data-theme="${th(id)}"><div class="p">${animalHeroSvg(id, th(id), heroEmblemInner(HEROES[id].emblem), {backdrop:true})}</div></div>`).join('') + '</div>';
+document.getElementById('o').innerHTML = row(document.title || 'now');
+</script></body></html>
