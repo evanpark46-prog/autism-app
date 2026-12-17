@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Share banner</title>
+<link rel="stylesheet" href="../../css/fonts.css">
+<style>
+  :root { --green:#38876a; --red:#cf6857; --blue:#4b79bd; --amber:#dfa92f; --purple:#8268a9; }   /* lesson theme colors (css/styles.css) */
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; font-family: 'Nunito', sans-serif; color: #1f2d2a;
+    background: radial-gradient(ellipse at 18% 0%, #fff6c8 0, rgba(255,246,200,0) 38%), linear-gradient(#6cc4f2, #bfe6fb 72%, #e8f6fd); position: relative; }
+  .stars span { position: absolute; color: #fff; opacity: .85; font-size: 20px; }
+  .card { position: absolute; left: 56px; top: 64px; width: 600px; }
+  .logo { display: flex; align-items: center; gap: 18px; }
+  .logo svg { width: 104px; height: 104px; filter: drop-shadow(0 6px 0 rgba(31,45,42,.18)); }
+  h1 { margin: 0; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 74px; line-height: .95; letter-spacing: -.5px;
+    background: linear-gradient(90deg, #e2412f, #f08a1c 30%, #e8b510 48%, #2f9a5a 66%, #2f6fd6 84%, #7d55c7); -webkit-background-clip: text; background-clip: text; color: transparent;
+    -webkit-text-stroke: 2px rgba(31,45,42,.25); }
+  .lead { margin: 30px 0 0; font-size: 34px; font-weight: 800; line-height: 1.2; color: #1f2d2a; }
+  .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .chips span { background: #fffdf6; border: 3px solid #1f2d2a; border-radius: 999px; padding: 8px 18px; font-weight: 800; font-size: 22px; box-shadow: 0 4px 0 rgba(31,45,42,.2); }
+  .heroes { position: absolute; right: 26px; top: 40px; width: 500px; height: 520px; }
+  .heroes .h { position: absolute; border-radius: 50%; overflow: hidden; border: 5px solid #fffdf6; box-shadow: 0 8px 0 rgba(31,45,42,.18); background: #fff; }
+  .heroes .h svg { width: 100%; height: 100%; display: block; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 18px; display: flex; }
+  .bar i { flex: 1; } .bar i:nth-child(1){background:#e2412f}.bar i:nth-child(2){background:#f08a1c}.bar i:nth-child(3){background:#f2c21b}.bar i:nth-child(4){background:#2f9a5a}.bar i:nth-child(5){background:#2f6fd6}.bar i:nth-child(6){background:#7d55c7}
+  .free { position: absolute; left: 56px; bottom: 44px; font-size: 22px; font-weight: 800; color: #1f4f6a; }
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<div class="card">
+  <div class="logo">
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 3 58 12v17c0 18-11 29-26 32C17 58 6 47 6 29V12Z" fill="#c8460a" stroke="#2b2b2b" stroke-width="3.5" stroke-linejoin="round"/><path d="M32 9 52 16v13c0 14-8 23-20 26C20 52 12 43 12 29V16Z" fill="#ffd23f"/><text x="32" y="42" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="30" fill="#c8460a">S</text></svg>
+    <h1>Safety<br>Superheroes</h1>
+  </div>
+  <p class="lead">Calm, free safety lessons for autistic learners</p>
+  <div class="chips"><span>31 lessons</span><span>English &amp; Español</span><span>Stories · Songs · Movies</span><span>Games &amp; flashcards</span></div>
+</div>
+<div class="heroes" id="heroes"></div>
+<p class="free">No sign-up · No ads · Works on any device</p>
+<div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<script src="../../js/i18n.js"></script>
+<script src="../../js/topics-index.js"></script>
+<script src="../../js/heroes.js"></script>
+<script src="../../js/animal-heroes.js"></script>
+<script>
+  const S = document.getElementById('stars');
+  [[700,30],[1120,24],[640,560],[980,600],[40,22],[560,40],[1170,330],[690,300]].forEach(([x, y], i) => { const s = document.createElement('span'); s.textContent = i % 3 ? '✦' : '★'; s.style.left = x + 'px'; s.style.top = y + 'px'; S.appendChild(s); });
+  // five lesson heroes, big to small, overlapping like a team photo
+  const PICK = [['stranger-safety', 250, 150, 30], ['fire-safety', 190, 18, 250], ['street-safety', 190, 300, 290], ['water-safety', 150, 20, 60], ['lost-safety', 150, 340, 40]];
+  const box = document.getElementById('heroes');
+  for (const [id, size, x, y] of PICK.slice().reverse()) {
+    const meta = (typeof TOPICS !== 'undefined' ? TOPICS : []).find(m => m.id === id) || { theme: 'blue' };
+    const hero = heroFor(id);
+    const d = document.createElement('div'); d.className = 'h';
+    Object.assign(d.style, { width: size + 'px', height: size + 'px', left: x + 'px', top: y + 'px' });
+    d.innerHTML = animalHeroSvg(id, meta.theme, heroEmblemInner(hero.emblem), { backdrop: true });
+    box.appendChild(d);
+  }
+  document.fonts.ready.then(() => { document.body.dataset.ready = '1'; });
+</script>
+</body>
+</html>
