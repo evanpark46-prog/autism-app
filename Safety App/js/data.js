@@ -59,7 +59,7 @@ const TOPICS = [
   { id: 'selfregulation-safety',  theme: 'amber',  image: 'img/generated/selfadvocacy-safety.webp', ageBands: ['toddler', 'youth'] },
 
   { id: 'firstaid-safety',        theme: 'red',    image: 'img/generated/emergency-safety.webp', ageBands: ['youth', 'teen'] },
-  { id: 'seizure-safety',         theme: 'red',    image: 'img/generated/medical-safety.webp', ageBands: ['youth', 'teen'] },
+  { id: 'seizure-safety',         theme: 'red',    image: 'img/generated/seizure-safety.webp', ageBands: ['youth', 'teen'] },
   { id: 'money-safety',           theme: 'amber',  image: 'img/generated/peer-pressure-safety.webp', ageBands: ['youth', 'teen'] },
   { id: 'dating-safety',          theme: 'purple', image: 'img/generated/body-boundaries-safety.webp', ageBands: ['teen'] },
 ];

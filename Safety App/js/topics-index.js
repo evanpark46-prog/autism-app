@@ -263,7 +263,7 @@ const TOPICS = [
   {
     "id": "seizure-safety",
     "theme": "red",
-    "image": "img/generated/medical-safety.webp",
+    "image": "img/generated/seizure-safety.webp",
     "ageBands": [
       "youth",
       "teen"
