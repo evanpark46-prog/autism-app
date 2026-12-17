@@ -125,7 +125,7 @@ function renderStandards(root){
         <div class="std-stat"><b>${STD_EBP.length}</b><span>${stdEsc(stdT('s_ebp'))}</span></div>
       </div>
       <section class="std-sec"><h2>🧠 ${stdEsc(stdT('how'))}</h2><p>${stdEsc(stdT('how_lead'))}</p>
-        <div class="std-table-wrap"><table class="std-table"><thead><tr><th scope="col">${stdEsc(stdT('th_practice'))}</th><th scope="col">${stdEsc(stdT('th_where'))}</th></tr></thead>
+        <div class="std-table-wrap" tabindex="0" role="region" aria-label="${stdEsc(stdT('th_practice'))}"><table class="std-table"><thead><tr><th scope="col">${stdEsc(stdT('th_practice'))}</th><th scope="col">${stdEsc(stdT('th_where'))}</th></tr></thead>
         <tbody>${STD_EBP.map(r => `<tr><th scope="row">${stdEsc(es ? r[1] : r[0])}</th><td>${stdEsc(stdTitles(es ? r[3] : r[2], lang))}</td></tr>`).join('')}</tbody></table></div></section>
       <div class="std-two">
         <section class="std-sec"><h2>📏 ${stdEsc(stdT('rules'))}</h2><ul class="std-rules">${STD_RULES.map(r => `<li><strong>${stdEsc(es ? r[1] : r[0])}:</strong> ${stdEsc(r[2])}</li>`).join('')}</ul></section>
