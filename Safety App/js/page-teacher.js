@@ -129,6 +129,7 @@ function renderTeacherOverview(root){
       <section class="tg-box tg-box--plain"><h2>🔒 ${tgT('privacy')}</h2><p>${tgT('privacy_body')}</p></section>
       <p class="tg-url">${tgT('open')} <strong>${escapeHtml(tgAppUrl())}</strong></p>
     </article>
+    <div class="no-print-guide" data-classwork></div>
     <section class="tg-plans no-print">
       <h2>${tgT('plans')}</h2>
       <p>${tgT('plans_lead')}</p>
@@ -140,6 +141,8 @@ function renderTeacherOverview(root){
         }).join('')}</div>`).join('')}
     </section>`;
   root.querySelector('[data-tg-print]').addEventListener('click', () => window.print());
+  if (typeof cwMountTeacher === 'function') cwMountTeacher(root.querySelector('[data-classwork]'));
+  if (new URLSearchParams(location.search).get('report')){ const r = root.querySelector('[data-cw-incoming]'); if (r) r.scrollIntoView(); }
 }
 
 function renderTeacherLesson(root, id){
