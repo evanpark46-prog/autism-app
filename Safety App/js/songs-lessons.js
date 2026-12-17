@@ -175,9 +175,9 @@
     });
   })();
 
-  // ---- bullying-safety.js (no audio yet)
+  // ---- bullying-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Skip to My Lou" (traditional American play-party song, 1840s). In G major
     // (F#4 to D5). One tune line per sung phrase:
     // Lou, Lou, / skip to my Lou, / Lou, Lou, / skip to my Lou,
@@ -955,9 +955,9 @@
     });
   })();
 
-  // ---- privacy-safety.js (no audio yet)
+  // ---- privacy-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "Here We Go Round the Mulberry Bush" (traditional; printed in the 1800s).
     // In F major (C4 to C5). The 6/8 lilt is written on the band's straight
     // beat: three eighths -> 0.5 + 0.25 + 0.25, quarter + eighth -> 0.75 + 0.25.
@@ -1022,9 +1022,9 @@
     });
   })();
 
-  // ---- rainyweather-safety.js (no audio yet)
+  // ---- rainyweather-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // Tune: "Row, Row, Row Your Boat" (defined in tools/songs/lessons/street-safety.js).
     addSong({
       id: 'rainyweather-safety',
@@ -1061,9 +1061,9 @@
     });
   })();
 
-  // ---- reporting-safety.js (no audio yet)
+  // ---- reporting-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // Tune: "London Bridge Is Falling Down" (defined in tools/songs/lessons/emergency-safety.js).
     addSong({
       id: 'reporting-safety',
@@ -1199,9 +1199,9 @@
     });
   })();
 
-  // ---- secrets-safety.js (no audio yet)
+  // ---- secrets-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // Tune: "Frère Jacques" (defined in js/song-tunes.js).
     addSong({
       id: 'secrets-safety',
@@ -1281,9 +1281,9 @@
     });
   })();
 
-  // ---- selfadvocacy-safety.js (no audio yet)
+  // ---- selfadvocacy-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // Tune: "Twinkle, Twinkle, Little Star" (defined in tools/songs/lessons/lost-safety.js).
     addSong({
       id: 'selfadvocacy-safety',
