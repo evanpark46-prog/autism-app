@@ -65,12 +65,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say the teacher will handle it now, and Alex helped by telling fast.",
+                  "text": "The teacher will handle it now, and Alex helped by telling fast.",
                   "correct": true,
                   "feedback": "Exactly — telling fast is the biggest help you can give."
                 },
                 {
-                  "text": "Say Alex should have tried to help more on their own.",
+                  "text": "Alex should have tried to help more on their own.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks, “I should have helped more by myself.”",
@@ -547,7 +547,7 @@
                   "feedback": "Exactly right."
                 },
                 {
-                  "text": "Say it meant nothing needed to be done.",
+                  "text": "It meant nothing needed to be done.",
                   "correct": false,
                   "outcome": [
                     "Alex believes that if someone can still cough, nothing needs to be done.",
@@ -875,12 +875,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que el maestro se encargará ahora, y que Alex ayudó al avisar rápido.",
+                  "text": "El maestro se encargará ahora, y Alex ayudó al avisar rápido.",
                   "correct": true,
                   "feedback": "Exactamente — avisar rápido es la mayor ayuda que puedes dar."
                 },
                 {
-                  "text": "Decir que Alex debería haber intentado ayudar más por su cuenta.",
+                  "text": "Alex debería haber intentado ayudar más por su cuenta.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa: “Debí ayudar más por mi cuenta”.",
@@ -1353,12 +1353,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí — significaba que todavía tenía algo de aire, pero buscar a un adulto de inmediato seguía siendo la decisión correcta.",
+                  "text": "Sí — significaba que todavía tenía algo de aire, pero buscar a un adulto de inmediato seguía siendo la decisión correcta.",
                   "correct": true,
                   "feedback": "Exactamente correcto."
                 },
                 {
-                  "text": "Decir que eso significaba que no había que hacer nada.",
+                  "text": "Eso significaba que no había que hacer nada.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que si alguien todavía puede toser, no hay que hacer nada.",

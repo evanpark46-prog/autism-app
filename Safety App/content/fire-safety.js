@@ -363,7 +363,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have checked the stove alone first.",
+                  "text": "Alex should have checked the stove alone first.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks, “Next time, I should check the stove by myself.”",
@@ -373,7 +373,7 @@
                   "feedback": "Checking it alone isn’t safe — telling a grown-up right away was the correct move."
                 },
                 {
-                  "text": "Say telling a grown-up immediately was the correct move.",
+                  "text": "Telling a grown-up immediately was the correct move.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly right, every time you notice smoke or burning."
                 }
@@ -1344,7 +1344,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber revisado la estufa sin ayuda primero.",
+                  "text": "Alex debería haber revisado la estufa sin ayuda primero.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa: “La próxima vez, debería revisar la estufa por mi cuenta.”",
@@ -1354,7 +1354,7 @@
                   "feedback": "Revisarla sin un adulto no es seguro — avisarle a un adulto de inmediato fue lo correcto."
                 },
                 {
-                  "text": "Decir que avisarle a un adulto de inmediato fue lo correcto.",
+                  "text": "Avisarle a un adulto de inmediato fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — eso es exactamente lo correcto, cada vez que notes humo u olor a quemado."
                 }

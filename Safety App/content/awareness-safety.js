@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should keep looking at the toy since the grown-up is watching.",
+                  "text": "Alex should keep looking at the toy since the grown-up is watching.",
                   "correct": false,
                   "outcome": [
                     "Alex lets go and looks at the toy.",
@@ -65,7 +65,7 @@
                   "feedback": "Even with a grown-up nearby, Alex needs to watch too — parking lots need everyone’s attention."
                 },
                 {
-                  "text": "Say putting the toy away and holding hands was the right choice.",
+                  "text": "Putting the toy away and holding hands was the right choice.",
                   "correct": true,
                   "feedback": "Yes — putting the toy away and holding hands is exactly right in a parking lot."
                 }
@@ -242,7 +242,7 @@
               "act": "Stay close to your grown-up and tell them.",
               "say": true,
               "alts": [
-                "{thing}, and you get an uh-oh feeling, like something is wrong."
+                "{thing}, and you feel like something is wrong."
               ],
               "slots": {
                 "thing": [
@@ -253,7 +253,7 @@
               }
             },
             {
-              "front": "You get an uh-oh feeling in your tummy at the park.",
+              "front": "At the park, your tummy feels funny, like something is wrong.",
               "back": "“Something feels wrong.”",
               "act": "Go to your grown-up and tell them.",
               "say": true
@@ -307,7 +307,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have kept both earbuds in since the music was good.",
+                  "text": "Alex should have kept both earbuds in since the music was good.",
                   "correct": false,
                   "outcome": [
                     "Alex keeps both earbuds in, even with the bike coming.",
@@ -317,7 +317,7 @@
                   "feedback": "Keeping both earbuds in would have made it harder to hear the bike coming."
                 },
                 {
-                  "text": "Say keeping one ear free helped Alex notice the bike.",
+                  "text": "Keeping one ear free helped Alex notice the bike.",
                   "correct": true,
                   "feedback": "Yes — keeping one ear free is exactly what helped Alex stay aware."
                 }
@@ -368,7 +368,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say looking at a screen while walking never actually distracts you.",
+                  "text": "Looking at a screen while walking never actually distracts you.",
                   "correct": false,
                   "outcome": [
                     "Alex decides screens don’t really distract and keeps scrolling while walking.",
@@ -378,7 +378,7 @@
                   "feedback": "It really does distract you — looking down is another way to miss your surroundings."
                 },
                 {
-                  "text": "Say looking down at a screen while walking is another way to miss what’s around you.",
+                  "text": "Looking down at a screen while walking is another way to miss what’s around you.",
                   "correct": true,
                   "feedback": "Exactly right — screens can distract through sound and sight both."
                 }
@@ -493,7 +493,7 @@
             },
             {
               "front": "On your walk home, a car slows down next to you two times. It feels wrong. A neighbor you know is outside.",
-              "back": "“I have an uh-oh feeling. Can I stay with you?”",
+              "back": "“Something feels wrong. Can I stay with you?”",
               "act": "Stay with the neighbor, near other people, and tell your family.",
               "say": true,
               "alts": [
@@ -512,7 +512,7 @@
             },
             {
               "front": "Someone at the park keeps asking you questions, and it feels wrong. Your friend’s mom is close by.",
-              "back": "“I have an uh-oh feeling. Can I stay with you?”",
+              "back": "“Something feels wrong. Can I stay with you?”",
               "act": "Stay with your friend’s mom and tell her what happened.",
               "say": true
             }
@@ -565,7 +565,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say the group should just keep wandering and hope to recognize it.",
+                  "text": "The group should just keep wandering and hope to recognize it.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the group to just keep wandering and hope for the best.",
@@ -575,7 +575,7 @@
                   "feedback": "Wandering and hoping isn’t reliable in a big, unfamiliar place — checking a directory or asking staff is smarter."
                 },
                 {
-                  "text": "Say looking for a directory map or asking staff was the smart choice.",
+                  "text": "Looking for a directory map or asking staff was the smart choice.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the smart way to get oriented."
                 }
@@ -626,7 +626,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say it’s only useful once something bad is already happening.",
+                  "text": "It’s only useful once something bad is already happening.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the friend that checking landmarks only helps once something goes wrong.",
@@ -636,7 +636,7 @@
                   "feedback": "The habit is most useful built before anything happens, not started only once trouble starts."
                 },
                 {
-                  "text": "Say building the habit before anything happens means you’re prepared either way.",
+                  "text": "Building the habit before anything happens means you’re prepared either way.",
                   "correct": true,
                   "feedback": "Exactly right — that’s why it’s a smart, steady habit."
                 }
@@ -777,11 +777,11 @@
             },
             {
               "front": "A car slows down and follows you while you walk alone.",
-              "back": "“I trust my uh-oh feeling. I’ll move toward people.”",
+              "back": "“Something feels wrong. I’ll go where people are.”",
               "act": "Walk to a busy, well-lit place, like a store, and tell someone.",
               "say": true,
               "alts": [
-                "{thing}, and you get an uh-oh feeling, like something is wrong."
+                "{thing}, and you feel like something is wrong."
               ],
               "slots": {
                 "thing": [
@@ -794,7 +794,7 @@
             },
             {
               "front": "You’re in an empty parking garage, and someone is standing near your car.",
-              "back": "“I trust my uh-oh feeling. I’ll move toward people.”",
+              "back": "“Something feels wrong. I’ll go where people are.”",
               "act": "Go back to where people are and ask a worker for help.",
               "say": true
             }
@@ -916,7 +916,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería seguir mirando el juguete ya que el adulto está vigilando.",
+                  "text": "Alex debería seguir mirando el juguete ya que el adulto está vigilando.",
                   "correct": false,
                   "outcome": [
                     "Alex suelta la mano y mira el juguete.",
@@ -926,7 +926,7 @@
                   "feedback": "Aunque haya un adulto cerca, Alex también necesita prestar atención — en los estacionamientos todos tienen que estar pendientes."
                 },
                 {
-                  "text": "Decir que guardar el juguete y tomar la mano fue la decisión correcta.",
+                  "text": "Guardar el juguete y tomar la mano fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — guardar el juguete y tomar la mano es justo lo correcto en un estacionamiento."
                 }
@@ -977,7 +977,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, solo los estacionamientos necesitan atención extra.",
+                  "text": "Sí, solo los estacionamientos necesitan atención extra.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que solo hay que tener cuidado en los estacionamientos.",
@@ -1114,7 +1114,7 @@
               }
             },
             {
-              "front": "En el parque sientes algo raro en la pancita, como un “uh-oh”.",
+              "front": "En el parque sientes algo raro en la pancita, como si algo anduviera mal.",
               "back": "“Algo no se siente bien.”",
               "act": "Ve con tu mamá o tu papá y cuéntale.",
               "say": true
@@ -1168,7 +1168,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber mantenido ambos audífonos puestos porque la música era buena.",
+                  "text": "Alex debería haber mantenido ambos audífonos puestos porque la música era buena.",
                   "correct": false,
                   "outcome": [
                     "Alex deja ambos audífonos puestos, aunque viene la bicicleta.",
@@ -1178,7 +1178,7 @@
                   "feedback": "Mantener ambos audífonos puestos habría hecho más difícil oír la bicicleta acercarse."
                 },
                 {
-                  "text": "Decir que mantener un oído libre ayudó a Alex a notar la bicicleta.",
+                  "text": "Mantener un oído libre ayudó a Alex a notar la bicicleta.",
                   "correct": true,
                   "feedback": "Sí — mantener un oído libre es justo lo que ayudó a Alex a darse cuenta de lo que pasaba."
                 }
@@ -1229,7 +1229,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que mirar una pantalla mientras caminas nunca distrae en realidad.",
+                  "text": "Mirar una pantalla mientras caminas nunca distrae en realidad.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que las pantallas no distraen y sigue mirando el teléfono mientras camina.",
@@ -1239,7 +1239,7 @@
                   "feedback": "Sí distrae de verdad — mirar hacia abajo es otra forma de perderte de tu entorno."
                 },
                 {
-                  "text": "Decir que mirar hacia abajo a una pantalla mientras caminas es otra forma de perderte de lo que pasa alrededor.",
+                  "text": "Mirar hacia abajo a una pantalla mientras caminas es otra forma de perderte de lo que pasa alrededor.",
                   "correct": true,
                   "feedback": "Exacto — las pantallas pueden distraer por el oído y por la vista."
                 }
@@ -1354,7 +1354,7 @@
             },
             {
               "front": "De camino a casa, un carro pasa despacio junto a ti dos veces. Una vecina que conoces está afuera.",
-              "back": "“Tengo un mal presentimiento. ¿Me puedo quedar con usted?”",
+              "back": "“Algo se siente mal. ¿Me puedo quedar con usted?”",
               "act": "Quédate con la vecina, cerca de otras personas, y cuéntale a tu familia.",
               "say": true,
               "alts": [
@@ -1373,7 +1373,7 @@
             },
             {
               "front": "Alguien en el parque te sigue haciendo preguntas y algo no te gusta. La mamá de tu amigo está cerca.",
-              "back": "“Tengo un mal presentimiento. ¿Me puedo quedar con usted?”",
+              "back": "“Algo se siente mal. ¿Me puedo quedar con usted?”",
               "act": "Quédate con la mamá de tu amigo y cuéntale lo que pasó.",
               "say": true
             }
@@ -1426,7 +1426,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que el grupo debería seguir vagando y esperar reconocerlo.",
+                  "text": "El grupo debería seguir vagando y esperar reconocerlo.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice al grupo que sigan vagando y esperen lo mejor.",
@@ -1436,7 +1436,7 @@
                   "feedback": "Vagar y esperar no es confiable en un lugar grande y desconocido — buscar un directorio o preguntar al personal es más inteligente."
                 },
                 {
-                  "text": "Decir que buscar un mapa del centro comercial o preguntar al personal fue la decisión inteligente.",
+                  "text": "Buscar un mapa del centro comercial o preguntar al personal fue la decisión inteligente.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la forma inteligente de orientarse."
                 }
@@ -1487,7 +1487,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que solo es útil una vez que algo malo ya está pasando.",
+                  "text": "Solo es útil una vez que algo malo ya está pasando.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a su amigo que revisar puntos de referencia solo sirve cuando algo ya salió mal.",
@@ -1497,7 +1497,7 @@
                   "feedback": "El hábito es más útil cuando se desarrolla antes de que pase algo, no solo cuando empiezan los problemas."
                 },
                 {
-                  "text": "Decir que desarrollar el hábito antes de que pase algo significa estar preparado de cualquier manera.",
+                  "text": "Desarrollar el hábito antes de que pase algo significa estar preparado de cualquier manera.",
                   "correct": true,
                   "feedback": "Exacto — por eso es un hábito inteligente y constante."
                 }
@@ -1638,7 +1638,7 @@
             },
             {
               "front": "Un carro va despacio y te sigue mientras caminas sin compañía.",
-              "back": "“Confío en mi presentimiento. Voy hacia donde hay gente.”",
+              "back": "“Algo se siente mal. Voy hacia donde hay gente.”",
               "act": "Camina a un lugar con gente y buena luz, como una tienda, y cuéntale a alguien.",
               "say": true,
               "alts": [
@@ -1655,7 +1655,7 @@
             },
             {
               "front": "Estás en un estacionamiento vacío y alguien está parado cerca de tu carro.",
-              "back": "“Confío en mi presentimiento. Voy hacia donde hay gente.”",
+              "back": "“Algo se siente mal. Voy hacia donde hay gente.”",
               "act": "Regresa adonde hay gente y pídele ayuda a un trabajador.",
               "say": true
             }

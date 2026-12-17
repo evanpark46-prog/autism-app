@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have climbed up too so as not to be left out.",
+                  "text": "Alex should have climbed up too so as not to be left out.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks climbing up was better.",
@@ -65,7 +65,7 @@
                   "feedback": "Doing something unsafe just to fit in isn’t worth it — staying down was right."
                 },
                 {
-                  "text": "Say staying down and saying no was exactly the brave choice.",
+                  "text": "Staying down and saying no was exactly the brave choice.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the brave, safe choice."
                 }
@@ -327,7 +327,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have skipped it too since it seems like everyone is doing it.",
+                  "text": "Alex should have skipped it too since it seems like everyone is doing it.",
                   "correct": false,
                   "outcome": [
                     "Alex starts thinking skipping would have been fine.",
@@ -337,7 +337,7 @@
                   "feedback": "That phrase often isn’t even true, and it doesn’t make skipping the responsible choice."
                 },
                 {
-                  "text": "Say sticking with the choice to do the assignment anyway was right.",
+                  "text": "Sticking with the choice to do the assignment anyway was right.",
                   "correct": true,
                   "feedback": "Yes — sticking with your own choice shows real independence."
                 }
@@ -388,7 +388,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say if a lot of people do something it’s automatically the right choice.",
+                  "text": "If a lot of people do something it’s automatically the right choice.",
                   "correct": false,
                   "outcome": [
                     "Alex decides that whatever lots of people do is the right choice.",
@@ -614,7 +614,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have given in to avoid being teased.",
+                  "text": "Alex should have given in to avoid being teased.",
                   "correct": false,
                   "outcome": [
                     "Alex starts believing giving in would have been easier.",
@@ -624,7 +624,7 @@
                   "feedback": "Giving in to avoid teasing leads to a choice you don’t actually want — finding another friend was better."
                 },
                 {
-                  "text": "Say calmly saying no and finding another friend was the most effective response.",
+                  "text": "Calmly saying no and finding another friend was the most effective response.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the confident, effective response."
                 }
@@ -675,7 +675,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say phrases like “don’t be a baby” are only ever used in harmless situations.",
+                  "text": "Phrases like “don’t be a baby” are only ever used in harmless situations.",
                   "correct": false,
                   "outcome": [
                     "Alex decides “don’t be a baby” means the thing must be harmless.",
@@ -685,7 +685,7 @@
                   "feedback": "They’re actually commonly used to pressure people into risky things — that’s the pattern to recognize."
                 },
                 {
-                  "text": "Say those phrases are designed to make saying no feel embarrassing.",
+                  "text": "Those phrases are designed to make saying no feel embarrassing.",
                   "correct": true,
                   "feedback": "Exactly right — recognizing that helps you resist it."
                 }
@@ -974,7 +974,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debió subir también para no quedarse fuera del grupo.",
+                  "text": "Alex debió subir también para no quedarse fuera del grupo.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa que subir era mejor.",
@@ -984,7 +984,7 @@
                   "feedback": "Hacer algo inseguro solo para encajar no vale la pena — quedarse abajo fue lo correcto."
                 },
                 {
-                  "text": "Decir que quedarse abajo y decir que no fue exactamente la decisión valiente.",
+                  "text": "Quedarse abajo y decir que no fue exactamente la decisión valiente.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la decisión valiente y segura."
                 }
@@ -1035,7 +1035,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, siempre tienes que hacer lo que hace el grupo.",
+                  "text": "Sí, siempre tienes que hacer lo que hace el grupo.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que debe hacer lo que hace el grupo.",
@@ -1246,7 +1246,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debió saltársela también, ya que parece que todos lo hacen.",
+                  "text": "Alex debió saltársela también, ya que parece que todos lo hacen.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a pensar que saltársela habría estado bien.",
@@ -1256,7 +1256,7 @@
                   "feedback": "Esa frase a menudo ni siquiera es cierta, y no convierte saltársela en la decisión responsable."
                 },
                 {
-                  "text": "Decir que mantener la decisión de hacer la tarea de todos modos fue correcto.",
+                  "text": "Mantener la decisión de hacer la tarea de todos modos fue correcto.",
                   "correct": true,
                   "feedback": "Sí — mantener tu propia decisión muestra independencia real."
                 }
@@ -1307,7 +1307,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que si mucha gente hace algo, automáticamente es la decisión correcta.",
+                  "text": "Si mucha gente hace algo, automáticamente es la decisión correcta.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que lo que hace mucha gente es la decisión correcta.",
@@ -1317,7 +1317,7 @@
                   "feedback": "Eso no es cierto — lo que otras personas elijan no decide qué es correcto para ti."
                 },
                 {
-                  "text": "Decir que “todos los demás lo están haciendo” a menudo es exagerado y no es una buena razón por sí sola.",
+                  "text": "“Todos los demás lo están haciendo” a menudo es exagerado y no es una buena razón por sí sola.",
                   "correct": true,
                   "feedback": "Exactamente correcto — esta situación lo demostró."
                 }
@@ -1533,7 +1533,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber cedido para evitar que se burlaran.",
+                  "text": "Alex debería haber cedido para evitar que se burlaran.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a creer que ceder habría sido más fácil.",
@@ -1543,7 +1543,7 @@
                   "feedback": "Ceder para evitar burlas lleva a una decisión que en realidad no quieres — buscar a otro amigo fue mejor."
                 },
                 {
-                  "text": "Decir que negarse con calma y buscar a otro amigo fue lo más efectivo.",
+                  "text": "Negarse con calma y buscar a otro amigo fue lo más efectivo.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta segura y efectiva."
                 }
@@ -1594,7 +1594,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que frases como “no seas bebé” solo se usan en situaciones inofensivas.",
+                  "text": "Frases como “no seas bebé” solo se usan en situaciones inofensivas.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que “no seas bebé” significa que la cosa debe ser inofensiva.",
@@ -1604,7 +1604,7 @@
                   "feedback": "En realidad se usan a menudo para presionar a la gente a hacer cosas riesgosas — ese es el patrón a reconocer."
                 },
                 {
-                  "text": "Decir que esas frases están diseñadas para hacer que decir no se sienta vergonzoso.",
+                  "text": "Esas frases están diseñadas para hacer que decir no se sienta vergonzoso.",
                   "correct": true,
                   "feedback": "Exactamente correcto — reconocer eso te ayuda a resistir."
                 }

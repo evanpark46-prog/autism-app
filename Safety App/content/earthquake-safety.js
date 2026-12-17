@@ -710,7 +710,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say aftershocks never happen, so it’s safe to relax completely.",
+                  "text": "Aftershocks never happen, so it’s safe to relax completely.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the friend aftershocks never happen, so they can relax.",
@@ -720,7 +720,7 @@
                   "feedback": "Aftershocks are common after a bigger earthquake — staying alert is the safer response."
                 },
                 {
-                  "text": "Say to stay alert since aftershocks can happen with little warning.",
+                  "text": "To stay alert since aftershocks can happen with little warning.",
                   "correct": true,
                   "feedback": "Exactly right — staying alert keeps you ready if the ground shakes again."
                 }
@@ -1662,7 +1662,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que las réplicas nunca ocurren, así que ya se puede relajar por completo.",
+                  "text": "Las réplicas nunca ocurren, así que ya se puede relajar por completo.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice al amigo que las réplicas nunca ocurren, así que pueden relajarse.",
@@ -1672,7 +1672,7 @@
                   "feedback": "Las réplicas son comunes después de un terremoto grande — mantenerse alerta es la respuesta más segura."
                 },
                 {
-                  "text": "Decir que hay que estar alerta porque las réplicas pueden ocurrir con poco aviso.",
+                  "text": "Hay que estar alerta porque las réplicas pueden ocurrir con poco aviso.",
                   "correct": true,
                   "feedback": "Exacto — estar alerta te ayuda a reaccionar rápido si la tierra tiembla otra vez."
                 }

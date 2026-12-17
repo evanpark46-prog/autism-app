@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have kept walking alone.",
+                  "text": "Alex should have kept walking alone.",
                   "correct": false,
                   "outcome": [
                     "Alex keeps walking alone.",
@@ -65,7 +65,7 @@
                   "feedback": "Walking alone makes it harder to be found — asking the worker was better."
                 },
                 {
-                  "text": "Say asking the worker for help was the safe choice.",
+                  "text": "Asking the worker for help was the safe choice.",
                   "correct": true,
                   "feedback": "Yes! Asking the worker for help was exactly right."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say the worker wasn’t actually a safe helper.",
+                  "text": "The worker wasn’t actually a safe helper.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks the worker wasn’t safe.",
@@ -126,7 +126,7 @@
                   "feedback": "The worker was exactly the kind of safe helper to ask."
                 },
                 {
-                  "text": "Say the worker was a great example of a safe helper.",
+                  "text": "The worker was a great example of a safe helper.",
                   "correct": true,
                   "feedback": "Yes! The worker was a great example of a safe helper."
                 }
@@ -306,7 +306,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have asked just any stranger walking by.",
+                  "text": "Alex should have asked just any stranger walking by.",
                   "correct": false,
                   "outcome": [
                     "Alex asks a random person walking by instead.",
@@ -316,7 +316,7 @@
                   "feedback": "Just any stranger isn’t a reliable choice — asking a parent with kids nearby was better."
                 },
                 {
-                  "text": "Say asking a parent with kids, who then found a ranger, was smart.",
+                  "text": "Asking a parent with kids, who then found a ranger, was smart.",
                   "correct": true,
                   "feedback": "Yes! Asking a parent with kids, who then found a ranger, was smart."
                 }
@@ -367,7 +367,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have only looked for uniforms.",
+                  "text": "Alex should have only looked for uniforms.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to only look for people in uniforms.",
@@ -377,7 +377,7 @@
                   "feedback": "Safe helpers can be spotted without a uniform too, by their job or role."
                 },
                 {
-                  "text": "Say police officers, rangers, and parents with kids are all safe helpers too, uniform or not.",
+                  "text": "Police officers, rangers, and parents with kids are all safe helpers too, uniform or not.",
                   "correct": true,
                   "feedback": "Yes! Safe helpers don’t always need a uniform to be spotted."
                 }
@@ -592,7 +592,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have followed since the stranger seemed to know something.",
+                  "text": "Alex should have followed since the stranger seemed to know something.",
                   "correct": false,
                   "outcome": [
                     "Alex follows the stranger because they seemed to know something.",
@@ -602,7 +602,7 @@
                   "feedback": "Following the stranger would not be safe, even if they seemed to know something."
                 },
                 {
-                  "text": "Say saying no and finding an official helper was exactly right.",
+                  "text": "Saying no and finding an official helper was exactly right.",
                   "correct": true,
                   "feedback": "Yes! Saying no and finding an official helper was exactly right."
                 }
@@ -653,7 +653,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have trusted anyone who offered help.",
+                  "text": "Alex should have trusted anyone who offered help.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to trust whoever offers help next time.",
@@ -663,7 +663,7 @@
                   "feedback": "Trusting anyone who offers help isn’t safe — checking for a real role is what matters."
                 },
                 {
-                  "text": "Say checking for a real role, like a badge, was exactly the right instinct.",
+                  "text": "Checking for a real role, like a badge, was exactly the right instinct.",
                   "correct": true,
                   "feedback": "Yes! Checking for a real role was exactly the right instinct."
                 }
@@ -946,7 +946,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber seguido caminando por su cuenta.",
+                  "text": "Alex debería haber seguido caminando por su cuenta.",
                   "correct": false,
                   "outcome": [
                     "Alex sigue caminando por su cuenta.",
@@ -956,7 +956,7 @@
                   "feedback": "Caminar sin compañía hace más difícil que te encuentren — pedirle ayuda al trabajador fue mejor."
                 },
                 {
-                  "text": "Decir que pedirle ayuda al trabajador fue la decisión segura.",
+                  "text": "Pedirle ayuda al trabajador fue la decisión segura.",
                   "correct": true,
                   "feedback": "¡Sí! Pedirle ayuda al trabajador fue justo lo correcto."
                 }
@@ -1007,7 +1007,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que el trabajador no era realmente un ayudante seguro.",
+                  "text": "El trabajador no era realmente un ayudante seguro.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que el trabajador no era seguro.",
@@ -1017,7 +1017,7 @@
                   "feedback": "El trabajador era exactamente el tipo de ayudante seguro a quien pedir ayuda."
                 },
                 {
-                  "text": "Decir que el trabajador fue un gran ejemplo de ayudante seguro.",
+                  "text": "El trabajador fue un gran ejemplo de ayudante seguro.",
                   "correct": true,
                   "feedback": "¡Sí! El trabajador fue un gran ejemplo de ayudante seguro."
                 }
@@ -1197,7 +1197,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberle preguntado a cualquier desconocido que pasara.",
+                  "text": "Alex debería haberle preguntado a cualquier desconocido que pasara.",
                   "correct": false,
                   "outcome": [
                     "Alex le pregunta a un desconocido cualquiera que va pasando.",
@@ -1207,7 +1207,7 @@
                   "feedback": "Un desconocido cualquiera no es una opción confiable — pedirle ayuda a una mamá o un papá con hijos cerca fue mejor."
                 },
                 {
-                  "text": "Decir que pedirle ayuda a una mamá o un papá con hijos, que luego encontró a un guardabosques, fue inteligente.",
+                  "text": "Pedirle ayuda a una mamá o un papá con hijos, que luego encontró a un guardabosques, fue inteligente.",
                   "correct": true,
                   "feedback": "¡Sí! Pedirle ayuda a una mamá o un papá con hijos, que luego encontró a un guardabosques, fue inteligente."
                 }
@@ -1258,7 +1258,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex solo debería haber buscado uniformes.",
+                  "text": "Alex solo debería haber buscado uniformes.",
                   "correct": false,
                   "outcome": [
                     "Alex decide buscar solo a personas con uniforme.",
@@ -1268,7 +1268,7 @@
                   "feedback": "Los ayudantes seguros también se pueden reconocer sin uniforme, por su trabajo o rol."
                 },
                 {
-                  "text": "Decir que los oficiales de policía, los guardabosques y los padres con hijos también son ayudantes seguros, con o sin uniforme.",
+                  "text": "Los oficiales de policía, los guardabosques y los padres con hijos también son ayudantes seguros, con o sin uniforme.",
                   "correct": true,
                   "feedback": "¡Sí! Los ayudantes seguros no siempre necesitan un uniforme para ser reconocidos."
                 }
@@ -1483,7 +1483,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberlo seguido ya que el desconocido parecía saber algo.",
+                  "text": "Alex debería haberlo seguido ya que el desconocido parecía saber algo.",
                   "correct": false,
                   "outcome": [
                     "Alex sigue al desconocido porque parecía saber algo.",
@@ -1493,7 +1493,7 @@
                   "feedback": "Seguir al desconocido no sería seguro, aunque pareciera saber algo."
                 },
                 {
-                  "text": "Decir que decir que no y buscar a un ayudante oficial fue justo lo correcto.",
+                  "text": "Decir que no y buscar a un ayudante oficial fue justo lo correcto.",
                   "correct": true,
                   "feedback": "¡Sí! Decir que no y buscar a un ayudante oficial fue justo lo correcto."
                 }
@@ -1544,7 +1544,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber confiado en cualquiera que ofreciera ayuda.",
+                  "text": "Alex debería haber confiado en cualquiera que ofreciera ayuda.",
                   "correct": false,
                   "outcome": [
                     "Alex decide confiar la próxima vez en cualquiera que ofrezca ayuda.",
@@ -1554,7 +1554,7 @@
                   "feedback": "Confiar en cualquiera que ofrezca ayuda no es seguro — lo importante es buscar un rol real."
                 },
                 {
-                  "text": "Decir que buscar un rol real, como un gafete, fue exactamente el instinto correcto.",
+                  "text": "Buscar un rol real, como un gafete, fue exactamente el instinto correcto.",
                   "correct": true,
                   "feedback": "¡Sí! Buscar un rol real fue exactamente el instinto correcto."
                 }

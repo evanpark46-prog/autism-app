@@ -65,7 +65,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should’ve stayed quiet and just pushed through instead.",
+                  "text": "Alex should’ve stayed quiet and just pushed through instead.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks, “I should have stayed quiet.”",
@@ -75,7 +75,7 @@
                   "feedback": "Pushing through quietly wouldn’t have helped — speaking up was exactly the right move."
                 },
                 {
-                  "text": "Say telling the teacher was the right choice.",
+                  "text": "Telling the teacher was the right choice.",
                   "correct": true,
                   "feedback": "Yes — naming the feeling and asking for what you need is exactly right."
                 }
@@ -356,7 +356,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex shouldn’t have said anything and should have just ignored it.",
+                  "text": "Alex shouldn’t have said anything and should have just ignored it.",
                   "correct": false,
                   "outcome": [
                     "Alex decides speaking up was a mistake.",
@@ -366,7 +366,7 @@
                   "feedback": "Ignoring it likely wouldn’t have changed anything — speaking up clearly was the right move."
                 },
                 {
-                  "text": "Say speaking up clearly was the right move.",
+                  "text": "Speaking up clearly was the right move.",
                   "correct": true,
                   "feedback": "Yes — saying it plainly is exactly what helped the classmate understand."
                 }
@@ -417,7 +417,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say that worry means you should never tell an adult.",
+                  "text": "That worry means you should never tell an adult.",
                   "correct": false,
                   "outcome": [
                     "Alex believes feeling worried means Alex should never tell.",
@@ -427,7 +427,7 @@
                   "feedback": "That worry is understandable, but avoiding adults entirely usually leaves problems unresolved."
                 },
                 {
-                  "text": "Say trusted adults can often help, even though it feels a little scary to bring up.",
+                  "text": "Trusted adults can often help, even though it feels a little scary to bring up.",
                   "correct": true,
                   "feedback": "Exactly right — that fear is normal, but adults are usually able to help."
                 }
@@ -641,7 +641,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just gone along with it instead.",
+                  "text": "Alex should have just gone along with it instead.",
                   "correct": false,
                   "outcome": [
                     "Alex starts thinking speaking up was a mistake and goes back to going along.",
@@ -651,7 +651,7 @@
                   "feedback": "Going along quietly wouldn’t have gotten Alex’s ideas heard — speaking up did."
                 },
                 {
-                  "text": "Say asking to be included was a strong choice.",
+                  "text": "Asking to be included was a strong choice.",
                   "correct": true,
                   "feedback": "Yes — asking clearly to be included is exactly the strong move here."
                 }
@@ -702,7 +702,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say it’s only okay to speak up when someone is being mean.",
+                  "text": "It’s only okay to speak up when someone is being mean.",
                   "correct": false,
                   "outcome": [
                     "Alex believes speaking up is only okay when someone is being mean.",
@@ -712,7 +712,7 @@
                   "feedback": "Speaking up matters any time you feel unheard, whether or not anyone is being mean."
                 },
                 {
-                  "text": "Say it’s okay to speak up any time you feel unheard, mean or not.",
+                  "text": "It’s okay to speak up any time you feel unheard, mean or not.",
                   "correct": true,
                   "feedback": "Exactly right — feeling unheard is reason enough to speak up."
                 }
@@ -1065,7 +1065,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse aguantado sin decir nada.",
+                  "text": "Alex debería haberse aguantado sin decir nada.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa: “Debí aguantarme sin decir nada.”",
@@ -1075,7 +1075,7 @@
                   "feedback": "Aguantar en silencio no habría ayudado — hablar fue exactamente lo correcto."
                 },
                 {
-                  "text": "Decir que hablarle al maestro fue la decisión correcta.",
+                  "text": "Hablarle al maestro fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — nombrar el sentimiento y pedir lo que necesitas es exactamente lo correcto."
                 }
@@ -1356,7 +1356,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería haber dicho nada y debería haberlo ignorado.",
+                  "text": "Alex no debería haber dicho nada y debería haberlo ignorado.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que hablar fue un error.",
@@ -1366,7 +1366,7 @@
                   "feedback": "Ignorarlo probablemente no habría cambiado nada — hablar claramente fue lo correcto."
                 },
                 {
-                  "text": "Decir que hablar claramente fue lo correcto.",
+                  "text": "Hablar claramente fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — decirlo con claridad es exactamente lo que ayudó al compañero a entender."
                 }
@@ -1417,7 +1417,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que esa preocupación significa que nunca debería contarle a un adulto.",
+                  "text": "Esa preocupación significa que nunca debería contarle a un adulto.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que sentir preocupación significa que nunca debe contar nada.",
@@ -1427,7 +1427,7 @@
                   "feedback": "Esa preocupación es comprensible, pero evitar a los adultos por completo usualmente deja los problemas sin resolver."
                 },
                 {
-                  "text": "Decir que los adultos de confianza a menudo pueden ayudar, aunque se sienta un poco atemorizante decirlo.",
+                  "text": "Los adultos de confianza a menudo pueden ayudar, aunque se sienta un poco atemorizante decirlo.",
                   "correct": true,
                   "feedback": "¡Así es! Ese miedo es normal, pero los adultos usualmente pueden ayudar."
                 }
@@ -1641,7 +1641,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería simplemente haber seguido la corriente.",
+                  "text": "Alex debería simplemente haber seguido la corriente.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a pensar que hablar fue un error y vuelve a seguir la corriente.",
@@ -1651,7 +1651,7 @@
                   "feedback": "Seguir la corriente en silencio no habría logrado que se escucharan las ideas de Alex — hablar sí lo logró."
                 },
                 {
-                  "text": "Decir que pedir participar fue una decisión fuerte.",
+                  "text": "Pedir participar fue una decisión fuerte.",
                   "correct": true,
                   "feedback": "Sí — pedir claramente participar es exactamente la decisión fuerte aquí."
                 }
@@ -1702,7 +1702,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que solo está bien hablar cuando alguien está siendo malo.",
+                  "text": "Solo está bien hablar cuando alguien está siendo malo.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que solo está bien hablar cuando alguien está siendo malo.",
@@ -1712,7 +1712,7 @@
                   "feedback": "Hablar importa cada vez que sientes que no te escuchan, sea que alguien esté siendo malo o no."
                 },
                 {
-                  "text": "Decir que está bien hablar cada vez que sientas que no te escuchan, haya alguien malo o no.",
+                  "text": "Está bien hablar cada vez que sientas que no te escuchan, haya alguien malo o no.",
                   "correct": true,
                   "feedback": "¡Así es! Sentir que no te escuchan ya es razón suficiente para hablar."
                 }

@@ -247,7 +247,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have wandered off alone instead.",
+                  "text": "Alex should have wandered off alone instead.",
                   "correct": false,
                   "outcome": [
                     "Alex walks away from the lifeguard.",
@@ -257,7 +257,7 @@
                   "feedback": "Staying near a trusted grown-up is safer than wandering off."
                 },
                 {
-                  "text": "Say staying near the lifeguard was a good choice.",
+                  "text": "Staying near the lifeguard was a good choice.",
                   "correct": true,
                   "feedback": "Yes! Staying near a trusted grown-up is smart."
                 }
@@ -1089,7 +1089,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex shouldn’t have mentioned the secret request.",
+                  "text": "Alex shouldn’t have mentioned the secret request.",
                   "correct": false,
                   "outcome": [
                     "Alex decides not to tell Dad things like this anymore.",
@@ -1099,7 +1099,7 @@
                   "feedback": "Mentioning it was exactly the right call."
                 },
                 {
-                  "text": "Say telling Dad about the secret request was the right call.",
+                  "text": "Telling Dad about the secret request was the right call.",
                   "correct": true,
                   "feedback": "Yes — exactly right."
                 }
@@ -1658,7 +1658,7 @@
                   "feedback": "Quedarse cerca de un adulto de confianza es más seguro que irse sin compañía."
                 },
                 {
-                  "text": "Decir que quedarse cerca del salvavidas fue una buena decisión.",
+                  "text": "Quedarse cerca del salvavidas fue una buena decisión.",
                   "correct": true,
                   "feedback": "¡Sí! Quedarse cerca de un adulto de confianza es inteligente."
                 }
@@ -2490,7 +2490,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería haber mencionado la petición del secreto.",
+                  "text": "Alex no debería haber mencionado la petición del secreto.",
                   "correct": false,
                   "outcome": [
                     "Alex decide no contarle más cosas así a papá.",
@@ -2500,7 +2500,7 @@
                   "feedback": "Mencionarlo fue exactamente lo correcto."
                 },
                 {
-                  "text": "Decir que contarle a papá sobre la petición del secreto fue lo correcto.",
+                  "text": "Contarle a papá sobre la petición del secreto fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — exactamente correcto."
                 }

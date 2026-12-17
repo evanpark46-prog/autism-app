@@ -65,7 +65,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just ignored it since nothing looked wrong.",
+                  "text": "Alex should have just ignored it since nothing looked wrong.",
                   "correct": false,
                   "outcome": [
                     "Alex ignores the next alarm.",
@@ -75,7 +75,7 @@
                   "feedback": "When the smoke alarm beeps, getting out and telling a grown-up is always correct, even if it turns out to be nothing serious."
                 },
                 {
-                  "text": "Say going outside and telling Mom on the way was the right move.",
+                  "text": "Going outside and telling Mom on the way was the right move.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly right, every time the smoke alarm goes off."
                 }
@@ -681,7 +681,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say waiting quietly is always better than calling for help.",
+                  "text": "Waiting quietly is always better than calling for help.",
                   "correct": false,
                   "outcome": [
                     "Alex agrees that waiting quietly is always better than calling for help.",
@@ -691,7 +691,7 @@
                   "feedback": "Waiting quietly during a real emergency isn’t safe — calling 911 directly is the right move if you can’t reach a trusted adult."
                 },
                 {
-                  "text": "Say calling 911 directly is the right move if it’s a real emergency.",
+                  "text": "Calling 911 directly is the right move if it’s a real emergency.",
                   "correct": true,
                   "feedback": "Exactly right — that’s the correct backup plan."
                 }
@@ -964,7 +964,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberla ignorado ya que nada se veía mal.",
+                  "text": "Alex debería haberla ignorado ya que nada se veía mal.",
                   "correct": false,
                   "outcome": [
                     "Alex ignora la próxima alarma.",
@@ -974,7 +974,7 @@
                   "feedback": "Cuando suena la alarma de humo, salir y avisarle a un adulto siempre es correcto, aunque resulte no ser grave."
                 },
                 {
-                  "text": "Decir que salir y avisarle a mamá al salir fue la decisión correcta.",
+                  "text": "Salir y avisarle a mamá al salir fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — eso es exactamente correcto, cada vez que suena la alarma de humo."
                 }
@@ -1580,7 +1580,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que esperar en silencio siempre es mejor que pedir ayuda.",
+                  "text": "Esperar en silencio siempre es mejor que pedir ayuda.",
                   "correct": false,
                   "outcome": [
                     "Alex está de acuerdo en que esperar en silencio siempre es mejor que pedir ayuda.",
@@ -1590,7 +1590,7 @@
                   "feedback": "Esperar en silencio durante una emergencia real no es seguro — llamar directamente al 911 es lo correcto si no puedes contactar a un adulto de confianza."
                 },
                 {
-                  "text": "Decir que llamar directamente al 911 es lo correcto si es una emergencia real.",
+                  "text": "Llamar directamente al 911 es lo correcto si es una emergencia real.",
                   "correct": true,
                   "feedback": "Exactamente correcto — ese es el plan de respaldo correcto."
                 }

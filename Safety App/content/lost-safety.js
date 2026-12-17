@@ -688,7 +688,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say the meeting spot doesn’t matter now since staff are already helping.",
+                  "text": "The meeting spot doesn’t matter now since staff are already helping.",
                   "correct": false,
                   "outcome": [
                     "Alex tells security the meeting spot doesn’t matter anymore.",
@@ -1560,7 +1560,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que está bien y seguir buscando sin ayuda.",
+                  "text": "Está bien y seguir buscando sin ayuda.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a seguridad: “Está bien”, y vuelve a meterse en la multitud.",
@@ -1621,7 +1621,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que el lugar de encuentro ya no importa porque el personal ya está ayudando.",
+                  "text": "El lugar de encuentro ya no importa porque el personal ya está ayudando.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a seguridad que el lugar de encuentro ya no importa.",

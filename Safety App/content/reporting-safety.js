@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have told the teacher immediately instead.",
+                  "text": "Alex should have told the teacher immediately instead.",
                   "correct": false,
                   "outcome": [
                     "Alex runs to tell the teacher.",
@@ -65,7 +65,7 @@
                   "feedback": "For something this small, trying words first is the better first step."
                 },
                 {
-                  "text": "Say trying words first was the right approach.",
+                  "text": "Trying words first was the right approach.",
                   "correct": true,
                   "feedback": "Yes — for small, everyday stuff, using your words first is exactly right."
                 }
@@ -318,7 +318,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have minded their own business instead.",
+                  "text": "Alex should have minded their own business instead.",
                   "correct": false,
                   "outcome": [
                     "Alex walks away without asking if the classmate is okay.",
@@ -328,7 +328,7 @@
                   "feedback": "Checking on someone who’s hurting is a caring thing to do, not overstepping."
                 },
                 {
-                  "text": "Say checking on the classmate was a caring thing to do.",
+                  "text": "Checking on the classmate was a caring thing to do.",
                   "correct": true,
                   "feedback": "Yes — checking in shows care and is exactly the right move."
                 }
@@ -379,7 +379,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say telling and tattling are always exactly the same.",
+                  "text": "Telling and tattling are always exactly the same.",
                   "correct": false,
                   "outcome": [
                     "Alex decides telling and tattling are the same thing.",
@@ -389,7 +389,7 @@
                   "feedback": "They’re not the same — the purpose behind speaking up makes the difference."
                 },
                 {
-                  "text": "Say telling is about keeping someone safe or helping; tattling is about getting someone in trouble.",
+                  "text": "Telling is about keeping someone safe or helping; tattling is about getting someone in trouble.",
                   "correct": true,
                   "feedback": "Exactly right — that distinction is the key to understanding it."
                 }
@@ -611,7 +611,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have asked the classmate in front of everyone instead.",
+                  "text": "Alex should have asked the classmate in front of everyone instead.",
                   "correct": false,
                   "outcome": [
                     "Alex asks the classmate about it in front of everyone at lunch.",
@@ -621,7 +621,7 @@
                   "feedback": "Asking in front of everyone could feel embarrassing or unsafe — telling an adult privately was better."
                 },
                 {
-                  "text": "Say telling a trusted adult privately was the right choice.",
+                  "text": "Telling a trusted adult privately was the right choice.",
                   "correct": true,
                   "feedback": "Yes — telling privately is exactly the responsible move here."
                 }
@@ -672,7 +672,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say you should only tell an adult if you’re 100% sure.",
+                  "text": "You should only tell an adult if you’re 100% sure.",
                   "correct": false,
                   "outcome": [
                     "Alex decides you have to be 100% sure before telling an adult.",
@@ -682,7 +682,7 @@
                   "feedback": "You don’t need to be 100% sure — that’s exactly what trusted adults are there to check into."
                 },
                 {
-                  "text": "Say you don’t need to be sure, because trusted adults look into concerns carefully.",
+                  "text": "You don’t need to be sure, because trusted adults look into concerns carefully.",
                   "correct": true,
                   "feedback": "Exactly right — raising a genuine concern is enough, even without certainty."
                 }
@@ -981,7 +981,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberle contado a la maestra de inmediato.",
+                  "text": "Alex debería haberle contado a la maestra de inmediato.",
                   "correct": false,
                   "outcome": [
                     "Alex corre a contarle a la maestra.",
@@ -991,7 +991,7 @@
                   "feedback": "Para algo tan pequeño, intentar con palabras primero es el mejor primer paso."
                 },
                 {
-                  "text": "Decir que intentar con palabras primero fue el enfoque correcto.",
+                  "text": "Intentar con palabras primero fue el enfoque correcto.",
                   "correct": true,
                   "feedback": "Sí — para cosas pequeñas y cotidianas, usar tus palabras primero es justo lo correcto."
                 }
@@ -1042,7 +1042,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, contar que alguien se lastimó es acusar.",
+                  "text": "Sí, contar que alguien se lastimó es acusar.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que contar es acusar.",
@@ -1244,7 +1244,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse mantenido al margen.",
+                  "text": "Alex debería haberse mantenido al margen.",
                   "correct": false,
                   "outcome": [
                     "Alex se aleja sin preguntarle al compañero si está bien.",
@@ -1254,7 +1254,7 @@
                   "feedback": "Ver cómo está alguien que sufre es un gesto de cuidado, no meterse de más."
                 },
                 {
-                  "text": "Decir que ver cómo estaba el compañero fue un gesto de cuidado.",
+                  "text": "Ver cómo estaba el compañero fue un gesto de cuidado.",
                   "correct": true,
                   "feedback": "Sí — preguntar cómo está alguien muestra cuidado y es exactamente lo correcto."
                 }
@@ -1305,7 +1305,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que acusar y contar siempre son exactamente lo mismo.",
+                  "text": "Acusar y contar siempre son exactamente lo mismo.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que acusar y contar son lo mismo.",
@@ -1315,7 +1315,7 @@
                   "feedback": "No son lo mismo — el propósito detrás de hablar es lo que hace la diferencia."
                 },
                 {
-                  "text": "Decir que contar se trata de mantener a alguien seguro o ayudar; acusar se trata de meter a alguien en problemas.",
+                  "text": "Contar se trata de mantener a alguien seguro o ayudar; acusar se trata de meter a alguien en problemas.",
                   "correct": true,
                   "feedback": "¡Exacto! Esa diferencia es la clave para entenderlo."
                 }
@@ -1537,7 +1537,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberle preguntado al compañero frente a todos.",
+                  "text": "Alex debería haberle preguntado al compañero frente a todos.",
                   "correct": false,
                   "outcome": [
                     "Alex le pregunta al compañero sobre eso frente a todos en el almuerzo.",
@@ -1547,7 +1547,7 @@
                   "feedback": "Preguntar frente a todos podría avergonzar al compañero o hacerlo sentir en peligro — contarle a un adulto en privado fue mejor."
                 },
                 {
-                  "text": "Decir que contarle a un adulto de confianza en privado fue la decisión correcta.",
+                  "text": "Contarle a un adulto de confianza en privado fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — contarlo en privado es exactamente el paso responsable aquí."
                 }
@@ -1598,7 +1598,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que solo deberías contarle a un adulto si tienes total certeza.",
+                  "text": "Solo deberías contarle a un adulto si tienes total certeza.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que hay que tener total certeza antes de contarle a un adulto.",

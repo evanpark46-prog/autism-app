@@ -70,7 +70,7 @@
                   "feedback": "Exactly right — that’s a common trick."
                 },
                 {
-                  "text": "Say maybe it was true and Alex should have paid it.",
+                  "text": "Maybe it was true and Alex should have paid it.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks the call was real.",
@@ -311,12 +311,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say tricks often rush you so you don’t stop to think or ask for help.",
+                  "text": "Tricks often rush you so you don’t stop to think or ask for help.",
                   "correct": true,
                   "feedback": "Exactly — rushing you is part of the trick."
                 },
                 {
-                  "text": "Say it was probably true and Alex should have hurried.",
+                  "text": "It was probably true and Alex should have hurried.",
                   "correct": false,
                   "outcome": [
                     "Alex believes the rush was real and decides to hurry next time.",
@@ -570,12 +570,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say scams are designed to feel urgent and emotional on purpose, to stop people from thinking it through.",
+                  "text": "Scams are designed to feel urgent and emotional on purpose, to stop people from thinking it through.",
                   "correct": true,
                   "feedback": "Exactly — that emotional pressure is the trick itself."
                 },
                 {
-                  "text": "Say the caller must have actually known your relative well.",
+                  "text": "The caller must have actually known your relative well.",
                   "correct": false,
                   "outcome": [
                     "Alex decides the caller must really have known the relative well.",
@@ -894,12 +894,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí: las cuentas reales no se pagan con tarjetas de regalo por teléfono.",
+                  "text": "Sí: las cuentas reales no se pagan con tarjetas de regalo por teléfono.",
                   "correct": true,
                   "feedback": "¡Exacto! Ese es un engaño común."
                 },
                 {
-                  "text": "Decir que tal vez era verdad y que Alex debería haberlo pagado.",
+                  "text": "Tal vez era verdad y Alex debería haberlo pagado.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que la llamada era real.",
@@ -1140,12 +1140,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los engaños a menudo te apuran para que no te detengas a pensar o pedir ayuda.",
+                  "text": "Los engaños a menudo te apuran para que no te detengas a pensar o pedir ayuda.",
                   "correct": true,
                   "feedback": "Exactamente — apurarte es parte del engaño."
                 },
                 {
-                  "text": "Decir que probablemente era verdad y que Alex debería haberse apurado.",
+                  "text": "Probablemente era verdad y Alex debería haberse apurado.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que la prisa era real y que la próxima vez debe apurarse.",
@@ -1399,12 +1399,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los engaños están diseñados a propósito para sentirse urgentes y emocionales, para evitar que la gente lo piense bien.",
+                  "text": "Los engaños están diseñados a propósito para sentirse urgentes y emocionales, para evitar que la gente lo piense bien.",
                   "correct": true,
                   "feedback": "Exactamente — esa presión emocional es el engaño mismo."
                 },
                 {
-                  "text": "Decir que quien llamó debe haber conocido bien a tu familiar.",
+                  "text": "Quien llamó debe haber conocido bien a tu familiar.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que quien llamó de verdad conocía bien a su familiar.",

@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should never keep any secret at all.",
+                  "text": "Alex should never keep any secret at all.",
                   "correct": false,
                   "outcome": [
                     "Alex tells Mom about the present.",
@@ -65,7 +65,7 @@
                   "feedback": "Some secrets, like fun surprises, are safe to keep — this isn’t one to worry about."
                 },
                 {
-                  "text": "Say a surprise present is a safe secret to keep for a little while.",
+                  "text": "A surprise present is a safe secret to keep for a little while.",
                   "correct": true,
                   "feedback": "Yes — a fun surprise like this is a safe secret."
                 }
@@ -328,7 +328,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just promised and said nothing.",
+                  "text": "Alex should have just promised and said nothing.",
                   "correct": false,
                   "outcome": [
                     "Alex just promises and says nothing.",
@@ -338,7 +338,7 @@
                   "feedback": "Just promising and staying quiet wouldn’t help the friend fix the situation."
                 },
                 {
-                  "text": "Say encouraging honesty was a good choice.",
+                  "text": "Encouraging honesty was a good choice.",
                   "correct": true,
                   "feedback": "Yes — gently encouraging honesty is exactly the right approach."
                 }
@@ -389,7 +389,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say any secret should always just be kept no matter what.",
+                  "text": "Any secret should always just be kept no matter what.",
                   "correct": false,
                   "outcome": [
                     "Alex decides every secret should always be kept.",
@@ -399,7 +399,7 @@
                   "feedback": "That’s not a safe rule — some secrets really do need to be told."
                 },
                 {
-                  "text": "Say to ask if it involves someone hurt, scared, or in trouble.",
+                  "text": "To ask if it involves someone hurt, scared, or in trouble.",
                   "correct": true,
                   "feedback": "Exactly right — that question sorts safe secrets from ones worth telling an adult."
                 }
@@ -983,7 +983,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex nunca debería guardar ningún secreto.",
+                  "text": "Alex nunca debería guardar ningún secreto.",
                   "correct": false,
                   "outcome": [
                     "Alex le cuenta a mamá sobre el regalo.",
@@ -993,7 +993,7 @@
                   "feedback": "Algunos secretos, como las sorpresas divertidas, son seguros de guardar — este no es motivo de preocupación."
                 },
                 {
-                  "text": "Decir que un regalo sorpresa es un secreto seguro para guardar por un rato.",
+                  "text": "Un regalo sorpresa es un secreto seguro para guardar por un rato.",
                   "correct": true,
                   "feedback": "Sí — una sorpresa divertida como esta es un secreto seguro."
                 }
@@ -1256,7 +1256,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber prometido y no decir nada.",
+                  "text": "Alex debería haber prometido y no decir nada.",
                   "correct": false,
                   "outcome": [
                     "Alex solo promete y no dice nada.",
@@ -1266,7 +1266,7 @@
                   "feedback": "Solo prometer y no decir nada no habría ayudado al amigo a arreglar la situación."
                 },
                 {
-                  "text": "Decir que animar a la honestidad fue una buena decisión.",
+                  "text": "Animar a la honestidad fue una buena decisión.",
                   "correct": true,
                   "feedback": "Sí — animar suavemente a la honestidad es exactamente el enfoque correcto."
                 }
@@ -1317,7 +1317,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que cualquier secreto siempre debe guardarse, pase lo que pase.",
+                  "text": "Cualquier secreto siempre debe guardarse, pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que todo secreto siempre debe guardarse.",
@@ -1327,7 +1327,7 @@
                   "feedback": "Esa no es una regla segura — algunos secretos realmente necesitan contarse."
                 },
                 {
-                  "text": "Decir que hay que preguntarse si involucra a alguien lastimado, asustado o en problemas.",
+                  "text": "Hay que preguntarse si involucra a alguien lastimado, asustado o en problemas.",
                   "correct": true,
                   "feedback": "Exacto — esa pregunta distingue los secretos seguros de los que vale la pena contarle a un adulto."
                 }
@@ -1610,7 +1610,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, casi guardar el secreto significa estar en problemas.",
+                  "text": "Sí, casi guardar el secreto significa estar en problemas.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que casi guardar un secreto significa estar en problemas.",

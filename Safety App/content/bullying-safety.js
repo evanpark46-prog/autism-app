@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just ignored it and said nothing.",
+                  "text": "Alex should have just ignored it and said nothing.",
                   "correct": false,
                   "outcome": [
                     "Alex stays quiet and ignores it.",
@@ -65,7 +65,7 @@
                   "feedback": "Ignoring it usually doesn’t make bullying stop — speaking up and telling a teacher was right."
                 },
                 {
-                  "text": "Say telling the bully to stop and telling a teacher was right.",
+                  "text": "Telling the bully to stop and telling a teacher was right.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right response to bullying."
                 }
@@ -353,7 +353,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should try to force their way into the group instead.",
+                  "text": "Alex should try to force their way into the group instead.",
                   "correct": false,
                   "outcome": [
                     "Alex skips the counselor and tries to force a way into the group.",
@@ -363,7 +363,7 @@
                   "feedback": "Forcing their way in usually doesn’t fix anything — telling the counselor was the better move."
                 },
                 {
-                  "text": "Say telling the counselor about the pattern was the right choice.",
+                  "text": "Telling the counselor about the pattern was the right choice.",
                   "correct": true,
                   "feedback": "Yes — telling a trusted adult about the pattern is exactly right."
                 }
@@ -414,7 +414,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say only hitting or name-calling counts as real bullying.",
+                  "text": "Only hitting or name-calling counts as real bullying.",
                   "correct": false,
                   "outcome": [
                     "Alex decides being left out isn’t real bullying.",
@@ -639,7 +639,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should just join in with the group instead.",
+                  "text": "Alex should just join in with the group instead.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to just join the group instead of telling the counselor.",
@@ -649,7 +649,7 @@
                   "feedback": "Joining in would only hurt the classmate more — telling the counselor was the right move."
                 },
                 {
-                  "text": "Say telling a trusted adult as a bystander was the right choice.",
+                  "text": "Telling a trusted adult as a bystander was the right choice.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly a meaningful way to help as a bystander."
                 }
@@ -700,7 +700,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say bystanders have no real influence on whether bullying continues.",
+                  "text": "Bystanders have no real influence on whether bullying continues.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the counselor that bystanders don’t really make a difference.",
@@ -710,7 +710,7 @@
                   "feedback": "That’s not accurate — bystanders often have more influence than they realize."
                 },
                 {
-                  "text": "Say bystanders speaking up can shift the situation, even without being the target.",
+                  "text": "Bystanders speaking up can shift the situation, even without being the target.",
                   "correct": true,
                   "feedback": "Exactly right — speaking up as a bystander really does make a difference."
                 }
@@ -1000,7 +1000,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberlo ignorado y no decir nada.",
+                  "text": "Alex debería haberlo ignorado y no decir nada.",
                   "correct": false,
                   "outcome": [
                     "Alex no dice nada y lo ignora.",
@@ -1010,7 +1010,7 @@
                   "feedback": "Ignorarlo usualmente no hace que el acoso se detenga — hablar y contarle a la maestra fue lo correcto."
                 },
                 {
-                  "text": "Decir que pedirle al acosador que pare y contarle a la maestra fue lo correcto.",
+                  "text": "Pedirle al acosador que pare y contarle a la maestra fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta al acoso."
                 }
@@ -1061,7 +1061,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, Alex debe haber hecho algo para merecerlo.",
+                  "text": "Sí, Alex debe haber hecho algo para merecerlo.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que se merecía los apodos.",
@@ -1298,7 +1298,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería intentar forzar su entrada al grupo en vez de eso.",
+                  "text": "Alex debería intentar forzar su entrada al grupo en vez de eso.",
                   "correct": false,
                   "outcome": [
                     "Alex no le cuenta al consejero y trata de forzar su entrada al grupo.",
@@ -1308,7 +1308,7 @@
                   "feedback": "Forzar su entrada usualmente no resuelve nada — contarle al consejero fue la mejor decisión."
                 },
                 {
-                  "text": "Decir que contarle al consejero sobre el patrón fue la decisión correcta.",
+                  "text": "Contarle al consejero sobre el patrón fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — contarle a un adulto de confianza sobre el patrón es exactamente correcto."
                 }
@@ -1359,7 +1359,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que solo golpear o decir apodos cuenta como acoso real.",
+                  "text": "Solo golpear o decir apodos cuenta como acoso real.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que quedar fuera no es acoso real.",
@@ -1369,7 +1369,7 @@
                   "feedback": "Eso no es exacto — la exclusión también es una forma real de acoso."
                 },
                 {
-                  "text": "Decir que sí, la exclusión social también es una forma real de acoso.",
+                  "text": "Sí, la exclusión social también es una forma real de acoso.",
                   "correct": true,
                   "feedback": "Exactamente correcto — la exclusión social cuenta igual."
                 }
@@ -1584,7 +1584,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería simplemente unirse al grupo en vez de eso.",
+                  "text": "Alex debería simplemente unirse al grupo en vez de eso.",
                   "correct": false,
                   "outcome": [
                     "Alex decide simplemente unirse al grupo en lugar de contarle al consejero.",
@@ -1594,7 +1594,7 @@
                   "feedback": "Unirse solo lastimaría más al compañero — contarle al consejero fue la decisión correcta."
                 },
                 {
-                  "text": "Decir que contarle a un adulto de confianza como testigo fue la decisión correcta.",
+                  "text": "Contarle a un adulto de confianza como testigo fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente una forma significativa de ayudar como testigo."
                 }
@@ -1645,7 +1645,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los testigos no tienen ninguna influencia real sobre si el acoso continúa.",
+                  "text": "Los testigos no tienen ninguna influencia real sobre si el acoso continúa.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice al consejero que los testigos no hacen ninguna diferencia.",
@@ -1655,7 +1655,7 @@
                   "feedback": "Eso no es exacto — los testigos a menudo tienen más influencia de la que creen."
                 },
                 {
-                  "text": "Decir que los testigos que hablan pueden cambiar la situación, incluso sin ser el objetivo.",
+                  "text": "Los testigos que hablan pueden cambiar la situación, incluso sin ser el objetivo.",
                   "correct": true,
                   "feedback": "Exactamente correcto — hablar como testigo realmente hace una diferencia."
                 }

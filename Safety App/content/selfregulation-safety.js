@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have kept ignoring it.",
+                  "text": "Alex should have kept ignoring it.",
                   "correct": false,
                   "outcome": [
                     "Alex stops the slow breaths.",
@@ -65,7 +65,7 @@
                   "feedback": "Ignoring the feeling would likely let it grow bigger."
                 },
                 {
-                  "text": "Say noticing the feeling and trying slow breaths was smart.",
+                  "text": "Noticing the feeling and trying slow breaths was smart.",
                   "correct": true,
                   "feedback": "Yes! Noticing the feeling and trying slow breaths was smart."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex shouldn’t have asked for a break.",
+                  "text": "Alex shouldn’t have asked for a break.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks asking was wrong.",
@@ -126,7 +126,7 @@
                   "feedback": "Asking for a break is always okay when a feeling gets big."
                 },
                 {
-                  "text": "Say asking for a break was a great choice.",
+                  "text": "Asking for a break was a great choice.",
                   "correct": true,
                   "feedback": "Yes! Asking for a break was a great choice."
                 }
@@ -309,7 +309,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have waited until the feeling got much bigger.",
+                  "text": "Alex should have waited until the feeling got much bigger.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to wait next time until the feeling is really big.",
@@ -319,7 +319,7 @@
                   "feedback": "Waiting would make the feeling much harder to calm down."
                 },
                 {
-                  "text": "Say using the stress ball right away was smart.",
+                  "text": "Using the stress ball right away was smart.",
                   "correct": true,
                   "feedback": "Yes! Using the stress ball right away was smart."
                 }
@@ -370,7 +370,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say having just one strategy is enough for every situation.",
+                  "text": "Having just one strategy is enough for every situation.",
                   "correct": false,
                   "outcome": [
                     "Alex tells Mom one strategy is enough for everything.",
@@ -380,7 +380,7 @@
                   "feedback": "Having a few different strategies ready is more helpful than just one."
                 },
                 {
-                  "text": "Say having a few different strategies ready was really helpful.",
+                  "text": "Having a few different strategies ready was really helpful.",
                   "correct": true,
                   "feedback": "Yes! Having a few different strategies ready was really helpful."
                 }
@@ -580,7 +580,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should feel bad that the usual strategies weren’t enough this time.",
+                  "text": "Alex should feel bad that the usual strategies weren’t enough this time.",
                   "correct": false,
                   "outcome": [
                     "Alex starts to feel bad that the usual strategies weren’t enough.",
@@ -590,7 +590,7 @@
                   "feedback": "Feeling bad about it isn’t needed — using the backup plan was exactly right."
                 },
                 {
-                  "text": "Say using the bigger-feelings plan was exactly the right move.",
+                  "text": "Using the bigger-feelings plan was exactly the right move.",
                   "correct": true,
                   "feedback": "Yes! Using the bigger-feelings plan was exactly the right move."
                 }
@@ -641,7 +641,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should feel bad forever about it.",
+                  "text": "Alex should feel bad forever about it.",
                   "correct": false,
                   "outcome": [
                     "Alex believes they should feel bad about it forever.",
@@ -651,7 +651,7 @@
                   "feedback": "Feeling bad forever isn’t needed — the plan helped Alex recover."
                 },
                 {
-                  "text": "Say it’s okay that it happened, and the plan helped Alex recover.",
+                  "text": "It’s okay that it happened, and the plan helped Alex recover.",
                   "correct": true,
                   "feedback": "Yes! It’s okay that it happened, and the plan helped Alex recover."
                 }
@@ -932,7 +932,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber seguido ignorándolo.",
+                  "text": "Alex debería haber seguido ignorándolo.",
                   "correct": false,
                   "outcome": [
                     "Alex deja de respirar despacio.",
@@ -942,7 +942,7 @@
                   "feedback": "Ignorar el sentimiento probablemente lo haría crecer más."
                 },
                 {
-                  "text": "Decir que notar el sentimiento e intentar respirar despacio fue inteligente.",
+                  "text": "Notar el sentimiento e intentar respirar despacio fue inteligente.",
                   "correct": true,
                   "feedback": "¡Sí! Notar el sentimiento e intentar respirar despacio fue inteligente."
                 }
@@ -993,7 +993,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería haber pedido un descanso.",
+                  "text": "Alex no debería haber pedido un descanso.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa que pedir fue un error.",
@@ -1003,7 +1003,7 @@
                   "feedback": "Pedir un descanso siempre está bien cuando un sentimiento crece."
                 },
                 {
-                  "text": "Decir que pedir un descanso fue una gran decisión.",
+                  "text": "Pedir un descanso fue una gran decisión.",
                   "correct": true,
                   "feedback": "¡Sí! Pedir un descanso fue una gran decisión."
                 }
@@ -1186,7 +1186,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber esperado hasta que el sentimiento fuera mucho más grande.",
+                  "text": "Alex debería haber esperado hasta que el sentimiento fuera mucho más grande.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que la próxima vez esperará hasta que el sentimiento sea muy grande.",
@@ -1196,7 +1196,7 @@
                   "feedback": "Esperar haría que el sentimiento fuera mucho más difícil de calmar."
                 },
                 {
-                  "text": "Decir que usar la pelota antiestrés de inmediato fue inteligente.",
+                  "text": "Usar la pelota antiestrés de inmediato fue inteligente.",
                   "correct": true,
                   "feedback": "¡Sí! Usar la pelota antiestrés de inmediato fue inteligente."
                 }
@@ -1247,7 +1247,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que tener solo una estrategia es suficiente para cualquier situación.",
+                  "text": "Tener solo una estrategia es suficiente para cualquier situación.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a Mamá que una sola estrategia es suficiente para todo.",
@@ -1257,7 +1257,7 @@
                   "feedback": "Tener algunas estrategias diferentes listas es más útil que solo una."
                 },
                 {
-                  "text": "Decir que tener algunas estrategias diferentes listas fue realmente útil.",
+                  "text": "Tener algunas estrategias diferentes listas fue realmente útil.",
                   "correct": true,
                   "feedback": "¡Sí! Tener algunas estrategias diferentes listas fue realmente útil."
                 }
@@ -1457,7 +1457,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería sentirse mal porque las estrategias usuales no fueron suficientes esta vez.",
+                  "text": "Alex debería sentirse mal porque las estrategias usuales no fueron suficientes esta vez.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a sentirse mal porque las estrategias usuales no fueron suficientes.",
@@ -1467,7 +1467,7 @@
                   "feedback": "Sentirse mal por eso no es necesario — usar el plan de respaldo fue exactamente correcto."
                 },
                 {
-                  "text": "Decir que usar el plan de sentimientos grandes fue exactamente la decisión correcta.",
+                  "text": "Usar el plan de sentimientos grandes fue exactamente la decisión correcta.",
                   "correct": true,
                   "feedback": "¡Sí! Usar el plan de sentimientos grandes fue exactamente la decisión correcta."
                 }
@@ -1518,7 +1518,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería sentirse mal para siempre por eso.",
+                  "text": "Alex debería sentirse mal para siempre por eso.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que debe sentirse mal para siempre por lo que pasó.",
@@ -1528,7 +1528,7 @@
                   "feedback": "Sentirse mal para siempre no es necesario — el plan ayudó a Alex a recuperarse."
                 },
                 {
-                  "text": "Decir que está bien que haya pasado, y que el plan ayudó a Alex a recuperarse.",
+                  "text": "Está bien que haya pasado, y el plan ayudó a Alex a recuperarse.",
                   "correct": true,
                   "feedback": "¡Sí! Está bien que haya pasado, y el plan ayudó a Alex a recuperarse."
                 }

@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just waited to be surprised.",
+                  "text": "Alex should have just waited to be surprised.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks, “Next time, I won’t ask.”",
@@ -65,7 +65,7 @@
                   "feedback": "Asking ahead of time helps a visit feel less scary than being surprised."
                 },
                 {
-                  "text": "Say asking what would happen ahead of time was a good idea.",
+                  "text": "Asking what would happen ahead of time was a good idea.",
                   "correct": true,
                   "feedback": "Yes! Asking ahead of time was a good idea."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex shouldn’t have asked for a break.",
+                  "text": "Alex shouldn’t have asked for a break.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks asking for a break was wrong.",
@@ -126,7 +126,7 @@
                   "feedback": "Asking for a break is always okay during a checkup."
                 },
                 {
-                  "text": "Say asking for a short break was a good choice.",
+                  "text": "Asking for a short break was a good choice.",
                   "correct": true,
                   "feedback": "Yes! Asking for a short break was a good choice."
                 }
@@ -318,7 +318,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just endured it without saying anything.",
+                  "text": "Alex should have just endured it without saying anything.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to stay quiet next time, even when sounds feel too loud.",
@@ -328,7 +328,7 @@
                   "feedback": "Speaking up about what felt like too much helped a lot."
                 },
                 {
-                  "text": "Say asking the dentist to explain each step first was a great idea.",
+                  "text": "Asking the dentist to explain each step first was a great idea.",
                   "correct": true,
                   "feedback": "Yes! Asking the dentist to explain each step was a great idea."
                 }
@@ -379,7 +379,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex shouldn’t rely on a pause signal.",
+                  "text": "Alex shouldn’t rely on a pause signal.",
                   "correct": false,
                   "outcome": [
                     "Alex decides not to use the pause signal.",
@@ -389,7 +389,7 @@
                   "feedback": "A pause signal is a helpful tool Alex can use anytime."
                 },
                 {
-                  "text": "Say having a pause signal made Alex feel a lot better.",
+                  "text": "Having a pause signal made Alex feel a lot better.",
                   "correct": true,
                   "feedback": "Yes! Having a pause signal made Alex feel a lot better."
                 }
@@ -583,7 +583,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex shouldn’t have asked why.",
+                  "text": "Alex shouldn’t have asked why.",
                   "correct": false,
                   "outcome": [
                     "Alex decides asking why was rude and stops asking questions.",
@@ -593,7 +593,7 @@
                   "feedback": "Asking why is always a fair question to ask."
                 },
                 {
-                  "text": "Say asking why and asking Mom to stay was exactly right.",
+                  "text": "Asking why and asking Mom to stay was exactly right.",
                   "correct": true,
                   "feedback": "Yes! Asking why and asking Mom to stay was exactly right."
                 }
@@ -644,7 +644,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have felt exactly the same as a warning-sign moment.",
+                  "text": "Alex should have felt exactly the same as a warning-sign moment.",
                   "correct": false,
                   "outcome": [
                     "Alex decides this checkup should have felt just like a warning-sign moment.",
@@ -654,7 +654,7 @@
                   "feedback": "This moment was explained and had a trusted adult present, which makes it different."
                 },
                 {
-                  "text": "Say it was different because it was explained and Mom stayed.",
+                  "text": "It was different because it was explained and Mom stayed.",
                   "correct": true,
                   "feedback": "Yes! It was different because it was explained and Mom stayed."
                 }
@@ -941,7 +941,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber esperado para que fuera una sorpresa.",
+                  "text": "Alex debería haber esperado para que fuera una sorpresa.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa: “La próxima vez, no voy a preguntar.”",
@@ -951,7 +951,7 @@
                   "feedback": "Preguntar de antemano ayuda a que una visita dé menos miedo que llevarse una sorpresa."
                 },
                 {
-                  "text": "Decir que preguntar qué pasaría de antemano fue una buena idea.",
+                  "text": "Preguntar qué pasaría de antemano fue una buena idea.",
                   "correct": true,
                   "feedback": "¡Sí! Preguntar de antemano fue una buena idea."
                 }
@@ -1002,7 +1002,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería haber pedido un descanso.",
+                  "text": "Alex no debería haber pedido un descanso.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa que pedir un descanso estuvo mal.",
@@ -1012,7 +1012,7 @@
                   "feedback": "Pedir un descanso siempre está bien durante un chequeo."
                 },
                 {
-                  "text": "Decir que pedir un descanso corto fue una buena decisión.",
+                  "text": "Pedir un descanso corto fue una buena decisión.",
                   "correct": true,
                   "feedback": "¡Sí! Pedir un descanso corto fue una buena decisión."
                 }
@@ -1204,7 +1204,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberlo soportado sin decir nada.",
+                  "text": "Alex debería haberlo soportado sin decir nada.",
                   "correct": false,
                   "outcome": [
                     "Alex decide no decir nada la próxima vez, aunque los sonidos sean muy fuertes.",
@@ -1214,7 +1214,7 @@
                   "feedback": "Hablar sobre lo que era demasiado ayudó mucho."
                 },
                 {
-                  "text": "Decir que pedirle al dentista que explicara cada paso fue una gran idea.",
+                  "text": "Pedirle al dentista que explicara cada paso fue una gran idea.",
                   "correct": true,
                   "feedback": "¡Sí! Pedirle al dentista que explicara cada paso fue una gran idea."
                 }
@@ -1265,7 +1265,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería confiar en una señal de pausa.",
+                  "text": "Alex no debería confiar en una señal de pausa.",
                   "correct": false,
                   "outcome": [
                     "Alex decide no usar la señal de pausa.",
@@ -1275,7 +1275,7 @@
                   "feedback": "Una señal de pausa es una herramienta útil que Alex puede usar en cualquier momento."
                 },
                 {
-                  "text": "Decir que tener una señal de pausa hizo que Alex se sintiera mucho mejor.",
+                  "text": "Tener una señal de pausa hizo que Alex se sintiera mucho mejor.",
                   "correct": true,
                   "feedback": "¡Sí! Tener una señal de pausa hizo que Alex se sintiera mucho mejor."
                 }
@@ -1469,7 +1469,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería haber preguntado por qué.",
+                  "text": "Alex no debería haber preguntado por qué.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que preguntar por qué fue de mala educación y deja de hacer preguntas.",
@@ -1479,7 +1479,7 @@
                   "feedback": "Siempre es justo preguntar por qué."
                 },
                 {
-                  "text": "Decir que preguntar por qué y pedir que Mamá se quedara fue lo correcto.",
+                  "text": "Preguntar por qué y pedir que Mamá se quedara fue lo correcto.",
                   "correct": true,
                   "feedback": "¡Sí! Preguntar por qué y pedir que Mamá se quedara fue lo correcto."
                 }
@@ -1530,7 +1530,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberse sentido exactamente igual que en un momento de señal de advertencia.",
+                  "text": "Alex debería haberse sentido exactamente igual que en un momento de señal de advertencia.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que este chequeo debería haberse sentido igual que un momento de señal de advertencia.",
@@ -1540,7 +1540,7 @@
                   "feedback": "En este momento se explicó todo y había un adulto de confianza presente, y eso lo hace diferente."
                 },
                 {
-                  "text": "Decir que fue diferente porque se explicó y Mamá se quedó.",
+                  "text": "Fue diferente porque se explicó y Mamá se quedó.",
                   "correct": true,
                   "feedback": "¡Sí! Fue diferente porque se explicó y Mamá se quedó."
                 }

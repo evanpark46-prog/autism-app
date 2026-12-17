@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just let the cousin walk in since they’re family.",
+                  "text": "Alex should have just let the cousin walk in since they’re family.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks family can always walk in.",
@@ -65,7 +65,7 @@
                   "feedback": "Even family should knock and wait — asking for privacy was fine."
                 },
                 {
-                  "text": "Say asking for privacy was okay, even with family.",
+                  "text": "Asking for privacy was okay, even with family.",
                   "correct": true,
                   "feedback": "Yes — asking for privacy is always okay, even with family."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say you should never close a door or ask for space.",
+                  "text": "You should never close a door or ask for space.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks asking for space is wrong.",
@@ -126,7 +126,7 @@
                   "feedback": "That’s not right — closing the door for privacy is healthy and normal."
                 },
                 {
-                  "text": "Say it’s a normal, healthy thing to want privacy.",
+                  "text": "It’s a normal, healthy thing to want privacy.",
                   "correct": true,
                   "feedback": "Exactly right — wanting privacy is completely normal."
                 }
@@ -348,7 +348,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have shared it since it’s just a game friend.",
+                  "text": "Alex should have shared it since it’s just a game friend.",
                   "correct": false,
                   "outcome": [
                     "Alex starts thinking game friends can know everything.",
@@ -358,7 +358,7 @@
                   "feedback": "Even a game friend shouldn’t get that information — keeping it private was right."
                 },
                 {
-                  "text": "Say keeping that information private was the right response.",
+                  "text": "Keeping that information private was the right response.",
                   "correct": true,
                   "feedback": "Yes — keeping personal details private online is exactly the safe response."
                 }
@@ -409,7 +409,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say every single detail about yourself is equally private.",
+                  "text": "Every single detail about yourself is equally private.",
                   "correct": false,
                   "outcome": [
                     "Alex decides every detail is just as private as an address.",
@@ -419,7 +419,7 @@
                   "feedback": "Not everything is equally private — a favorite color usually isn’t risky to share."
                 },
                 {
-                  "text": "Say things like your address or school matter more than something like a favorite color.",
+                  "text": "Things like your address or school matter more than something like a favorite color.",
                   "correct": true,
                   "feedback": "Exactly right — the real concern is identifying details, not every little fact."
                 }
@@ -645,7 +645,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just let the friend post it without asking.",
+                  "text": "Alex should have just let the friend post it without asking.",
                   "correct": false,
                   "outcome": [
                     "Alex starts thinking friends don’t need to ask before posting.",
@@ -655,7 +655,7 @@
                   "feedback": "Letting them post without checking risks sharing identifying details by accident."
                 },
                 {
-                  "text": "Say asking the friend to check first was a smart privacy habit.",
+                  "text": "Asking the friend to check first was a smart privacy habit.",
                   "correct": true,
                   "feedback": "Yes — checking first is exactly the smart privacy habit here."
                 }
@@ -706,7 +706,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say background details never actually reveal anything private.",
+                  "text": "Background details never actually reveal anything private.",
                   "correct": false,
                   "outcome": [
                     "Alex decides background details never really reveal anything.",
@@ -716,7 +716,7 @@
                   "feedback": "They actually can — background details can reveal information by accident."
                 },
                 {
-                  "text": "Say background details can reveal things by accident, even without meaning to share them.",
+                  "text": "Background details can reveal things by accident, even without meaning to share them.",
                   "correct": true,
                   "feedback": "Exactly right — that’s why it was worth cropping out."
                 }
@@ -1019,7 +1019,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber dejado entrar al primo ya que es familia.",
+                  "text": "Alex debería haber dejado entrar al primo ya que es familia.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que la familia siempre puede entrar.",
@@ -1029,7 +1029,7 @@
                   "feedback": "Incluso la familia debería tocar y esperar — pedir privacidad estuvo bien."
                 },
                 {
-                  "text": "Decir que pedir privacidad estuvo bien, incluso con familia.",
+                  "text": "Pedir privacidad estuvo bien, incluso con familia.",
                   "correct": true,
                   "feedback": "Sí — pedir privacidad siempre está bien, incluso con familia."
                 }
@@ -1080,7 +1080,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que nunca deberías cerrar una puerta o pedir espacio.",
+                  "text": "Nunca deberías cerrar una puerta o pedir espacio.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que pedir espacio está mal.",
@@ -1090,7 +1090,7 @@
                   "feedback": "Eso no es correcto — cerrar la puerta para tener privacidad es saludable y normal."
                 },
                 {
-                  "text": "Decir que es algo normal y saludable querer privacidad.",
+                  "text": "Es algo normal y saludable querer privacidad.",
                   "correct": true,
                   "feedback": "Exactamente correcto — querer privacidad es completamente normal."
                 }
@@ -1312,7 +1312,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberla compartido ya que es solo un amigo del juego.",
+                  "text": "Alex debería haberla compartido ya que es solo un amigo del juego.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a pensar que los amigos del juego pueden saberlo todo.",
@@ -1322,7 +1322,7 @@
                   "feedback": "Ni siquiera un amigo del juego debería obtener esa información — mantenerla privada estuvo bien."
                 },
                 {
-                  "text": "Decir que mantener esa información privada fue la respuesta correcta.",
+                  "text": "Mantener esa información privada fue la respuesta correcta.",
                   "correct": true,
                   "feedback": "Sí — mantener detalles personales privados en línea es exactamente la respuesta segura."
                 }
@@ -1373,7 +1373,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que cada detalle sobre ti es igualmente privado.",
+                  "text": "Cada detalle sobre ti es igualmente privado.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que cada detalle es tan privado como una dirección.",
@@ -1383,7 +1383,7 @@
                   "feedback": "No todo es igualmente privado — un color favorito usualmente no es riesgoso de compartir."
                 },
                 {
-                  "text": "Decir que cosas como tu dirección o escuela importan más que algo como un color favorito.",
+                  "text": "Cosas como tu dirección o escuela importan más que algo como un color favorito.",
                   "correct": true,
                   "feedback": "Exactamente correcto — la preocupación real son los detalles identificables, no cada pequeño dato."
                 }
@@ -1609,7 +1609,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber dejado que el amigo la publicara sin preguntar.",
+                  "text": "Alex debería haber dejado que el amigo la publicara sin preguntar.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a pensar que los amigos no necesitan preguntar antes de publicar.",
@@ -1619,7 +1619,7 @@
                   "feedback": "Dejar que la publique sin revisar puede compartir detalles identificables sin querer."
                 },
                 {
-                  "text": "Decir que pedirle al amigo que consultara primero fue un buen hábito de privacidad.",
+                  "text": "Pedirle al amigo que consultara primero fue un buen hábito de privacidad.",
                   "correct": true,
                   "feedback": "Sí — consultar primero es exactamente el buen hábito de privacidad aquí."
                 }
@@ -1670,7 +1670,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los detalles del fondo nunca revelan nada privado en realidad.",
+                  "text": "Los detalles del fondo nunca revelan nada privado en realidad.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que los detalles del fondo nunca revelan nada.",
@@ -1680,7 +1680,7 @@
                   "feedback": "Sí pueden revelar algo — los detalles del fondo pueden mostrar información por accidente."
                 },
                 {
-                  "text": "Decir que los detalles del fondo pueden revelar cosas por accidente, aunque no se quiera compartirlas.",
+                  "text": "Los detalles del fondo pueden revelar cosas por accidente, aunque no se quiera compartirlas.",
                   "correct": true,
                   "feedback": "Exactamente correcto — por eso valió la pena recortarlo."
                 }

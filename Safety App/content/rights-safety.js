@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just given up on sharing.",
+                  "text": "Alex should have just given up on sharing.",
                   "correct": false,
                   "outcome": [
                     "Alex gives up and stays quiet.",
@@ -65,7 +65,7 @@
                   "feedback": "Giving up wouldn’t have helped — asking to finish was the right move."
                 },
                 {
-                  "text": "Say asking to finish sharing was exactly right.",
+                  "text": "Asking to finish sharing was exactly right.",
                   "correct": true,
                   "feedback": "Yes — asking for a turn to finish is exactly the right thing to do."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say only grown-ups get to share ideas that matter.",
+                  "text": "Only grown-ups get to share ideas that matter.",
                   "correct": false,
                   "outcome": [
                     "Alex believes kids’ ideas don’t matter.",
@@ -126,7 +126,7 @@
                   "feedback": "That’s not true — every kid’s voice and ideas matter too."
                 },
                 {
-                  "text": "Say every kid has the right to have a voice and be listened to.",
+                  "text": "Every kid has the right to have a voice and be listened to.",
                   "correct": true,
                   "feedback": "Exactly right — that right belongs to every kid."
                 }
@@ -326,7 +326,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just accepted it without ever asking why.",
+                  "text": "Alex should have just accepted it without ever asking why.",
                   "correct": false,
                   "outcome": [
                     "Alex decides not to ask the coach anything.",
@@ -336,7 +336,7 @@
                   "feedback": "Just accepting it wouldn’t have gotten Alex any answers — asking was the right move."
                 },
                 {
-                  "text": "Say asking the coach respectfully was a good way to use that right.",
+                  "text": "Asking the coach respectfully was a good way to use that right.",
                   "correct": true,
                   "feedback": "Yes — asking respectfully is exactly the right way to use that right."
                 }
@@ -387,7 +387,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say kids should never question any adult’s decision, ever.",
+                  "text": "Kids should never question any adult’s decision, ever.",
                   "correct": false,
                   "outcome": [
                     "Alex decides it was wrong to ask the coach.",
@@ -397,7 +397,7 @@
                   "feedback": "That’s not accurate — respectfully asking about something unfair is a reasonable right."
                 },
                 {
-                  "text": "Say asking respectfully is a reasonable way to address something that feels unfair.",
+                  "text": "Asking respectfully is a reasonable way to address something that feels unfair.",
                   "correct": true,
                   "feedback": "Exactly right — that’s exactly what Alex did."
                 }
@@ -607,7 +607,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just stopped mentioning feelings altogether.",
+                  "text": "Alex should have just stopped mentioning feelings altogether.",
                   "correct": false,
                   "outcome": [
                     "Alex decides it would have been better to stop mentioning feelings altogether.",
@@ -617,7 +617,7 @@
                   "feedback": "Staying silent wouldn’t have addressed the pattern — calmly naming it was better."
                 },
                 {
-                  "text": "Say calmly naming how the dismissiveness felt was a thoughtful choice.",
+                  "text": "Calmly naming how the dismissiveness felt was a thoughtful choice.",
                   "correct": true,
                   "feedback": "Yes — calmly naming it is exactly the thoughtful way to stand up for your rights."
                 }
@@ -668,7 +668,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say rights only apply to relationships outside of your own family.",
+                  "text": "Rights only apply to relationships outside of your own family.",
                   "correct": false,
                   "outcome": [
                     "Alex decides asking for respect only counts at school, not at home.",
@@ -678,7 +678,7 @@
                   "feedback": "That’s not accurate — rights apply at home too, not just outside it."
                 },
                 {
-                  "text": "Say rights apply everywhere, including at home.",
+                  "text": "Rights apply everywhere, including at home.",
                   "correct": true,
                   "feedback": "Exactly right — that’s true no matter how close the relationship."
                 }
@@ -954,7 +954,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber dejado de intentar compartir su idea.",
+                  "text": "Alex debería haber dejado de intentar compartir su idea.",
                   "correct": false,
                   "outcome": [
                     "Alex se rinde y se queda en silencio.",
@@ -964,7 +964,7 @@
                   "feedback": "Rendirse no habría ayudado — pedir terminar fue la decisión correcta."
                 },
                 {
-                  "text": "Decir que pedir terminar de compartir fue lo correcto.",
+                  "text": "Pedir terminar de compartir fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — pedir un turno para terminar es exactamente lo correcto."
                 }
@@ -1015,7 +1015,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que solo los adultos pueden compartir ideas que importan.",
+                  "text": "Solo los adultos pueden compartir ideas que importan.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que las ideas de los niños no importan.",
@@ -1025,7 +1025,7 @@
                   "feedback": "Eso no es cierto — la voz e ideas de todo niño también importan."
                 },
                 {
-                  "text": "Decir que todo niño tiene el derecho de tener una voz y ser escuchado.",
+                  "text": "Todo niño tiene el derecho de tener una voz y ser escuchado.",
                   "correct": true,
                   "feedback": "Exacto — ese derecho le pertenece a todo niño."
                 }
@@ -1225,7 +1225,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haberlo aceptado sin preguntar nunca por qué.",
+                  "text": "Alex debería haberlo aceptado sin preguntar nunca por qué.",
                   "correct": false,
                   "outcome": [
                     "Alex decide no preguntarle nada al entrenador.",
@@ -1235,7 +1235,7 @@
                   "feedback": "Aceptarlo sin preguntar no le habría dado a Alex ninguna respuesta — preguntar fue lo correcto."
                 },
                 {
-                  "text": "Decir que preguntarle al entrenador respetuosamente fue una buena forma de usar ese derecho.",
+                  "text": "Preguntarle al entrenador respetuosamente fue una buena forma de usar ese derecho.",
                   "correct": true,
                   "feedback": "Sí — preguntar respetuosamente es exactamente la forma correcta de usar ese derecho."
                 }
@@ -1286,7 +1286,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los niños nunca deberían cuestionar la decisión de ningún adulto.",
+                  "text": "Los niños nunca deberían cuestionar la decisión de ningún adulto.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que estuvo mal preguntarle al entrenador.",
@@ -1296,7 +1296,7 @@
                   "feedback": "Eso no es exacto — preguntar respetuosamente sobre algo injusto es un derecho razonable."
                 },
                 {
-                  "text": "Decir que preguntar respetuosamente es una forma razonable de abordar algo que se siente injusto.",
+                  "text": "Preguntar respetuosamente es una forma razonable de abordar algo que se siente injusto.",
                   "correct": true,
                   "feedback": "Exacto — eso es justo lo que hizo Alex."
                 }
@@ -1506,7 +1506,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber dejado de mencionar sus sentimientos por completo.",
+                  "text": "Alex debería haber dejado de mencionar sus sentimientos por completo.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que habría sido mejor dejar de mencionar sus sentimientos por completo.",
@@ -1516,7 +1516,7 @@
                   "feedback": "Quedarse en silencio no habría abordado el patrón — nombrarlo con calma fue mejor."
                 },
                 {
-                  "text": "Decir que explicar con calma cómo le hacían sentir esos comentarios fue una decisión reflexiva.",
+                  "text": "Explicar con calma cómo le hacían sentir esos comentarios fue una decisión reflexiva.",
                   "correct": true,
                   "feedback": "Sí — nombrarlo con calma es exactamente la forma reflexiva de defender tus derechos."
                 }
@@ -1567,7 +1567,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los derechos solo aplican a relaciones fuera de tu propia familia.",
+                  "text": "Los derechos solo aplican a relaciones fuera de tu propia familia.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que pedir respeto solo cuenta en la escuela, no en casa.",
@@ -1577,7 +1577,7 @@
                   "feedback": "Eso no es exacto — los derechos también aplican en casa, no solo fuera de ella."
                 },
                 {
-                  "text": "Decir que los derechos aplican en todos lados, incluyendo en casa.",
+                  "text": "Los derechos aplican en todos lados, incluyendo en casa.",
                   "correct": true,
                   "feedback": "Exacto — eso es cierto sin importar qué tan cercana sea la relación."
                 }

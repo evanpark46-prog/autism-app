@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have ridden now and put the helmet on later.",
+                  "text": "Alex should have ridden now and put the helmet on later.",
                   "correct": false,
                   "outcome": [
                     "Alex leaves the helmet on the grass.",
@@ -65,7 +65,7 @@
                   "feedback": "A helmet needs to be on before riding, not after."
                 },
                 {
-                  "text": "Say putting the helmet on first was exactly right.",
+                  "text": "Putting the helmet on first was exactly right.",
                   "correct": true,
                   "feedback": "Yes — helmet first, every single time, is exactly right."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say a helmet is only needed for long bike rides.",
+                  "text": "A helmet is only needed for long bike rides.",
                   "correct": false,
                   "outcome": [
                     "Alex skips the helmet for a quick ride.",
@@ -341,7 +341,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should keep riding at the same speed since they have the right of way.",
+                  "text": "Alex should keep riding at the same speed since they have the right of way.",
                   "correct": false,
                   "outcome": [
                     "Alex listens to the friend and keeps riding fast past the driveway.",
@@ -351,7 +351,7 @@
                   "feedback": "Right of way doesn’t protect you if the driver hasn’t actually seen you — stopping was safer."
                 },
                 {
-                  "text": "Say stopping to make sure the driver noticed was the safe choice.",
+                  "text": "Stopping to make sure the driver noticed was the safe choice.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the safe choice at a driveway."
                 }
@@ -402,7 +402,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say driveways are never a concern for bike riders.",
+                  "text": "Driveways are never a concern for bike riders.",
                   "correct": false,
                   "outcome": [
                     "Alex decides driveways don’t really matter and stops watching them.",
@@ -412,7 +412,7 @@
                   "feedback": "That’s not true — driveways are actually an important spot to watch carefully."
                 },
                 {
-                  "text": "Say drivers backing out are often focused on the street, not the sidewalk.",
+                  "text": "Drivers backing out are often focused on the street, not the sidewalk.",
                   "correct": true,
                   "feedback": "Exactly right — that’s just what happened."
                 }
@@ -625,7 +625,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should turn suddenly at the last second without signaling.",
+                  "text": "Alex should turn suddenly at the last second without signaling.",
                   "correct": false,
                   "outcome": [
                     "Alex listens to the friend and turns right away, without checking or signaling.",
@@ -635,7 +635,7 @@
                   "feedback": "Sudden turns without signaling give drivers no warning — checking first was safer."
                 },
                 {
-                  "text": "Say checking behind and signaling first was the right approach.",
+                  "text": "Checking behind and signaling first was the right approach.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right approach for a safe turn."
                 }
@@ -686,7 +686,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say signaling is only a formality that doesn’t actually affect drivers.",
+                  "text": "Signaling is only a formality that doesn’t actually affect drivers.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the friend that signals don’t really change anything.",
@@ -696,7 +696,7 @@
                   "feedback": "That’s not accurate — clear signals genuinely help drivers react."
                 },
                 {
-                  "text": "Say signaling genuinely helps drivers anticipate and react safely.",
+                  "text": "Signaling genuinely helps drivers anticipate and react safely.",
                   "correct": true,
                   "feedback": "Exactly right — that smooth turn is a good example of it working."
                 }
@@ -1057,7 +1057,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debió salir a andar ya y ponerse el casco después.",
+                  "text": "Alex debió salir a andar ya y ponerse el casco después.",
                   "correct": false,
                   "outcome": [
                     "Alex deja el casco en el pasto.",
@@ -1067,7 +1067,7 @@
                   "feedback": "Un casco debe ponerse antes de andar, no después."
                 },
                 {
-                  "text": "Decir que ponerse el casco primero fue exactamente correcto.",
+                  "text": "Ponerse el casco primero fue exactamente correcto.",
                   "correct": true,
                   "feedback": "Sí — casco primero, cada vez, es exactamente correcto."
                 }
@@ -1118,7 +1118,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que un casco solo se necesita para paseos largos en bicicleta.",
+                  "text": "Un casco solo se necesita para paseos largos en bicicleta.",
                   "correct": false,
                   "outcome": [
                     "Alex no se pone el casco para un paseo rápido.",
@@ -1128,7 +1128,7 @@
                   "feedback": "Las caídas también pueden pasar en paseos cortos — la regla es cada paseo, cada vez."
                 },
                 {
-                  "text": "Decir que sí, cada vez, sin importar qué tan corto sea el paseo.",
+                  "text": "Sí, cada vez, sin importar qué tan corto sea el paseo.",
                   "correct": true,
                   "feedback": "Exactamente correcto — la regla nunca cambia según la distancia."
                 }
@@ -1343,7 +1343,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería seguir andando a la misma velocidad ya que tiene el derecho de paso.",
+                  "text": "Alex debería seguir andando a la misma velocidad ya que tiene el derecho de paso.",
                   "correct": false,
                   "outcome": [
                     "Alex le hace caso a su amigo y sigue andando rápido frente a la entrada.",
@@ -1353,7 +1353,7 @@
                   "feedback": "El derecho de paso no protege si el conductor no te ha visto realmente — detenerse fue más seguro."
                 },
                 {
-                  "text": "Decir que detenerse hasta que el conductor se diera cuenta fue la opción segura.",
+                  "text": "Detenerse hasta que el conductor se diera cuenta fue la opción segura.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la opción segura en una entrada de auto."
                 }
@@ -1404,7 +1404,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que las entradas de autos nunca son una preocupación para los ciclistas.",
+                  "text": "Las entradas de autos nunca son una preocupación para los ciclistas.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que las entradas de autos no importan y deja de vigilarlas.",
@@ -1414,7 +1414,7 @@
                   "feedback": "Eso no es cierto — las entradas de autos son un lugar importante para vigilar con cuidado."
                 },
                 {
-                  "text": "Decir que los conductores que salen en reversa a menudo están concentrados en la calle, no en la acera.",
+                  "text": "Los conductores que salen en reversa a menudo están concentrados en la calle, no en la acera.",
                   "correct": true,
                   "feedback": "Exactamente correcto — eso es justo lo que acaba de pasar."
                 }
@@ -1627,7 +1627,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería girar de repente en el último segundo sin señalizar.",
+                  "text": "Alex debería girar de repente en el último segundo sin señalizar.",
                   "correct": false,
                   "outcome": [
                     "Alex le hace caso a su amigo y gira de inmediato, sin revisar ni señalizar.",
@@ -1637,7 +1637,7 @@
                   "feedback": "Los giros repentinos sin señalizar no dan advertencia a los conductores — revisar primero fue más seguro."
                 },
                 {
-                  "text": "Decir que revisar atrás y señalizar primero fue el enfoque correcto.",
+                  "text": "Revisar atrás y señalizar primero fue el enfoque correcto.",
                   "correct": true,
                   "feedback": "Sí — ese es exactamente el enfoque correcto para un giro seguro."
                 }
@@ -1688,7 +1688,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que señalizar es solo una formalidad que no afecta realmente a los conductores.",
+                  "text": "Señalizar es solo una formalidad que no afecta realmente a los conductores.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a su amigo que las señales no cambian nada en realidad.",
@@ -1698,7 +1698,7 @@
                   "feedback": "Eso no es exacto — las señales claras realmente ayudan a los conductores a reaccionar."
                 },
                 {
-                  "text": "Decir que señalizar realmente ayuda a los conductores a anticipar y reaccionar de forma segura.",
+                  "text": "Señalizar realmente ayuda a los conductores a anticipar y reaccionar de forma segura.",
                   "correct": true,
                   "feedback": "Exactamente correcto — ese giro tan fluido es un buen ejemplo de que funciona."
                 }

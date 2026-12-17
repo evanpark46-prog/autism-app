@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have sent an even meaner message back.",
+                  "text": "Alex should have sent an even meaner message back.",
                   "correct": false,
                   "outcome": [
                     "Alex sends a meaner message next time.",
@@ -65,7 +65,7 @@
                   "feedback": "Sending something mean back usually makes the situation worse."
                 },
                 {
-                  "text": "Say showing a grown-up and stepping away was exactly right.",
+                  "text": "Showing a grown-up and stepping away was exactly right.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right response."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say online meanness doesn’t really count or matter.",
+                  "text": "Online meanness doesn’t really count or matter.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks online meanness doesn’t matter.",
@@ -126,7 +126,7 @@
                   "feedback": "That’s not true — it hurts just as much as in-person meanness."
                 },
                 {
-                  "text": "Say it hurts just as much and is never okay, even through a screen.",
+                  "text": "It hurts just as much and is never okay, even through a screen.",
                   "correct": true,
                   "feedback": "Exactly right — mean words hurt regardless of how they’re delivered."
                 }
@@ -326,7 +326,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should try to defend the photo by arguing with everyone.",
+                  "text": "Alex should try to defend the photo by arguing with everyone.",
                   "correct": false,
                   "outcome": [
                     "Alex goes back into the chat to argue with everyone.",
@@ -336,7 +336,7 @@
                   "feedback": "Arguing back usually makes a pile-on worse — leaving and telling a trusted adult was right."
                 },
                 {
-                  "text": "Say saving screenshots and leaving the chat was the right move.",
+                  "text": "Saving screenshots and leaving the chat was the right move.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right response to a pile-on."
                 }
@@ -387,7 +387,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say screenshots are only useful for arguing back later.",
+                  "text": "Screenshots are only useful for arguing back later.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks screenshots are only for arguing back.",
@@ -397,7 +397,7 @@
                   "feedback": "That’s not the purpose — screenshots help a trusted adult see exactly what happened."
                 },
                 {
-                  "text": "Say screenshots help a trusted adult understand exactly what happened.",
+                  "text": "Screenshots help a trusted adult understand exactly what happened.",
                   "correct": true,
                   "feedback": "Exactly right — clear evidence helps them take the right action."
                 }
@@ -613,7 +613,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should create a fake account back to embarrass them.",
+                  "text": "Alex should create a fake account back to embarrass them.",
                   "correct": false,
                   "outcome": [
                     "Alex makes a fake account to embarrass the person back.",
@@ -623,7 +623,7 @@
                   "feedback": "Retaliating usually escalates things — screenshotting and reporting was the better response."
                 },
                 {
-                  "text": "Say screenshotting and reporting the account was the right response.",
+                  "text": "Screenshotting and reporting the account was the right response.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right response to impersonation."
                 }
@@ -684,7 +684,7 @@
                   "feedback": "It doesn’t undo classmates already having seen it — the school still needed to be involved."
                 },
                 {
-                  "text": "Say the school still needs to know since classmates already saw it.",
+                  "text": "The school still needs to know since classmates already saw it.",
                   "correct": true,
                   "feedback": "Exactly right — that’s the other half of addressing this properly."
                 }
@@ -1014,7 +1014,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber respondido con un mensaje todavía más cruel.",
+                  "text": "Alex debería haber respondido con un mensaje todavía más cruel.",
                   "correct": false,
                   "outcome": [
                     "Alex envía un mensaje más cruel la próxima vez.",
@@ -1024,7 +1024,7 @@
                   "feedback": "Responder con algo cruel usualmente empeora la situación."
                 },
                 {
-                  "text": "Decir que mostrarle a un adulto y alejarse fue lo correcto.",
+                  "text": "Mostrarle a un adulto y alejarse fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta."
                 }
@@ -1075,7 +1075,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que la crueldad en línea realmente no cuenta ni importa.",
+                  "text": "La crueldad en línea realmente no cuenta ni importa.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que la crueldad en línea no importa.",
@@ -1085,7 +1085,7 @@
                   "feedback": "Eso no es cierto — lastima igual que la crueldad en persona."
                 },
                 {
-                  "text": "Decir que lastima igual y nunca está bien, aunque sea a través de una pantalla.",
+                  "text": "Lastima igual y nunca está bien, aunque sea a través de una pantalla.",
                   "correct": true,
                   "feedback": "Exacto — las palabras crueles lastiman, ya sea que se digan o se escriban."
                 }
@@ -1285,7 +1285,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería intentar defender la foto discutiendo con todos.",
+                  "text": "Alex debería intentar defender la foto discutiendo con todos.",
                   "correct": false,
                   "outcome": [
                     "Alex regresa al chat para discutir con todos.",
@@ -1295,7 +1295,7 @@
                   "feedback": "Discutir usualmente empeora una avalancha de comentarios — salir y contarle a un adulto de confianza fue lo correcto."
                 },
                 {
-                  "text": "Decir que guardar capturas de pantalla y salir del chat fue la decisión correcta.",
+                  "text": "Guardar capturas de pantalla y salir del chat fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta a una avalancha de comentarios."
                 }
@@ -1346,7 +1346,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que las capturas de pantalla solo sirven para responder y discutir después.",
+                  "text": "Las capturas de pantalla solo sirven para responder y discutir después.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que las capturas solo sirven para discutir.",
@@ -1356,7 +1356,7 @@
                   "feedback": "Ese no es el propósito — las capturas de pantalla ayudan a un adulto de confianza a ver exactamente qué pasó."
                 },
                 {
-                  "text": "Decir que las capturas de pantalla ayudan a un adulto de confianza a entender exactamente qué pasó.",
+                  "text": "Las capturas de pantalla ayudan a un adulto de confianza a entender exactamente qué pasó.",
                   "correct": true,
                   "feedback": "Exacto — la evidencia clara les ayuda a actuar de la forma correcta."
                 }
@@ -1575,7 +1575,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería crear otra cuenta falsa para avergonzar a esa persona.",
+                  "text": "Alex debería crear otra cuenta falsa para avergonzar a esa persona.",
                   "correct": false,
                   "outcome": [
                     "Alex crea otra cuenta falsa para avergonzar a esa persona.",
@@ -1585,7 +1585,7 @@
                   "feedback": "Vengarse usualmente escala las cosas — tomar captura y reportar fue la mejor respuesta."
                 },
                 {
-                  "text": "Decir que tomar captura de pantalla y reportar la cuenta fue la respuesta correcta.",
+                  "text": "Tomar captura de pantalla y reportar la cuenta fue la respuesta correcta.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta a la suplantación de identidad."
                 }
@@ -1636,7 +1636,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, que solo reportar a la plataforma resuelve todo de inmediato.",
+                  "text": "Sí, que solo reportar a la plataforma resuelve todo de inmediato.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que el reporte a la plataforma arregló todo y no le cuenta a la escuela.",
@@ -1646,7 +1646,7 @@
                   "feedback": "No deshace que los compañeros ya la hayan visto — la escuela todavía necesitaba involucrarse."
                 },
                 {
-                  "text": "Decir que la escuela todavía necesita saberlo, porque los compañeros ya la vieron.",
+                  "text": "La escuela todavía necesita saberlo, porque los compañeros ya la vieron.",
                   "correct": true,
                   "feedback": "Exacto — esa es la otra mitad de resolver esto bien."
                 }

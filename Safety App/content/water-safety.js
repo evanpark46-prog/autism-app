@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have jumped in right away since the pool looks fun.",
+                  "text": "Alex should have jumped in right away since the pool looks fun.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks, “I should have jumped in.”",
@@ -65,7 +65,7 @@
                   "feedback": "Never go in without a grown-up watching, no matter how fun it looks."
                 },
                 {
-                  "text": "Say waiting for a grown-up to watch was exactly right.",
+                  "text": "Waiting for a grown-up to watch was exactly right.",
                   "correct": true,
                   "feedback": "Yes — waiting for a grown-up to watch is exactly the safe choice."
                 }
@@ -341,7 +341,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have swum past the buoys for more space.",
+                  "text": "Alex should have swum past the buoys for more space.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to swim past the buoys next time for more space.",
@@ -351,7 +351,7 @@
                   "feedback": "Past the buoys is harder for a lifeguard to reach — staying within them was safer."
                 },
                 {
-                  "text": "Say staying within the buoys was exactly the safe choice.",
+                  "text": "Staying within the buoys was exactly the safe choice.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the safe choice, even with less space."
                 }
@@ -402,7 +402,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say the buoys are just there to make the area look nicer.",
+                  "text": "The buoys are just there to make the area look nicer.",
                   "correct": false,
                   "outcome": [
                     "Alex tells friends the buoys are just for looks.",
@@ -412,7 +412,7 @@
                   "feedback": "It’s not about looks — the buoys mark the area a lifeguard can watch and reach."
                 },
                 {
-                  "text": "Say the buoys show where a lifeguard can watch and reach swimmers quickly.",
+                  "text": "The buoys show where a lifeguard can watch and reach swimmers quickly.",
                   "correct": true,
                   "feedback": "Exactly right — that’s their real purpose."
                 }
@@ -641,7 +641,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should swim straight against the current as hard as possible.",
+                  "text": "Alex should swim straight against the current as hard as possible.",
                   "correct": false,
                   "outcome": [
                     "Alex believes swimming hard against the current is the best plan.",
@@ -651,7 +651,7 @@
                   "feedback": "Fighting straight against it would tire Alex out fast — swimming parallel was the right call."
                 },
                 {
-                  "text": "Say swimming parallel to the shore and calling for help was the right response.",
+                  "text": "Swimming parallel to the shore and calling for help was the right response.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the safer approach."
                 }
@@ -706,7 +706,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say swimming straight against a strong current is always the fastest way back.",
+                  "text": "Swimming straight against a strong current is always the fastest way back.",
                   "correct": false,
                   "outcome": [
                     "Alex believes swimming straight against a strong current is always fastest.",
@@ -716,7 +716,7 @@
                   "feedback": "That’s not true — it tires you out fast without necessarily escaping the current."
                 },
                 {
-                  "text": "Say swimming parallel escapes the current’s pull faster than fighting it head-on.",
+                  "text": "Swimming parallel escapes the current’s pull faster than fighting it head-on.",
                   "correct": true,
                   "feedback": "Exactly right — that’s why parallel swimming works better."
                 }
@@ -1003,7 +1003,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber saltado de inmediato ya que la piscina se ve divertida.",
+                  "text": "Alex debería haber saltado de inmediato ya que la piscina se ve divertida.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa: “Debí saltar de inmediato.”",
@@ -1013,7 +1013,7 @@
                   "feedback": "Nunca hay que entrar sin un adulto mirando, sin importar qué tan divertido se vea."
                 },
                 {
-                  "text": "Decir que esperar a que un adulto mirara fue lo correcto.",
+                  "text": "Esperar a que un adulto mirara fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esperar a que un adulto mire es exactamente la opción segura."
                 }
@@ -1064,7 +1064,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, si nadas bien puedes nadar sin nadie mirando.",
+                  "text": "Sí, si nadas bien puedes nadar sin nadie mirando.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a un amigo que los buenos nadadores pueden nadar solos.",
@@ -1074,7 +1074,7 @@
                   "feedback": "Incluso los buenos nadadores siempre deben tener un adulto mirando."
                 },
                 {
-                  "text": "Decir que sí, siempre nada con un adulto mirando, cada vez.",
+                  "text": "Sí, siempre nada con un adulto mirando, cada vez.",
                   "correct": true,
                   "feedback": "Exacto — la regla es la misma sin importar qué tan bien nades."
                 }
@@ -1289,7 +1289,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber nadado más allá de las boyas para tener más espacio.",
+                  "text": "Alex debería haber nadado más allá de las boyas para tener más espacio.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que la próxima vez nadará más allá de las boyas para tener más espacio.",
@@ -1299,7 +1299,7 @@
                   "feedback": "Más allá de las boyas es más difícil de alcanzar para un salvavidas — quedarse dentro fue más seguro."
                 },
                 {
-                  "text": "Decir que quedarse dentro de las boyas fue exactamente la opción segura.",
+                  "text": "Quedarse dentro de las boyas fue exactamente la opción segura.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la opción segura, aunque haya menos espacio."
                 }
@@ -1350,7 +1350,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que las boyas solo están ahí para que el área se vea más bonita.",
+                  "text": "Las boyas solo están ahí para que el área se vea más bonita.",
                   "correct": false,
                   "outcome": [
                     "Alex les dice a sus amigos que las boyas son solo para que se vea bonito.",
@@ -1360,7 +1360,7 @@
                   "feedback": "No se trata de cómo se ve — las boyas marcan el área que un salvavidas puede vigilar y alcanzar."
                 },
                 {
-                  "text": "Decir que las boyas muestran dónde un salvavidas puede vigilar y alcanzar a los nadadores rápidamente.",
+                  "text": "Las boyas muestran dónde un salvavidas puede vigilar y alcanzar a los nadadores rápidamente.",
                   "correct": true,
                   "feedback": "Exacto — ese es su propósito real."
                 }
@@ -1589,7 +1589,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería nadar directamente contra la corriente lo más fuerte posible.",
+                  "text": "Alex debería nadar directamente contra la corriente lo más fuerte posible.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que nadar fuerte contra la corriente es el mejor plan.",
@@ -1599,7 +1599,7 @@
                   "feedback": "Luchar directamente contra la corriente habría cansado rápido a Alex — nadar en paralelo fue lo correcto."
                 },
                 {
-                  "text": "Decir que nadar en paralelo a la orilla y pedir ayuda fue la respuesta correcta.",
+                  "text": "Nadar en paralelo a la orilla y pedir ayuda fue la respuesta correcta.",
                   "correct": true,
                   "feedback": "Sí — ese es exactamente el enfoque más seguro."
                 }
@@ -1654,7 +1654,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que nadar directamente contra una corriente fuerte siempre es la forma más rápida de volver.",
+                  "text": "Nadar directamente contra una corriente fuerte siempre es la forma más rápida de volver.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que nadar directo contra una corriente fuerte siempre es lo más rápido.",
@@ -1664,7 +1664,7 @@
                   "feedback": "Eso no es cierto — te cansa rápido sin necesariamente escapar de la corriente."
                 },
                 {
-                  "text": "Decir que nadar en paralelo te saca del tirón de la corriente más rápido que luchar de frente.",
+                  "text": "Nadar en paralelo te saca del tirón de la corriente más rápido que luchar de frente.",
                   "correct": true,
                   "feedback": "Exacto — por eso nadar en paralelo funciona mejor."
                 }

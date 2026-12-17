@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just watched with everyone else.",
+                  "text": "Alex should have just watched with everyone else.",
                   "correct": false,
                   "outcome": [
                     "Alex watches like everyone else.",
@@ -65,7 +65,7 @@
                   "feedback": "Just watching wouldn’t have helped the kid who fell."
                 },
                 {
-                  "text": "Say checking on them and getting a grown-up was the kind thing to do.",
+                  "text": "Checking on them and getting a grown-up was the kind thing to do.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the kind, helpful response."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say it doesn’t matter either way what you do.",
+                  "text": "It doesn’t matter either way what you do.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks small help doesn’t matter.",
@@ -126,7 +126,7 @@
                   "feedback": "It actually does matter — small actions make a real difference."
                 },
                 {
-                  "text": "Say doing something small, like getting help, makes a real difference.",
+                  "text": "Doing something small, like getting help, makes a real difference.",
                   "correct": true,
                   "feedback": "Exactly right — that small action really helped."
                 }
@@ -325,7 +325,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have assumed someone else would invite them.",
+                  "text": "Alex should have assumed someone else would invite them.",
                   "correct": false,
                   "outcome": [
                     "Alex decides someone else will probably invite the new student.",
@@ -335,7 +335,7 @@
                   "feedback": "Assuming that often means nobody actually does it — inviting them was better."
                 },
                 {
-                  "text": "Say inviting the new student to sit was exactly right.",
+                  "text": "Inviting the new student to sit was exactly right.",
                   "correct": true,
                   "feedback": "Yes — a simple invitation is exactly the right move."
                 }
@@ -386,7 +386,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say you should only help if you see someone being clearly mean.",
+                  "text": "You should only help if you see someone being clearly mean.",
                   "correct": false,
                   "outcome": [
                     "Alex decides helping only matters when someone is being mean.",
@@ -396,7 +396,7 @@
                   "feedback": "That’s too narrow — noticing someone left out is reason enough."
                 },
                 {
-                  "text": "Say noticing someone left out is also a good reason to help, even without meanness.",
+                  "text": "Noticing someone left out is also a good reason to help, even without meanness.",
                   "correct": true,
                   "feedback": "Exactly right — good citizenship includes noticing loneliness, not just meanness."
                 }
@@ -613,7 +613,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have joined in with the group instead.",
+                  "text": "Alex should have joined in with the group instead.",
                   "correct": false,
                   "outcome": [
                     "Alex skips offering an alternative and joins the group instead.",
@@ -623,7 +623,7 @@
                   "feedback": "Joining in would have added to the pressure — offering an alternative was better."
                 },
                 {
-                  "text": "Say quietly offering an alternative activity was a strong way to help.",
+                  "text": "Quietly offering an alternative activity was a strong way to help.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly a strong, quiet way to help."
                 }
@@ -674,7 +674,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say the bystander effect means only one person is ever allowed to help.",
+                  "text": "The bystander effect means only one person is ever allowed to help.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the adult that only one person is ever allowed to help.",
@@ -684,7 +684,7 @@
                   "feedback": "That’s not what it means — anyone can choose to act, regardless of others."
                 },
                 {
-                  "text": "Say the bystander effect describes why people freeze when others are just watching, and you can choose to act instead.",
+                  "text": "The bystander effect describes why people freeze when others are just watching, and you can choose to act instead.",
                   "correct": true,
                   "feedback": "Exactly right — knowing about the pattern helps you break it."
                 }
@@ -962,7 +962,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex solo debería haberse quedado mirando con todos los demás.",
+                  "text": "Alex solo debería haberse quedado mirando con todos los demás.",
                   "correct": false,
                   "outcome": [
                     "Alex mira como todos los demás.",
@@ -972,7 +972,7 @@
                   "feedback": "Solo mirar no habría ayudado al niño que se cayó."
                 },
                 {
-                  "text": "Decir que ver cómo estaba y buscar a un adulto fue lo más amable.",
+                  "text": "Ver cómo estaba y buscar a un adulto fue lo más amable.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta amable y útil."
                 }
@@ -1023,7 +1023,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que da igual lo que hagas.",
+                  "text": "Da igual lo que hagas.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que ayudar un poco no importa.",
@@ -1033,7 +1033,7 @@
                   "feedback": "En realidad sí importa — las pequeñas acciones hacen una diferencia real."
                 },
                 {
-                  "text": "Decir que hacer algo pequeño, como buscar ayuda, hace una diferencia real.",
+                  "text": "Hacer algo pequeño, como buscar ayuda, hace una diferencia real.",
                   "correct": true,
                   "feedback": "Exactamente correcto — esa pequeña acción realmente ayudó."
                 }
@@ -1232,7 +1232,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber supuesto que alguien más lo invitaría.",
+                  "text": "Alex debería haber supuesto que alguien más lo invitaría.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que probablemente alguien más invitará al estudiante nuevo.",
@@ -1242,7 +1242,7 @@
                   "feedback": "Suponer eso a menudo significa que nadie lo hace — invitarlo fue mejor."
                 },
                 {
-                  "text": "Decir que invitar al estudiante nuevo a sentarse fue exactamente correcto.",
+                  "text": "Invitar al estudiante nuevo a sentarse fue exactamente correcto.",
                   "correct": true,
                   "feedback": "Sí — una simple invitación es exactamente lo correcto."
                 }
@@ -1293,7 +1293,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que solo deberías ayudar si ves a alguien siendo claramente cruel.",
+                  "text": "Solo deberías ayudar si ves a alguien siendo claramente cruel.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que ayudar solo importa cuando alguien está siendo cruel.",
@@ -1303,7 +1303,7 @@
                   "feedback": "Eso es demasiado limitado — notar a alguien excluido ya es razón suficiente."
                 },
                 {
-                  "text": "Decir que notar a alguien excluido también es una buena razón para ayudar, aunque no haya crueldad.",
+                  "text": "Notar a alguien excluido también es una buena razón para ayudar, aunque no haya crueldad.",
                   "correct": true,
                   "feedback": "Exactamente correcto — la buena ciudadanía incluye notar la soledad, no solo la crueldad."
                 }
@@ -1530,7 +1530,7 @@
                   "feedback": "Unirse habría aumentado la presión — ofrecer una alternativa fue mejor."
                 },
                 {
-                  "text": "Decir que ofrecer con discreción otra actividad fue una buena manera de ayudar.",
+                  "text": "Ofrecer con discreción otra actividad fue una buena manera de ayudar.",
                   "correct": true,
                   "feedback": "Sí — esa es justo una manera discreta y eficaz de ayudar."
                 }
@@ -1581,7 +1581,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que el efecto espectador significa que solo una persona puede ayudar.",
+                  "text": "El efecto espectador significa que solo una persona puede ayudar.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice al adulto que solo una persona puede ayudar.",
@@ -1591,7 +1591,7 @@
                   "feedback": "Eso no es lo que significa — cualquiera puede elegir actuar, sin importar los demás."
                 },
                 {
-                  "text": "Decir que el efecto espectador explica por qué la gente se paraliza cuando otros solo miran, y que tú puedes elegir actuar.",
+                  "text": "El efecto espectador explica por qué la gente se paraliza cuando otros solo miran, y tú puedes elegir actuar.",
                   "correct": true,
                   "feedback": "Exactamente correcto — saber sobre el patrón te ayuda a romperlo."
                 }

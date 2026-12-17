@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have accepted right away since it could be fun.",
+                  "text": "Alex should have accepted right away since it could be fun.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks saying yes is fun.",
@@ -65,7 +65,7 @@
                   "feedback": "Accepting right away isn’t safe — checking with a grown-up first was the right move."
                 },
                 {
-                  "text": "Say showing the message to a grown-up was the right choice.",
+                  "text": "Showing the message to a grown-up was the right choice.",
                   "correct": true,
                   "feedback": "Yes — showing a grown-up a message from a stranger is exactly right."
                 }
@@ -342,7 +342,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have agreed since it’s just a different way to chat.",
+                  "text": "Alex should have agreed since it’s just a different way to chat.",
                   "correct": false,
                   "outcome": [
                     "Alex starts thinking moving apps is no big deal.",
@@ -352,7 +352,7 @@
                   "feedback": "That request is a warning sign — agreeing wouldn’t have been safe."
                 },
                 {
-                  "text": "Say saying no and telling a trusted adult was exactly right.",
+                  "text": "Saying no and telling a trusted adult was exactly right.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right response to a request like this."
                 }
@@ -403,7 +403,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say trusted adults should never know about any online friendships.",
+                  "text": "Trusted adults should never know about any online friendships.",
                   "correct": false,
                   "outcome": [
                     "Alex decides grown-ups shouldn’t know about any online friends.",
@@ -413,7 +413,7 @@
                   "feedback": "That’s backwards — trusted adults knowing about your online friendships is part of what keeps you safe."
                 },
                 {
-                  "text": "Say trusted adults knowing about your online activity is part of what keeps you safe.",
+                  "text": "Trusted adults knowing about your online activity is part of what keeps you safe.",
                   "correct": true,
                   "feedback": "Exactly right — it’s about keeping you safe, not about distrust."
                 }
@@ -655,7 +655,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should send the photo since everyone reportedly does it.",
+                  "text": "Alex should send the photo since everyone reportedly does it.",
                   "correct": false,
                   "outcome": [
                     "Alex starts to believe the photo is fine to send because “everyone does it.”",
@@ -665,7 +665,7 @@
                   "feedback": "“Everyone does this” isn’t proof of anything — sending it wouldn’t be safe."
                 },
                 {
-                  "text": "Say refusing and telling a trusted adult was exactly the right response.",
+                  "text": "Refusing and telling a trusted adult was exactly the right response.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right response to this kind of pressure."
                 }
@@ -1060,7 +1060,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber aceptado de inmediato ya que podría ser divertido.",
+                  "text": "Alex debería haber aceptado de inmediato ya que podría ser divertido.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa que aceptar es divertido.",
@@ -1070,7 +1070,7 @@
                   "feedback": "Aceptar de inmediato no es seguro — consultar con un adulto primero fue lo correcto."
                 },
                 {
-                  "text": "Decir que mostrarle el mensaje a un adulto fue la decisión correcta.",
+                  "text": "Mostrarle el mensaje a un adulto fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — mostrarle a un adulto un mensaje de un desconocido es exactamente lo correcto."
                 }
@@ -1121,7 +1121,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, si preguntan amablemente está bien.",
+                  "text": "Sí, si preguntan amablemente está bien.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que, si lo piden amablemente, está bien decirlo.",
@@ -1347,7 +1347,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber aceptado ya que es solo otra forma de chatear.",
+                  "text": "Alex debería haber aceptado ya que es solo otra forma de chatear.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a pensar que cambiar de app no es gran cosa.",
@@ -1357,7 +1357,7 @@
                   "feedback": "Esa petición es una señal de advertencia — aceptar no habría sido seguro."
                 },
                 {
-                  "text": "Decir que negarse y contarle a un adulto de confianza fue justo lo correcto.",
+                  "text": "Negarse y contarle a un adulto de confianza fue justo lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta a una petición así."
                 }
@@ -1408,7 +1408,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los adultos de confianza nunca deberían saber sobre ninguna amistad en línea.",
+                  "text": "Los adultos de confianza nunca deberían saber sobre ninguna amistad en línea.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que los adultos no deberían saber de ningún amigo en línea.",
@@ -1418,7 +1418,7 @@
                   "feedback": "Es al revés — que los adultos de confianza sepan sobre tus amistades en línea es parte de lo que te mantiene seguro."
                 },
                 {
-                  "text": "Decir que es parte de tu seguridad que los adultos de confianza sepan de tu actividad en línea.",
+                  "text": "Es parte de tu seguridad que los adultos de confianza sepan de tu actividad en línea.",
                   "correct": true,
                   "feedback": "Exacto — se trata de mantenerte seguro, no de desconfianza."
                 }
@@ -1660,7 +1660,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería enviar la foto ya que supuestamente todos lo hacen.",
+                  "text": "Alex debería enviar la foto ya que supuestamente todos lo hacen.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a creer que está bien enviar la foto porque “todos lo hacen”.",
@@ -1670,7 +1670,7 @@
                   "feedback": "“Todos hacen esto” no es prueba de nada — enviarla no habría sido seguro."
                 },
                 {
-                  "text": "Decir que negarse y contarle a un adulto de confianza fue exactamente la respuesta correcta.",
+                  "text": "Negarse y contarle a un adulto de confianza fue exactamente la respuesta correcta.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta correcta a este tipo de presión."
                 }
@@ -1721,7 +1721,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que “todos hacen esto” es prueba sólida de que algo es seguro.",
+                  "text": "“Todos hacen esto” es prueba sólida de que algo es seguro.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que “todos hacen esto” sí es prueba de que algo es seguro.",
@@ -1731,7 +1731,7 @@
                   "feedback": "No es prueba de nada — es una táctica de presión."
                 },
                 {
-                  "text": "Decir que “todos hacen esto” es una táctica de presión, no prueba real.",
+                  "text": "“Todos hacen esto” es una táctica de presión, no prueba real.",
                   "correct": true,
                   "feedback": "Exacto — confiar en tu propia sensación de incomodidad fue la mejor señal."
                 }

@@ -65,12 +65,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say the teacher is taking care of it now, and telling fast was Alex’s job.",
+                  "text": "The teacher is taking care of it now, and telling fast was Alex’s job.",
                   "correct": true,
                   "feedback": "Exactly right."
                 },
                 {
-                  "text": "Say Alex should try to fix it alone.",
+                  "text": "Alex should try to fix it alone.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks fixing it is Alex’s job.",
@@ -295,12 +295,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say that’s not true, and it’s actually not safe to do that.",
+                  "text": "That’s not true, and it’s actually not safe to do that.",
                   "correct": true,
                   "feedback": "Right — that’s a common myth, and it’s important to know it’s not safe."
                 },
                 {
-                  "text": "Say maybe that would have helped.",
+                  "text": "Maybe that would have helped.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the club leader the pencil idea might have helped.",
@@ -567,7 +567,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say something soft, like a folded jacket, can help protect the head — but nothing in the mouth.",
+                  "text": "Something soft, like a folded jacket, can help protect the head — but nothing in the mouth.",
                   "correct": true,
                   "feedback": "Exactly — a soft cushion under the head is helpful; never anything in the mouth."
                 },
@@ -913,12 +913,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que el maestro se está encargando ahora, y que avisar rápido era el trabajo de Alex.",
+                  "text": "El maestro se está encargando ahora, y avisar rápido era el trabajo de Alex.",
                   "correct": true,
                   "feedback": "Exactamente correcto."
                 },
                 {
-                  "text": "Decir que Alex debería intentar arreglarlo por su cuenta.",
+                  "text": "Alex debería intentar arreglarlo por su cuenta.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa que arreglarlo es su trabajo.",
@@ -1143,12 +1143,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que eso no es verdad, y que en realidad no es seguro hacerlo.",
+                  "text": "Eso no es verdad, y en realidad no es seguro hacerlo.",
                   "correct": true,
                   "feedback": "Correcto — es un mito común, y es importante saber que no es seguro."
                 },
                 {
-                  "text": "Decir que tal vez eso habría ayudado.",
+                  "text": "Tal vez eso habría ayudado.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice al líder del club que tal vez el lápiz habría ayudado.",
@@ -1415,7 +1415,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que algo suave, como una chaqueta doblada, puede ayudar a proteger la cabeza — pero nada en la boca.",
+                  "text": "Algo suave, como una chaqueta doblada, puede ayudar a proteger la cabeza — pero nada en la boca.",
                   "correct": true,
                   "feedback": "Exactamente — un cojín suave bajo la cabeza es útil; nunca nada en la boca."
                 },

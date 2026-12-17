@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just run over alone.",
+                  "text": "Alex should have just run over alone.",
                   "correct": false,
                   "outcome": [
                     "Alex runs off alone next time.",
@@ -65,7 +65,7 @@
                   "feedback": "Running over alone could mean getting separated from Mom."
                 },
                 {
-                  "text": "Say asking first and walking together was the safe choice.",
+                  "text": "Asking first and walking together was the safe choice.",
                   "correct": true,
                   "feedback": "Yes! Asking first and staying together is exactly right."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just gone without asking.",
+                  "text": "Alex should have just gone without asking.",
                   "correct": false,
                   "outcome": [
                     "Alex goes without asking next time.",
@@ -126,7 +126,7 @@
                   "feedback": "Going without asking makes it easy to get separated."
                 },
                 {
-                  "text": "Say telling Mom first was the safe choice.",
+                  "text": "Telling Mom first was the safe choice.",
                   "correct": true,
                   "feedback": "Yes! Telling Mom first was exactly right."
                 }
@@ -314,7 +314,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have gone down the trail alone.",
+                  "text": "Alex should have gone down the trail alone.",
                   "correct": false,
                   "outcome": [
                     "Alex goes down the trail alone next time.",
@@ -324,7 +324,7 @@
                   "feedback": "Going alone could mean getting separated from Dad."
                 },
                 {
-                  "text": "Say stopping and asking Dad first was the safe choice.",
+                  "text": "Stopping and asking Dad first was the safe choice.",
                   "correct": true,
                   "feedback": "Yes! Stopping and asking first was exactly right."
                 }
@@ -375,7 +375,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have kept moving to look for Dad.",
+                  "text": "Alex should have kept moving to look for Dad.",
                   "correct": false,
                   "outcome": [
                     "Alex keeps moving to look for Dad next time.",
@@ -385,7 +385,7 @@
                   "feedback": "Moving around to search makes it harder to be found."
                 },
                 {
-                  "text": "Say stopping in place was exactly the right choice.",
+                  "text": "Stopping in place was exactly the right choice.",
                   "correct": true,
                   "feedback": "Yes! Stopping in place was exactly right."
                 }
@@ -598,7 +598,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have run ahead since the urge was so strong.",
+                  "text": "Alex should have run ahead since the urge was so strong.",
                   "correct": false,
                   "outcome": [
                     "Alex decides that when the urge is strong, it’s okay to run ahead.",
@@ -608,7 +608,7 @@
                   "feedback": "Running ahead, even with a strong urge, can lead to getting lost in a crowd."
                 },
                 {
-                  "text": "Say pausing and asking to go together was the safe choice.",
+                  "text": "Pausing and asking to go together was the safe choice.",
                   "correct": true,
                   "feedback": "Yes! Pausing and asking to go together was exactly right."
                 }
@@ -659,7 +659,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have kept quietly wandering instead of asking someone.",
+                  "text": "Alex should have kept quietly wandering instead of asking someone.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to keep quietly wandering instead of asking someone.",
@@ -669,7 +669,7 @@
                   "feedback": "Wandering alone makes it harder to be found — asking a safe helper is much better."
                 },
                 {
-                  "text": "Say telling a safe helper right away was the right choice.",
+                  "text": "Telling a safe helper right away was the right choice.",
                   "correct": true,
                   "feedback": "Yes! Telling a safe helper right away was exactly right."
                 }
@@ -951,7 +951,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber corrido allá a solas.",
+                  "text": "Alex debería haber corrido allá a solas.",
                   "correct": false,
                   "outcome": [
                     "La próxima vez, Alex sale corriendo a solas.",
@@ -961,7 +961,7 @@
                   "feedback": "Correr allá a solas podría hacer que Alex se separe de Mamá."
                 },
                 {
-                  "text": "Decir que preguntar primero y caminar con Mamá fue la decisión segura.",
+                  "text": "Preguntar primero y caminar con Mamá fue la decisión segura.",
                   "correct": true,
                   "feedback": "¡Sí! Preguntar primero y quedarse con Mamá es justo lo correcto."
                 }
@@ -1012,7 +1012,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber ido sin preguntar.",
+                  "text": "Alex debería haber ido sin preguntar.",
                   "correct": false,
                   "outcome": [
                     "Alex se va sin preguntar la próxima vez.",
@@ -1022,7 +1022,7 @@
                   "feedback": "Irse sin avisar hace que sea fácil separarse."
                 },
                 {
-                  "text": "Decir que avisarle primero a Mamá fue la decisión segura.",
+                  "text": "Avisarle primero a Mamá fue la decisión segura.",
                   "correct": true,
                   "feedback": "¡Sí! Avisarle primero a Mamá fue justo lo correcto."
                 }
@@ -1216,7 +1216,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber ido a solas por el sendero.",
+                  "text": "Alex debería haber ido a solas por el sendero.",
                   "correct": false,
                   "outcome": [
                     "La próxima vez, Alex va a solas por el sendero.",
@@ -1226,7 +1226,7 @@
                   "feedback": "Ir a solas podría hacer que Alex se separe de Papá."
                 },
                 {
-                  "text": "Decir que detenerse y preguntarle primero a Papá fue la decisión segura.",
+                  "text": "Detenerse y preguntarle primero a Papá fue la decisión segura.",
                   "correct": true,
                   "feedback": "¡Sí! Detenerse y preguntar primero fue justo lo correcto."
                 }
@@ -1277,7 +1277,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber seguido moviéndose para buscar a Papá.",
+                  "text": "Alex debería haber seguido moviéndose para buscar a Papá.",
                   "correct": false,
                   "outcome": [
                     "Alex sigue moviéndose para buscar a Papá la próxima vez.",
@@ -1287,7 +1287,7 @@
                   "feedback": "Moverse para buscar hace más difícil que te encuentren."
                 },
                 {
-                  "text": "Decir que quedarse en el mismo lugar fue justo la decisión correcta.",
+                  "text": "Quedarse en el mismo lugar fue justo la decisión correcta.",
                   "correct": true,
                   "feedback": "¡Sí! Quedarse en el mismo lugar fue justo lo correcto."
                 }
@@ -1500,7 +1500,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber corrido ya que el impulso era muy fuerte.",
+                  "text": "Alex debería haber corrido ya que el impulso era muy fuerte.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que cuando el impulso es fuerte, está bien correr.",
@@ -1510,7 +1510,7 @@
                   "feedback": "Correr, incluso con un impulso fuerte, puede llevar a perderse en una multitud."
                 },
                 {
-                  "text": "Decir que detenerse y pedirle a la Abuela ir con ella fue la decisión segura.",
+                  "text": "Detenerse y pedirle a la Abuela ir con ella fue la decisión segura.",
                   "correct": true,
                   "feedback": "¡Sí! Detenerse y pedirle a la Abuela ir con ella fue justo lo correcto."
                 }
@@ -1561,7 +1561,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber seguido vagando en silencio en vez de pedir ayuda.",
+                  "text": "Alex debería haber seguido vagando en silencio en vez de pedir ayuda.",
                   "correct": false,
                   "outcome": [
                     "Alex decide seguir vagando en silencio en vez de pedir ayuda.",
@@ -1571,7 +1571,7 @@
                   "feedback": "Vagar a solas hace más difícil que te encuentren — pedirle ayuda a un ayudante seguro es mucho mejor."
                 },
                 {
-                  "text": "Decir que avisarle a un ayudante seguro de inmediato fue la decisión correcta.",
+                  "text": "Avisarle a un ayudante seguro de inmediato fue la decisión correcta.",
                   "correct": true,
                   "feedback": "¡Sí! Avisarle a un ayudante seguro de inmediato fue justo lo correcto."
                 }

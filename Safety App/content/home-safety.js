@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have opened the door to see who it was.",
+                  "text": "Alex should have opened the door to see who it was.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks, “Next time, I will open the door.”",
@@ -65,7 +65,7 @@
                   "feedback": "Opening the door isn’t safe — not opening it was the right call."
                 },
                 {
-                  "text": "Say not opening the door and getting a grown-up was exactly right.",
+                  "text": "Not opening the door and getting a grown-up was exactly right.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the safe response."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say running is fine anywhere in the house, even near stairs.",
+                  "text": "Running is fine anywhere in the house, even near stairs.",
                   "correct": false,
                   "outcome": [
                     "Alex races to the stairs.",
@@ -126,7 +126,7 @@
                   "feedback": "Running near stairs can lead to falls — walking carefully was safer."
                 },
                 {
-                  "text": "Say walking carefully near stairs was the safer choice.",
+                  "text": "Walking carefully near stairs was the safer choice.",
                   "correct": true,
                   "feedback": "Yes — walking carefully near stairs is exactly the safer choice."
                 }
@@ -319,7 +319,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have said nothing since it’s the sibling’s choice.",
+                  "text": "Alex should have said nothing since it’s the sibling’s choice.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to say nothing next time.",
@@ -329,7 +329,7 @@
                   "feedback": "This carries real risk — saying something was the better move."
                 },
                 {
-                  "text": "Say suggesting they check with a parent first was a smart idea.",
+                  "text": "Suggesting they check with a parent first was a smart idea.",
                   "correct": true,
                   "feedback": "Yes — checking first is exactly the smart, safety-focused move."
                 }
@@ -380,7 +380,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say kids should never be in the kitchen at all, ever.",
+                  "text": "Kids should never be in the kitchen at all, ever.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the sibling, “Kids should never be in the kitchen, ever.”",
@@ -390,7 +390,7 @@
                   "feedback": "That’s too strict — checking in is about the specific risk, not avoiding the kitchen entirely."
                 },
                 {
-                  "text": "Say checking in about stove use is a reasonable safety habit at any age.",
+                  "text": "Checking in about stove use is a reasonable safety habit at any age.",
                   "correct": true,
                   "feedback": "Exactly right — that habit makes sense no matter the age."
                 }
@@ -596,7 +596,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should try to put it out with water no matter what.",
+                  "text": "Alex should try to put it out with water no matter what.",
                   "correct": false,
                   "outcome": [
                     "Alex believes water should always be used, no matter what kind of fire it is.",
@@ -606,7 +606,7 @@
                   "feedback": "Water can make certain fires worse — turning off the burner and covering the pan was the safer move."
                 },
                 {
-                  "text": "Say turning off the burner, covering the pan, and then calling a parent was the right approach.",
+                  "text": "Turning off the burner, covering the pan, and then calling a parent was the right approach.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the right approach for a small, manageable fire."
                 }
@@ -662,7 +662,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say every single fire always requires firefighters to come out in person.",
+                  "text": "Every single fire always requires firefighters to come out in person.",
                   "correct": false,
                   "outcome": [
                     "Alex tells the parent that every fire needs firefighters in person.",
@@ -672,7 +672,7 @@
                   "feedback": "Not every fire needs firefighters in person — but calling to report it is always reasonable."
                 },
                 {
-                  "text": "Say you’re never wrong for calling, even if it turns out to be manageable.",
+                  "text": "You’re never wrong for calling, even if it turns out to be manageable.",
                   "correct": true,
                   "feedback": "Exactly right — calling is always an acceptable choice."
                 }
@@ -946,7 +946,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber abierto la puerta para ver quién era.",
+                  "text": "Alex debería haber abierto la puerta para ver quién era.",
                   "correct": false,
                   "outcome": [
                     "Alex piensa: “La próxima vez, abriré la puerta.”",
@@ -1007,7 +1007,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que correr está bien en cualquier parte de la casa, incluso cerca de las escaleras.",
+                  "text": "Correr está bien en cualquier parte de la casa, incluso cerca de las escaleras.",
                   "correct": false,
                   "outcome": [
                     "Alex corre hacia las escaleras.",
@@ -1017,7 +1017,7 @@
                   "feedback": "Correr cerca de las escaleras puede causar caídas — caminar con cuidado fue más seguro."
                 },
                 {
-                  "text": "Decir que caminar con cuidado cerca de las escaleras fue la opción más segura.",
+                  "text": "Caminar con cuidado cerca de las escaleras fue la opción más segura.",
                   "correct": true,
                   "feedback": "Sí — caminar con cuidado cerca de las escaleras es exactamente la opción más segura."
                 }
@@ -1210,7 +1210,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería haber dicho nada, ya que es la decisión del hermano.",
+                  "text": "Alex no debería haber dicho nada, ya que es la decisión del hermano.",
                   "correct": false,
                   "outcome": [
                     "Alex decide no decir nada la próxima vez.",
@@ -1220,7 +1220,7 @@
                   "feedback": "Esto tiene un riesgo real — decir algo fue la mejor decisión."
                 },
                 {
-                  "text": "Decir que sugerir preguntarle primero a mamá fue una idea inteligente.",
+                  "text": "Sugerir preguntarle primero a mamá fue una idea inteligente.",
                   "correct": true,
                   "feedback": "Sí — consultar primero es exactamente la idea inteligente y enfocada en la seguridad."
                 }
@@ -1271,7 +1271,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que los niños nunca deberían estar en la cocina, nunca.",
+                  "text": "Los niños nunca deberían estar en la cocina, nunca.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice al hermano: “Los niños nunca deberían estar en la cocina, nunca.”",
@@ -1281,7 +1281,7 @@
                   "feedback": "Eso es demasiado estricto — preguntar primero tiene que ver con el riesgo específico, no con evitar la cocina por completo."
                 },
                 {
-                  "text": "Decir que consultar sobre el uso de la estufa es un hábito de seguridad razonable a cualquier edad.",
+                  "text": "Consultar sobre el uso de la estufa es un hábito de seguridad razonable a cualquier edad.",
                   "correct": true,
                   "feedback": "Exactamente correcto — ese hábito tiene sentido sin importar la edad."
                 }
@@ -1487,7 +1487,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería intentar apagarlo con agua, pase lo que pase.",
+                  "text": "Alex debería intentar apagarlo con agua, pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que siempre hay que usar agua, sin importar qué tipo de incendio sea.",
@@ -1497,7 +1497,7 @@
                   "feedback": "El agua puede empeorar ciertos incendios — apagar la hornilla y tapar la sartén fue la decisión más segura."
                 },
                 {
-                  "text": "Decir que apagar la hornilla, tapar la sartén y luego llamar a mamá fue lo correcto.",
+                  "text": "Apagar la hornilla, tapar la sartén y luego llamar a mamá fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — ese es exactamente el enfoque correcto para un incendio pequeño y manejable."
                 }
@@ -1553,7 +1553,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que cada incendio siempre requiere que vengan bomberos en persona.",
+                  "text": "Cada incendio siempre requiere que vengan bomberos en persona.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a su mamá que cada incendio necesita bomberos en persona.",
@@ -1563,7 +1563,7 @@
                   "feedback": "No todo incendio necesita bomberos en persona — pero llamar para reportarlo siempre es razonable."
                 },
                 {
-                  "text": "Decir que nunca te equivocas por llamar, aunque resulte ser manejable.",
+                  "text": "Nunca te equivocas por llamar, aunque resulte ser manejable.",
                   "correct": true,
                   "feedback": "Exactamente correcto — llamar siempre es una opción aceptable."
                 }

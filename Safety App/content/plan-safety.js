@@ -55,7 +55,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just gone without telling the grown-up.",
+                  "text": "Alex should have just gone without telling the grown-up.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks it’s okay to just go.",
@@ -65,7 +65,7 @@
                   "feedback": "Going without telling a grown-up means they wouldn’t know where to find Alex."
                 },
                 {
-                  "text": "Say sharing the location and a phone number was the right choice.",
+                  "text": "Sharing the location and a phone number was the right choice.",
                   "correct": true,
                   "feedback": "Yes — sharing that information is exactly the safe way to change plans."
                 }
@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say it’s just because grown-ups like asking a lot of questions.",
+                  "text": "It’s just because grown-ups like asking a lot of questions.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks grown-ups just like questions.",
@@ -126,7 +126,7 @@
                   "feedback": "It’s not just curiosity — it’s a real safety habit."
                 },
                 {
-                  "text": "Say it helps them find or reach you if they need to.",
+                  "text": "It helps them find or reach you if they need to.",
                   "correct": true,
                   "feedback": "Exactly right — that’s the real reason those details matter."
                 }
@@ -326,7 +326,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have just gone without sharing those details.",
+                  "text": "Alex should have just gone without sharing those details.",
                   "correct": false,
                   "outcome": [
                     "Alex decides sharing details isn’t needed.",
@@ -336,7 +336,7 @@
                   "feedback": "Sharing those details is exactly what makes this a safe plan."
                 },
                 {
-                  "text": "Say sharing the address and driver’s name was exactly right.",
+                  "text": "Sharing the address and driver’s name was exactly right.",
                   "correct": true,
                   "feedback": "Yes — that’s exactly the information a parent needs before saying yes."
                 }
@@ -387,7 +387,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say P.L.A.N. is just a fun word without a real purpose.",
+                  "text": "P.L.A.N. is just a fun word without a real purpose.",
                   "correct": false,
                   "outcome": [
                     "Alex decides P.L.A.N. is just a fun word.",
@@ -397,7 +397,7 @@
                   "feedback": "Each letter actually stands for a real, important piece of information."
                 },
                 {
-                  "text": "Say each part covers something different your grown-up needs to know.",
+                  "text": "Each part covers something different your grown-up needs to know.",
                   "correct": true,
                   "feedback": "Exactly right — together the four parts give the full picture."
                 }
@@ -615,7 +615,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should skip texting since asking might seem uncool.",
+                  "text": "Alex should skip texting since asking might seem uncool.",
                   "correct": false,
                   "outcome": [
                     "Alex starts thinking texting first really does look uncool.",
@@ -625,7 +625,7 @@
                   "feedback": "Feeling uncool doesn’t outweigh the value of a quick check-in — texting first was right."
                 },
                 {
-                  "text": "Say quickly checking in first was the responsible choice.",
+                  "text": "Quickly checking in first was the responsible choice.",
                   "correct": true,
                   "feedback": "Yes — a fast check-in is exactly the responsible move, even under social pressure."
                 }
@@ -676,7 +676,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say P.L.A.N. only matters for younger kids.",
+                  "text": "P.L.A.N. only matters for younger kids.",
                   "correct": false,
                   "outcome": [
                     "Alex decides P.L.A.N. is only for little kids.",
@@ -686,7 +686,7 @@
                   "feedback": "P.L.A.N. matters at every age, not just for younger kids."
                 },
                 {
-                  "text": "Say P.L.A.N. still matters, it just might look like a quick text now.",
+                  "text": "P.L.A.N. still matters, it just might look like a quick text now.",
                   "correct": true,
                   "feedback": "Exactly right — the format changes, but checking in still matters."
                 }
@@ -971,7 +971,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber ido sin decirle al adulto.",
+                  "text": "Alex debería haber ido sin decirle al adulto.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que puede ir sin avisar.",
@@ -981,7 +981,7 @@
                   "feedback": "Ir sin decirle al adulto significa que no sabría dónde encontrar a Alex."
                 },
                 {
-                  "text": "Decir que compartir el lugar y un número de teléfono fue la decisión correcta.",
+                  "text": "Compartir el lugar y un número de teléfono fue la decisión correcta.",
                   "correct": true,
                   "feedback": "Sí — compartir esa información es exactamente la forma segura de cambiar de planes."
                 }
@@ -1032,7 +1032,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que es solo porque a los adultos les gusta hacer muchas preguntas.",
+                  "text": "Es solo porque a los adultos les gusta hacer muchas preguntas.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que a los adultos les gusta preguntar.",
@@ -1042,7 +1042,7 @@
                   "feedback": "No es solo curiosidad — es un hábito de seguridad real."
                 },
                 {
-                  "text": "Decir que les ayuda a encontrarte o contactarte si lo necesitan.",
+                  "text": "Les ayuda a encontrarte o contactarte si lo necesitan.",
                   "correct": true,
                   "feedback": "¡Así es! Esa es la razón real por la que esos detalles importan."
                 }
@@ -1242,7 +1242,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber ido sin compartir esos detalles.",
+                  "text": "Alex debería haber ido sin compartir esos detalles.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que compartir los detalles no hace falta.",
@@ -1252,7 +1252,7 @@
                   "feedback": "Compartir esos detalles es exactamente lo que hace este plan seguro."
                 },
                 {
-                  "text": "Decir que compartir la dirección y el nombre de quien maneja fue lo correcto.",
+                  "text": "Compartir la dirección y el nombre de quien maneja fue lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la información que mamá o papá necesita antes de decir que sí."
                 }
@@ -1303,7 +1303,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que P.L.A.N. es solo una palabra divertida sin propósito real.",
+                  "text": "P.L.A.N. es solo una palabra divertida sin propósito real.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que P.L.A.N. es solo una palabra divertida.",
@@ -1313,7 +1313,7 @@
                   "feedback": "Cada letra en realidad representa un dato real e importante."
                 },
                 {
-                  "text": "Decir que cada parte cubre algo diferente que tu adulto necesita saber.",
+                  "text": "Cada parte cubre algo diferente que tu adulto necesita saber.",
                   "correct": true,
                   "feedback": "¡Así es! Juntas, las cuatro partes dan el panorama completo."
                 }
@@ -1531,7 +1531,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería saltarse el mensaje porque preguntar podría parecer poco cool.",
+                  "text": "Alex debería saltarse el mensaje porque preguntar podría parecer poco cool.",
                   "correct": false,
                   "outcome": [
                     "Alex empieza a pensar que enviar el mensaje primero sí parece poco cool.",
@@ -1541,7 +1541,7 @@
                   "feedback": "Sentirse poco cool importa menos que avisar rápido — enviar el mensaje primero fue lo correcto."
                 },
                 {
-                  "text": "Decir que avisar rápido primero fue la decisión responsable.",
+                  "text": "Avisar rápido primero fue la decisión responsable.",
                   "correct": true,
                   "feedback": "Sí — un aviso rápido es exactamente la acción responsable, incluso bajo presión social."
                 }
@@ -1592,7 +1592,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que P.L.A.N. solo importa para niños más pequeños.",
+                  "text": "P.L.A.N. solo importa para niños más pequeños.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que P.L.A.N. es solo para niños pequeños.",
@@ -1602,7 +1602,7 @@
                   "feedback": "P.L.A.N. importa a cualquier edad, no solo para niños más pequeños."
                 },
                 {
-                  "text": "Decir que P.L.A.N. sigue importando, solo que ahora puede verse como un mensaje rápido.",
+                  "text": "P.L.A.N. sigue importando, solo que ahora puede verse como un mensaje rápido.",
                   "correct": true,
                   "feedback": "¡Así es! El formato cambia, pero avisar sigue importando."
                 }

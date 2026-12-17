@@ -65,7 +65,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should have hugged anyway to be polite.",
+                  "text": "Alex should have hugged anyway to be polite.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks hugging is the polite rule.",
@@ -75,7 +75,7 @@
                   "feedback": "Alex never has to hug someone just to be polite — offering something else instead is okay."
                 },
                 {
-                  "text": "Say offering a high-five instead was okay.",
+                  "text": "Offering a high-five instead was okay.",
                   "correct": true,
                   "feedback": "Yes — offering something else instead of a hug is always okay."
                 }
@@ -126,7 +126,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say you always have to hug family no matter what.",
+                  "text": "You always have to hug family no matter what.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks family hugs are a must.",
@@ -360,7 +360,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should stop saying anything, because the classmate says it is a joke.",
+                  "text": "Alex should stop saying anything, because the classmate says it is a joke.",
                   "correct": false,
                   "outcome": [
                     "Alex stops saying anything, because the classmate says it is a joke.",
@@ -370,7 +370,7 @@
                   "feedback": "If it doesn’t feel okay, it doesn’t matter that it’s meant as a joke — saying stop is right."
                 },
                 {
-                  "text": "Say telling the classmate to stop firmly was right.",
+                  "text": "Telling the classmate to stop firmly was right.",
                   "correct": true,
                   "feedback": "Yes — saying stop firmly and clearly is exactly the right move."
                 }
@@ -421,7 +421,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say only big, painful touches are worth mentioning.",
+                  "text": "Only big, painful touches are worth mentioning.",
                   "correct": false,
                   "outcome": [
                     "Alex decides small touches don’t count and stops telling grown-ups.",
@@ -431,7 +431,7 @@
                   "feedback": "Any touch that doesn’t feel okay is worth mentioning, big or small."
                 },
                 {
-                  "text": "Say any touch that doesn’t feel okay is worth mentioning.",
+                  "text": "Any touch that doesn’t feel okay is worth mentioning.",
                   "correct": true,
                   "feedback": "Exactly right — how it feels to you is what matters, not the size of it."
                 }
@@ -636,7 +636,7 @@
                   "feedback": "Being asked to keep something secret from your parents, especially about how someone is acting toward you, is exactly the kind of thing to tell a trusted adult about instead."
                 },
                 {
-                  "text": "Say Alex needs to leave, and tell a trusted adult what happened, including the request to keep it secret.",
+                  "text": "Alex needs to leave, and tell a trusted adult what happened, including the request to keep it secret.",
                   "correct": true,
                   "feedback": "Yes — leaving the situation and telling a trusted adult, especially about being asked to keep a secret, is exactly the right response."
                 },
@@ -1058,7 +1058,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería haber abrazado de todos modos por cortesía.",
+                  "text": "Alex debería haber abrazado de todos modos por cortesía.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que abrazar es lo cortés.",
@@ -1068,7 +1068,7 @@
                   "feedback": "Alex nunca tiene que abrazar solo por cortesía — ofrecer otra cosa está bien."
                 },
                 {
-                  "text": "Decir que ofrecer un choque de manos en su lugar estuvo bien.",
+                  "text": "Ofrecer un choque de manos en su lugar estuvo bien.",
                   "correct": true,
                   "feedback": "Sí — ofrecer otra cosa en lugar de un abrazo siempre está bien."
                 }
@@ -1119,7 +1119,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que siempre tienes que abrazar a la familia, pase lo que pase.",
+                  "text": "Siempre tienes que abrazar a la familia, pase lo que pase.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que siempre debe abrazar a la familia.",
@@ -1129,7 +1129,7 @@
                   "feedback": "Eso no es cierto — siempre es tu decisión, incluso con la familia."
                 },
                 {
-                  "text": "Decir que sí, siempre es tu decisión, incluso con la familia.",
+                  "text": "Sí, siempre es tu decisión, incluso con la familia.",
                   "correct": true,
                   "feedback": "¡Así es! Tu cuerpo te pertenece, siempre."
                 }
@@ -1353,7 +1353,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex no debería decir nada, porque el compañero dice que es un juego.",
+                  "text": "Alex no debería decir nada, porque el compañero dice que es un juego.",
                   "correct": false,
                   "outcome": [
                     "Alex ya no dice nada, porque el compañero dice que es un juego.",
@@ -1363,7 +1363,7 @@
                   "feedback": "Si no se siente bien, no importa que sea en broma — decir basta es lo correcto."
                 },
                 {
-                  "text": "Decir que fue correcto decirle “basta” al compañero con firmeza.",
+                  "text": "Fue correcto decirle “basta” al compañero con firmeza.",
                   "correct": true,
                   "feedback": "Sí — decir basta con firmeza y claridad es exactamente lo correcto."
                 }
@@ -1414,7 +1414,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que solo los toques grandes y dolorosos merecen mencionarse.",
+                  "text": "Solo los toques grandes y dolorosos merecen mencionarse.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que los toques pequeños no cuentan y deja de contarles a los adultos.",
@@ -1424,7 +1424,7 @@
                   "feedback": "Cualquier toque que no se sienta bien merece mencionarse, sea grande o pequeño."
                 },
                 {
-                  "text": "Decir que cualquier toque que no se sienta bien merece mencionarse.",
+                  "text": "Cualquier toque que no se sienta bien merece mencionarse.",
                   "correct": true,
                   "feedback": "¡Así es! Lo que importa es cómo se siente para ti, no su tamaño."
                 }
@@ -1629,7 +1629,7 @@
                   "feedback": "Que te pidan ocultarles algo a tus papás, especialmente sobre cómo alguien te está tratando, es justo el tipo de cosa que debes contarle a un adulto de confianza."
                 },
                 {
-                  "text": "Decir que Alex necesita irse, y contarle a un adulto de confianza lo que pasó, incluyendo la petición de guardar el secreto.",
+                  "text": "Alex necesita irse, y contarle a un adulto de confianza lo que pasó, incluyendo la petición de guardar el secreto.",
                   "correct": true,
                   "feedback": "Sí — salir de la situación y contarle a un adulto de confianza, especialmente sobre que te pidieron guardar un secreto, es exactamente la respuesta correcta."
                 },
@@ -1721,7 +1721,7 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que sí, todos los secretos son peligrosos, incluso las fiestas sorpresa.",
+                  "text": "Sí, todos los secretos son peligrosos, incluso las fiestas sorpresa.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que todo secreto debe ser peligroso, incluso las fiestas sorpresa.",

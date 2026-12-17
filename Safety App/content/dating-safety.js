@@ -65,12 +65,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say that’s what a respectful friend or partner does — accepts your “not yet” without pressure.",
+                  "text": "That’s what a respectful friend or partner does — accepts your “not yet” without pressure.",
                   "correct": true,
                   "feedback": "Exactly — respecting your answer without pushing back is what respect looks like."
                 },
                 {
-                  "text": "Say Jamie should have kept asking until Alex agreed.",
+                  "text": "Jamie should have kept asking until Alex agreed.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks Jamie should keep asking.",
@@ -316,12 +316,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say pressure to isolate you from friends or family is a warning sign, no matter how it’s phrased.",
+                  "text": "Pressure to isolate you from friends or family is a warning sign, no matter how it’s phrased.",
                   "correct": true,
                   "feedback": "Exactly right — isolating language is a red flag on its own."
                 },
                 {
-                  "text": "Say it’s only a problem if it happens a lot.",
+                  "text": "It’s only a problem if it happens a lot.",
                   "correct": false,
                   "outcome": [
                     "Alex decides it isn’t a problem because it only happened once.",
@@ -582,12 +582,12 @@
               ],
               "choices": [
                 {
-                  "text": "Say healthy relationships involve trust, not constant monitoring or checking up.",
+                  "text": "Healthy relationships involve trust, not constant monitoring or checking up.",
                   "correct": true,
                   "feedback": "Exactly right — trust, not surveillance, is the healthy version of closeness."
                 },
                 {
-                  "text": "Say Alex should just get used to being monitored since it’s a serious relationship.",
+                  "text": "Alex should just get used to being monitored since it’s a serious relationship.",
                   "correct": false,
                   "outcome": [
                     "Alex decides to just get used to being monitored.",
@@ -921,12 +921,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que eso es lo que hace un amigo o pareja respetuoso — aceptar tu “todavía no” sin presionar.",
+                  "text": "Eso es lo que hace un amigo o pareja respetuoso — aceptar tu “todavía no” sin presionar.",
                   "correct": true,
                   "feedback": "Exacto — respetar tu respuesta sin insistir es así como se ve el respeto."
                 },
                 {
-                  "text": "Decir que Jamie debería haber seguido preguntando hasta que Alex aceptara.",
+                  "text": "Jamie debería haber seguido preguntando hasta que Alex aceptara.",
                   "correct": false,
                   "outcome": [
                     "Alex cree que Jamie debería seguir preguntando.",
@@ -1172,12 +1172,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que la presión para aislarte de amigos o familia es una señal de alerta, sin importar cómo se diga.",
+                  "text": "La presión para aislarte de amigos o familia es una señal de alerta, sin importar cómo se diga.",
                   "correct": true,
                   "feedback": "Exacto — el lenguaje que busca aislarte es una señal de alerta por sí solo."
                 },
                 {
-                  "text": "Decir que solo es un problema si pasa muchas veces.",
+                  "text": "Solo es un problema si pasa muchas veces.",
                   "correct": false,
                   "outcome": [
                     "Alex decide que no es un problema porque solo pasó una vez.",
@@ -1438,12 +1438,12 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que las relaciones sanas implican confianza, no vigilancia constante ni control.",
+                  "text": "Las relaciones sanas implican confianza, no vigilancia constante ni control.",
                   "correct": true,
                   "feedback": "Exacto — la confianza, no la vigilancia, es la versión sana de la cercanía."
                 },
                 {
-                  "text": "Decir que Alex debería acostumbrarse a la vigilancia ya que es una relación seria.",
+                  "text": "Alex debería acostumbrarse a la vigilancia ya que es una relación seria.",
                   "correct": false,
                   "outcome": [
                     "Alex decide acostumbrarse a la vigilancia.",
