@@ -68,6 +68,11 @@ const BOOK_EXTRA = {
     { id: 'meeting-spot', band: 1, title: { en: 'Meet Me at the Big Clock', es: 'Nos vemos en el reloj grande' } },
     { id: 'field-trip', band: 2, title: { en: 'Three Whistles on the Trail', es: 'Tres silbidos en el sendero' } },
   ],
+  'water-safety': [
+    { id: 'wait-for-grown-up', band: 0, title: { en: 'Wait for a Grown-Up', es: 'Espera a un adulto' } },
+    { id: 'inside-the-buoys', band: 1, title: { en: 'Inside the Buoys', es: 'Dentro de las boyas' } },
+    { id: 'reach-or-throw', band: 2, title: { en: 'Reach or Throw, Don’t Go', es: 'Alcanza o lanza, pero no te metas' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));

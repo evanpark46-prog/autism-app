@@ -25,6 +25,7 @@ server.listen(0, async () => {
       'stranger-safety': [['ask-mom', 0, /Alex (Asks Mom|le pregunta a mamá)/], ['check-first', 1, /Alex (Checks First|pregunta primero)/], ['code-word', 2, /Alex (Knows the Code Word|sabe la palabra clave)/]],
       'fire-safety': [['hot-stay-back', 0, /(Hot Means Stay Back|Caliente quiere decir)/], ['fire-drill', 1, /(Fire Drill|simulacro de incendio)/], ['two-ways-out', 2, /(Two Ways Out|Dos salidas)/]],
       'lost-safety': [['stop-and-stay', 0, /(Stops and Stays|se detiene y espera)/], ['meeting-spot', 1, /(Big Clock|reloj grande)/], ['field-trip', 2, /(Three Whistles|Tres silbidos)/]],
+      'water-safety': [['wait-for-grown-up', 0, /(Wait for a Grown-Up|Espera a un adulto)/], ['inside-the-buoys', 1, /(Inside the Buoys|Dentro de las boyas)/], ['reach-or-throw', 2, /(Reach or Throw|Alcanza o lanza)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
