@@ -218,7 +218,7 @@ const TOPICS = [
   {
     "id": "elopement-safety",
     "theme": "green",
-    "image": "img/generated/elopement-safety.webp",
+    "image": "img/generated/store-lost.webp",
     "ageBands": [
       "toddler",
       "youth"
@@ -227,7 +227,7 @@ const TOPICS = [
   {
     "id": "safehelper-safety",
     "theme": "green",
-    "image": "img/generated/safehelper-safety.webp",
+    "image": "img/generated/store-helper.webp",
     "ageBands": [
       "toddler",
       "youth"
@@ -245,7 +245,7 @@ const TOPICS = [
   {
     "id": "selfregulation-safety",
     "theme": "amber",
-    "image": "img/generated/selfregulation-safety.webp",
+    "image": "img/generated/selfadvocacy-safety.webp",
     "ageBands": [
       "toddler",
       "youth"

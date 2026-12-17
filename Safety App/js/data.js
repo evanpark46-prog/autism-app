@@ -53,10 +53,10 @@ const TOPICS = [
   { id: 'bike-safety',            theme: 'green',  image: 'img/generated/bike-safety.webp', ageBands: ['toddler', 'youth'] },
   { id: 'peer-pressure-safety',   theme: 'amber',  image: 'img/generated/peer-pressure-safety.webp', ageBands: ['toddler', 'youth'] },
 
-  { id: 'elopement-safety',       theme: 'green',  image: 'img/generated/elopement-safety.webp', ageBands: ['toddler', 'youth'] },
-  { id: 'safehelper-safety',      theme: 'green',  image: 'img/generated/safehelper-safety.webp', ageBands: ['toddler', 'youth'] },
+  { id: 'elopement-safety',       theme: 'green',  image: 'img/generated/store-lost.webp', ageBands: ['toddler', 'youth'] },
+  { id: 'safehelper-safety',      theme: 'green',  image: 'img/generated/store-helper.webp', ageBands: ['toddler', 'youth'] },
   { id: 'medical-safety',         theme: 'purple', image: 'img/generated/medical-safety.webp', ageBands: ['toddler', 'youth'] },
-  { id: 'selfregulation-safety',  theme: 'amber',  image: 'img/generated/selfregulation-safety.webp', ageBands: ['toddler', 'youth'] },
+  { id: 'selfregulation-safety',  theme: 'amber',  image: 'img/generated/selfadvocacy-safety.webp', ageBands: ['toddler', 'youth'] },
 
   { id: 'firstaid-safety',        theme: 'red',    image: 'img/generated/emergency-safety.webp', ageBands: ['youth', 'teen'] },
   { id: 'seizure-safety',         theme: 'red',    image: 'img/generated/medical-safety.webp', ageBands: ['youth', 'teen'] },
