@@ -132,6 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
   else if (page === 'analytics') initAnalyticsPage();
   else if (page === 'worksheet') initWorksheetPage();
   else if (page === 'teacher') initTeacherPage();
+  else if (page === 'standards' && typeof initStandardsPage === 'function') initStandardsPage();
   else if (page === 'review') initReviewPage();
   else if (page === 'badges') initBadgesPage();
   else if (page === 'boss-battle') initBossBattlePage();

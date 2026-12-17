@@ -124,7 +124,7 @@ function renderTeacherOverview(root){
         <section class="tg-box tg-box--blue"><h2>📚 ${tgT('what')}</h2>${list(tgT('what_items'))}</section>
         <section class="tg-box tg-box--yellow"><h2>⏱️ ${tgT('how')}</h2><ol>${tgT('how_items').map(x => `<li>${x}</li>`).join('')}</ol></section>
         <section class="tg-box tg-box--green"><h2>💚 ${tgT('every')}</h2>${list(tgT('every_items'))}</section>
-        <section class="tg-box tg-box--orange"><h2>🎯 ${tgT('goals')}</h2><p>${tgT('goals_body')}</p><h2>🧠 ${tgT('why')}</h2><p>${tgT('why_body')}</p></section>
+        <section class="tg-box tg-box--orange"><h2>🎯 ${tgT('goals')}</h2><p>${tgT('goals_body')}</p><p class="no-print"><a href="standards.html"><strong>${getLang() === 'es' ? 'Ver la alineación con estándares y la evidencia →' : 'See the standards alignment and evidence →'}</strong></a></p><h2>🧠 ${tgT('why')}</h2><p>${tgT('why_body')}</p></section>
       </div>
       <section class="tg-box tg-box--plain"><h2>🔒 ${tgT('privacy')}</h2><p>${tgT('privacy_body')}</p></section>
       <p class="tg-url">${tgT('open')} <strong>${escapeHtml(tgAppUrl())}</strong></p>
