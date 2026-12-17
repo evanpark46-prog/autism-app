@@ -47,13 +47,25 @@ const BOOK_STORY_IDS = ['stranger-safety'];
 // Extra ORIGINAL stories for a lesson (not the movie or lesson story), each
 // its own book: content/books/<lesson>--<story>.js registers
 // BOOK_STORIES['<lesson>--<story>'] with { topic, title, blurb, ... }.
-// Opened as storybook.html?id=<lesson>&story=<story>&level=N; bookmarks and
-// Super Reader stars are kept under '<lesson>--<story>:<level>'.
-const BOOK_EXTRA = { 'stranger-safety': ['check-first'] };
-const BOOK_EXTRA_TITLES = {
-  'stranger-safety--check-first': { en: 'Alex Checks First', es: 'Alex pregunta primero' },
+// Every lesson gets three of these, one per grade band (band = the lesson's
+// level index, so the grade label comes from levelDescKey(band, lesson)).
+// Each one is a single book (levels: [book]). Opened as
+// storybook.html?id=<lesson>&story=<story>&level=<band>; bookmarks and
+// Super Reader stars are kept under '<lesson>--<story>:<band>'.
+const BOOK_EXTRA = {
+  'stranger-safety': [
+    { id: 'ask-mom', band: 0, title: { en: 'Alex Asks Mom', es: 'Alex le pregunta a mamá' } },
+    { id: 'check-first', band: 1, title: { en: 'Alex Checks First', es: 'Alex pregunta primero' } },
+    { id: 'code-word', band: 2, title: { en: 'Alex Knows the Code Word', es: 'Alex sabe la palabra clave' } },
+  ],
 };
-function sbBookKey(id, story){ return story && (BOOK_EXTRA[id] || []).includes(story) ? `${id}--${story}` : id; }
+const BOOK_EXTRA_INFO = {};
+Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
+const BOOK_EXTRA_TITLES = {};
+Object.keys(BOOK_EXTRA_INFO).forEach(k => { BOOK_EXTRA_TITLES[k] = BOOK_EXTRA_INFO[k].title; });
+function sbBookKey(id, story){ return story && BOOK_EXTRA_INFO[`${id}--${story}`] ? `${id}--${story}` : id; }
+// "Book 2" for the lesson story; the grade band ("1st–3rd grade") for an original story.
+function sbLevelName(key, level){ return BOOK_EXTRA_INFO[key] ? bookGrades(level, sbKeyTopic(key)) : t('book_level_btn', { n: level + 1 }); }
 function sbKeyTopic(key){ return String(key).split('--')[0]; }
 function sbKeyStory(key){ const i = String(key).indexOf('--'); return i < 0 ? '' : String(key).slice(i + 2); }
 function sbBookHref(key, level){
@@ -98,11 +110,12 @@ const SB_UI = {
   en: {
     shelf_lead: 'Every lesson is a short superhero book. Tap “Read to me” to hear it. Your hero asks a question now and then, and if you stop reading, your hero saves your place!',
     shelf_legend_mark: 'Hero bookmark = your place is saved',
-    shelf_new_story: 'New story',
+    shelf_new_story: 'New stories',
+    shelf_new_stories: 'Three new stories, one for each grade',
     shelf_main_story: 'Lesson story',
     shelf_legend_star: 'Star = book finished',
     shelf_keep_title: 'Keep reading',
-    shelf_keep_btn: '{title} · Book {n} · page {page}',
+    shelf_keep_btn: '{title} · {book} · page {page}',
     shelf_bookmark_sr: 'Your hero saved your place on page {n}.',
     shelf_done_sr: 'Finished.',
     shelf_super_sr: 'Finished. Super Reader!',
@@ -111,7 +124,7 @@ const SB_UI = {
     resume_continue: 'Continue',
     resume_restart: 'Start over',
     pages_of: 'Pages {a} and {b} of {total}',
-    book_label: '{title}, book {n}',
+    book_label: '{title}, {book}',
     book_role: 'book',
     with_hero: 'With {hero}',
     page_heading: 'Page {n}',
@@ -146,11 +159,12 @@ const SB_UI = {
   es: {
     shelf_lead: 'Cada lección es un librito de superhéroes. Toca “Léeme” para escucharlo. Tu héroe te hace una pregunta de vez en cuando, y si dejas de leer, ¡tu héroe guarda tu lugar!',
     shelf_legend_mark: 'Marcador de héroe = tu lugar está guardado',
-    shelf_new_story: 'Cuento nuevo',
+    shelf_new_story: 'Cuentos nuevos',
+    shelf_new_stories: 'Tres cuentos nuevos, uno para cada grado',
     shelf_main_story: 'Cuento de la lección',
     shelf_legend_star: 'Estrella = libro terminado',
     shelf_keep_title: 'Sigue leyendo',
-    shelf_keep_btn: '{title} · Libro {n} · página {page}',
+    shelf_keep_btn: '{title} · {book} · página {page}',
     shelf_bookmark_sr: 'Tu héroe guardó tu lugar en la página {n}.',
     shelf_done_sr: 'Terminado.',
     shelf_super_sr: 'Terminado. ¡Súper Lector!',
@@ -159,7 +173,7 @@ const SB_UI = {
     resume_continue: 'Continuar',
     resume_restart: 'Empezar de nuevo',
     pages_of: 'Páginas {a} y {b} de {total}',
-    book_label: '{title}, libro {n}',
+    book_label: '{title}, {book}',
     book_role: 'libro',
     with_hero: 'Con {hero}',
     page_heading: 'Página {n}',
@@ -622,7 +636,7 @@ function renderBookshelf(root, lang){
   const reading = Object.keys(marks)
     .map(k => { const [key, lv] = k.split(':'); return { key, id: sbKeyTopic(key), level: parseInt(lv, 10), bm: marks[k], meta: getTopicMeta(sbKeyTopic(key)) }; })
     .filter(r => r.key === r.id || BOOK_EXTRA_TITLES[r.key])
-    .filter(r => r.meta && bookInProgress(r.bm) && r.level >= 0 && r.level <= 2)
+    .filter(r => r.meta && bookInProgress(r.bm) && r.level >= 0 && r.level <= 2 && (!BOOK_EXTRA_INFO[r.key] || BOOK_EXTRA_INFO[r.key].band === r.level))
     .sort((a, b) => (b.bm.ts || 0) - (a.bm.ts || 0))
     .slice(0, 3);
 
@@ -637,7 +651,7 @@ function renderBookshelf(root, lang){
       <ul class="sb-keep__list">
         ${reading.map(r => `<li><a class="sb-keep__btn" data-theme="${r.meta.theme}" href="${sbBookHref(r.key, r.level)}">
           ${sbHeroHead(r.id, r.meta.theme)}
-          <span>${escapeHtml(sbT('shelf_keep_btn', { title: sbExtraTitle(r.key, lang) || getTopicSummary(r.id, lang).title, n: r.level + 1, page: r.bm.page + 1 }))}</span>
+          <span>${escapeHtml(sbT('shelf_keep_btn', { title: sbExtraTitle(r.key, lang) || getTopicSummary(r.id, lang).title, book: sbLevelName(r.key, r.level), page: r.bm.page + 1 }))}</span>
         </a></li>`).join('')}
       </ul>
     </section>` : ''}
@@ -654,29 +668,28 @@ function renderBookshelf(root, lang){
             <h2 class="book-spine__title">${escapeHtml(summary.title)}</h2>
             ${(BOOK_EXTRA[meta.id] || []).length ? `<p class="sb-extra__title">${escapeHtml(sbT('shelf_main_story'))}</p>` : ''}
             <div class="book-spine__levels">${levelRow(meta, meta.id)}</div>
-            ${(BOOK_EXTRA[meta.id] || []).map(story => {
-              const key = `${meta.id}--${story}`;
-              return `<p class="sb-extra__title"><span class="sb-extra__tag">${escapeHtml(sbT('shelf_new_story'))}</span> ${escapeHtml(sbExtraTitle(key, lang))}</p>
-                <div class="book-spine__levels sb-extra">${levelRow(meta, key)}</div>`;
-            }).join('')}
+            ${(BOOK_EXTRA[meta.id] || []).length ? `<p class="sb-extra__title"><span class="sb-extra__tag">${escapeHtml(sbT('shelf_new_story'))}</span> ${escapeHtml(sbT('shelf_new_stories'))}</p>
+              <div class="book-spine__levels sb-extra">${BOOK_EXTRA[meta.id].slice().sort((a, b) => a.band - b.band).map(x => shelfBook(meta, `${meta.id}--${x.id}`, x.band, sbExtraTitle(`${meta.id}--${x.id}`, lang))).join('')}</div>` : ''}
           </div>
         </li>`;
       }).join('')}
     </ul>`;
   function levelRow(meta, key){
-    return levelNames.map((k, i) => {
+    return levelNames.map((k, i) => shelfBook(meta, key, i, '')).join('');
+  }
+  // One book on the shelf: the lesson story at level i (name "Book 1"), or an
+  // original story (name = its title) for grade band i.
+  function shelfBook(meta, key, i, title){
                 const bm = marks[`${key}:${i}`];
                 const reading = bookInProgress(bm);
                 const superR = !!wins[`${key}:${i}`];
                 const done = !reading && (superR || !!(bm && bm.done));
-                const label = key === meta.id ? '' : ` (${sbExtraTitle(key, lang)})`;
-                return `<a class="book-spine__level sb-shelf-book ${reading ? 'is-reading' : ''} ${done ? 'is-done' : ''}" data-theme="${meta.theme}" href="${sbBookHref(key, i)}">
-                  <span class="sb-shelf-book__name"><span class="sb-shelf-book__icon" aria-hidden="true">📖 </span>${escapeHtml(t('book_level_btn', { n: i + 1 }))}${label ? `<span class="visually-hidden">${escapeHtml(label)}</span>` : ''}</span><small>${escapeHtml(bookGrades(i, meta.id))}</small>
+                return `<a class="book-spine__level sb-shelf-book ${title ? 'sb-shelf-book--story' : ''} ${reading ? 'is-reading' : ''} ${done ? 'is-done' : ''}" data-theme="${meta.theme}" href="${sbBookHref(key, i)}">
+                  <span class="sb-shelf-book__name"><span class="sb-shelf-book__icon" aria-hidden="true">📖 </span>${escapeHtml(title || t('book_level_btn', { n: i + 1 }))}</span><small>${escapeHtml(bookGrades(i, meta.id))}</small>
                   ${reading ? `<span class="sb-ribbon" data-theme="${meta.theme}" aria-hidden="true">${sbHeroHead(meta.id, meta.theme)}<span class="sb-ribbon__tail"><span class="sb-ribbon__pg">${bm.page + 1}</span></span></span>
                     <span class="visually-hidden">${escapeHtml(sbT('shelf_bookmark_sr', { n: bm.page + 1 }))}</span>` : ''}
                   ${done ? `<span class="sb-shelf-star" aria-hidden="true">⭐</span><span class="visually-hidden">${escapeHtml(sbT(superR ? 'shelf_super_sr' : 'shelf_done_sr'))}</span>` : ''}
                 </a>`;
-    }).join('');
   }
 }
 
@@ -778,8 +791,10 @@ function renderStoryBook(){
   const lang = getLang();
   const q = new URLSearchParams(location.search);
   const id = q.get('id');
-  const levelIndex = Math.max(0, Math.min(2, parseInt(q.get('level'), 10) || 0));
+  const levelParam = Math.max(0, Math.min(2, parseInt(q.get('level'), 10) || 0));
   const key = id ? sbBookKey(id, q.get('story')) : '';
+  // An original story is one book for one grade band.
+  const levelIndex = BOOK_EXTRA_INFO[key] ? BOOK_EXTRA_INFO[key].band : levelParam;
   sbStopReading();
   if (!id){ bookState = null; renderBookshelf(root, lang); return; }
 
@@ -818,7 +833,7 @@ function renderStoryBook(){
 
   if (!st.resumeAsked){
     st.resumeAsked = true;
-    const bm = getBookmark(id, levelIndex);
+    const bm = getBookmark(key, levelIndex);
     if (bookInProgress(bm) && bm.page < st.leaves.length - 1){ renderResume(root, st, bm.page); return; }
   }
   renderBookShell(root, st);
@@ -833,7 +848,7 @@ function renderResume(root, st, page){
         ${sbPortrait(st, 132)}
         <span class="sb-resume__ribbon" data-theme="${st.theme}"><span class="sb-ribbon__tail"><span class="sb-ribbon__pg">${page + 1}</span></span></span>
       </div>
-      <p class="sb-resume__book">${escapeHtml(st.title)} · ${escapeHtml(t('book_level_btn', { n: st.level + 1 }))}</p>
+      <p class="sb-resume__book">${escapeHtml(st.title)} · ${escapeHtml(sbLevelName(st.key, st.level))}</p>
       <h1 class="sb-resume__title" id="sb-resume-title">${escapeHtml(sbT('resume_title'))}</h1>
       <p class="sb-resume__q">${escapeHtml(sbT('resume_q', { n: page + 1 }))}</p>
       <div class="sb-resume__actions">
@@ -901,7 +916,7 @@ function renderBookShell(root, st, opts){
       <div class="sb-toolbar">
         <div class="sb-toolbar__head">
           <a class="sb-toolbar__shelf" href="storybook.html"><span aria-hidden="true">←</span> ${escapeHtml(t('book_back_shelf'))}</a>
-          <h1 class="sb-toolbar__title">${escapeHtml(st.title)} <span>· ${escapeHtml(t('book_level_btn', { n: st.level + 1 }))}</span></h1>
+          <h1 class="sb-toolbar__title">${escapeHtml(st.title)} <span>· ${escapeHtml(sbLevelName(st.key, st.level))}</span></h1>
         </div>
         ${sbToolsHtml(st)}
       </div>
@@ -909,7 +924,7 @@ function renderBookShell(root, st, opts){
         <button type="button" class="btn btn-primary sb-big-btn" data-sb-return>${escapeHtml(t('bq_back_to_q'))}</button>
       </div>
       <div class="sb-stage" data-sb-stage>
-        <div class="sb-book" data-sb-book role="region" aria-roledescription="${escapeHtml(sbT('book_role'))}" aria-label="${escapeHtml(sbT('book_label', { title: st.title, n: st.level + 1 }))}"></div>
+        <div class="sb-book" data-sb-book role="region" aria-roledescription="${escapeHtml(sbT('book_role'))}" aria-label="${escapeHtml(sbT('book_label', { title: st.title, book: sbLevelName(st.key, st.level) }))}"></div>
       </div>
       <nav class="sb-nav" aria-label="${escapeHtml(t('book_nav_label'))}">
         <button type="button" class="btn btn-secondary sb-nav__btn" data-sb-prev><span aria-hidden="true">←</span> ${escapeHtml(t('book_prev'))}</button>
@@ -1043,7 +1058,7 @@ function leafHtml(st, i, side){
         <h2 class="sb-cover__title"><span class="sb-s">${escapeHtml(st.title)}</span></h2>
         <div class="sb-cover__art">${art}</div>
         ${hero ? `<p class="sb-cover__with"><span class="sb-s">${escapeHtml(sbT('with_hero', { hero }))}</span></p>` : ''}
-        <p class="sb-cover__level">${escapeHtml(t('book_level_btn', { n: st.level + 1 }))} · ${escapeHtml(bookGrades(st.level, st.id))}</p>
+        <p class="sb-cover__level">${BOOK_EXTRA_INFO[st.key] ? '' : `${escapeHtml(t('book_level_btn', { n: st.level + 1 }))} · `}${escapeHtml(bookGrades(st.level, st.id))}</p>
         <p class="sb-cover__starring"><span class="sb-s">${escapeHtml(t('book_starring', { name }))}</span></p>
       </div>`;
   } else if (leaf.type === 'end'){

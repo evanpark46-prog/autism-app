@@ -45,6 +45,18 @@
 .sb-shelf-book.is-done{padding-right:1.8rem;}
 .sb-shelf-book small{hyphens:auto; -webkit-hyphens:auto; overflow-wrap:anywhere;}
 .sb-shelf-book__name{white-space:nowrap;}
+/* An original story's tile shows its title, so let it wrap (line by line, not mid-word). */
+.sb-shelf-book--story .sb-shelf-book__name{white-space:normal; overflow-wrap:break-word; hyphens:auto; -webkit-hyphens:auto; line-height:1.15;}
+.sb-shelf-book--story{justify-content:space-between; gap:.25rem;}
+/* Phones: three tiles to a row leave about 60px each, so drop the little book icon and let names wrap. */
+@media (max-width:520px){
+  .sb-shelf-book .sb-shelf-book__icon{display:none;}
+  .sb-shelf-book__name{white-space:normal; overflow-wrap:break-word;}
+  /* the original stories have long titles: one per line, full width */
+  .sb-shelf .book-spine__levels.sb-extra{grid-template-columns:1fr; row-gap:.5rem;}
+  .sb-shelf-book--story .sb-shelf-book__icon{display:inline;}
+  .sb-shelf-book--story .sb-shelf-book__name{hyphens:manual; -webkit-hyphens:manual;}
+}
 /* Superhero bookmark ribbon: hero head poking out of the top of the book,
    ribbon tail (with the saved page number) hanging out of the bottom. */
 .sb-ribbon{
