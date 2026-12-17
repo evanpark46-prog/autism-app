@@ -227,6 +227,120 @@ const FILM_EPISODES = {
     ]
    }
   ]
+ },
+ "street-safety": {
+  "n": 3,
+  "title": {
+   "en": "Library Day",
+   "es": "Día de biblioteca"
+  },
+  "theme": "green",
+  "base": "video/street-safety/",
+  "start": "main1",
+  "end": "main4",
+  "rescue": "rescue",
+  "sticker": {
+   "en": "Look-Both-Ways Vision",
+   "es": "Visión de Ambos Lados"
+  },
+  "heroTip": {
+   "en": "Cross at the crosswalk. Wait for the walk sign, look left, right, and left again, and walk. Make sure drivers see you!",
+   "es": "Cruza en el cruce peatonal. Espera la señal de cruzar, mira a la izquierda, a la derecha y otra vez a la izquierda, y camina. ¡Asegúrate de que los conductores te vean!"
+  },
+  "questions": [
+   {
+    "after": "main1",
+    "q": {
+     "en": "Alex wants to get across the street. Where should Alex cross?",
+     "es": "Alex quiere llegar al otro lado de la calle. ¿Por dónde debería cruzar Alex?"
+    },
+    "choices": [
+     {
+      "icon": "🚸",
+      "ok": true,
+      "en": "Walk to the crosswalk and look both ways.",
+      "es": "Ir al cruce peatonal y mirar a ambos lados.",
+      "next": "main2"
+     },
+     {
+      "icon": "⬇️",
+      "ok": false,
+      "en": "Cross right here. It's shorter.",
+      "es": "Cruzar aquí mismo. Es más corto.",
+      "next": "w1a",
+      "tip": {
+       "en": "Drivers expect people at the crosswalk. Walk to the crosswalk, even if it takes longer.",
+       "es": "Los conductores esperan ver gente en el cruce peatonal. Camina hasta el cruce, aunque tardes más."
+      }
+     },
+     {
+      "icon": "🚗",
+      "ok": false,
+      "en": "Cross between the parked cars.",
+      "es": "Cruzar entre los carros estacionados.",
+      "next": "w1b",
+      "tip": {
+       "en": "Parked cars can hide you from drivers. Cross where everyone can see you.",
+       "es": "Los carros estacionados pueden ocultarte de los conductores. Cruza donde todos puedan verte."
+      }
+     }
+    ]
+   },
+   {
+    "after": "main2",
+    "q": {
+     "en": "A car is turning while Alex is crossing. What should Alex do?",
+     "es": "Un carro está girando mientras Alex cruza. ¿Qué debería hacer Alex?"
+    },
+    "choices": [
+     {
+      "icon": "👀",
+      "ok": true,
+      "en": "Look at the driver and make sure the car stops.",
+      "es": "Mirar al conductor y asegurarse de que el carro se detenga.",
+      "next": "main3"
+     },
+     {
+      "icon": "🚶",
+      "ok": false,
+      "en": "Keep walking without checking the car.",
+      "es": "Seguir caminando sin revisar el carro.",
+      "next": "w2",
+      "tip": {
+       "en": "Even with the walk sign, check that turning cars have stopped for you.",
+       "es": "Aunque tengas la señal de cruzar, revisa que los carros que giran se hayan detenido para ti."
+      }
+     }
+    ]
+   },
+   {
+    "after": "main3",
+    "q": {
+     "en": "Alex hears a siren while crossing. What should Alex do?",
+     "es": "Alex escucha una sirena mientras cruza. ¿Qué debería hacer Alex?"
+    },
+    "choices": [
+     {
+      "icon": "🏁",
+      "ok": true,
+      "en": "Finish crossing to the nearest curb, then watch.",
+      "es": "Terminar de cruzar hasta la acera más cercana y luego observar.",
+      "next": "main4"
+     },
+     {
+      "icon": "🐢",
+      "ok": false,
+      "en": "Keep crossing slowly. Sirens don't change anything.",
+      "es": "Seguir cruzando despacio. Las sirenas no cambian nada.",
+      "next": "w3",
+      "tip": {
+       "en": "Emergency vehicles need room to move fast. Get to the curb first, then watch.",
+       "es": "Los vehículos de emergencia necesitan espacio para moverse rápido. Primero llega a la acera y luego observa."
+      }
+     }
+    ]
+   }
+  ]
  }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = { FILM_EPISODES };
