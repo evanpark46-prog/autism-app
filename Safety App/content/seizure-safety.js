@@ -643,7 +643,7 @@
             }
           ],
           "recap": [
-            "The safe-side steps are: Stay with the person and time the seizure, keep the area Safe, and turn them onto their Side once shaking stops.",
+            "The safe-side steps are: Stay with the person and time the seizure, keep the area Safe, and gently turn them onto their Side if they are not awake.",
             "Cushion the head with something soft — but never put anything in the mouth or hold the person down.",
             "Call 911 if it’s a first-ever seizure, lasts more than 5 minutes, or the person has trouble breathing, is hurt, is in water, has another seizure, or doesn’t wake up.",
             "Stay with the person until they’re fully alert, and be kind and calm as they recover.",
@@ -670,7 +670,7 @@
             {
               "front": "You see a stranger having a seizure on the sidewalk.",
               "back": "“Stay, safe, side.”",
-              "act": "Stay close, keep them safe, and turn them on their side when it stops.",
+              "act": "Stay close, keep them safe, and gently turn them on their side if they are not awake.",
               "say": true
             },
             {
@@ -792,7 +792,7 @@
     "flashcards": [
       {
         "front": "What are the three “safe-side” steps for a seizure?",
-        "back": "Stay with the person and time the seizure, keep the area Safe, and turn them onto their Side once shaking stops."
+        "back": "Stay with the person and time the seizure, keep the area Safe, and gently turn them onto their Side if they are not awake."
       },
       {
         "front": "Should you put anything in someone’s mouth during a seizure?",
@@ -1491,7 +1491,7 @@
             }
           ],
           "recap": [
-            "Los pasos del lado seguro son: Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala de Lado una vez que el temblor se detiene.",
+            "Los pasos del lado seguro son: Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala con cuidado de Lado si no está despierta.",
             "Pon algo suave bajo la cabeza — pero nunca pongas nada en la boca ni sujetes a la persona.",
             "Llama al 911 si es su primera convulsión, si dura más de 5 minutos, o si la persona tiene problemas para respirar, está lastimada, está en el agua, tiene otra convulsión o no despierta.",
             "Quédate con la persona hasta que esté completamente alerta, y mantén la calma y sé amable mientras se recupera.",
@@ -1518,7 +1518,7 @@
             {
               "front": "Ves a un desconocido teniendo una convulsión en la acera.",
               "back": "“Quedarme, proteger y poner de lado.”",
-              "act": "Quédate cerca, mantén segura a la persona y ponla de lado cuando pare.",
+              "act": "Quédate cerca, mantén segura a la persona y ponla de lado con cuidado si no está despierta.",
               "say": true
             },
             {
@@ -1640,7 +1640,7 @@
     "flashcards": [
       {
         "front": "¿Cuáles son los tres pasos del “lado seguro” para una convulsión?",
-        "back": "Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala de Lado una vez que el temblor se detiene."
+        "back": "Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala con cuidado de Lado si no está despierta."
       },
       {
         "front": "¿Deberías poner algo en la boca de alguien durante una convulsión?",

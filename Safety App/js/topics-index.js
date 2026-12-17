@@ -408,7 +408,7 @@ const TOPIC_SUMMARY = {
             "question": "An alarm starts going off in the character’s house. What should happen first?",
             "choices": [
               {
-                "text": "Find a grown-up right away.",
+                "text": "Get out, and tell a grown-up on the way.",
                 "correct": true
               },
               {
@@ -1764,7 +1764,7 @@ const TOPIC_SUMMARY = {
             "question": "Una alarma comienza a sonar en la casa del personaje. ¿Qué debería pasar primero?",
             "choices": [
               {
-                "text": "Buscar a un adulto de inmediato.",
+                "text": "Salir y avisarle a un adulto al salir.",
                 "correct": true
               },
               {
@@ -2119,7 +2119,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "reporting-safety": {
-      "title": "Acusar vs. Contar",
+      "title": "Acusar o contar",
       "tagline": "Saber cuándo pedir ayuda a un adulto y cuándo resolver algo pequeño por tu cuenta.",
       "video": {
         "checkpoints": [
@@ -2749,7 +2749,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "safehelper-safety": {
-      "title": "Encontrar a un Ayudante Seguro",
+      "title": "Encontrar a un ayudante seguro",
       "tagline": "Cómo reconocer al tipo correcto de ayudante cuando necesitas ayuda.",
       "video": {
         "checkpoints": [
@@ -2785,7 +2785,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "medical-safety": {
-      "title": "Ir al Médico o al Dentista",
+      "title": "Ir al médico o al dentista",
       "tagline": "Qué esperar en los chequeos, y cómo está bien hacer preguntas.",
       "video": {
         "checkpoints": [
@@ -2929,7 +2929,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "money-safety": {
-      "title": "Seguridad con el Dinero y las Estafas",
+      "title": "Seguridad con el dinero y las estafas",
       "tagline": "Reconocer un engaño de dinero y saber qué hacer al respecto.",
       "video": {
         "checkpoints": [
@@ -2965,7 +2965,7 @@ const TOPIC_SUMMARY = {
       }
     },
     "dating-safety": {
-      "title": "Relaciones Sanas y Seguridad al Salir con Alguien",
+      "title": "Relaciones sanas y seguridad al salir con alguien",
       "tagline": "Respetar tu propio “no” y el de los demás, en amistades y relaciones.",
       "video": {
         "checkpoints": [

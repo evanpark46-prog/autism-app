@@ -14,7 +14,7 @@
               "type": "narrative",
               "illustration": "street-corner",
               "kicker": "Step 1",
-              "text": "Alex needs to cross a busy street to get to the library. The street has cars driving by.",
+              "text": "Alex and Alex’s grown-up need to cross a busy street to get to the library. The street has cars driving by. Alex holds the grown-up’s hand.",
               "cta": "story_next"
             },
             {
@@ -34,9 +34,9 @@
                   "feedback": "Crossing away from a crosswalk is harder for drivers to expect — it’s safer to find a marked crossing."
                 },
                 {
-                  "text": "Go to the crosswalk and look both ways before stepping off the curb.",
+                  "text": "Hold the grown-up’s hand, go to the crosswalk, and look both ways before stepping off the curb.",
                   "correct": true,
-                  "feedback": "Right! Crosswalks are where drivers expect people to cross, and looking both ways checks for traffic."
+                  "feedback": "Right! Young kids cross with a grown-up, holding hands. Crosswalks are where drivers expect people to cross, and looking both ways checks for traffic."
                 },
                 {
                   "text": "Cross between two parked cars so it’s a shorter walk.",
@@ -86,7 +86,7 @@
               "type": "narrative",
               "illustration": "street-crossing",
               "kicker": "Step 2",
-              "text": "At the crosswalk, Alex waits for the walk signal, looks left, then right, then left again, and starts walking calmly — not running.",
+              "text": "At the crosswalk, Alex holds the grown-up’s hand. They wait for the walk signal, look left, then right, then left again, and start walking calmly — not running.",
               "cta": "story_next"
             },
             {
@@ -321,7 +321,7 @@
               "type": "narrative",
               "illustration": "street-corner",
               "kicker": "Step 1",
-              "text": "Alex is walking to a friend’s house on a street with no crosswalk for a whole block. A big truck is parked, blocking the view of the road ahead.",
+              "text": "Alex and Alex’s grown-up are walking to a friend’s house. This street has no crosswalk for a whole block. A big truck is parked, blocking the view of the road ahead.",
               "cta": "story_next"
             },
             {
@@ -346,14 +346,14 @@
                   "feedback": "Yes — finding a spot where you can see and be seen is worth the extra steps, even without a marked crosswalk nearby."
                 },
                 {
-                  "text": "Ask a stranger walking by to walk across with them.",
+                  "text": "Let go of the grown-up’s hand and walk ahead alone to look for a spot.",
                   "correct": false,
                   "outcome": [
-                    "Alex asks a stranger walking by to cross with them.",
-                    "They step out next to the truck, and neither of them can see the cars.",
-                    "Now Alex is in the street with someone Alex doesn’t know, and drivers can’t see either of them."
+                    "Alex lets go of the grown-up’s hand and walks ahead alone.",
+                    "Alex steps toward the street next to the truck to look for cars.",
+                    "A car comes close and honks. The grown-up calls Alex back to the sidewalk."
                   ],
-                  "feedback": "Having company doesn’t fix the visibility problem — the safer fix is finding a clearer spot to cross."
+                  "feedback": "Stay with your grown-up and hold hands. Kids under 10 cross the street with a grown-up. You can look for a clear spot together."
                 }
               ]
             },
@@ -362,12 +362,12 @@
               "illustration": "street-corner",
               "lines": [
                 {
-                  "speaker": "Friend (on phone)",
-                  "text": "Are you almost here? I can see you from my window!"
+                  "speaker": "Grown-up",
+                  "text": "This big truck is in the way. Can you see the cars?"
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Almost! There’s a truck blocking my view here, so I’m putting my phone away and looking for a clearer spot."
+                  "text": "No. The truck blocks my view. Let’s walk to a clearer spot."
                 }
               ],
               "choices": [
@@ -392,7 +392,7 @@
               "type": "narrative",
               "illustration": "street-crossing",
               "kicker": "Step 2",
-              "text": "Alex finds a corner further down with a clear view both ways, checks for cars, and crosses calmly.",
+              "text": "Alex and the grown-up find a corner farther down with a clear view both ways. They check for cars and cross calmly, holding hands.",
               "cta": "story_next"
             },
             {
@@ -427,7 +427,7 @@
                   "text": "I got to the curb before the ambulance passed!"
                 },
                 {
-                  "speaker": "Friend",
+                  "speaker": "Grown-up",
                   "text": "Good thinking! Why is it smart to get off the street first?"
                 }
               ],
@@ -448,7 +448,7 @@
                   "feedback": "Exactly right — getting clear first keeps you safe from a fast-moving vehicle."
                 }
               ],
-              "replySpeaker": "Friend"
+              "replySpeaker": "Grown-up"
             },
             {
               "type": "matching",
@@ -476,11 +476,12 @@
             "Parked trucks and vans can hide you from drivers and hide drivers from you.",
             "If you hear a siren while crossing, get all the way to a curb first, then watch.",
             "Taking a longer, clearer path is worth it — there’s no rush that matters more than being seen.",
-            "Emergency vehicles need extra room to move fast and unexpectedly."
+            "Emergency vehicles need extra room to move fast and unexpectedly.",
+            "Kids under 10 cross the street with a grown-up. Hold hands."
           ],
           "flashcards": [
             {
-              "front": "You and your friend want to cross, but there is no crosswalk on this part of the street.",
+              "front": "You are walking with your friend and your grown-up. There is no crosswalk on this part of the street.",
               "back": "“Let’s walk to the crosswalk.”",
               "act": "Walk to the crosswalk or corner, then look both ways.",
               "say": true,
@@ -986,7 +987,7 @@
               "type": "narrative",
               "illustration": "street-corner",
               "kicker": "Paso 1",
-              "text": "Alex necesita cruzar una calle transitada para llegar a la biblioteca. Hay carros pasando.",
+              "text": "Alex y su adulto necesitan cruzar una calle transitada para llegar a la biblioteca. Hay carros pasando. Alex toma de la mano a su adulto.",
               "cta": "story_next"
             },
             {
@@ -1006,9 +1007,9 @@
                   "feedback": "Cruzar fuera de un cruce peatonal es más difícil de anticipar para los conductores — es más seguro buscar un cruce marcado."
                 },
                 {
-                  "text": "Ir al cruce peatonal y mirar en ambas direcciones antes de bajar de la acera.",
+                  "text": "Tomar de la mano al adulto, ir al cruce peatonal y mirar en ambas direcciones antes de bajar de la acera.",
                   "correct": true,
-                  "feedback": "¡Correcto! Los cruces peatonales son donde los conductores esperan que cruce la gente, y mirar a ambos lados te ayuda a ver si hay tráfico."
+                  "feedback": "¡Correcto! Los niños pequeños cruzan con un adulto, tomados de la mano. Los cruces peatonales son donde los conductores esperan que cruce la gente, y mirar a ambos lados te ayuda a ver si hay tráfico."
                 },
                 {
                   "text": "Cruzar entre dos carros estacionados porque es un camino más corto.",
@@ -1058,7 +1059,7 @@
               "type": "narrative",
               "illustration": "street-crossing",
               "kicker": "Paso 2",
-              "text": "En el cruce, Alex espera la señal de cruzar, mira a la izquierda, luego a la derecha, luego a la izquierda otra vez, y empieza a caminar con calma, sin correr.",
+              "text": "En el cruce, Alex toma de la mano a su adulto. Esperan la señal de cruzar, miran a la izquierda, luego a la derecha, luego a la izquierda otra vez, y empiezan a caminar con calma, sin correr.",
               "cta": "story_next"
             },
             {
@@ -1293,7 +1294,7 @@
               "type": "narrative",
               "illustration": "street-corner",
               "kicker": "Paso 1",
-              "text": "Alex camina hacia la casa de un amigo por una calle sin cruce peatonal durante toda una cuadra. Un camión grande está estacionado, bloqueando la vista de la calle.",
+              "text": "Alex y su adulto caminan hacia la casa de un amigo. Esta calle no tiene cruce peatonal durante toda una cuadra. Un camión grande está estacionado, bloqueando la vista de la calle.",
               "cta": "story_next"
             },
             {
@@ -1318,14 +1319,14 @@
                   "feedback": "Sí — encontrar un lugar donde puedas ver y ser visto vale la pena, incluso sin un cruce marcado cerca."
                 },
                 {
-                  "text": "Pedirle a un desconocido que pase caminando que cruce junto con Alex.",
+                  "text": "Soltarse de la mano del adulto y adelantarse sin compañía para buscar un lugar.",
                   "correct": false,
                   "outcome": [
-                    "Alex le pide a un desconocido que pasa que cruce con Alex.",
-                    "Salen junto al camión, y ninguno de los dos puede ver los carros.",
-                    "Ahora Alex está en la calle con alguien que no conoce, y los conductores no pueden ver a ninguno de los dos."
+                    "Alex se suelta de la mano del adulto y se adelanta sin compañía.",
+                    "Alex se acerca a la calle junto al camión para ver si vienen carros.",
+                    "Un carro pasa cerca y pita. El adulto llama a Alex para que regrese a la acera."
                   ],
-                  "feedback": "Tener compañía no resuelve el problema de visibilidad — la solución más segura es encontrar un lugar más despejado para cruzar."
+                  "feedback": "Quédate con tu adulto y tómale la mano. Los niños menores de 10 años cruzan la calle con un adulto. Pueden buscar juntos un lugar despejado."
                 }
               ]
             },
@@ -1334,12 +1335,12 @@
               "illustration": "street-corner",
               "lines": [
                 {
-                  "speaker": "Amigo (por teléfono)",
-                  "text": "¿Ya casi llegas? ¡Te veo desde mi ventana!"
+                  "speaker": "Adulto",
+                  "text": "Este camión grande nos tapa la vista. ¿Puedes ver los carros?"
                 },
                 {
                   "speaker": "Alex",
-                  "text": "Casi. Hay un camión que no me deja ver, así que voy a guardar el teléfono y buscar un lugar más despejado."
+                  "text": "No. El camión no me deja ver. Vamos a caminar a un lugar más despejado."
                 }
               ],
               "choices": [
@@ -1364,7 +1365,7 @@
               "type": "narrative",
               "illustration": "street-crossing",
               "kicker": "Paso 2",
-              "text": "Alex encuentra una esquina más adelante con buena vista en ambas direcciones, revisa si hay carros y cruza con calma.",
+              "text": "Alex y su adulto encuentran una esquina más adelante con buena vista en ambas direcciones. Revisan si hay carros y cruzan con calma, tomados de la mano.",
               "cta": "story_next"
             },
             {
@@ -1399,7 +1400,7 @@
                   "text": "¡Llegué a la acera antes de que pasara la ambulancia!"
                 },
                 {
-                  "speaker": "Amigo",
+                  "speaker": "Adulto",
                   "text": "¡Bien pensado! ¿Por qué es inteligente salir de la calle primero?"
                 }
               ],
@@ -1420,7 +1421,7 @@
                   "feedback": "¡Exacto! Salir del camino primero te protege de un vehículo que se mueve rápido."
                 }
               ],
-              "replySpeaker": "Amigo"
+              "replySpeaker": "Adulto"
             },
             {
               "type": "matching",
@@ -1448,11 +1449,12 @@
             "Los camiones y camionetas estacionados pueden ocultarte de los conductores y ocultar a los conductores de ti.",
             "Si escuchas una sirena mientras cruzas, llega completamente a una acera primero, y luego observa.",
             "Tomar un camino más largo pero más despejado vale la pena — nada es más urgente que ser visto.",
-            "Los vehículos de emergencia necesitan espacio extra para moverse rápido e inesperadamente."
+            "Los vehículos de emergencia necesitan espacio extra para moverse rápido e inesperadamente.",
+            "Los niños menores de 10 años cruzan la calle con un adulto. Tómale la mano."
           ],
           "flashcards": [
             {
-              "front": "Tú y tu amigo quieren cruzar, pero en esta parte de la calle no hay cruce peatonal.",
+              "front": "Caminas con tu amigo y tu adulto. En esta parte de la calle no hay cruce peatonal.",
               "back": "“Vamos a caminar hasta el cruce peatonal.”",
               "act": "Camina hasta el cruce peatonal o la esquina y luego mira a los dos lados.",
               "say": true,

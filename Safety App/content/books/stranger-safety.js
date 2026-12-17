@@ -230,8 +230,8 @@
         why: { en: 'Yes! Nutty noticed first.', es: '¡Sí! Nutty se dio cuenta primero.' } },
     ],
     learned: {
-      en: ['Stay back from a grown-up you do not know.', 'Say “No, thank you!” to treats from a stranger.', 'Never go to a car with someone you do not know.', 'Go to your grown-up and tell them.', 'Stay where your grown-up can see you.'],
-      es: ['Quédate lejos de un adulto que no conoces.', 'Di “¡No, gracias!” si un desconocido te ofrece algo.', 'Nunca vayas a un carro con alguien que no conoces.', 'Ve con tu adulto y cuéntale.', 'Quédate donde tu adulto te pueda ver.'],
+      en: ['Check with your grown-up first before you go anywhere or take anything.', 'Say “No, thank you!” to treats from a stranger.', 'Never go to a car with someone you do not know.', 'Go to your grown-up and tell them.', 'Stay where your grown-up can see you.'],
+      es: ['Pregúntale primero a tu adulto antes de ir a algún lugar o tomar algo.', 'Di “¡No, gracias!” si un desconocido te ofrece algo.', 'Nunca vayas a un carro con alguien que no conoces.', 'Ve con tu adulto y cuéntale.', 'Quédate donde tu adulto te pueda ver.'],
     },
   };
 

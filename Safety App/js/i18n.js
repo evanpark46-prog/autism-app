@@ -309,7 +309,14 @@ const UI_STRINGS = {
     level2_label: 'Level 2',
     level2_desc: '1st–3rd grade — a bit more to think about',
     level3_label: 'Level 3',
-    level3_desc: '4th grade & up — trickier situations',
+    level3_desc: '4th–6th grade — trickier situations',
+    // Lessons not shown to the Pre-K band (ageBands youth+teen, or teen only) use these instead -- see levelDescKey().
+    level1_desc_older: '1st–3rd grade — simple, clear choices',
+    level2_desc_older: '4th–6th grade — a bit more to think about',
+    level3_desc_older: 'Teens (13+) — trickier situations',
+    level1_desc_teen: 'Teens (13+) — easier reading, simple choices',
+    level2_desc_teen: 'Teens (13+) — a bit more to think about',
+    level3_desc_teen: 'Teens (13+) — trickier situations',
     level_change: '← Change level',
     level_start: 'Start',
 
@@ -1105,7 +1112,13 @@ const UI_STRINGS = {
     level2_label: 'Nivel 2',
     level2_desc: '1.º–3.º grado — un poco más para pensar',
     level3_label: 'Nivel 3',
-    level3_desc: '4.º grado en adelante — situaciones más difíciles',
+    level3_desc: '4.º–6.º grado — situaciones más difíciles',
+    level1_desc_older: '1.º–3.º grado — opciones simples y claras',
+    level2_desc_older: '4.º–6.º grado — un poco más para pensar',
+    level3_desc_older: 'Adolescentes (13+) — situaciones más difíciles',
+    level1_desc_teen: 'Adolescentes (13+) — lectura más fácil, opciones simples',
+    level2_desc_teen: 'Adolescentes (13+) — un poco más para pensar',
+    level3_desc_teen: 'Adolescentes (13+) — situaciones más difíciles',
     level_change: '← Cambiar de nivel',
     level_start: 'Empezar',
 
@@ -1624,6 +1637,16 @@ function t(key, vars){
     Object.keys(vars).forEach(k => { str = str.replace(`{${k}}`, vars[k]); });
   }
   return str;
+}
+
+// Which age/grade label a lesson's level gets. The default level{n}_desc keys
+// describe the Pre-K–6th grade ladder; lessons that are not shown to the
+// toddler band (TOPICS[].ageBands) are labelled by who they are really for.
+function levelDescKey(i, topicId){
+  const meta = (topicId && typeof getTopicMeta === 'function') ? getTopicMeta(topicId) : null;
+  const bands = (meta && meta.ageBands) || [];
+  const suffix = (!bands.length || bands.includes('toddler')) ? '' : (bands.includes('youth') ? '_older' : '_teen');
+  return `level${i + 1}_desc${suffix}`;
 }
 
 function applyStaticI18n(root = document){

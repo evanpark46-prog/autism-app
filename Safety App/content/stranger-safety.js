@@ -289,14 +289,14 @@
             }
           ],
           "recap": [
-            "Stay back from someone you do not know.",
-            "Never take things from a stranger.",
+            "Always check first with your grown-up before you go anywhere or take anything.",
+            "If a person you do not know offers you something, say “No, thank you.”",
             "It is always okay to say no.",
-            "Walk to a trusted grown-up if a stranger talks to you.",
-            "A trusted grown-up is a parent, teacher, or helper like a lifeguard.",
+            "Walk to a trusted grown-up if a person you do not know talks to you.",
+            "A trusted grown-up is a parent, teacher, or helper like a lifeguard. If you are lost, a worker or a mom or dad with kids can help.",
             "Telling what a person looked like can help.",
-            "Never go anywhere with someone you do not know.",
-            "Stay an arm’s length away, or more, from strangers.",
+            "Never go anywhere with anyone unless your grown-up says yes first.",
+            "Stay an arm’s length away, or more, from people you do not know.",
             "Stay near a trusted grown-up after you tell them.",
             "Move away and tell a grown-up right away if you feel unsafe."
           ],
@@ -1690,14 +1690,14 @@
             }
           ],
           "recap": [
-            "Mantente alejado de alguien que no conoces.",
-            "Nunca tomes cosas de un desconocido.",
+            "Siempre pregúntale primero a tu adulto antes de ir a algún lugar o tomar algo.",
+            "Si una persona que no conoces te ofrece algo, di “No, gracias”.",
             "Siempre está bien decir que no.",
-            "Camina hacia un adulto de confianza si un desconocido te habla.",
-            "Un adulto de confianza es mamá o papá, un maestro, o un ayudante como un salvavidas.",
+            "Camina hacia un adulto de confianza si una persona que no conoces te habla.",
+            "Un adulto de confianza es mamá o papá, un maestro, o un ayudante como un salvavidas. Si te pierdes, un trabajador o una mamá o un papá con niños te pueden ayudar.",
             "Contar cómo se veía la persona puede ayudar.",
-            "Nunca vayas a ningún lugar con alguien que no conoces.",
-            "Quédate al menos a un brazo de distancia de los desconocidos.",
+            "Nunca vayas a ningún lugar con nadie si tu adulto no dice que sí primero.",
+            "Quédate al menos a un brazo de distancia de las personas que no conoces.",
             "Quédate cerca de un adulto de confianza después de contarle.",
             "Aléjate y cuéntale a un adulto de inmediato si te sientes inseguro."
           ],

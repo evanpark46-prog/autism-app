@@ -4,7 +4,7 @@
 PRACTICE_EXTRAS['stranger-safety'] = {
   motto: { en: 'Say no, go, and tell!', es: '¡Di que no, aléjate y cuéntalo!' },
   tips: [
-    { icon: '🙅', en: 'You can always say “No, thank you.” Never take things from a stranger.', es: 'Siempre puedes decir “No, gracias.” Nunca tomes cosas de un desconocido.' },
+    { icon: '🙅', en: 'You can always say “No, thank you.” Check with your grown-up before you take anything.', es: 'Siempre puedes decir “No, gracias.” Pregúntale a tu adulto antes de tomar algo.' },
     { icon: '📏', en: 'Stay an arm’s length away, or more, from people you do not know.', es: 'Quédate al menos a un brazo de distancia de las personas que no conoces.' },
     { icon: '🚶', en: 'Never go anywhere with someone you do not know. Walk to a trusted grown-up and tell.', es: 'Nunca vayas a ningún lugar con alguien que no conoces. Camina hacia un adulto de confianza y cuéntale.' },
     { icon: '📞', en: 'Someone says your mom or dad sent them? Check first, every time.', es: '¿Alguien dice que tu mamá o tu papá lo envió? Confirma primero, cada vez.' },

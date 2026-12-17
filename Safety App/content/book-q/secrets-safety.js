@@ -177,7 +177,7 @@ BOOK_QUESTIONS['secrets-safety'] = { levels: [
       { kind: 'infer', look: 2,
         q: { en: 'Alex thought, “That doesn’t feel right.” What does that tell you about Alex?', es: 'Alex pensó: “Esto no me parece bien.” ¿Qué te dice eso de Alex?' },
         choices: [
-          { ok: true, icon: '💡', en: 'Alex listened to an uh-oh feeling inside', es: 'Alex le hizo caso a una sensación de alerta por dentro' },
+          { ok: true, icon: '💡', en: 'Alex listened to a feeling that something was wrong', es: 'Alex le hizo caso a una sensación de alerta por dentro' },
           { icon: '🙅', en: 'Alex did not like video games', es: 'A Alex no le gustaban los videojuegos' },
           { icon: '😴', en: 'Alex was too tired to think', es: 'Alex tenía demasiado sueño para pensar' },
         ],

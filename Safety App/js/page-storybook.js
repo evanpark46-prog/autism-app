@@ -541,7 +541,7 @@ function sbPortrait(st, size){
   return typeof heroPortraitHtml === 'function' ? heroPortraitHtml(st.id, getLang(), st.theme, size) : '';
 }
 
-function bookGrades(i){ return t(['level1_desc', 'level2_desc', 'level3_desc'][i]).split(' — ')[0]; }
+function bookGrades(i, id){ return t(levelDescKey(i, id)).split(' — ')[0]; }
 
 /* ---------- Pictures --------------------------------------------------------- */
 // A picture that isn't painted yet (or fails to load) never shows a broken
@@ -636,7 +636,7 @@ function renderBookshelf(root, lang){
                 const superR = !!wins[`${meta.id}:${i}`];
                 const done = !reading && (superR || !!(bm && bm.done));
                 return `<a class="book-spine__level sb-shelf-book ${reading ? 'is-reading' : ''} ${done ? 'is-done' : ''}" data-theme="${meta.theme}" href="storybook.html?id=${encodeURIComponent(meta.id)}&level=${i}">
-                  <span class="sb-shelf-book__name"><span class="sb-shelf-book__icon" aria-hidden="true">📖 </span>${escapeHtml(t('book_level_btn', { n: i + 1 }))}</span><small>${escapeHtml(bookGrades(i))}</small>
+                  <span class="sb-shelf-book__name"><span class="sb-shelf-book__icon" aria-hidden="true">📖 </span>${escapeHtml(t('book_level_btn', { n: i + 1 }))}</span><small>${escapeHtml(bookGrades(i, meta.id))}</small>
                   ${reading ? `<span class="sb-ribbon" data-theme="${meta.theme}" aria-hidden="true">${sbHeroHead(meta.id, meta.theme)}<span class="sb-ribbon__tail"><span class="sb-ribbon__pg">${bm.page + 1}</span></span></span>
                     <span class="visually-hidden">${escapeHtml(sbT('shelf_bookmark_sr', { n: bm.page + 1 }))}</span>` : ''}
                   ${done ? `<span class="sb-shelf-star" aria-hidden="true">⭐</span><span class="visually-hidden">${escapeHtml(sbT(superR ? 'shelf_super_sr' : 'shelf_done_sr'))}</span>` : ''}
@@ -1003,7 +1003,7 @@ function leafHtml(st, i, side){
         <h2 class="sb-cover__title"><span class="sb-s">${escapeHtml(st.title)}</span></h2>
         <div class="sb-cover__art">${art}</div>
         ${hero ? `<p class="sb-cover__with"><span class="sb-s">${escapeHtml(sbT('with_hero', { hero }))}</span></p>` : ''}
-        <p class="sb-cover__level">${escapeHtml(t('book_level_btn', { n: st.level + 1 }))} · ${escapeHtml(bookGrades(st.level))}</p>
+        <p class="sb-cover__level">${escapeHtml(t('book_level_btn', { n: st.level + 1 }))} · ${escapeHtml(bookGrades(st.level, st.id))}</p>
         <p class="sb-cover__starring"><span class="sb-s">${escapeHtml(t('book_starring', { name }))}</span></p>
       </div>`;
   } else if (leaf.type === 'end'){

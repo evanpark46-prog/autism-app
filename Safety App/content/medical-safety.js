@@ -889,7 +889,7 @@
     }
   },
   "es": {
-    "title": "Ir al Médico o al Dentista",
+    "title": "Ir al médico o al dentista",
     "tagline": "Qué esperar en los chequeos, y cómo está bien hacer preguntas.",
     "practicePrompt": "Esta semana, practica con un adulto: piensa en una pregunta que podrías hacerle a un médico o dentista en tu próxima visita.",
     "story": {

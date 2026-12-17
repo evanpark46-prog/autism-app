@@ -767,7 +767,9 @@
             "Trust your own uncomfortable feeling over what an online contact claims is “normal.”",
             "Stop responding and tell a trusted adult, with screenshots if you can, about uncomfortable online requests.",
             "Trusted adults, not other kids, are the right people to involve in a situation like this.",
-            "Trusted adults have the experience and ability to actually act on an uncomfortable online situation."
+            "Trusted adults have the experience and ability to actually act on an uncomfortable online situation.",
+            "If someone says they will share a photo of you unless you send more or pay, it is not your fault. Don’t send more, and don’t pay.",
+            "Save the messages, block the person, and tell a trusted adult right away. Adults can report it to the CyberTipline (report.cybertip.org or 1-800-843-5678), and Take It Down (takeitdown.ncmec.org) can help remove the photo."
           ],
           "flashcards": [
             {
@@ -827,6 +829,18 @@
               "front": "Someone online keeps messaging you from new accounts after you blocked them.",
               "back": "“I need to show you some messages.”",
               "act": "Show a trusted adult the whole chat, with screenshots.",
+              "say": true
+            },
+            {
+              "front": "Someone online has a photo you sent. They say they will share it unless you send more.",
+              "back": "“Someone is threatening me online. I need help.”",
+              "act": "Don’t send more, and don’t pay. Save the messages and tell a trusted adult. It is not your fault.",
+              "say": true
+            },
+            {
+              "front": "Someone online says, “Pay me, or I will show your photo to everyone.”",
+              "back": "“Someone is threatening me online. I need help.”",
+              "act": "Don’t pay. Save the messages, then block them. Tell a trusted adult right away.",
               "say": true
             },
             {
@@ -952,6 +966,10 @@
       {
         "front": "What should you do if an online request makes you uncomfortable?",
         "back": "Stop responding and tell a trusted adult, with screenshots if possible."
+      },
+      {
+        "front": "Someone threatens to share a photo of you unless you send more or pay. What should you do?",
+        "back": "It’s not your fault. Don’t send more and don’t pay. Save the messages and tell a trusted adult. Report it to the CyberTipline (report.cybertip.org or 1-800-843-5678). Take It Down (takeitdown.ncmec.org) can help remove the photo."
       }
     ],
     "video": {
@@ -1754,7 +1772,9 @@
             "Confía en tu propia sensación de incomodidad más que en lo que un contacto en línea dice que es “normal”.",
             "Deja de responder y cuéntale a un adulto de confianza, con capturas de pantalla si puedes, sobre peticiones incómodas en línea.",
             "Los adultos de confianza, no otros niños, son las personas indicadas para pedir ayuda en una situación como esta.",
-            "Los adultos de confianza tienen la experiencia y la capacidad de actuar ante una situación incómoda en línea."
+            "Los adultos de confianza tienen la experiencia y la capacidad de actuar ante una situación incómoda en línea.",
+            "Si alguien dice que va a compartir una foto tuya si no le mandas más o no le pagas, no es tu culpa. No mandes más y no pagues.",
+            "Guarda los mensajes, bloquea a la persona y cuéntale a un adulto de confianza enseguida. Los adultos pueden reportarlo a CyberTipline (report.cybertip.org o 1-800-843-5678), y Take It Down (takeitdown.ncmec.org) puede ayudar a quitar la foto."
           ],
           "flashcards": [
             {
@@ -1814,6 +1834,18 @@
               "front": "Alguien te sigue escribiendo desde cuentas nuevas después de que lo bloqueaste.",
               "back": "“Tengo que enseñarte unos mensajes.”",
               "act": "Enséñale todo el chat a un adulto de confianza, con capturas de pantalla.",
+              "say": true
+            },
+            {
+              "front": "Alguien en línea tiene una foto que mandaste. Dice que la va a compartir si no le mandas más.",
+              "back": "“Alguien me está amenazando en línea. Necesito ayuda.”",
+              "act": "No mandes más y no pagues. Guarda los mensajes y cuéntale a un adulto de confianza. No es tu culpa.",
+              "say": true
+            },
+            {
+              "front": "Alguien en línea dice: “Págame o le enseño tu foto a todos.”",
+              "back": "“Alguien me está amenazando en línea. Necesito ayuda.”",
+              "act": "No pagues. Guarda los mensajes y luego bloquea a la persona. Cuéntale a un adulto de confianza enseguida.",
               "say": true
             },
             {
@@ -1939,6 +1971,10 @@
       {
         "front": "¿Qué debes hacer si una petición en línea te hace sentir incómodo?",
         "back": "Deja de responder y cuéntale a un adulto de confianza, con capturas de pantalla si es posible."
+      },
+      {
+        "front": "Alguien amenaza con compartir una foto tuya si no le mandas más o no le pagas. ¿Qué debes hacer?",
+        "back": "No es tu culpa. No mandes más y no pagues. Guarda los mensajes y cuéntale a un adulto de confianza. Repórtalo a CyberTipline (report.cybertip.org o 1-800-843-5678). Take It Down (takeitdown.ncmec.org) puede ayudar a quitar la foto."
       }
     ],
     "video": {

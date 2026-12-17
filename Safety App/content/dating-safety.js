@@ -5,7 +5,7 @@
   "en": {
     "title": "Healthy Relationships & Dating Safety",
     "tagline": "Respecting your own “no” and someone else’s, in friendships and dating.",
-    "practicePrompt": "This week, talk with a trusted grown-up about one adult you could call any time if a friendship or relationship ever felt wrong.",
+    "practicePrompt": "This week, talk with a trusted grown-up about one adult you could call any time if a friendship or relationship ever felt wrong. You can also save the love is respect help line: call 1-866-331-9474 or text LOVEIS to 22522.",
     "story": {
       "levels": [
         {
@@ -397,7 +397,8 @@
             "Phrases like “if you really liked me, you would...” are a common pressure tactic worth noticing.",
             "A respectful partner accepts your boundaries, even when it’s not what they originally wanted.",
             "Talking to a trusted friend or adult about a relationship worry is always a good idea.",
-            "Pressure is a warning sign the first time it happens, not just if it repeats."
+            "Pressure is a warning sign the first time it happens, not just if it repeats.",
+            "You can also call or text a help line for teens: love is respect (call 1-866-331-9474 or text LOVEIS to 22522)."
           ],
           "flashcards": [
             {
@@ -662,7 +663,8 @@
             "Healthy relationships are built on trust, not surveillance or control.",
             "You can change your mind about anything, at any time, without needing to explain why.",
             "Having a safety plan (a trusted person, a code word) ready before anything happens is a smart, normal thing to do.",
-            "You never need a “big enough” reason to ask for help or leave a situation that feels unsafe — trusting your gut is enough."
+            "You never need a “big enough” reason to ask for help or leave a situation that feels unsafe — trusting your own feeling is enough.",
+            "If you are in danger right now, call 911. For help any time, call love is respect at 1-866-331-9474 or text LOVEIS to 22522."
           ],
           "flashcards": [
             {
@@ -814,7 +816,11 @@
       },
       {
         "front": "Do you need a “big enough” reason to ask for help or leave a relationship?",
-        "back": "No — trusting your gut is enough. You never need to justify wanting to feel safe."
+        "back": "No — trusting your own feeling is enough. You never need to justify wanting to feel safe."
+      },
+      {
+        "front": "Who can you call if a relationship feels unsafe?",
+        "back": "A trusted adult. You can also call love is respect at 1-866-331-9474 or text LOVEIS to 22522. If you are in danger right now, call 911."
       }
     ],
     "video": {
@@ -853,9 +859,9 @@
     }
   },
   "es": {
-    "title": "Relaciones Sanas y Seguridad al Salir con Alguien",
+    "title": "Relaciones sanas y seguridad al salir con alguien",
     "tagline": "Respetar tu propio “no” y el de los demás, en amistades y relaciones.",
-    "practicePrompt": "Esta semana, habla con un adulto de confianza sobre un adulto al que podrías llamar en cualquier momento si una amistad o relación alguna vez se sintiera mal.",
+    "practicePrompt": "Esta semana, habla con un adulto de confianza sobre un adulto al que podrías llamar en cualquier momento si una amistad o relación alguna vez se sintiera mal. También puedes guardar la línea de ayuda love is respect: llama al 1-866-331-9474 o manda el texto LOVEIS al 22522.",
     "story": {
       "levels": [
         {
@@ -1247,7 +1253,8 @@
             "Frases como “si de verdad te gustara, harías...” son una táctica de presión común que vale la pena notar.",
             "Una pareja respetuosa acepta tus límites, incluso cuando no es lo que quería al principio.",
             "Hablar con un amigo o adulto de confianza sobre una preocupación en una relación siempre es una buena idea.",
-            "La presión es una señal de alerta la primera vez que pasa, no solo si se repite."
+            "La presión es una señal de alerta la primera vez que pasa, no solo si se repite.",
+            "También puedes llamar o mandar un texto a una línea de ayuda para jóvenes: love is respect (llama al 1-866-331-9474 o manda el texto LOVEIS al 22522)."
           ],
           "flashcards": [
             {
@@ -1512,7 +1519,8 @@
             "Las relaciones sanas se construyen con confianza, no con vigilancia ni control.",
             "Puedes cambiar de opinión sobre cualquier cosa, en cualquier momento, sin necesidad de explicar por qué.",
             "Tener un plan de seguridad (una persona de confianza, una palabra clave) listo antes de que pase algo es algo inteligente y normal.",
-            "Nunca necesitas una razón “suficientemente grande” para pedir ayuda o dejar una situación que se siente insegura — confiar en tu instinto es suficiente."
+            "Nunca necesitas una razón “suficientemente grande” para pedir ayuda o dejar una situación que se siente insegura — confiar en tu instinto es suficiente.",
+            "Si estás en peligro ahora mismo, llama al 911. Para pedir ayuda en cualquier momento, llama a love is respect al 1-866-331-9474 o manda el texto LOVEIS al 22522."
           ],
           "flashcards": [
             {
@@ -1665,6 +1673,10 @@
       {
         "front": "¿Necesitas una razón “suficientemente grande” para pedir ayuda o dejar una relación?",
         "back": "No — confiar en tu instinto es suficiente. Nunca necesitas justificar querer sentirte a salvo."
+      },
+      {
+        "front": "¿A quién puedes llamar si una relación se siente insegura?",
+        "back": "A un adulto de confianza. También puedes llamar a love is respect al 1-866-331-9474 o mandar el texto LOVEIS al 22522. Si estás en peligro ahora mismo, llama al 911."
       }
     ],
     "video": {

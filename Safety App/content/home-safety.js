@@ -565,7 +565,7 @@
                   "feedback": "Water can make certain kitchen fires (like grease fires) much worse — the safer response depends on the type, but leaving and calling for help is usually safest if unsure."
                 },
                 {
-                  "text": "If it’s very small and Alex can safely reach the stove, turn off the burner and slide a lid onto the pan; if it doesn’t go out right away, it’s growing, or Alex is unsure, get out, close the door, and call 911 from outside.",
+                  "text": "If it’s very small and Alex can safely reach the stove, turn off the burner and slide a lid onto the pan, and leave the lid on; if it doesn’t go out right away, it’s growing, or Alex is unsure, get out, close the door, and call 911 from outside.",
                   "correct": true,
                   "feedback": "Yes — knowing your limits, acting only if it’s simple and safe, and getting out and calling 911 when in doubt is exactly the right approach."
                 },
@@ -1456,7 +1456,7 @@
                   "feedback": "El agua puede empeorar mucho ciertos incendios de cocina (como los de grasa) — la respuesta más segura depende del tipo, pero si no estás seguro, salir y pedir ayuda suele ser lo más seguro."
                 },
                 {
-                  "text": "Si es muy pequeño y Alex puede llegar a la estufa sin peligro, apagar la hornilla y poner una tapa sobre la sartén; si no se apaga enseguida, si está creciendo o si Alex tiene dudas, salir, cerrar la puerta y llamar al 911 desde afuera.",
+                  "text": "Si es muy pequeño y Alex puede llegar a la estufa sin peligro, apagar la hornilla y poner una tapa sobre la sartén, y dejar la tapa puesta; si no se apaga enseguida, si está creciendo o si Alex tiene dudas, salir, cerrar la puerta y llamar al 911 desde afuera.",
                   "correct": true,
                   "feedback": "Sí — conocer tus límites, actuar solo si es simple y seguro, y salir y llamar al 911 cuando tienes dudas es exactamente el enfoque correcto."
                 },

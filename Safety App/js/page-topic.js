@@ -271,11 +271,7 @@ function initTopicPage(){
   /* ---------------- Story mode ---------------- */
 
   function renderLevelChooser(panel){
-    const levelKeys = [
-      ['level1_label', 'level1_desc'],
-      ['level2_label', 'level2_desc'],
-      ['level3_label', 'level3_desc'],
-    ];
+    const levelKeys = [0, 1, 2].map(i => [`level${i + 1}_label`, levelDescKey(i, meta.id)]);
     const hasFilm = typeof FILM_EPISODES !== 'undefined' && FILM_EPISODES[meta.id] && typeof movieIntro === 'function';
     const hasMovie = hasFilm || (typeof MOVIE_EPISODES !== 'undefined' && MOVIE_EPISODES[meta.id] && typeof movieIntro === 'function');
     const es = getLang() === 'es';
@@ -1109,11 +1105,7 @@ function initTopicPage(){
 
   function renderFlashLevelChooser(panel){
     renderHeroBuddy();
-    const levelKeys = [
-      ['level1_label', 'level1_desc'],
-      ['level2_label', 'level2_desc'],
-      ['level3_label', 'level3_desc'],
-    ];
+    const levelKeys = [0, 1, 2].map(i => [`level${i + 1}_label`, levelDescKey(i, meta.id)]);
     panel.innerHTML = `
       <div class="flashcard-wrap">
         <h2>${t('flash_level_select_heading')}</h2>

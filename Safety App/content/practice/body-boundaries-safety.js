@@ -5,7 +5,7 @@
 PRACTICE_EXTRAS['body-boundaries-safety'] = {
   motto: { en: 'My body belongs to me. Say no, go, and tell!', es: '¡Mi cuerpo me pertenece! Di que no, aléjate y cuenta.' },
   tips: [
-    { icon: '🙋', en: 'Your body belongs to you. You decide about hugs and touches.', es: 'Tu cuerpo te pertenece. Tú decides sobre abrazos y toques.' },
+    { icon: '🙋', en: 'Your body belongs to you. The parts your swimsuit covers are private: no one should touch them or ask to see them.', es: 'Tu cuerpo te pertenece. Las partes que cubre el traje de baño son privadas: nadie debe tocarlas ni pedir verlas.' },
     { icon: '🖐️', en: 'Don’t want a hug? Say “No, thank you.” Offer a wave or a high-five.', es: '¿No quieres un abrazo? Di “No, gracias”. Ofrece un saludo con la mano o choca los cinco.' },
     { icon: '✋', en: 'A touch you don’t like? Say “Stop!” in a strong voice.', es: '¿Un toque que no te gusta? Di “¡Basta!” con voz firme.' },
     { icon: '🗣️', en: 'If it keeps happening, tell a trusted adult. It is always okay to tell a secret about your body.', es: 'Si sigue pasando, cuéntale a un adulto de confianza. Siempre está bien contar un secreto sobre tu cuerpo.' },

@@ -320,7 +320,7 @@
                   "feedback": "Areas past the safety buoys are marked that way because they’re harder for a lifeguard to see or reach quickly if something goes wrong."
                 },
                 {
-                  "text": "Stay within the buoys and the lifeguard’s clear view.",
+                  "text": "Stay within the buoys and the lifeguard’s clear view, and make sure a grown-up is watching too.",
                   "correct": true,
                   "feedback": "Yes — staying within the marked, watched area is exactly the safe choice, even if it feels like less space."
                 }
@@ -610,9 +610,9 @@
                   "feedback": "Fighting directly against a strong current can tire you out quickly — a smarter approach is to swim parallel to the shore first, then angle in once free of the current, and to call for help."
                 },
                 {
-                  "text": "Stay calm, wave and call for help, and if possible swim parallel to the shore to get out of the current before heading in.",
+                  "text": "Stay calm and float to rest. Wave and yell for help. If you can, swim parallel to the shore to get out of the current, then swim in.",
                   "correct": true,
-                  "feedback": "Yes — staying as calm as possible, calling for help, and swimming parallel to escape the current before heading to shore is the safer approach."
+                  "feedback": "Yes — stay calm, float to rest, wave and yell for help, and swim parallel to the shore to get out of the current before heading in."
                 },
                 {
                   "text": "Try to touch the bottom to push off, no matter how deep it might be.",
@@ -661,7 +661,7 @@
               "type": "narrative",
               "illustration": "water-safe",
               "kicker": "Step 2",
-              "text": "Alex stays as calm as possible, waves for the lifeguard, and swims parallel to shore to get out of the current while help is on the way.",
+              "text": "Alex stays as calm as possible, floats for a moment to rest, waves for the lifeguard, and swims parallel to shore to get out of the current while help is on the way.",
               "cta": "story_next"
             },
             {
@@ -752,7 +752,8 @@
             "Swimming parallel to the shore can help you escape a narrow current’s pull.",
             "Call and wave for help, especially from a lifeguard, right away.",
             "Fighting straight against a strong current can tire you out fast — it’s not the most effective response.",
-            "Staying calm preserves the energy and clear thinking you need to respond effectively."
+            "Staying calm preserves the energy and clear thinking you need to respond effectively.",
+            "If you get tired, float on your back to rest. Face the shore, and keep waving and yelling for help."
           ],
           "flashcards": [
             {
@@ -1267,7 +1268,7 @@
                   "feedback": "Las áreas más allá de las boyas de seguridad están marcadas así porque son más difíciles de ver o alcanzar rápidamente para un salvavidas si algo sale mal."
                 },
                 {
-                  "text": "Quedarse dentro de las boyas y la vista clara del salvavidas.",
+                  "text": "Quedarse dentro de las boyas y la vista clara del salvavidas, y asegurarse de que un adulto también esté mirando.",
                   "correct": true,
                   "feedback": "Sí — quedarse dentro del área marcada y vigilada es exactamente la opción segura, aunque parezca que hay menos espacio."
                 }
@@ -1557,9 +1558,9 @@
                   "feedback": "Luchar directamente contra una corriente fuerte puede cansarte rápido — un enfoque más inteligente es nadar en paralelo a la orilla primero, luego dirigirse hacia la orilla una vez libre de la corriente, y pedir ayuda."
                 },
                 {
-                  "text": "Mantener la calma, hacer señas con los brazos y pedir ayuda, y si es posible nadar en paralelo a la orilla para salir de la corriente antes de dirigirse hacia la orilla.",
+                  "text": "Mantener la calma y flotar para descansar. Hacer señas y gritar para pedir ayuda. Si es posible, nadar en paralelo a la orilla para salir de la corriente, y luego nadar hacia la orilla.",
                   "correct": true,
-                  "feedback": "Sí — mantener la calma lo más posible, pedir ayuda, y nadar en paralelo para escapar de la corriente antes de dirigirse a la orilla es el enfoque más seguro."
+                  "feedback": "Sí — mantén la calma, flota para descansar, haz señas y grita para pedir ayuda, y nada en paralelo a la orilla para salir de la corriente antes de ir hacia la orilla."
                 },
                 {
                   "text": "Intentar tocar el fondo para empujarse, sin importar qué tan profundo pueda ser.",
@@ -1608,7 +1609,7 @@
               "type": "narrative",
               "illustration": "water-safe",
               "kicker": "Paso 2",
-              "text": "Alex mantiene la calma lo más posible, hace señas al salvavidas y nada en paralelo a la orilla para salir de la corriente mientras llega la ayuda.",
+              "text": "Alex mantiene la calma lo más posible, flota un momento para descansar, hace señas al salvavidas y nada en paralelo a la orilla para salir de la corriente mientras llega la ayuda.",
               "cta": "story_next"
             },
             {
@@ -1699,7 +1700,8 @@
             "Nadar en paralelo a la orilla puede ayudarte a escapar del tirón de una corriente angosta.",
             "Pide ayuda y haz señas de inmediato, especialmente a un salvavidas.",
             "Luchar directamente contra una corriente fuerte puede cansarte rápido — no es la respuesta más efectiva.",
-            "Mantener la calma conserva la energía y el pensamiento claro que necesitas para responder de forma efectiva."
+            "Mantener la calma conserva la energía y el pensamiento claro que necesitas para responder de forma efectiva.",
+            "Si te cansas, flota boca arriba para descansar. Mira hacia la orilla y sigue haciendo señas y gritando para pedir ayuda."
           ],
           "flashcards": [
             {

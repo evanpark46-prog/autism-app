@@ -929,7 +929,7 @@
     }
   },
   "es": {
-    "title": "Acusar vs. Contar",
+    "title": "Acusar o contar",
     "tagline": "Saber cuándo pedir ayuda a un adulto y cuándo resolver algo pequeño por tu cuenta.",
     "practicePrompt": "Esta semana, habla con un adulto sobre la diferencia entre acusar y avisar que algo no es seguro.",
     "story": {

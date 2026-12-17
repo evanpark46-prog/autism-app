@@ -832,7 +832,7 @@
     }
   },
   "es": {
-    "title": "Seguridad con el Dinero y las Estafas",
+    "title": "Seguridad con el dinero y las estafas",
     "tagline": "Reconocer un engaño de dinero y saber qué hacer al respecto.",
     "practicePrompt": "Esta semana, practica con un adulto: representen qué decir si alguien te pide dinero, tarjetas de regalo o contraseñas.",
     "story": {

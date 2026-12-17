@@ -29,7 +29,7 @@ const TG = {
       '<strong>Review and take home (5 min):</strong> a Fun Practice sheet; send home the Hero Challenge.',
     ],
     every: 'Built for every learner',
-    every_items: ['Read to me (every page, question and answer)', 'Calm Mode, “I need a break” and gentle sounds', 'Symbol support and big text', 'English and Spanish on every screen', 'Three reading levels: Pre-K–K, grades 1–3, grade 4+', 'Uses the learner’s own name in the stories'],
+    every_items: ['Read to me (every page, question and answer)', 'Calm Mode, “I need a break” and gentle sounds', 'Symbol support and big text', 'English and Spanish on every screen', 'Three reading levels in every lesson, matched to the age group (Pre-K to teens)', 'Uses the learner’s own name in the stories'],
     goals: 'Fits the goals you already have',
     goals_body: 'IEP goals for safety, self-advocacy and functional communication; SEL skills (self-awareness, self-management, responsible decisions); health-education standards on personal safety.',
     why: 'How it teaches',
@@ -38,7 +38,7 @@ const TG = {
     privacy_body: 'No accounts, no logins, no ads, no tracking. Progress stays on the device. Works offline after the first visit.',
     open: 'Open the app:',
     // lesson plan
-    plan_kicker: 'One-page lesson plan', minutes: '15–20 minutes', levels: 'Levels: Pre-K–K · 1–3 · 4+',
+    plan_kicker: 'One-page lesson plan', minutes: '15–20 minutes', levels: 'Levels',
     goals_h: 'Students will…', words_h: 'Key words', tips_h: 'Hero Review Tips', motto_h: 'Hero motto',
     flow_h: 'Lesson flow', talk_h: 'Discussion questions', story_h: 'The story at each level',
     home_h: 'Home connection', diff_h: 'Tips for every learner', links_h: 'In the app',
@@ -77,7 +77,7 @@ const TG = {
       '<strong>Repasar y llevar a casa (5 min):</strong> una hoja de práctica divertida; envía a casa el Reto de héroe.',
     ],
     every: 'Hecho para cada estudiante',
-    every_items: ['Lectura en voz alta (cada página, pregunta y respuesta)', 'Modo calma, “Necesito un descanso” y sonidos suaves', 'Apoyo con símbolos y letra grande', 'Inglés y español en cada pantalla', 'Tres niveles: preescolar–kínder, 1.º–3.º, 4.º en adelante', 'Usa el nombre del estudiante en los cuentos'],
+    every_items: ['Lectura en voz alta (cada página, pregunta y respuesta)', 'Modo calma, “Necesito un descanso” y sonidos suaves', 'Apoyo con símbolos y letra grande', 'Inglés y español en cada pantalla', 'Tres niveles de lectura en cada lección, según la edad (de preescolar a adolescentes)', 'Usa el nombre del estudiante en los cuentos'],
     goals: 'Se alinea con tus metas',
     goals_body: 'Metas del IEP de seguridad, autodefensa y comunicación funcional; habilidades socioemocionales (conciencia de sí, autocontrol, decisiones responsables); estándares de educación para la salud sobre seguridad personal.',
     why: 'Cómo enseña',
@@ -85,7 +85,7 @@ const TG = {
     privacy: 'Privada desde el diseño',
     privacy_body: 'Sin cuentas, sin inicio de sesión, sin anuncios, sin rastreo. El progreso se queda en el dispositivo. Funciona sin conexión después de la primera visita.',
     open: 'Abre la app:',
-    plan_kicker: 'Plan de lección de una página', minutes: '15–20 minutos', levels: 'Niveles: preescolar–kínder · 1.º–3.º · 4.º+',
+    plan_kicker: 'Plan de lección de una página', minutes: '15–20 minutos', levels: 'Niveles',
     goals_h: 'Los estudiantes…', words_h: 'Palabras clave', tips_h: 'Consejos de héroe', motto_h: 'Lema del héroe',
     flow_h: 'Pasos de la lección', talk_h: 'Preguntas para conversar', story_h: 'El cuento en cada nivel',
     home_h: 'Conexión con la casa', diff_h: 'Consejos para cada estudiante', links_h: 'En la app',
@@ -170,7 +170,7 @@ function renderTeacherLesson(root, id){
       <div class="tg-plan-head">
         ${heroData && typeof heroPortraitHtml === 'function' ? `<div class="tg-hero">${heroPortraitHtml(id, lang, meta.theme, 84)}</div>` : ''}
         <div>
-          <p class="tg-kicker">${tgT('plan_kicker')} · ${tgT('minutes')} · ${tgT('levels')}</p>
+          <p class="tg-kicker">${tgT('plan_kicker')} · ${tgT('minutes')} · ${tgT('levels')}: ${[0, 1, 2].map(i => escapeHtml(t(levelDescKey(i, id)).split(' — ')[0])).join(' · ')}</p>
           <h1>${escapeHtml(content.title)}</h1>
           <p class="tg-lead">${escapeHtml(content.tagline || '')}${heroData ? ` <span class="tg-heroname">🦸 ${escapeHtml(heroData.name)}: ${escapeHtml(heroData.tagline)}</span>` : ''}</p>
           ${TG_SENSITIVE.includes(id) ? `<p class="tg-sensitive">⚠️ ${tgT('sensitive')}</p>` : ''}

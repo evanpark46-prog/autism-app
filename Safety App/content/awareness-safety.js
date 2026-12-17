@@ -149,14 +149,14 @@
                 },
                 {
                   "left": "Holding a trusted adult’s hand",
-                  "right": "A good habit in busy or tricky spots"
+                  "right": "A good habit near cars and in crowds"
                 }
               ]
             }
           ],
           "recap": [
             "Look up and pay attention in parking lots and other places with moving cars.",
-            "Hold a trusted adult’s hand in busy or tricky spots.",
+            "Hold a trusted adult’s hand in parking lots, near streets, and in crowds.",
             "It’s okay to enjoy a toy or game, just not while you’re supposed to be watching for traffic.",
             "Paying attention helps you notice things before they become a problem.",
             "The habit of paying attention applies anywhere vehicles are moving, not just parking lots."
@@ -242,7 +242,7 @@
               "act": "Stay close to your grown-up and tell them.",
               "say": true,
               "alts": [
-                "{thing}, and you get an uh-oh feeling."
+                "{thing}, and you get an uh-oh feeling, like something is wrong."
               ],
               "slots": {
                 "thing": [
@@ -492,7 +492,7 @@
               "say": true
             },
             {
-              "front": "On your walk home, a car slows down next to you two times. A neighbor you know is outside.",
+              "front": "On your walk home, a car slows down next to you two times. It feels wrong. A neighbor you know is outside.",
               "back": "“I have an uh-oh feeling. Can I stay with you?”",
               "act": "Stay with the neighbor, near other people, and tell your family.",
               "say": true,
@@ -781,7 +781,7 @@
               "act": "Walk to a busy, well-lit place, like a store, and tell someone.",
               "say": true,
               "alts": [
-                "{thing}, and you get an uh-oh feeling."
+                "{thing}, and you get an uh-oh feeling, like something is wrong."
               ],
               "slots": {
                 "thing": [
@@ -1010,14 +1010,14 @@
                 },
                 {
                   "left": "Tomar la mano de un adulto de confianza",
-                  "right": "Un buen hábito en lugares concurridos o complicados"
+                  "right": "Un buen hábito cerca de los carros y entre mucha gente"
                 }
               ]
             }
           ],
           "recap": [
             "Levanta la vista y presta atención en estacionamientos y otros lugares con carros en movimiento.",
-            "Toma la mano de un adulto de confianza en lugares concurridos o complicados.",
+            "Toma la mano de un adulto de confianza en estacionamientos, cerca de la calle y entre mucha gente.",
             "Está bien disfrutar un juguete o un juego, pero no cuando tienes que fijarte en el tráfico.",
             "Prestar atención te ayuda a notar cosas antes de que se conviertan en un problema.",
             "El hábito de prestar atención aplica en cualquier lugar con vehículos en movimiento, no solo estacionamientos."

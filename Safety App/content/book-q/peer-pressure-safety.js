@@ -118,7 +118,7 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
         q: { en: 'What is the big idea of this story?', es: '¿Cuál es la idea principal de este cuento?' },
         choices: [
           { ok: true, icon: '🧠', en: '“Everyone is doing it” is not a good reason to do something', es: '“Todos lo están haciendo” no es una buena razón para hacer algo' },
-          { icon: '📚', en: 'Assignments are not a big deal', es: 'Las tareas no son gran cosa' },
+          { icon: '📚', en: 'Assignments do not matter', es: 'Las tareas no importan' },
           { icon: '🎲', en: 'Dares are just fun games', es: 'Los retos son solo juegos divertidos' },
         ],
         hint: { en: 'Good try! Think about what “everyone” really turned out to be.', es: '¡Buen intento! Piensa en lo que resultó ser “todos” en realidad.' },

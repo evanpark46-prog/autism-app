@@ -334,7 +334,7 @@
                 {
                   "text": "Tell a grown-up immediately about the smoke and smell.",
                   "correct": true,
-                  "feedback": "Right — noticing smoke yourself and telling a grown-up right away is just as important as reacting to an alarm."
+                  "feedback": "Right — noticing smoke yourself and telling a grown-up right away is just as important as reacting to an alarm. If you see fire or a lot of smoke, get out first and yell “Fire!”"
                 },
                 {
                   "text": "Open the oven or check the stove to see what’s happening.",
@@ -1315,7 +1315,7 @@
                 {
                   "text": "Avisarle a un adulto de inmediato sobre el humo y el olor.",
                   "correct": true,
-                  "feedback": "Correcto — notar el humo por tu cuenta y avisarle a un adulto de inmediato es igual de importante que reaccionar a una alarma."
+                  "feedback": "Correcto — notar el humo por tu cuenta y avisarle a un adulto de inmediato es igual de importante que reaccionar a una alarma. Si ves fuego o mucho humo, primero sal y grita “¡Fuego!”"
                 },
                 {
                   "text": "Abrir el horno o revisar la estufa para ver qué está pasando.",

@@ -184,14 +184,14 @@ const CONTENT = {
                 ] },
             ],
             recap: [
-              'Stay back from someone you do not know.',
-              'Never take things from a stranger.',
+              'Always check first with your grown-up before you go anywhere or take anything.',
+              'If a person you do not know offers you something, say “No, thank you.”',
               'It is always okay to say no.',
-              'Walk to a trusted grown-up if a stranger talks to you.',
-              'A trusted grown-up is a parent, teacher, or helper like a lifeguard.',
+              'Walk to a trusted grown-up if a person you do not know talks to you.',
+              'A trusted grown-up is a parent, teacher, or helper like a lifeguard. If you are lost, a worker or a mom or dad with kids can help.',
               'Telling what a person looked like can help.',
-              'Never go anywhere with someone you do not know.',
-              'Stay an arm’s length away, or more, from strangers.',
+              'Never go anywhere with anyone unless your grown-up says yes first.',
+              'Stay an arm’s length away, or more, from people you do not know.',
               'Stay near a trusted grown-up after you tell them.',
               'Move away and tell a grown-up right away if you feel unsafe.',
             ],
@@ -568,15 +568,15 @@ const CONTENT = {
           {
             steps: [
               { type: 'narrative', illustration: 'street-corner', kicker: 'Step 1',
-                text: 'Alex needs to cross a busy street to get to the library. The street has cars driving by.',
+                text: 'Alex and Alex’s grown-up need to cross a busy street to get to the library. The street has cars driving by. Alex holds the grown-up’s hand.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-corner', kicker: 'What should Alex do first?',
                 text: 'What is the safest way for Alex to start crossing?',
                 choices: [
                   { text: 'Walk into the street right where you’re standing.', correct: false, outcome: ['Alex steps into the street right there.', 'A driver does not expect Alex there.', 'The car stops fast and honks loudly.'],
                     feedback: 'Crossing away from a crosswalk is harder for drivers to expect — it’s safer to find a marked crossing.' },
-                  { text: 'Go to the crosswalk and look both ways before stepping off the curb.', correct: true,
-                    feedback: 'Right! Crosswalks are where drivers expect people to cross, and looking both ways checks for traffic.' },
+                  { text: 'Hold the grown-up’s hand, go to the crosswalk, and look both ways before stepping off the curb.', correct: true,
+                    feedback: 'Right! Young kids cross with a grown-up, holding hands. Crosswalks are where drivers expect people to cross, and looking both ways checks for traffic.' },
                   { text: 'Cross between two parked cars so it’s a shorter walk.', correct: false, outcome: ['Alex steps out between two parked cars.', 'A driver cannot see Alex behind them.', 'A car comes close and honks. Alex jumps back to the curb.'],
                     feedback: 'Parked cars can hide you from drivers — it’s much safer to cross where everyone can see you.' },
                 ] },
@@ -593,7 +593,7 @@ const CONTENT = {
                 ],
                 replySpeaker: 'Crossing Guard' },
               { type: 'narrative', illustration: 'street-crossing', kicker: 'Step 2',
-                text: 'At the crosswalk, Alex waits for the walk signal, looks left, then right, then left again, and starts walking calmly — not running.',
+                text: 'At the crosswalk, Alex holds the grown-up’s hand. They wait for the walk signal, look left, then right, then left again, and start walking calmly — not running.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-crossing', kicker: 'One more check',
                 text: 'A car is turning at the corner while Alex is crossing. What’s the safest habit?',
@@ -656,7 +656,7 @@ const CONTENT = {
           {
             steps: [
               { type: 'narrative', illustration: 'street-corner', kicker: 'Step 1',
-                text: 'Alex is walking to a friend’s house on a street with no crosswalk for a whole block. A big truck is parked, blocking the view of the road ahead.',
+                text: 'Alex and Alex’s grown-up are walking to a friend’s house. This street has no crosswalk for a whole block. A big truck is parked, blocking the view of the road ahead.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-corner', kicker: 'What should Alex do?',
                 text: 'There’s no crosswalk nearby and a truck is blocking the view. What’s the safest choice?',
@@ -665,13 +665,13 @@ const CONTENT = {
                     feedback: 'The truck blocks both Alex’s view of traffic and drivers’ view of Alex — that’s exactly the kind of spot to avoid crossing.' },
                   { text: 'Keep walking until reaching a real crosswalk or a spot with a clear view both ways, even if it takes longer.', correct: true,
                     feedback: 'Yes — finding a spot where you can see and be seen is worth the extra steps, even without a marked crosswalk nearby.' },
-                  { text: 'Ask a stranger walking by to walk across with them.', correct: false, outcome: ['Alex asks a stranger walking by to cross with them.', 'They step out next to the truck, and neither of them can see the cars.', 'Now Alex is in the street with someone Alex doesn’t know, and drivers can’t see either of them.'],
-                    feedback: 'Having company doesn’t fix the visibility problem — the safer fix is finding a clearer spot to cross.' },
+                  { text: 'Let go of the grown-up’s hand and walk ahead alone to look for a spot.', correct: false, outcome: ['Alex lets go of the grown-up’s hand and walks ahead alone.', 'Alex steps toward the street next to the truck to look for cars.', 'A car comes close and honks. The grown-up calls Alex back to the sidewalk.'],
+                    feedback: 'Stay with your grown-up and hold hands. Kids under 10 cross the street with a grown-up. You can look for a clear spot together.' },
                 ] },
               { type: 'dialogue', illustration: 'street-corner',
                 lines: [
-                  { speaker: 'Friend (on phone)', text: 'Are you almost here? I can see you from my window!' },
-                  { speaker: 'Alex', text: 'Almost! There’s a truck blocking my view here, so I’m putting my phone away and looking for a clearer spot.' },
+                  { speaker: 'Grown-up', text: 'This big truck is in the way. Can you see the cars?' },
+                  { speaker: 'Alex', text: 'No. The truck blocks my view. Let’s walk to a clearer spot.' },
                 ],
                 choices: [
                   { text: 'Just squeeze past the truck quickly.', correct: false, outcome: ['Alex squeezes quickly past the front of the truck.', 'Alex steps out, and a car is right there, coming fast.', 'The car honks loudly, and Alex has to jump back to the curb and start over.'],
@@ -680,7 +680,7 @@ const CONTENT = {
                     feedback: 'Yes — taking a bit longer to find a clear spot is the safe choice.' },
                 ] },
               { type: 'narrative', illustration: 'street-crossing', kicker: 'Step 2',
-                text: 'Alex finds a corner further down with a clear view both ways, checks for cars, and crosses calmly.',
+                text: 'Alex and the grown-up find a corner farther down with a clear view both ways. They check for cars and cross calmly, holding hands.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-crossing', kicker: 'One more check',
                 text: 'While crossing, Alex hears a siren getting louder. What’s the safest thing to do?',
@@ -693,7 +693,7 @@ const CONTENT = {
               { type: 'dialogue', illustration: 'street-crossing',
                 lines: [
                   { speaker: 'Alex', text: 'I got to the curb before the ambulance passed!' },
-                  { speaker: 'Friend', text: 'Good thinking! Why is it smart to get off the street first?' },
+                  { speaker: 'Grown-up', text: 'Good thinking! Why is it smart to get off the street first?' },
                 ],
                 choices: [
                   { text: 'Because it doesn’t really matter either way.', correct: false, outcome: ['Alex believes it doesn’t matter whether you get off the street for a siren.', 'Another day, Alex keeps standing in the street as a fire truck rushes closer.', 'The fire truck has to slow down, so it takes longer to get where it’s needed.'],
@@ -701,7 +701,7 @@ const CONTENT = {
                   { text: 'Because emergency vehicles need room to move fast and unexpectedly.', correct: true,
                     feedback: 'Exactly right — getting clear first keeps you safe from a fast-moving vehicle.' },
                 ],
-                replySpeaker: 'Friend' },
+                replySpeaker: 'Grown-up' },
               { type: 'matching', illustration: 'street-crossing', kicker: 'Match them up!',
                 text: 'Tap an idea on the left, then tap what it means on the right.',
                 pairs: [
@@ -716,9 +716,10 @@ const CONTENT = {
               'If you hear a siren while crossing, get all the way to a curb first, then watch.',
               'Taking a longer, clearer path is worth it — there’s no rush that matters more than being seen.',
               'Emergency vehicles need extra room to move fast and unexpectedly.',
+              'Kids under 10 cross the street with a grown-up. Hold hands.',
             ],
             flashcards: [
-              { front: 'You and your friend want to cross, but there is no crosswalk on this part of the street.', back: '“Let’s walk to the crosswalk.”', act: 'Walk to the crosswalk or corner, then look both ways.', say: true,
+              { front: 'You are walking with your friend and your grown-up. There is no crosswalk on this part of the street.', back: '“Let’s walk to the crosswalk.”', act: 'Walk to the crosswalk or corner, then look both ways.', say: true,
                 alts: ["Your {who} wants to cross in the middle of the block.","Your friend says, “Let’s just cut between these parked cars.”"],
                 slots: {"who":["friend","cousin","little brother","little sister"]} },
               { front: 'Your friend’s house is right across the street, but the crosswalk is down the block.', back: '“Let’s walk to the crosswalk.”', act: 'Walk to the crosswalk, even if it takes longer.', say: true },
@@ -1171,25 +1172,25 @@ const CONTENT = {
                 text: 'The smoke alarm is going off and Alex doesn’t see any fire or smoke yet. What’s the safest first step?',
                 choices: [
                   { text: 'Ignore it since nothing looks wrong.', correct: false, outcome: ['Alex keeps playing. The alarm beeps.', 'Smoke starts coming from the kitchen.', 'No grown-up knows yet. The smoke keeps coming.'],
-                    feedback: 'An alarm going off means something needs a grown-up’s attention right away, even if nothing looks wrong yet.' },
-                  { text: 'Find a grown-up right away and tell them the alarm is going off.', correct: true,
-                    feedback: 'Yes! Getting a grown-up right away is the right first move when an alarm goes off. If you ever see smoke or fire, get outside fast.' },
-                  { text: 'Try to turn the alarm off by pulling out the battery.', correct: false, outcome: ['Alex climbs up to pull the battery.', 'The alarm is too high. Alex wobbles.', 'Time goes by, and Mom still doesn’t know.'],
-                    feedback: 'Alex shouldn’t try to fix or silence an alarm — that’s a job for a grown-up, and every second matters.' },
+                    feedback: 'A smoke alarm means: get out right away, even if nothing looks wrong yet.' },
+                  { text: 'Get out of the house right away and go to the family meeting spot. Yell “The alarm is beeping!” on the way.', correct: true,
+                    feedback: 'Yes! When the smoke alarm beeps, get out right away and go to your meeting spot, even if you don’t see smoke. If a grown-up is right there, go out together.' },
+                  { text: 'Try to turn the alarm off by pulling out the battery.', correct: false, outcome: ['Alex climbs up to pull the battery.', 'The alarm is too high. Alex wobbles.', 'Time goes by, and Alex is still inside.'],
+                    feedback: 'Alex shouldn’t try to fix or turn off a smoke alarm. That’s a job for a grown-up. Get out first, because every second matters.' },
                 ] },
               { type: 'dialogue', illustration: 'emergency-call',
                 lines: [
-                  { speaker: 'Alex', text: 'Mom! The alarm is beeping!' },
-                  { speaker: 'Mom', text: 'Thank you for telling me right away! Stay by the front door while I check the kitchen.' },
+                  { speaker: 'Alex', text: 'Mom! The smoke alarm is beeping! I’m going outside!' },
+                  { speaker: 'Mom', text: 'Thank you! I’m coming out too. Go to our meeting spot.' },
                 ],
                 choices: [
-                  { text: 'Say Alex should have just ignored it since nothing looked wrong.', correct: false, outcome: ['Alex ignores the next alarm.', 'Mom is in the other room and doesn’t hear it.', 'The smoke grows, and no grown-up knows.'],
-                    feedback: 'Telling a grown-up right away is always correct, even if it turns out to be nothing serious.' },
-                  { text: 'Say telling a grown-up right away was the right move.', correct: true,
-                    feedback: 'Yes — that’s exactly right, every time an alarm goes off.' },
+                  { text: 'Say Alex should have just ignored it since nothing looked wrong.', correct: false, outcome: ['Alex ignores the next alarm.', 'Mom is in the other room and doesn’t hear it.', 'The smoke grows, and Alex is still inside.'],
+                    feedback: 'When the smoke alarm beeps, getting out and telling a grown-up is always correct, even if it turns out to be nothing serious.' },
+                  { text: 'Say going outside and telling Mom on the way was the right move.', correct: true,
+                    feedback: 'Yes — that’s exactly right, every time the smoke alarm goes off.' },
                 ] },
               { type: 'narrative', illustration: 'emergency-help', kicker: 'Step 2',
-                text: 'Alex’s grown-up checks the kitchen and finds burning food on the stove — nothing serious, but they turn it off and thank Alex for saying something right away.',
+                text: 'Alex waits at the meeting spot outside, and Alex’s grown-up comes out too. The alarm was for burning food on the stove. The grown-up turned the stove off, and everyone is safe. The grown-up thanks Alex for getting out fast.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'emergency-help', kicker: 'One more check',
                 text: 'If Alex ever sees real danger — like fire, smoke, or someone badly hurt — and no grown-up is around, what number should Alex call?',
@@ -1214,24 +1215,24 @@ const CONTENT = {
               { type: 'matching', illustration: 'emergency-help', kicker: 'Match them up!',
                 text: 'Tap an idea on the left, then tap what it means on the right.',
                 pairs: [
-                  { left: 'An alarm going off', right: 'Always means: find a grown-up right away' },
+                  { left: 'The smoke alarm beeping', right: 'Means: get out and go to the meeting spot' },
                   { left: 'Trying to fix or silence an alarm yourself', right: 'Not a kid’s job' },
                   { left: 'Calling 911 when unsure', right: 'Never the wrong choice' },
                 ] },
             ],
             recap: [
-              'An alarm going off always means: find a grown-up right away.',
+              'When the smoke alarm beeps, get out right away and go to your meeting spot.',
               'Don’t try to fix or silence an alarm yourself.',
               'In a real emergency with no grown-up around, call 911 (or your local emergency number).',
               'Telling an adult quickly, even if it turns out to be nothing serious, is always the right choice.',
               'You’re never wrong for calling 911 when you’re unsure.',
             ],
             flashcards: [
-              { front: 'The smoke alarm starts beeping loudly. Your grown-up is in another room.', back: '“The alarm is beeping!”', act: 'Go find your grown-up right away.', say: true,
-                alts: ["You hear a loud alarm beeping in the {room}.",{"front":"You hear the smoke alarm, and you see smoke.","act":"Get outside fast. Tell a grown-up outside."}],
+              { front: 'The smoke alarm starts beeping loudly. Your grown-up is in another room.', back: '“The alarm is beeping!”', act: 'Get out and go to your meeting spot. Yell it on the way.', say: true,
+                alts: ["You hear the smoke alarm beeping in the {room}.",{"front":"You hear the smoke alarm, and you see smoke.","act":"Get outside fast. Tell a grown-up outside."}],
                 slots: {"room":["kitchen","hallway","living room","basement"]} },
-              { front: 'An alarm is beeping, but you don’t see anything wrong.', back: '“The alarm is beeping!”', act: 'Tell a grown-up anyway. Don’t touch the alarm.', say: true },
-              { front: 'The alarm beeps and beeps. You want to cover your ears and hide.', back: '“The alarm is beeping!”', act: 'Don’t hide. Go tell your grown-up.', say: true },
+              { front: 'The smoke alarm is beeping, but you don’t see any smoke.', back: '“The alarm is beeping!”', act: 'Get out anyway, and tell your grown-up. Don’t touch the alarm.', say: true },
+              { front: 'The alarm beeps and beeps. You want to cover your ears and hide.', back: '“The alarm is beeping!”', act: 'Don’t hide. You can cover your ears and walk outside to your meeting spot.', say: true },
               { front: 'Mom fell down. She won’t wake up. No other grown-up is home.', back: '“I need to call 911.”', act: 'Get a phone and call 911.', say: true,
                 alts: ["Your {who} is badly hurt, and no other grown-up is around.",{"front":"You see smoke in your house, and no grown-up is with you.","act":"Get outside first. Then call 911."}],
                 slots: {"who":["dad","grandma","grandpa","babysitter"]} },
@@ -1310,6 +1311,7 @@ const CONTENT = {
               'The most important information to give is your location and what’s happening.',
               'Staying on the phone and following the dispatcher’s instructions helps them help you.',
               'Your answers to the dispatcher’s questions help them send exactly the right help.',
+              'If you can’t talk on the phone, you can text 911 in many places. Send your address and what is happening. Ask a grown-up if text-to-911 works where you live.',
             ],
             flashcards: [
               { front: 'Grandma sits down. She feels dizzy and looks pale. She says, “I just need a minute.”', back: '“You don’t look okay. I’m calling for help.”', act: 'Call 911 or a parent right away. Stay nearby.', say: true,
@@ -1399,6 +1401,7 @@ const CONTENT = {
               'If it is a clear emergency, call 911 directly rather than waiting to reach one specific person.',
               'It’s always okay to report something unusual, even if it turns out to be nothing serious.',
               'Calling 911 directly is the right backup plan if you can’t reach a trusted adult.',
+              'Call 911 if you can. If you can’t talk, text 911 if it works where you live. Send your address first, then what is happening.',
             ],
             flashcards: [
               { front: 'You’re home alone. The power goes out in a storm, and you hear a loud crash outside.', back: '“I’m okay, but something happened. Can you call me?”', act: 'Stay inside, get a flashlight, and text or call a trusted adult.', say: true,
@@ -1422,12 +1425,13 @@ const CONTENT = {
         ],
       },
       flashcards: [
-        { front: 'What should you do if you hear a smoke alarm or another alarm?', back: 'Find a grown-up right away and tell them.' },
+        { front: 'What should you do if you hear the smoke alarm?', back: 'Get out right away and go to your meeting spot. Tell a grown-up on the way.' },
         { front: 'What number do you call for a real emergency if no grown-up is around?', back: '911 (or your local emergency number).' },
         { front: 'What are the two most important things to tell a 911 dispatcher?', back: 'Your location (address) and what’s happening.' },
         { front: 'True or false: you should try to fix or silence an alarm yourself.', back: 'False — that’s a job for a grown-up.' },
         { front: 'Someone looks seriously unwell. What should you do?', back: 'Call 911 or a parent right away, instead of waiting to see if they feel better.' },
         { front: 'Is it okay to call 911 even if you’re not totally sure it’s a real emergency?', back: 'Yes — it’s always okay to ask for help when you’re unsure.' },
+        { front: 'What if you can’t talk on the phone in an emergency?', back: 'Call 911 if you can. In many places you can text 911. Send your address and what is happening first. Ask a grown-up if text-to-911 works where you live.' },
       ],
       video: {
         youtubeId: 'xP8zM-EW7qY',
@@ -1435,7 +1439,7 @@ const CONTENT = {
         checkpoints: [
           { time: 30, question: 'An alarm starts going off in the character’s house. What should happen first?',
             choices: [
-              { text: 'Find a grown-up right away.', correct: true },
+              { text: 'Get out, and tell a grown-up on the way.', correct: true },
               { text: 'Wait to see if it stops.', correct: false },
             ] },
           { time: 70, question: 'The character needs to call 911. What’s most important to tell the dispatcher?',
@@ -1551,7 +1555,7 @@ const CONTENT = {
                   { text: 'Wait for the alarm to go off before doing anything.', correct: false, outcome: ['Alex sits back down and waits for the alarm to beep.', 'The smoke in the kitchen keeps getting thicker.', 'By the time the alarm goes off, the problem is bigger and harder to fix.'],
                     feedback: 'You don’t need to wait for an alarm — if you notice smoke or smell burning, tell a grown-up right away.' },
                   { text: 'Tell a grown-up immediately about the smoke and smell.', correct: true,
-                    feedback: 'Right — noticing smoke yourself and telling a grown-up right away is just as important as reacting to an alarm.' },
+                    feedback: 'Right — noticing smoke yourself and telling a grown-up right away is just as important as reacting to an alarm. If you see fire or a lot of smoke, get out first and yell “Fire!”' },
                   { text: 'Open the oven or check the stove to see what’s happening.', correct: false, outcome: ['Alex opens the oven door to look inside.', 'A puff of hot smoke rushes out at Alex’s face.', 'Alex coughs and jumps back, and still no grown-up knows.'],
                     feedback: 'Investigating the source yourself isn’t safe — let a grown-up check it out.' },
                 ] },
@@ -2756,6 +2760,8 @@ const CONTENT = {
               'You can offer something else instead, like a wave or high-five.',
               'It’s your choice, not someone else’s.',
               'This is true with everyone, including family — it’s always your choice.',
+              'The parts of your body your swimsuit covers are private. No one should touch them or ask to see them.',
+              'A parent or doctor may help keep you clean or healthy, with a trusted grown-up there. That is never a secret. If anything else happens, tell a trusted grown-up.',
             ],
             flashcards: [
               { front: 'A friend keeps tickling you, and you don’t like it.', back: '“Stop. I don’t like that.”', act: 'Move away. Tell a grown-up if it keeps happening.', say: true,
@@ -2774,6 +2780,8 @@ const CONTENT = {
                 alts: [{"front":"A kid kept {doing} after you said stop. Now you see your teacher.","act":"Tell your teacher what happened."},{"front":"Someone hugged you when you said no. Now your grown-up is here.","act":"Tell your grown-up what happened."}],
                 slots: {"doing":["poking you","tickling you","pulling your hair","pushing you"]} },
               { front: 'Someone touched you, and it felt wrong. Now your dad is here.', back: '“Something happened. I didn’t like it.”', act: 'Tell your dad what happened.', say: true },
+              { front: 'Someone wants to touch a part of your body that your swimsuit covers.', back: '“No! That’s private.”', act: 'Get away and tell a trusted grown-up right away.', say: true },
+              { front: 'Someone asks to see the parts of your body that your swimsuit covers.', back: '“No! That’s private.”', act: 'Get away and tell a trusted grown-up. It is never a secret.', say: true },
             ],
           },
           {
@@ -2797,7 +2805,7 @@ const CONTENT = {
                   { speaker: 'Alex', text: 'Stop, I don’t like that.' },
                 ],
                 choices: [
-                  { text: 'Say Alex should let it go since it’s just messing around.', correct: false, outcome: ['Alex decides to let it go, since it’s just messing around.', 'The classmate keeps tickling Alex at recess and in line.', 'Alex starts eating lunch alone to get away from the classmate.'],
+                  { text: 'Say Alex should stop saying anything, because the classmate says it is a joke.', correct: false, outcome: ['Alex stops saying anything, because the classmate says it is a joke.', 'The classmate keeps tickling Alex at recess and in line.', 'Alex starts eating lunch alone to get away from the classmate.'],
                     feedback: 'If it doesn’t feel okay, it doesn’t matter that it’s meant as a joke — saying stop is right.' },
                   { text: 'Say telling the classmate to stop firmly was right.', correct: true,
                     feedback: 'Yes — saying stop firmly and clearly is exactly the right move.' },
@@ -2809,14 +2817,14 @@ const CONTENT = {
                 text: 'Why does it matter to keep telling someone “stop” and then tell an adult, even if the touching seems small or silly?',
                 choices: [
                   { text: 'Because how a touch feels to you matters, no matter how small it seems to someone else.', correct: true,
-                    feedback: 'Exactly — your feelings about your own body are what matter, even if someone else thinks it’s not a big deal.' },
+                    feedback: 'Exactly — your feelings about your own body are what matter, even if someone else thinks it does not matter.' },
                   { text: 'Because only big, obviously painful touches are worth mentioning.', correct: false, outcome: ['Alex believes only big, painful touches are worth telling about.', 'Alex doesn’t tell the teacher, since the tickling doesn’t really hurt.', 'The tickling keeps going every day, because nobody knows to stop it.'],
                     feedback: 'Any touch that doesn’t feel okay to you is worth mentioning — it doesn’t have to be big or painful.' },
                 ] },
               { type: 'dialogue', illustration: 'boundaries-safe',
                 lines: [
                   { speaker: 'Teacher', text: 'Thanks for telling me — I talked to your classmate.' },
-                  { speaker: 'Alex', text: 'I wasn’t sure if it was a big enough deal to mention.' },
+                  { speaker: 'Alex', text: 'I wasn’t sure if it was important enough to tell you.' },
                 ],
                 choices: [
                   { text: 'Say only big, painful touches are worth mentioning.', correct: false, outcome: ['Alex decides small touches don’t count and stops telling grown-ups.', 'Next time someone pokes Alex in a way Alex doesn’t like, Alex stays quiet.', 'The poking keeps happening, and no grown-up knows to help.'],
@@ -2839,6 +2847,8 @@ const CONTENT = {
               'How a touch feels to you matters, even if it seems small to someone else.',
               'You never have to just put up with an unwanted touch.',
               'Touching someone back usually makes things more confusing instead of solving the problem.',
+              'Your private parts are the parts your swimsuit covers. No one should touch them or ask to see them, except a parent or doctor helping keep you clean or healthy, with a trusted grown-up there.',
+              'A touch on your private parts is never a secret to keep, even if it felt okay or confusing. It is never your fault. Tell a trusted grown-up.',
             ],
             flashcards: [
               { front: 'You told a classmate to stop tickling you, but they keep going.', back: '“I said stop. Don’t touch me.”', act: 'Move away and tell your teacher.', say: true,
@@ -2932,6 +2942,8 @@ const CONTENT = {
               'Leave the situation and tell a trusted adult as soon as you can, even if it feels awkward.',
               'Not all secrets are unsafe (like surprise parties) — the difference is secrets about your body or safety that someone insists you hide from parents.',
               'That specific kind of secret request is a warning sign no matter how familiar the person seems.',
+              'The swimsuit rule: no one should touch the parts of your body a swimsuit covers, ask to see them, or show you theirs, except a parent or doctor helping keep you healthy with a trusted grown-up there.',
+              'If it happens, it is never your fault, even if it felt okay or confusing. Tell a trusted adult, and keep telling until someone helps.',
             ],
             flashcards: [
               { front: 'An older kid you sort of know sits very close and puts an arm around you.', back: '“No. I’m not comfortable with that.”', act: 'Get up and go where other people are.', say: true,
@@ -2962,9 +2974,10 @@ const CONTENT = {
         { front: 'Who decides whether you give someone a hug?', back: 'You do — your body belongs to you.' },
         { front: 'A classmate keeps touching you after you say stop. What should you do?', back: 'Say stop firmly, and tell a trusted adult if it keeps happening.' },
         { front: 'True or false: you have to hug relatives even if you don’t want to.', back: 'False — you can always offer something else, like a wave or high-five.' },
-        { front: 'Does it matter if a touch is small or doesn’t seem like a big deal to someone else?', back: 'Yes — how a touch feels to you is what matters.' },
+        { front: 'Does a small touch matter if it doesn’t feel okay to you?', back: 'Yes — how a touch feels to you is what matters.' },
         { front: 'Someone asks you to keep a secret about how they’re touching you, away from your parents. What should you do?', back: 'Tell a trusted adult right away — that kind of secret is a warning sign.' },
         { front: 'Are all secrets unsafe?', back: 'No — but secrets about your body or safety that you’re told to hide from parents are a warning sign.' },
+        { front: 'What are your private parts, and who can touch them?', back: 'The parts your swimsuit covers. No one should touch them or ask to see them, except a parent or doctor helping keep you clean or healthy, with a trusted grown-up there. It’s never a secret.' },
       ],
       video: {
         youtubeId: 'a-5mdt9YN6I',
@@ -3641,12 +3654,12 @@ const CONTENT = {
                 pairs: [
                   { left: 'Paying attention early', right: 'Helps you avoid a problem before it happens' },
                   { left: 'A parking lot', right: 'Needs extra attention because cars move around' },
-                  { left: 'Holding a trusted adult’s hand', right: 'A good habit in busy or tricky spots' },
+                  { left: 'Holding a trusted adult’s hand', right: 'A good habit near cars and in crowds' },
                 ] },
             ],
             recap: [
               'Look up and pay attention in parking lots and other places with moving cars.',
-              'Hold a trusted adult’s hand in busy or tricky spots.',
+              'Hold a trusted adult’s hand in parking lots, near streets, and in crowds.',
               'It’s okay to enjoy a toy or game, just not while you’re supposed to be watching for traffic.',
               'Paying attention helps you notice things before they become a problem.',
               'The habit of paying attention applies anywhere vehicles are moving, not just parking lots.',
@@ -3665,7 +3678,7 @@ const CONTENT = {
                 slots: {"thing":["a bike bell","a scooter","a skateboard"]} },
               { front: 'A truck is turning in front of you.', back: '“I’ll wait for it to pass.”', act: 'Stand still next to your grown-up until it’s gone.', say: true },
               { front: 'A big dog is loose and barking near you.', back: '“Something feels wrong.”', act: 'Stay close to your grown-up and tell them.', say: true,
-                alts: ["{thing}, and you get an uh-oh feeling."],
+                alts: ["{thing}, and you get an uh-oh feeling, like something is wrong."],
                 slots: {"thing":["A person is yelling loudly near you","You hear a loud crash","Someone you don’t know keeps watching you"]} },
               { front: 'You get an uh-oh feeling in your tummy at the park.', back: '“Something feels wrong.”', act: 'Go to your grown-up and tell them.', say: true },
             ],
@@ -3745,7 +3758,7 @@ const CONTENT = {
                 alts: ["You need to cross {where} on your way {to}."],
                 slots: {"where":["the street","a parking lot","the school driveway"],"to":["home","to the park","to the library"]} },
               { front: 'The walk sign turns on at the crosswalk.', back: '“Look left, right, and left again.”', act: 'Look anyway, then cross while the sign says walk.', say: true },
-              { front: 'On your walk home, a car slows down next to you two times. A neighbor you know is outside.', back: '“I have an uh-oh feeling. Can I stay with you?”', act: 'Stay with the neighbor, near other people, and tell your family.', say: true,
+              { front: 'On your walk home, a car slows down next to you two times. It feels wrong. A neighbor you know is outside.', back: '“I have an uh-oh feeling. Can I stay with you?”', act: 'Stay with the neighbor, near other people, and tell your family.', say: true,
                 alts: [{"front":"{thing}. A grown-up you know is nearby.","act":"Stay with the grown-up you know, and tell your family later."}],
                 slots: {"thing":["A person keeps following close behind you","Someone at the bus stop keeps staring at you","A big dog is loose on your street"]} },
               { front: 'Someone at the park keeps asking you questions, and it feels wrong. Your friend’s mom is close by.', back: '“I have an uh-oh feeling. Can I stay with you?”', act: 'Stay with your friend’s mom and tell her what happened.', say: true },
@@ -3837,7 +3850,7 @@ const CONTENT = {
                 slots: {"doing":["walk through a parking garage","walk down a busy sidewalk","get off the bus","walk through the train station"]} },
               { front: 'A friend texts you a long message while you’re walking to practice.', back: '“I’ll check my phone once I stop walking.”', act: 'Reply when you get there, or stop in a safe spot first.', say: true },
               { front: 'A car slows down and follows you while you walk alone.', back: '“I trust my uh-oh feeling. I’ll move toward people.”', act: 'Walk to a busy, well-lit place, like a store, and tell someone.', say: true,
-                alts: ["{thing}, and you get an uh-oh feeling."],
+                alts: ["{thing}, and you get an uh-oh feeling, like something is wrong."],
                 slots: {"thing":["A person keeps watching you at the bus stop","Someone follows your group through the mall","The street ahead is dark and empty","Someone keeps sitting closer to you on the train"]} },
               { front: 'You’re in an empty parking garage, and someone is standing near your car.', back: '“I trust my uh-oh feeling. I’ll move toward people.”', act: 'Go back to where people are and ask a worker for help.', say: true },
             ],
@@ -5008,6 +5021,8 @@ const CONTENT = {
               'Stop responding and tell a trusted adult, with screenshots if you can, about uncomfortable online requests.',
               'Trusted adults, not other kids, are the right people to involve in a situation like this.',
               'Trusted adults have the experience and ability to actually act on an uncomfortable online situation.',
+              'If someone says they will share a photo of you unless you send more or pay, it is not your fault. Don’t send more, and don’t pay.',
+              'Save the messages, block the person, and tell a trusted adult right away. Adults can report it to the CyberTipline (report.cybertip.org or 1-800-843-5678), and Take It Down (takeitdown.ncmec.org) can help remove the photo.',
             ],
             flashcards: [
               { front: 'An online contact asks you to send a photo that feels uncomfortable.', back: '“No. I’m not sending that.”', act: 'Stop responding. Take screenshots and tell a trusted adult.', say: true,
@@ -5018,6 +5033,8 @@ const CONTENT = {
                 alts: ["Someone you met {where} asks you to keep your chats a secret.",{"front":"Someone online says they will share your messages unless you do what they say.","act":"Don’t send anything. Show a trusted adult right away."}],
                 slots: {"where":["in a game","on a video app","in a group chat"]} },
               { front: 'Someone online keeps messaging you from new accounts after you blocked them.', back: '“I need to show you some messages.”', act: 'Show a trusted adult the whole chat, with screenshots.', say: true },
+              { front: 'Someone online has a photo you sent. They say they will share it unless you send more.', back: '“Someone is threatening me online. I need help.”', act: 'Don’t send more, and don’t pay. Save the messages and tell a trusted adult. It is not your fault.', say: true },
+              { front: 'Someone online says, “Pay me, or I will show your photo to everyone.”', back: '“Someone is threatening me online. I need help.”', act: 'Don’t pay. Save the messages, then block them. Tell a trusted adult right away.', say: true },
               { front: 'Someone you’ve gamed with for months asks to meet in person.', back: '“If we meet, my parent comes too.”', act: 'Tell a parent. Only meet in a public place with your parent there.', say: true,
                 alts: [{"front":"An online friend says, “Let’s meet at {place}. Don’t bring anyone.”","act":"Don’t go. Tell a parent right away."},{"front":"An online friend offers to {offer}.","act":"Don’t make plans. Tell a parent right away."}],
                 slots: {"place":["the mall","the movie theater","the bus station","a park"],"offer":["pick you up from school","buy you a bus ticket to visit them","drive you to a concert"]} },
@@ -5041,6 +5058,7 @@ const CONTENT = {
         { front: 'Is a trusted adult knowing about your online activity a bad thing?', back: 'No — it’s part of what keeps you safe.' },
         { front: 'Someone online pressures you by saying “everyone does this.” What should you remember?', back: 'That’s a pressure tactic, not proof it’s actually safe.' },
         { front: 'What should you do if an online request makes you uncomfortable?', back: 'Stop responding and tell a trusted adult, with screenshots if possible.' },
+        { front: 'Someone threatens to share a photo of you unless you send more or pay. What should you do?', back: 'It’s not your fault. Don’t send more and don’t pay. Save the messages and tell a trusted adult. Report it to the CyberTipline (report.cybertip.org or 1-800-843-5678). Take It Down (takeitdown.ncmec.org) can help remove the photo.' },
       ],
       video: {
         youtubeId: 'kO7ObEah6rM',
@@ -6066,7 +6084,7 @@ const CONTENT = {
                 choices: [
                   { text: 'Swim past the buoys since it seems like more fun space.', correct: false, outcome: ['Alex swims out past the buoys with friends.', 'Out there, the water is deeper and the lifeguard can barely see them.', 'Alex starts to get tired, and the lifeguard is far away.'],
                     feedback: 'Areas past the safety buoys are marked that way because they’re harder for a lifeguard to see or reach quickly if something goes wrong.' },
-                  { text: 'Stay within the buoys and the lifeguard’s clear view.', correct: true,
+                  { text: 'Stay within the buoys and the lifeguard’s clear view, and make sure a grown-up is watching too.', correct: true,
                     feedback: 'Yes — staying within the marked, watched area is exactly the safe choice, even if it feels like less space.' },
                 ] },
               { type: 'dialogue', illustration: 'water-play',
@@ -6151,8 +6169,8 @@ const CONTENT = {
                 choices: [
                   { text: 'Swim directly against the current straight back to shore as hard as possible.', correct: false, outcome: ['Alex turns toward shore and swims as hard as possible straight against the current.', 'The current keeps pulling, and Alex barely gets any closer to shore.', 'Alex’s arms and legs wear out, and since Alex never waved, the lifeguard has to swim out to help.'],
                     feedback: 'Fighting directly against a strong current can tire you out quickly — a smarter approach is to swim parallel to the shore first, then angle in once free of the current, and to call for help.' },
-                  { text: 'Stay calm, wave and call for help, and if possible swim parallel to the shore to get out of the current before heading in.', correct: true,
-                    feedback: 'Yes — staying as calm as possible, calling for help, and swimming parallel to escape the current before heading to shore is the safer approach.' },
+                  { text: 'Stay calm and float to rest. Wave and yell for help. If you can, swim parallel to the shore to get out of the current, then swim in.', correct: true,
+                    feedback: 'Yes — stay calm, float to rest, wave and yell for help, and swim parallel to the shore to get out of the current before heading in.' },
                   { text: 'Try to touch the bottom to push off, no matter how deep it might be.', correct: false, outcome: ['Alex stops swimming and reaches down with their feet, trying to find the bottom.', 'The water is too deep to touch, and the current keeps pulling Alex farther out.', 'Alex swallows a mouthful of water, and the lifeguard has to swim out to bring Alex in.'],
                     feedback: 'In deep or uncertain water, trying to reach the bottom can be risky — it’s safer to stay calm, call for help, and swim parallel to the shore.' },
                 ] },
@@ -6168,7 +6186,7 @@ const CONTENT = {
                     feedback: 'Yes — that’s exactly the safer approach.' },
                 ] },
               { type: 'narrative', illustration: 'water-safe', kicker: 'Step 2',
-                text: 'Alex stays as calm as possible, waves for the lifeguard, and swims parallel to shore to get out of the current while help is on the way.',
+                text: 'Alex stays as calm as possible, floats for a moment to rest, waves for the lifeguard, and swims parallel to shore to get out of the current while help is on the way.',
                 cta: 'story_next' },
               { type: 'sequence', illustration: 'water-safe', kicker: 'What comes next?',
                 stepsSoFar: [
@@ -6209,6 +6227,7 @@ const CONTENT = {
               'Call and wave for help, especially from a lifeguard, right away.',
               'Fighting straight against a strong current can tire you out fast — it’s not the most effective response.',
               'Staying calm preserves the energy and clear thinking you need to respond effectively.',
+              'If you get tired, float on your back to rest. Face the shore, and keep waving and yelling for help.',
             ],
             flashcards: [
               { front: 'Swimming in a lake, you feel a strong current pulling you away from shore.', back: '“Help! I’m caught in a current!”', act: 'Stay calm, wave one arm, and keep calling while you float.', say: true,
@@ -6438,7 +6457,7 @@ const CONTENT = {
                 choices: [
                   { text: 'Try to put it out with water.', correct: false, outcome: ['Alex grabs a cup of water and throws it on the pan.', 'The burning grease splatters, and the flames jump up higher.', 'The small fire is suddenly bigger, and Alex has to back away from the stove.'],
                     feedback: 'Water can make certain kitchen fires (like grease fires) much worse — the safer response depends on the type, but leaving and calling for help is usually safest if unsure.' },
-                  { text: 'If it’s very small and Alex can safely reach the stove, turn off the burner and slide a lid onto the pan; if it doesn’t go out right away, it’s growing, or Alex is unsure, get out, close the door, and call 911 from outside.', correct: true,
+                  { text: 'If it’s very small and Alex can safely reach the stove, turn off the burner and slide a lid onto the pan, and leave the lid on; if it doesn’t go out right away, it’s growing, or Alex is unsure, get out, close the door, and call 911 from outside.', correct: true,
                     feedback: 'Yes — knowing your limits, acting only if it’s simple and safe, and getting out and calling 911 when in doubt is exactly the right approach.' },
                   { text: 'Try to handle it completely alone no matter how big it gets, to avoid worrying anyone.', correct: false, outcome: ['Alex keeps trying to fight the fire alone, so nobody will worry.', 'The fire grows faster than Alex can handle, and smoke fills the kitchen.', 'Alex is now in a smoky room, and still no one knows Alex needs help.'],
                     feedback: 'Trying to handle a growing fire completely alone is risky — getting out and calling 911 is always an acceptable, safe choice.' },
@@ -8348,7 +8367,7 @@ const CONTENT = {
                   { text: 'Wait quietly to see if Sam stops coughing on their own.', correct: false, outcome: ['Alex sits quietly and watches Sam.', 'Sam keeps coughing. No grown-up knows.', 'Time goes by, and no one gets help.'],
                     feedback: 'Don’t just wait and watch — telling a grown-up right away is safer.' },
                   { text: 'Try to fix it by patting Sam’s back really hard.', correct: false, outcome: ['Alex pats Sam’s back really hard.', 'Sam jumps and coughs even more.', 'Sam pulls away, and still no grown-up is helping.'],
-                    feedback: 'That’s a grown-up’s job, not yours — go get help right away.' },
+                    feedback: 'Coughing is how Sam’s body pushes the food out. Hitting someone’s back is a first-aid skill that grown-ups learn in a class. Your job is to get a grown-up fast.' },
                 ] },
               { type: 'dialogue', illustration: 'firstaid-alert',
                 lines: [
@@ -8477,7 +8496,7 @@ const CONTENT = {
                 slots: {"who":["school nurse","coach","lifeguard","teacher"]} },
               { front: 'Mom is helping Grandpa after he fell.', back: '“What can I do to help?”', act: 'Stay close and calm. Get what Mom asks for.', say: true },
               { front: 'You touch a hot pan, and your hand hurts.', back: '“I got burned. I need help.”', act: 'Put it under cool running water and tell a grown-up.', say: true,
-                alts: ["{what} splashes on your arm.",{"front":"You touch the hot part of a curling iron.","act":"Cool it under running water. No ice. Tell a grown-up."}],
+                alts: ["{what} splashes on your arm.",{"front":"You touch the hot part of a curling iron.","act":"Hold the burn under cool running water. No ice. Tell a grown-up."}],
                 slots: {"what":["Hot water from the kettle","Hot cocoa","Hot soup"]} },
               { front: 'You bump your arm on the oven door while cookies are baking.', back: '“I got burned. I need help.”', act: 'Run cool water on it and tell a grown-up.', say: true },
             ],
@@ -8495,7 +8514,7 @@ const CONTENT = {
                   { text: 'It’s not serious since they can still make sound, so nothing needs to be done.', correct: false, outcome: ['Alex decides it’s not serious and goes back to playing with the friend.', 'The little sibling keeps coughing, and nobody tells a grown-up.', 'If the food blocks more air, no adult will be close enough to help quickly.'],
                     feedback: 'Any choking situation needs a grown-up’s attention right away, even if the child can still cough.' },
                   { text: 'Alex should try patting the child’s back hard, since it seems mild.', correct: false, outcome: ['Alex starts patting the little sibling’s back hard.', 'The child gets startled and starts crying and coughing harder.', 'Precious time passes while Alex tries alone, and the friend’s parent still doesn’t know.'],
-                    feedback: 'First-aid actions like back blows are a trained grown-up’s job, not something to do yourself.' },
+                    feedback: 'When someone can still cough, let them keep coughing. Back blows are for someone who can’t cough, and they are a skill people learn in a first-aid class. Right now, your job is to get a grown-up.' },
                 ] },
               { type: 'dialogue', illustration: 'firstaid-alert',
                 lines: [
@@ -8536,7 +8555,7 @@ const CONTENT = {
             ],
             recap: [
               'Coughing or making sound during choking means some air is getting through — it’s still an emergency, and a grown-up should be called right away.',
-              'First-aid actions like back blows are a trained grown-up’s job, not something to try yourself.',
+              'Back blows and other first-aid skills are taught in a first-aid class (teens can take one). Until you are trained, your job is to get help fast.',
               'If truly no adult is reachable, call 911 yourself and stay on the line with clear information, including the address.',
               'Your real job in a first-aid emergency is noticing, staying calm, and getting help fast.',
               'Giving clear, calm information helps 911 or a grown-up help faster.',
@@ -8546,7 +8565,7 @@ const CONTENT = {
                 alts: [{"front":"You call 911. {who} is choking and can’t make any sound.","act":"Say the address. Stay on the line and follow directions."}],
                 slots: {"who":["Your friend","Your little brother","Your grandpa"]} },
               { front: 'The dispatcher answers, “911, what’s your emergency?” Your cousin is choking and can’t cough.', back: '“Someone is choking and can’t breathe.”', act: 'Say the address. Stay on the line and follow directions.', say: true },
-              { front: 'Your friend’s little sibling is choking on food but can still cough and make sounds.', back: '“Keep coughing. I’m getting help.”', act: 'Get an adult right away. Don’t hit their back.', say: true,
+              { front: 'Your friend’s little sibling is choking on food but can still cough and make sounds.', back: '“Keep coughing. I’m getting help.”', act: 'Get an adult right away. Let them keep coughing.', say: true,
                 alts: ["At lunch, a {who} is coughing hard on a bite of food but can still talk a little."],
                 slots: {"who":["classmate","teammate","friend"]} },
               { front: 'Your grandpa coughs hard after a bite of steak. He can still make sounds.', back: '“Keep coughing. I’m getting help.”', act: 'Get another adult. Call 911 if he stops making sounds.', say: true },
@@ -8569,7 +8588,7 @@ const CONTENT = {
       flashcards: [
         { front: 'Someone is choking and can’t talk or cough. What should you do?', back: 'Get help immediately — a grown-up right away, or call 911 if no adult is reachable.' },
         { front: 'Someone is coughing hard but can still make sound. Is it still an emergency?', back: 'Yes — some air is getting through, but you should still get a grown-up right away.' },
-        { front: 'Should you try first-aid actions like back blows yourself?', back: 'No — that’s a trained grown-up’s job. Your job is to get help fast.' },
+        { front: 'Should you try first-aid actions like back blows yourself?', back: 'Only if you have learned them in a first-aid class. Without training, your job is to get help fast. Teens can take a first-aid and CPR class.' },
         { front: 'Someone has a cut and is bleeding a little. What should you do?', back: 'Tell a grown-up so they can clean and cover it — don’t clean it yourself.' },
         { front: 'What’s the most important thing to remember in a first-aid emergency?', back: 'Notice, stay calm, and get help fast — that’s the real skill.' },
         { front: 'If you call 911, what should you be ready to say?', back: 'What’s happening and your address, and stay on the line.' },
@@ -8803,7 +8822,7 @@ const CONTENT = {
                 ] },
             ],
             recap: [
-              'The safe-side steps are: Stay with the person and time the seizure, keep the area Safe, and turn them onto their Side once shaking stops.',
+              'The safe-side steps are: Stay with the person and time the seizure, keep the area Safe, and gently turn them onto their Side if they are not awake.',
               'Cushion the head with something soft — but never put anything in the mouth or hold the person down.',
               'Call 911 if it’s a first-ever seizure, lasts more than 5 minutes, or the person has trouble breathing, is hurt, is in water, has another seizure, or doesn’t wake up.',
               'Stay with the person until they’re fully alert, and be kind and calm as they recover.',
@@ -8813,7 +8832,7 @@ const CONTENT = {
               { front: 'A teammate falls and starts shaking at practice.', back: '“Stay, safe, side.”', act: 'Stay with them, move hard things away, and time it.', say: true,
                 alts: ["Someone {where} falls and starts to shake."],
                 slots: {"where":["at the bus stop","in the hallway","at the mall","at your job"]} },
-              { front: 'You see a stranger having a seizure on the sidewalk.', back: '“Stay, safe, side.”', act: 'Stay close, keep them safe, and turn them on their side when it stops.', say: true },
+              { front: 'You see a stranger having a seizure on the sidewalk.', back: '“Stay, safe, side.”', act: 'Stay close, keep them safe, and gently turn them on their side if they are not awake.', say: true },
               { front: 'Morgan is shaking on the hard gym floor.', back: '“I need something soft for their head.”', act: 'Put a folded jacket under their head. Nothing in the mouth.', say: true,
                 alts: ["Your {who} is having a seizure on {floor}."],
                 slots: {"who":["friend","teammate","classmate"],"floor":["the concrete","a tile floor"]} },
@@ -8835,7 +8854,7 @@ const CONTENT = {
         ],
       },
       flashcards: [
-        { front: 'What are the three “safe-side” steps for a seizure?', back: 'Stay with the person and time the seizure, keep the area Safe, and turn them onto their Side once shaking stops.' },
+        { front: 'What are the three “safe-side” steps for a seizure?', back: 'Stay with the person and time the seizure, keep the area Safe, and gently turn them onto their Side if they are not awake.' },
         { front: 'Should you put anything in someone’s mouth during a seizure?', back: 'No — never. That’s a myth and it can hurt them.' },
         { front: 'Should you hold someone down during a seizure?', back: 'No — never hold a person down. Just keep the area safe.' },
         { front: 'When should you call 911 for a seizure?', back: 'If it’s their first seizure, it lasts more than 5 minutes, or they have trouble breathing, are hurt, are in water, have another seizure, or don’t wake up.' },
@@ -9132,7 +9151,7 @@ const CONTENT = {
     'dating-safety': {
       title: 'Healthy Relationships & Dating Safety',
       tagline: 'Respecting your own “no” and someone else’s, in friendships and dating.',
-      practicePrompt: 'This week, talk with a trusted grown-up about one adult you could call any time if a friendship or relationship ever felt wrong.',
+      practicePrompt: 'This week, talk with a trusted grown-up about one adult you could call any time if a friendship or relationship ever felt wrong. You can also save the love is respect help line: call 1-866-331-9474 or text LOVEIS to 22522.',
       story: {
         levels: [
           {
@@ -9268,6 +9287,7 @@ const CONTENT = {
               'A respectful partner accepts your boundaries, even when it’s not what they originally wanted.',
               'Talking to a trusted friend or adult about a relationship worry is always a good idea.',
               'Pressure is a warning sign the first time it happens, not just if it repeats.',
+              'You can also call or text a help line for teens: love is respect (call 1-866-331-9474 or text LOVEIS to 22522).',
             ],
             flashcards: [
               { front: 'Riley says, “If you really liked me, you’d stop hanging out with your other friends.”', back: '“I like you, and I’m keeping my friends.”', act: 'Keep seeing your friends. Talk to a trusted adult if the pressure keeps going.', say: true,
@@ -9349,7 +9369,8 @@ const CONTENT = {
               'Healthy relationships are built on trust, not surveillance or control.',
               'You can change your mind about anything, at any time, without needing to explain why.',
               'Having a safety plan (a trusted person, a code word) ready before anything happens is a smart, normal thing to do.',
-              'You never need a “big enough” reason to ask for help or leave a situation that feels unsafe — trusting your gut is enough.',
+              'You never need a “big enough” reason to ask for help or leave a situation that feels unsafe — trusting your own feeling is enough.',
+              'If you are in danger right now, call 911. For help any time, call love is respect at 1-866-331-9474 or text LOVEIS to 22522.',
             ],
             flashcards: [
               { front: 'Your partner wants to see your location at all times.', back: '“I’m keeping my location off.”', act: 'You can keep it off. Tell a trusted adult if they get angry.', say: true,
@@ -9382,7 +9403,8 @@ const CONTENT = {
         { front: 'A partner wants to isolate you from friends or family. What does that mean?', back: 'It’s a warning sign of an unhealthy relationship, not a sign of love.' },
         { front: 'A partner constantly checks your location and gets upset over slow replies. What is that?', back: 'A controlling pattern — healthy relationships are built on trust, not monitoring.' },
         { front: 'Why have a safety plan, like a code word with a friend, ready ahead of time?', back: 'So you can get help fast without a long explanation, if you ever need it.' },
-        { front: 'Do you need a “big enough” reason to ask for help or leave a relationship?', back: 'No — trusting your gut is enough. You never need to justify wanting to feel safe.' },
+        { front: 'Do you need a “big enough” reason to ask for help or leave a relationship?', back: 'No — trusting your own feeling is enough. You never need to justify wanting to feel safe.' },
+        { front: 'Who can you call if a relationship feels unsafe?', back: 'A trusted adult. You can also call love is respect at 1-866-331-9474 or text LOVEIS to 22522. If you are in danger right now, call 911.' },
       ],
       video: {
         youtubeId: 'EGT8YJE3zC0',
@@ -9521,14 +9543,14 @@ const CONTENT = {
                 ] },
             ],
             recap: [
-              'Mantente alejado de alguien que no conoces.',
-              'Nunca tomes cosas de un desconocido.',
+              'Siempre pregúntale primero a tu adulto antes de ir a algún lugar o tomar algo.',
+              'Si una persona que no conoces te ofrece algo, di “No, gracias”.',
               'Siempre está bien decir que no.',
-              'Camina hacia un adulto de confianza si un desconocido te habla.',
-              'Un adulto de confianza es mamá o papá, un maestro, o un ayudante como un salvavidas.',
+              'Camina hacia un adulto de confianza si una persona que no conoces te habla.',
+              'Un adulto de confianza es mamá o papá, un maestro, o un ayudante como un salvavidas. Si te pierdes, un trabajador o una mamá o un papá con niños te pueden ayudar.',
               'Contar cómo se veía la persona puede ayudar.',
-              'Nunca vayas a ningún lugar con alguien que no conoces.',
-              'Quédate al menos a un brazo de distancia de los desconocidos.',
+              'Nunca vayas a ningún lugar con nadie si tu adulto no dice que sí primero.',
+              'Quédate al menos a un brazo de distancia de las personas que no conoces.',
               'Quédate cerca de un adulto de confianza después de contarle.',
               'Aléjate y cuéntale a un adulto de inmediato si te sientes inseguro.',
             ],
@@ -9905,15 +9927,15 @@ const CONTENT = {
           {
             steps: [
               { type: 'narrative', illustration: 'street-corner', kicker: 'Paso 1',
-                text: 'Alex necesita cruzar una calle transitada para llegar a la biblioteca. Hay carros pasando.',
+                text: 'Alex y su adulto necesitan cruzar una calle transitada para llegar a la biblioteca. Hay carros pasando. Alex toma de la mano a su adulto.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-corner', kicker: '¿Qué debería hacer Alex primero?',
                 text: '¿Cuál es la forma más segura para que Alex empiece a cruzar?',
                 choices: [
                   { text: 'Caminar hacia la calle justo donde está.', correct: false, outcome: ['Alex baja a la calle justo ahí.', 'Un conductor no espera ver a Alex.', 'El carro frena rápido y pita fuerte.'],
                     feedback: 'Cruzar fuera de un cruce peatonal es más difícil de anticipar para los conductores — es más seguro buscar un cruce marcado.' },
-                  { text: 'Ir al cruce peatonal y mirar en ambas direcciones antes de bajar de la acera.', correct: true,
-                    feedback: '¡Correcto! Los cruces peatonales son donde los conductores esperan que cruce la gente, y mirar a ambos lados te ayuda a ver si hay tráfico.' },
+                  { text: 'Tomar de la mano al adulto, ir al cruce peatonal y mirar en ambas direcciones antes de bajar de la acera.', correct: true,
+                    feedback: '¡Correcto! Los niños pequeños cruzan con un adulto, tomados de la mano. Los cruces peatonales son donde los conductores esperan que cruce la gente, y mirar a ambos lados te ayuda a ver si hay tráfico.' },
                   { text: 'Cruzar entre dos carros estacionados porque es un camino más corto.', correct: false, outcome: ['Alex sale entre dos carros estacionados.', 'Un conductor no puede ver a Alex.', 'Un carro pasa muy cerca y pita. Alex vuelve de un salto a la acera.'],
                     feedback: 'Los carros estacionados pueden ocultarte de los conductores — es mucho más seguro cruzar donde todos puedan verte.' },
                 ] },
@@ -9930,7 +9952,7 @@ const CONTENT = {
                 ],
                 replySpeaker: 'Guardia de cruce' },
               { type: 'narrative', illustration: 'street-crossing', kicker: 'Paso 2',
-                text: 'En el cruce, Alex espera la señal de cruzar, mira a la izquierda, luego a la derecha, luego a la izquierda otra vez, y empieza a caminar con calma, sin correr.',
+                text: 'En el cruce, Alex toma de la mano a su adulto. Esperan la señal de cruzar, miran a la izquierda, luego a la derecha, luego a la izquierda otra vez, y empiezan a caminar con calma, sin correr.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-crossing', kicker: 'Una pregunta más',
                 text: 'Un carro está girando en la esquina mientras Alex cruza. ¿Cuál es el hábito más seguro?',
@@ -9993,7 +10015,7 @@ const CONTENT = {
           {
             steps: [
               { type: 'narrative', illustration: 'street-corner', kicker: 'Paso 1',
-                text: 'Alex camina hacia la casa de un amigo por una calle sin cruce peatonal durante toda una cuadra. Un camión grande está estacionado, bloqueando la vista de la calle.',
+                text: 'Alex y su adulto caminan hacia la casa de un amigo. Esta calle no tiene cruce peatonal durante toda una cuadra. Un camión grande está estacionado, bloqueando la vista de la calle.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-corner', kicker: '¿Qué debería hacer Alex?',
                 text: 'No hay un cruce peatonal cerca y un camión bloquea la vista. ¿Cuál es la opción más segura?',
@@ -10002,13 +10024,13 @@ const CONTENT = {
                     feedback: 'El camión bloquea tanto la vista de Alex hacia el tráfico como la vista de los conductores hacia Alex — es exactamente el tipo de lugar que se debe evitar para cruzar.' },
                   { text: 'Seguir caminando hasta encontrar un cruce peatonal real o un lugar con buena vista en ambas direcciones, aunque tome más tiempo.', correct: true,
                     feedback: 'Sí — encontrar un lugar donde puedas ver y ser visto vale la pena, incluso sin un cruce marcado cerca.' },
-                  { text: 'Pedirle a un desconocido que pase caminando que cruce junto con Alex.', correct: false, outcome: ['Alex le pide a un desconocido que pasa que cruce con Alex.', 'Salen junto al camión, y ninguno de los dos puede ver los carros.', 'Ahora Alex está en la calle con alguien que no conoce, y los conductores no pueden ver a ninguno de los dos.'],
-                    feedback: 'Tener compañía no resuelve el problema de visibilidad — la solución más segura es encontrar un lugar más despejado para cruzar.' },
+                  { text: 'Soltarse de la mano del adulto y adelantarse sin compañía para buscar un lugar.', correct: false, outcome: ['Alex se suelta de la mano del adulto y se adelanta sin compañía.', 'Alex se acerca a la calle junto al camión para ver si vienen carros.', 'Un carro pasa cerca y pita. El adulto llama a Alex para que regrese a la acera.'],
+                    feedback: 'Quédate con tu adulto y tómale la mano. Los niños menores de 10 años cruzan la calle con un adulto. Pueden buscar juntos un lugar despejado.' },
                 ] },
               { type: 'dialogue', illustration: 'street-corner',
                 lines: [
-                  { speaker: 'Amigo (por teléfono)', text: '¿Ya casi llegas? ¡Te veo desde mi ventana!' },
-                  { speaker: 'Alex', text: 'Casi. Hay un camión que no me deja ver, así que voy a guardar el teléfono y buscar un lugar más despejado.' },
+                  { speaker: 'Adulto', text: 'Este camión grande nos tapa la vista. ¿Puedes ver los carros?' },
+                  { speaker: 'Alex', text: 'No. El camión no me deja ver. Vamos a caminar a un lugar más despejado.' },
                 ],
                 choices: [
                   { text: 'Simplemente pasar rápido junto al camión.', correct: false, outcome: ['Alex pasa rápido por delante del camión.', 'Alex sale, y hay un carro justo ahí, viniendo rápido.', 'El carro pita fuerte, y Alex tiene que regresar de un salto a la acera y empezar de nuevo.'],
@@ -10017,7 +10039,7 @@ const CONTENT = {
                     feedback: 'Sí — tomarte un poco más de tiempo para encontrar un lugar despejado es la opción segura.' },
                 ] },
               { type: 'narrative', illustration: 'street-crossing', kicker: 'Paso 2',
-                text: 'Alex encuentra una esquina más adelante con buena vista en ambas direcciones, revisa si hay carros y cruza con calma.',
+                text: 'Alex y su adulto encuentran una esquina más adelante con buena vista en ambas direcciones. Revisan si hay carros y cruzan con calma, tomados de la mano.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'street-crossing', kicker: 'Una pregunta más',
                 text: 'Mientras cruza, Alex escucha una sirena que se hace más fuerte. ¿Qué es lo más seguro?',
@@ -10030,7 +10052,7 @@ const CONTENT = {
               { type: 'dialogue', illustration: 'street-crossing',
                 lines: [
                   { speaker: 'Alex', text: '¡Llegué a la acera antes de que pasara la ambulancia!' },
-                  { speaker: 'Amigo', text: '¡Bien pensado! ¿Por qué es inteligente salir de la calle primero?' },
+                  { speaker: 'Adulto', text: '¡Bien pensado! ¿Por qué es inteligente salir de la calle primero?' },
                 ],
                 choices: [
                   { text: 'Porque realmente no importa de ninguna manera.', correct: false, outcome: ['Alex cree que no importa si sale de la calle cuando suena una sirena.', 'Otro día, Alex se queda de pie en la calle mientras un camión de bomberos se acerca.', 'El camión de bomberos tiene que frenar, así que tarda más en llegar a donde lo necesitan.'],
@@ -10038,7 +10060,7 @@ const CONTENT = {
                   { text: 'Porque los vehículos de emergencia necesitan espacio para moverse rápido e inesperadamente.', correct: true,
                     feedback: '¡Exacto! Salir del camino primero te protege de un vehículo que se mueve rápido.' },
                 ],
-                replySpeaker: 'Amigo' },
+                replySpeaker: 'Adulto' },
               { type: 'matching', illustration: 'street-crossing', kicker: '¡Empareja!',
                 text: 'Toca una idea a la izquierda, luego toca lo que significa a la derecha.',
                 pairs: [
@@ -10053,9 +10075,10 @@ const CONTENT = {
               'Si escuchas una sirena mientras cruzas, llega completamente a una acera primero, y luego observa.',
               'Tomar un camino más largo pero más despejado vale la pena — nada es más urgente que ser visto.',
               'Los vehículos de emergencia necesitan espacio extra para moverse rápido e inesperadamente.',
+              'Los niños menores de 10 años cruzan la calle con un adulto. Tómale la mano.',
             ],
             flashcards: [
-              { front: 'Tú y tu amigo quieren cruzar, pero en esta parte de la calle no hay cruce peatonal.', back: '“Vamos a caminar hasta el cruce peatonal.”', act: 'Camina hasta el cruce peatonal o la esquina y luego mira a los dos lados.', say: true,
+              { front: 'Caminas con tu amigo y tu adulto. En esta parte de la calle no hay cruce peatonal.', back: '“Vamos a caminar hasta el cruce peatonal.”', act: 'Camina hasta el cruce peatonal o la esquina y luego mira a los dos lados.', say: true,
                 alts: ["{who} quiere cruzar a la mitad de la cuadra.","Tu amigo dice: “Crucemos por aquí, entre estos carros estacionados.”"],
                 slots: {"who":["Tu amigo","Tu primo","Tu hermanito","Tu hermanita"]} },
               { front: 'La casa de tu amigo está justo enfrente, pero el cruce peatonal está más abajo en la cuadra.', back: '“Vamos a caminar hasta el cruce peatonal.”', act: 'Camina hasta el cruce peatonal, aunque tardes un poco más.', say: true },
@@ -10508,25 +10531,25 @@ const CONTENT = {
                 text: 'La alarma de humo está sonando y Alex no ve fuego ni humo todavía. ¿Cuál es el primer paso más seguro?',
                 choices: [
                   { text: 'Ignorarla ya que nada se ve mal.', correct: false, outcome: ['Alex sigue jugando. La alarma suena.', 'Empieza a salir humo de la cocina.', 'Ningún adulto sabe todavía. El humo sigue saliendo.'],
-                    feedback: 'Que una alarma suene significa que algo necesita la atención de un adulto de inmediato, aunque nada se vea mal todavía.' },
-                  { text: 'Buscar a un adulto de inmediato y decirle que la alarma está sonando.', correct: true,
-                    feedback: '¡Sí! Buscar a un adulto de inmediato es lo primero que hay que hacer cuando suena una alarma. Si alguna vez ves humo o fuego, sal afuera rápido.' },
-                  { text: 'Intentar apagar la alarma quitándole la batería.', correct: false, outcome: ['Alex se sube para quitar la batería.', 'La alarma está muy alta. Alex se tambalea.', 'Pasa el tiempo, y Mamá todavía no sabe.'],
-                    feedback: 'Alex no debería intentar arreglar o silenciar una alarma — eso es trabajo de un adulto, y cada segundo importa.' },
+                    feedback: 'La alarma de humo significa: sal de inmediato, aunque nada se vea mal todavía.' },
+                  { text: 'Salir de la casa de inmediato e ir al punto de encuentro de la familia. Gritar “¡La alarma está sonando!” al salir.', correct: true,
+                    feedback: '¡Sí! Cuando suena la alarma de humo, sal de inmediato y ve a tu punto de encuentro, aunque no veas humo. Si hay un adulto ahí contigo, salgan juntos.' },
+                  { text: 'Intentar apagar la alarma quitándole la batería.', correct: false, outcome: ['Alex se sube para quitar la batería.', 'La alarma está muy alta. Alex se tambalea.', 'Pasa el tiempo, y Alex sigue adentro.'],
+                    feedback: 'Alex no debería intentar arreglar ni apagar una alarma de humo. Eso es trabajo de un adulto. Primero hay que salir, porque cada segundo importa.' },
                 ] },
               { type: 'dialogue', illustration: 'emergency-call',
                 lines: [
-                  { speaker: 'Alex', text: '¡Mamá! ¡La alarma está sonando!' },
-                  { speaker: 'Mamá', text: '¡Gracias por avisarme de inmediato! Quédate junto a la puerta de entrada mientras reviso la cocina.' },
+                  { speaker: 'Alex', text: '¡Mamá! ¡La alarma de humo está sonando! ¡Voy a salir!' },
+                  { speaker: 'Mamá', text: '¡Gracias! Yo también salgo. Ve a nuestro punto de encuentro.' },
                 ],
                 choices: [
-                  { text: 'Decir que Alex debería haberla ignorado ya que nada se veía mal.', correct: false, outcome: ['Alex ignora la próxima alarma.', 'Mamá está en otro cuarto y no la oye.', 'El humo crece, y ningún adulto sabe.'],
-                    feedback: 'Avisarle a un adulto de inmediato siempre es correcto, aunque resulte no ser grave.' },
-                  { text: 'Decir que avisarle a un adulto de inmediato fue la decisión correcta.', correct: true,
-                    feedback: 'Sí — eso es exactamente correcto, cada vez que suena una alarma.' },
+                  { text: 'Decir que Alex debería haberla ignorado ya que nada se veía mal.', correct: false, outcome: ['Alex ignora la próxima alarma.', 'Mamá está en otro cuarto y no la oye.', 'El humo crece, y Alex sigue adentro.'],
+                    feedback: 'Cuando suena la alarma de humo, salir y avisarle a un adulto siempre es correcto, aunque resulte no ser grave.' },
+                  { text: 'Decir que salir y avisarle a mamá al salir fue la decisión correcta.', correct: true,
+                    feedback: 'Sí — eso es exactamente correcto, cada vez que suena la alarma de humo.' },
                 ] },
               { type: 'narrative', illustration: 'emergency-help', kicker: 'Paso 2',
-                text: 'El adulto de Alex revisa la cocina y encuentra comida quemándose en la estufa — no es grave, pero la apaga y le agradece a Alex por avisar de inmediato.',
+                text: 'Alex espera en el punto de encuentro afuera, y el adulto de Alex también sale. La alarma sonó por comida quemándose en la estufa. El adulto apagó la estufa, y todos están a salvo. El adulto le agradece a Alex por salir rápido.',
                 cta: 'story_next' },
               { type: 'decision', illustration: 'emergency-help', kicker: 'Una pregunta más',
                 text: 'Si Alex ve un peligro real —como fuego, humo, o alguien muy lastimado— y no hay ningún adulto cerca, ¿a qué número debería llamar?',
@@ -10551,24 +10574,24 @@ const CONTENT = {
               { type: 'matching', illustration: 'emergency-help', kicker: '¡Empareja!',
                 text: 'Toca una idea a la izquierda, luego toca lo que significa a la derecha.',
                 pairs: [
-                  { left: 'Que suene una alarma', right: 'Siempre significa: busca a un adulto de inmediato' },
+                  { left: 'Que suene la alarma de humo', right: 'Significa: sal y ve al punto de encuentro' },
                   { left: 'Intentar arreglar o silenciar una alarma por tu cuenta', right: 'Es trabajo de un adulto, no tuyo' },
                   { left: 'Llamar al 911 cuando tienes dudas', right: 'Nunca es la decisión equivocada' },
                 ] },
             ],
             recap: [
-              'Que suene una alarma siempre significa: busca a un adulto de inmediato.',
+              'Cuando suena la alarma de humo, sal de inmediato y ve a tu punto de encuentro.',
               'No intentes arreglar o silenciar una alarma por tu cuenta.',
               'En una emergencia real sin ningún adulto cerca, llama al 911 (o tu número de emergencia local).',
               'Avisar rápido a un adulto, aunque resulte no ser grave, siempre es la decisión correcta.',
               'Nunca te equivocas por llamar al 911 cuando tienes dudas.',
             ],
             flashcards: [
-              { front: 'La alarma de humo empieza a sonar muy fuerte. Tu adulto está en otro cuarto.', back: '“¡La alarma está sonando!”', act: 'Ve a buscar a tu adulto de inmediato.', say: true,
-                alts: ["Oyes una alarma muy fuerte en {room}.",{"front":"Oyes la alarma de humo y ves humo.","act":"Sal rápido de la casa. Avísale a un adulto afuera."}],
+              { front: 'La alarma de humo empieza a sonar muy fuerte. Tu adulto está en otro cuarto.', back: '“¡La alarma está sonando!”', act: 'Sal y ve a tu punto de encuentro. Avisa en voz alta al salir.', say: true,
+                alts: ["Oyes la alarma de humo sonar en {room}.",{"front":"Oyes la alarma de humo y ves humo.","act":"Sal rápido de la casa. Avísale a un adulto afuera."}],
                 slots: {"room":["la cocina","el pasillo","la sala","el sótano"]} },
-              { front: 'Una alarma está sonando, pero no ves nada raro.', back: '“¡La alarma está sonando!”', act: 'Avísale a un adulto de todos modos. No toques la alarma.', say: true },
-              { front: 'La alarma suena y suena. Quieres taparte los oídos y esconderte.', back: '“¡La alarma está sonando!”', act: 'No te escondas. Ve a avisarle a tu adulto.', say: true },
+              { front: 'La alarma de humo está sonando, pero no ves humo.', back: '“¡La alarma está sonando!”', act: 'Sal de todos modos y avísale a tu adulto. No toques la alarma.', say: true },
+              { front: 'La alarma suena y suena. Quieres taparte los oídos y esconderte.', back: '“¡La alarma está sonando!”', act: 'No te escondas. Puedes taparte los oídos y caminar afuera a tu punto de encuentro.', say: true },
               { front: 'Mamá se cayó. No despierta. No hay otro adulto en casa.', back: '“Tengo que llamar al 911.”', act: 'Busca un teléfono y llama al 911.', say: true,
                 alts: ["{who} se lastimó mucho, y no hay otro adulto cerca.",{"front":"Ves humo en tu casa, y no hay ningún adulto contigo.","act":"Primero sal de la casa. Luego llama al 911."}],
                 slots: {"who":["Tu papá","Tu abuela","Tu abuelo","Tu niñera"]} },
@@ -10647,6 +10670,7 @@ const CONTENT = {
               'La información más importante que debes dar es tu ubicación y lo que está pasando.',
               'Quedarte en el teléfono y seguir las instrucciones del operador le ayuda a ayudarte.',
               'Tus respuestas a las preguntas del operador le ayudan a enviar exactamente la ayuda correcta.',
+              'Si no puedes hablar por teléfono, en muchos lugares puedes mandar un mensaje de texto al 911. Escribe tu dirección y qué está pasando. Pregúntale a un adulto si el texto al 911 funciona donde vives.',
             ],
             flashcards: [
               { front: 'La abuela se sienta. Se siente mareada y está pálida. Dice: “Solo necesito un minuto.”', back: '“No te ves bien. Voy a pedir ayuda.”', act: 'Llama al 911 o a mamá o papá de inmediato. Quédate cerca.', say: true,
@@ -10736,6 +10760,7 @@ const CONTENT = {
               'Si es una emergencia clara, llama directamente al 911 en lugar de esperar a contactar a una persona específica.',
               'Siempre está bien reportar algo inusual, aunque resulte no ser grave.',
               'Llamar directamente al 911 es el plan de respaldo correcto si no puedes contactar a un adulto de confianza.',
+              'Llama al 911 si puedes. Si no puedes hablar, manda un mensaje de texto al 911 si funciona donde vives. Escribe primero tu dirección y luego qué está pasando.',
             ],
             flashcards: [
               { front: 'No hay ningún adulto en casa. Se va la luz por una tormenta y oyes un golpe fuerte afuera.', back: '“Estoy bien, pero pasó algo. ¿Me puedes llamar?”', act: 'Quédate adentro, busca una linterna y llama o manda un mensaje a un adulto de confianza.', say: true,
@@ -10759,12 +10784,13 @@ const CONTENT = {
         ],
       },
       flashcards: [
-        { front: '¿Qué debes hacer si escuchas una alarma de humo u otra alarma?', back: 'Buscar a un adulto de inmediato y avisarle.' },
+        { front: '¿Qué debes hacer si escuchas la alarma de humo?', back: 'Salir de inmediato e ir a tu punto de encuentro. Avisarle a un adulto al salir.' },
         { front: '¿A qué número llamas en una emergencia real si no hay ningún adulto cerca?', back: 'Al 911 (o tu número de emergencia local).' },
         { front: '¿Cuáles son las dos cosas más importantes que debes decirle a un operador del 911?', back: 'Tu ubicación (dirección) y lo que está pasando.' },
         { front: 'Verdadero o falso: deberías intentar arreglar o silenciar una alarma por tu cuenta.', back: 'Falso — eso es trabajo de un adulto.' },
         { front: 'Alguien se ve gravemente mal. ¿Qué debes hacer?', back: 'Llamar al 911 o a mamá o papá de inmediato, en lugar de esperar a ver si se siente mejor.' },
         { front: '¿Está bien llamar al 911 aunque no sepas con seguridad si es una emergencia real?', back: 'Sí — siempre está bien pedir ayuda cuando tienes dudas.' },
+        { front: '¿Qué pasa si no puedes hablar por teléfono en una emergencia?', back: 'Llama al 911 si puedes. En muchos lugares puedes mandar un mensaje de texto al 911. Escribe primero tu dirección y qué está pasando. Pregúntale a un adulto si el texto al 911 funciona donde vives.' },
       ],
       video: {
         youtubeId: 'xP8zM-EW7qY',
@@ -10772,7 +10798,7 @@ const CONTENT = {
         checkpoints: [
           { time: 30, question: 'Una alarma comienza a sonar en la casa del personaje. ¿Qué debería pasar primero?',
             choices: [
-              { text: 'Buscar a un adulto de inmediato.', correct: true },
+              { text: 'Salir y avisarle a un adulto al salir.', correct: true },
               { text: 'Esperar a ver si se detiene.', correct: false },
             ] },
           { time: 70, question: 'El personaje necesita llamar al 911. ¿Qué es lo más importante que debe decirle al operador?',
@@ -10888,7 +10914,7 @@ const CONTENT = {
                   { text: 'Esperar a que suene la alarma antes de hacer algo.', correct: false, outcome: ['Alex se sienta y espera a que suene la alarma.', 'El humo en la cocina se pone cada vez más espeso.', 'Cuando por fin suena la alarma, el problema es más grande y difícil de arreglar.'],
                     feedback: 'No necesitas esperar a que suene una alarma — si notas humo o un olor a quemado, avísale a un adulto de inmediato.' },
                   { text: 'Avisarle a un adulto de inmediato sobre el humo y el olor.', correct: true,
-                    feedback: 'Correcto — notar el humo por tu cuenta y avisarle a un adulto de inmediato es igual de importante que reaccionar a una alarma.' },
+                    feedback: 'Correcto — notar el humo por tu cuenta y avisarle a un adulto de inmediato es igual de importante que reaccionar a una alarma. Si ves fuego o mucho humo, primero sal y grita “¡Fuego!”' },
                   { text: 'Abrir el horno o revisar la estufa para ver qué está pasando.', correct: false, outcome: ['Alex abre el horno para mirar adentro.', 'Una bocanada de humo caliente le da a Alex en la cara.', 'Alex tose y salta hacia atrás, y todavía ningún adulto lo sabe.'],
                     feedback: 'Investigar por tu cuenta de dónde viene el humo no es seguro — deja que un adulto lo revise.' },
                 ] },
@@ -12093,6 +12119,8 @@ const CONTENT = {
               'Puedes ofrecer otra cosa en su lugar, como un saludo o un choque de manos.',
               'Es tu decisión, no la de otra persona.',
               'Esto es cierto con todos, incluida la familia — siempre es tu decisión.',
+              'Las partes de tu cuerpo que cubre el traje de baño son privadas. Nadie debe tocarlas ni pedir verlas.',
+              'Mamá, papá o el médico pueden ayudarte con tu aseo o tu salud, con un adulto de confianza presente. Eso nunca es un secreto. Si pasa otra cosa, cuéntale a un adulto de confianza.',
             ],
             flashcards: [
               { front: 'Un amigo te sigue haciendo cosquillas y no te gusta.', back: '“¡Basta! No me gusta.”', act: 'Aléjate. Si sigue, cuéntale a un adulto.', say: true,
@@ -12111,6 +12139,8 @@ const CONTENT = {
                 alts: [{"front":"Un niño siguió {doing} después de que dijiste basta. Ahora ves a tu maestro.","act":"Cuéntale a tu maestro lo que pasó."},{"front":"Alguien te abrazó cuando dijiste que no. Ahora está aquí tu mamá o tu papá.","act":"Cuéntale lo que pasó."}],
                 slots: {"doing":["picándote","haciéndote cosquillas","jalándote el pelo","empujándote"]} },
               { front: 'Alguien te tocó y se sintió mal. Ahora está aquí tu papá.', back: '“Pasó algo que no me gustó.”', act: 'Cuéntale a tu papá lo que pasó.', say: true },
+              { front: 'Alguien quiere tocar una parte de tu cuerpo que cubre el traje de baño.', back: '“¡No! Eso es privado.”', act: 'Aléjate y cuéntale a un adulto de confianza enseguida.', say: true },
+              { front: 'Alguien te pide ver las partes de tu cuerpo que cubre el traje de baño.', back: '“¡No! Eso es privado.”', act: 'Aléjate y cuéntale a un adulto de confianza. Nunca es un secreto.', say: true },
             ],
           },
           {
@@ -12134,7 +12164,7 @@ const CONTENT = {
                   { speaker: 'Alex', text: 'Basta, no me gusta eso.' },
                 ],
                 choices: [
-                  { text: 'Decir que Alex debería dejarlo pasar porque solo es un juego.', correct: false, outcome: ['Alex decide dejarlo pasar, porque solo es un juego.', 'El compañero sigue haciéndole cosquillas a Alex en el recreo y en la fila.', 'Alex empieza a almorzar a solas para alejarse del compañero.'],
+                  { text: 'Decir que Alex no debería decir nada, porque el compañero dice que es un juego.', correct: false, outcome: ['Alex ya no dice nada, porque el compañero dice que es un juego.', 'El compañero sigue haciéndole cosquillas a Alex en el recreo y en la fila.', 'Alex empieza a almorzar a solas para alejarse del compañero.'],
                     feedback: 'Si no se siente bien, no importa que sea en broma — decir basta es lo correcto.' },
                   { text: 'Decir que fue correcto decirle “basta” al compañero con firmeza.', correct: true,
                     feedback: 'Sí — decir basta con firmeza y claridad es exactamente lo correcto.' },
@@ -12146,7 +12176,7 @@ const CONTENT = {
                 text: '¿Por qué importa seguir diciendo “basta” a alguien y luego avisarle a un adulto, aunque el toque parezca pequeño o tonto?',
                 choices: [
                   { text: 'Porque cómo se siente un toque para ti importa, sin importar qué tan pequeño le parezca a otra persona.', correct: true,
-                    feedback: 'Exactamente — tus sentimientos sobre tu propio cuerpo son lo que importa, aunque otra persona piense que no es gran cosa.' },
+                    feedback: 'Exactamente — tus sentimientos sobre tu propio cuerpo son lo que importa, aunque otra persona piense que no importa.' },
                   { text: 'Porque solo los toques grandes y obviamente dolorosos merecen mencionarse.', correct: false, outcome: ['Alex cree que solo vale la pena contar los toques grandes y dolorosos.', 'Alex no le cuenta a la maestra, porque las cosquillas en realidad no duelen.', 'Las cosquillas siguen todos los días, porque nadie sabe que hay que detenerlas.'],
                     feedback: 'Cualquier toque que no se sienta bien para ti merece mencionarse — no tiene que ser grande o doloroso.' },
                 ] },
@@ -12176,6 +12206,8 @@ const CONTENT = {
               'Cómo se siente un toque para ti importa, aunque le parezca pequeño a otra persona.',
               'Nunca tienes que simplemente aguantar un toque que no quieres.',
               'Tocar de vuelta usualmente confunde más las cosas en lugar de resolver el problema.',
+              'Tus partes privadas son las que cubre el traje de baño. Nadie debe tocarlas ni pedir verlas, excepto mamá, papá o el médico cuando te ayudan con tu aseo o tu salud, con un adulto de confianza presente.',
+              'Un toque en tus partes privadas nunca es un secreto que se guarda, aunque se haya sentido bien o te haya confundido. Nunca es tu culpa. Cuéntale a un adulto de confianza.',
             ],
             flashcards: [
               { front: 'Le dijiste a un compañero que dejara de hacerte cosquillas, pero sigue.', back: '“Ya dije basta. No me toques.”', act: 'Aléjate y cuéntale a tu maestro.', say: true,
@@ -12269,6 +12301,8 @@ const CONTENT = {
               'Sal de la situación y cuéntale a un adulto de confianza lo antes posible, aunque se sienta incómodo.',
               'No todos los secretos son peligrosos (como las fiestas sorpresa) — la diferencia son los secretos sobre tu cuerpo o seguridad que alguien insiste en que ocultes de tus papás.',
               'Ese tipo específico de pedido de secreto es una señal de advertencia sin importar qué tan conocida sea la persona.',
+              'La regla del traje de baño: nadie debe tocar las partes de tu cuerpo que cubre el traje de baño, ni pedir verlas, ni mostrarte las suyas, excepto mamá, papá o el médico cuando te ayudan con tu salud, con un adulto de confianza presente.',
+              'Si pasa, nunca es tu culpa, aunque se haya sentido bien o te haya confundido. Cuéntale a un adulto de confianza, y sigue contando hasta que alguien te ayude.',
             ],
             flashcards: [
               { front: 'Un muchacho mayor que conoces un poco se sienta muy cerca y te pasa el brazo por los hombros.', back: '“No. Eso me incomoda.”', act: 'Levántate y ve adonde haya otras personas.', say: true,
@@ -12299,9 +12333,10 @@ const CONTENT = {
         { front: '¿Quién decide si le das un abrazo a alguien?', back: 'Tú decides — tu cuerpo te pertenece.' },
         { front: 'Un compañero sigue tocándote después de que dices basta. ¿Qué debes hacer?', back: 'Decir basta firmemente, y avisarle a un adulto de confianza si sigue pasando.' },
         { front: 'Verdadero o falso: tienes que abrazar a tus familiares aunque no quieras.', back: 'Falso — siempre puedes ofrecer otra cosa, como un saludo o choque de manos.' },
-        { front: '¿Importa si un toque es pequeño o no le parece gran cosa a otra persona?', back: 'Sí — lo que importa es cómo se siente el toque para ti.' },
+        { front: '¿Importa un toque pequeño si no se siente bien para ti?', back: 'Sí — lo que importa es cómo se siente el toque para ti.' },
         { front: 'Alguien te pide que no les cuentes a tus papás cómo te está tocando. ¿Qué debes hacer?', back: 'Avisarle a un adulto de confianza de inmediato — ese tipo de secreto es una señal de advertencia.' },
         { front: '¿Son todos los secretos peligrosos?', back: 'No — pero los secretos sobre tu cuerpo o seguridad que te dicen que ocultes de tus papás son una señal de advertencia.' },
+        { front: '¿Cuáles son tus partes privadas y quién puede tocarlas?', back: 'Las partes que cubre el traje de baño. Nadie debe tocarlas ni pedir verlas, excepto mamá, papá o el médico cuando te ayudan con tu aseo o tu salud, con un adulto de confianza presente. Nunca es un secreto.' },
       ],
       video: {
         youtubeId: 'a-5mdt9YN6I',
@@ -12621,7 +12656,7 @@ const CONTENT = {
     },
 
     'reporting-safety': {
-      title: 'Acusar vs. Contar',
+      title: 'Acusar o contar',
       tagline: 'Saber cuándo pedir ayuda a un adulto y cuándo resolver algo pequeño por tu cuenta.',
       practicePrompt: 'Esta semana, habla con un adulto sobre la diferencia entre acusar y avisar que algo no es seguro.',
       story: {
@@ -12978,12 +13013,12 @@ const CONTENT = {
                 pairs: [
                   { left: 'Prestar atención temprano', right: 'Te ayuda a evitar un problema antes de que ocurra' },
                   { left: 'Un estacionamiento', right: 'Necesita atención extra porque los carros se mueven' },
-                  { left: 'Tomar la mano de un adulto de confianza', right: 'Un buen hábito en lugares concurridos o complicados' },
+                  { left: 'Tomar la mano de un adulto de confianza', right: 'Un buen hábito cerca de los carros y entre mucha gente' },
                 ] },
             ],
             recap: [
               'Levanta la vista y presta atención en estacionamientos y otros lugares con carros en movimiento.',
-              'Toma la mano de un adulto de confianza en lugares concurridos o complicados.',
+              'Toma la mano de un adulto de confianza en estacionamientos, cerca de la calle y entre mucha gente.',
               'Está bien disfrutar un juguete o un juego, pero no cuando tienes que fijarte en el tráfico.',
               'Prestar atención te ayuda a notar cosas antes de que se conviertan en un problema.',
               'El hábito de prestar atención aplica en cualquier lugar con vehículos en movimiento, no solo estacionamientos.',
@@ -14345,6 +14380,8 @@ const CONTENT = {
               'Deja de responder y cuéntale a un adulto de confianza, con capturas de pantalla si puedes, sobre peticiones incómodas en línea.',
               'Los adultos de confianza, no otros niños, son las personas indicadas para pedir ayuda en una situación como esta.',
               'Los adultos de confianza tienen la experiencia y la capacidad de actuar ante una situación incómoda en línea.',
+              'Si alguien dice que va a compartir una foto tuya si no le mandas más o no le pagas, no es tu culpa. No mandes más y no pagues.',
+              'Guarda los mensajes, bloquea a la persona y cuéntale a un adulto de confianza enseguida. Los adultos pueden reportarlo a CyberTipline (report.cybertip.org o 1-800-843-5678), y Take It Down (takeitdown.ncmec.org) puede ayudar a quitar la foto.',
             ],
             flashcards: [
               { front: 'Un contacto en línea te pide que mandes una foto que te incomoda.', back: '“No. No voy a mandar eso.”', act: 'Deja de responder. Toma capturas de pantalla y cuéntale a un adulto de confianza.', say: true,
@@ -14355,6 +14392,8 @@ const CONTENT = {
                 alts: ["Alguien que conociste {where} te pide que sus chats sean un secreto.",{"front":"Alguien en internet dice que va a compartir tus mensajes si no haces lo que te pide.","act":"No mandes nada. Enséñaselo a un adulto de confianza enseguida."}],
                 slots: {"where":["en un juego","en una aplicación de videos","en un chat de grupo"]} },
               { front: 'Alguien te sigue escribiendo desde cuentas nuevas después de que lo bloqueaste.', back: '“Tengo que enseñarte unos mensajes.”', act: 'Enséñale todo el chat a un adulto de confianza, con capturas de pantalla.', say: true },
+              { front: 'Alguien en línea tiene una foto que mandaste. Dice que la va a compartir si no le mandas más.', back: '“Alguien me está amenazando en línea. Necesito ayuda.”', act: 'No mandes más y no pagues. Guarda los mensajes y cuéntale a un adulto de confianza. No es tu culpa.', say: true },
+              { front: 'Alguien en línea dice: “Págame o le enseño tu foto a todos.”', back: '“Alguien me está amenazando en línea. Necesito ayuda.”', act: 'No pagues. Guarda los mensajes y luego bloquea a la persona. Cuéntale a un adulto de confianza enseguida.', say: true },
               { front: 'Alguien con quien juegas en línea desde hace meses quiere verte en persona.', back: '“Si nos vemos, viene uno de mis papás.”', act: 'Cuéntales a tus papás. Solo pueden verse en un lugar público, con uno de tus papás ahí.', say: true,
                 alts: [{"front":"Un amigo en línea te dice: “Veámonos en {place}. No traigas a nadie.”","act":"No vayas. Cuéntales a tus papás enseguida."},{"front":"Un amigo en línea se ofrece a {offer}.","act":"No hagas planes. Cuéntales a tus papás enseguida."}],
                 slots: {"place":["el centro comercial","el cine","la estación de autobuses","un parque"],"offer":["recogerte en la escuela","comprarte un boleto de autobús para ir a verlo","llevarte en carro a un concierto"]} },
@@ -14378,6 +14417,7 @@ const CONTENT = {
         { front: '¿Es malo que un adulto de confianza sepa sobre tu actividad en línea?', back: 'No — es parte de lo que te mantiene seguro.' },
         { front: 'Alguien en línea te presiona diciendo “todos hacen esto”. ¿Qué debes recordar?', back: 'Eso es una táctica de presión, no prueba de que sea realmente seguro.' },
         { front: '¿Qué debes hacer si una petición en línea te hace sentir incómodo?', back: 'Deja de responder y cuéntale a un adulto de confianza, con capturas de pantalla si es posible.' },
+        { front: 'Alguien amenaza con compartir una foto tuya si no le mandas más o no le pagas. ¿Qué debes hacer?', back: 'No es tu culpa. No mandes más y no pagues. Guarda los mensajes y cuéntale a un adulto de confianza. Repórtalo a CyberTipline (report.cybertip.org o 1-800-843-5678). Take It Down (takeitdown.ncmec.org) puede ayudar a quitar la foto.' },
       ],
       video: {
         youtubeId: 'kO7ObEah6rM',
@@ -15403,7 +15443,7 @@ const CONTENT = {
                 choices: [
                   { text: 'Nadar más allá de las boyas ya que parece que hay más espacio para divertirse.', correct: false, outcome: ['Alex nada más allá de las boyas con sus amigos.', 'Allá el agua es más profunda y el salvavidas casi no los ve.', 'Alex empieza a cansarse, y el salvavidas está lejos.'],
                     feedback: 'Las áreas más allá de las boyas de seguridad están marcadas así porque son más difíciles de ver o alcanzar rápidamente para un salvavidas si algo sale mal.' },
-                  { text: 'Quedarse dentro de las boyas y la vista clara del salvavidas.', correct: true,
+                  { text: 'Quedarse dentro de las boyas y la vista clara del salvavidas, y asegurarse de que un adulto también esté mirando.', correct: true,
                     feedback: 'Sí — quedarse dentro del área marcada y vigilada es exactamente la opción segura, aunque parezca que hay menos espacio.' },
                 ] },
               { type: 'dialogue', illustration: 'water-play',
@@ -15488,8 +15528,8 @@ const CONTENT = {
                 choices: [
                   { text: 'Nadar directamente contra la corriente de vuelta a la orilla lo más fuerte posible.', correct: false, outcome: ['Alex se voltea hacia la orilla y nada lo más fuerte posible directamente contra la corriente.', 'La corriente sigue jalando, y Alex casi no se acerca a la orilla.', 'Los brazos y piernas de Alex se agotan, y como nunca hizo señas, el salvavidas tiene que nadar hasta Alex para ayudar.'],
                     feedback: 'Luchar directamente contra una corriente fuerte puede cansarte rápido — un enfoque más inteligente es nadar en paralelo a la orilla primero, luego dirigirse hacia la orilla una vez libre de la corriente, y pedir ayuda.' },
-                  { text: 'Mantener la calma, hacer señas con los brazos y pedir ayuda, y si es posible nadar en paralelo a la orilla para salir de la corriente antes de dirigirse hacia la orilla.', correct: true,
-                    feedback: 'Sí — mantener la calma lo más posible, pedir ayuda, y nadar en paralelo para escapar de la corriente antes de dirigirse a la orilla es el enfoque más seguro.' },
+                  { text: 'Mantener la calma y flotar para descansar. Hacer señas y gritar para pedir ayuda. Si es posible, nadar en paralelo a la orilla para salir de la corriente, y luego nadar hacia la orilla.', correct: true,
+                    feedback: 'Sí — mantén la calma, flota para descansar, haz señas y grita para pedir ayuda, y nada en paralelo a la orilla para salir de la corriente antes de ir hacia la orilla.' },
                   { text: 'Intentar tocar el fondo para empujarse, sin importar qué tan profundo pueda ser.', correct: false, outcome: ['Alex deja de nadar y estira los pies hacia abajo, buscando el fondo.', 'El agua es demasiado profunda para tocarlo, y la corriente sigue alejando a Alex.', 'Alex traga agua, y el salvavidas tiene que nadar para traer a Alex a la orilla.'],
                     feedback: 'En agua profunda o incierta, intentar alcanzar el fondo puede ser riesgoso — es más seguro mantener la calma, pedir ayuda, y nadar en paralelo a la orilla.' },
                 ] },
@@ -15505,7 +15545,7 @@ const CONTENT = {
                     feedback: 'Sí — ese es exactamente el enfoque más seguro.' },
                 ] },
               { type: 'narrative', illustration: 'water-safe', kicker: 'Paso 2',
-                text: 'Alex mantiene la calma lo más posible, hace señas al salvavidas y nada en paralelo a la orilla para salir de la corriente mientras llega la ayuda.',
+                text: 'Alex mantiene la calma lo más posible, flota un momento para descansar, hace señas al salvavidas y nada en paralelo a la orilla para salir de la corriente mientras llega la ayuda.',
                 cta: 'story_next' },
               { type: 'sequence', illustration: 'water-safe', kicker: '¿Qué sigue?',
                 stepsSoFar: [
@@ -15546,6 +15586,7 @@ const CONTENT = {
               'Pide ayuda y haz señas de inmediato, especialmente a un salvavidas.',
               'Luchar directamente contra una corriente fuerte puede cansarte rápido — no es la respuesta más efectiva.',
               'Mantener la calma conserva la energía y el pensamiento claro que necesitas para responder de forma efectiva.',
+              'Si te cansas, flota boca arriba para descansar. Mira hacia la orilla y sigue haciendo señas y gritando para pedir ayuda.',
             ],
             flashcards: [
               { front: 'Mientras nadas en un lago, sientes una corriente fuerte que te aleja de la orilla.', back: '“¡Ayuda! ¡Me está llevando la corriente!”', act: 'Mantén la calma, mueve un brazo en el aire y sigue pidiendo ayuda mientras flotas.', say: true,
@@ -15775,7 +15816,7 @@ const CONTENT = {
                 choices: [
                   { text: 'Intentar apagarlo con agua.', correct: false, outcome: ['Alex agarra un vaso de agua y lo echa sobre la sartén.', 'La grasa encendida salpica, y las llamas suben más alto.', 'El pequeño incendio de repente es más grande, y Alex tiene que alejarse de la estufa.'],
                     feedback: 'El agua puede empeorar mucho ciertos incendios de cocina (como los de grasa) — la respuesta más segura depende del tipo, pero si no estás seguro, salir y pedir ayuda suele ser lo más seguro.' },
-                  { text: 'Si es muy pequeño y Alex puede llegar a la estufa sin peligro, apagar la hornilla y poner una tapa sobre la sartén; si no se apaga enseguida, si está creciendo o si Alex tiene dudas, salir, cerrar la puerta y llamar al 911 desde afuera.', correct: true,
+                  { text: 'Si es muy pequeño y Alex puede llegar a la estufa sin peligro, apagar la hornilla y poner una tapa sobre la sartén, y dejar la tapa puesta; si no se apaga enseguida, si está creciendo o si Alex tiene dudas, salir, cerrar la puerta y llamar al 911 desde afuera.', correct: true,
                     feedback: 'Sí — conocer tus límites, actuar solo si es simple y seguro, y salir y llamar al 911 cuando tienes dudas es exactamente el enfoque correcto.' },
                   { text: 'Intentar encargarse sin ayuda, sin importar qué tan grande se ponga, para no preocupar a nadie.', correct: false, outcome: ['Alex sigue intentando apagar el fuego sin ayuda, para que nadie se preocupe.', 'El fuego crece más rápido de lo que Alex puede manejar, y el humo llena la cocina.', 'Ahora Alex está en un cuarto lleno de humo, y todavía nadie sabe que necesita ayuda.'],
                     feedback: 'Intentar manejar un incendio creciente completamente solo es riesgoso — salir y llamar al 911 siempre es una opción segura y aceptable.' },
@@ -16797,7 +16838,7 @@ const CONTENT = {
       },
     },
     'safehelper-safety': {
-      title: 'Encontrar a un Ayudante Seguro',
+      title: 'Encontrar a un ayudante seguro',
       tagline: 'Cómo reconocer al tipo correcto de ayudante cuando necesitas ayuda.',
       practicePrompt: 'Esta semana, practica con un adulto: señala tres ayudantes seguros a quienes podrías pedir ayuda en un lugar que visites, como una tienda o la escuela.',
       story: {
@@ -17089,7 +17130,7 @@ const CONTENT = {
       },
     },
     'medical-safety': {
-      title: 'Ir al Médico o al Dentista',
+      title: 'Ir al médico o al dentista',
       tagline: 'Qué esperar en los chequeos, y cómo está bien hacer preguntas.',
       practicePrompt: 'Esta semana, practica con un adulto: piensa en una pregunta que podrías hacerle a un médico o dentista en tu próxima visita.',
       story: {
@@ -17685,7 +17726,7 @@ const CONTENT = {
                   { text: 'Esperar en silencio para ver si Sam deja de toser solo.', correct: false, outcome: ['Alex se queda en silencio mirando a Sam.', 'Sam sigue tosiendo. Ningún adulto sabe.', 'Pasa el tiempo, y nadie busca ayuda.'],
                     feedback: 'No solo esperes y observes — avisarle a un adulto de inmediato es más seguro.' },
                   { text: 'Intentar arreglarlo dándole palmadas muy fuertes en la espalda a Sam.', correct: false, outcome: ['Alex le da palmadas muy fuertes a Sam.', 'Sam se asusta y tose más.', 'Sam se aleja, y todavía ningún adulto ayuda.'],
-                    feedback: 'Eso es trabajo de un adulto, no el tuyo — ve a buscar ayuda de inmediato.' },
+                    feedback: 'Toser es la forma en que el cuerpo de Sam saca la comida. Dar golpes en la espalda es una habilidad de primeros auxilios que los adultos aprenden en una clase. Tu trabajo es buscar a un adulto rápido.' },
                 ] },
               { type: 'dialogue', illustration: 'firstaid-alert',
                 lines: [
@@ -17815,7 +17856,7 @@ const CONTENT = {
                 slots: {"who":["La enfermera de la escuela","El entrenador","La salvavidas","El maestro"]} },
               { front: 'Mamá está ayudando al abuelo, que se cayó.', back: '“¿Qué puedo hacer para ayudar?”', act: 'Quédate cerca y con calma. Trae lo que mamá te pida.', say: true },
               { front: 'Tocas una sartén caliente y te duele la mano.', back: '“Me quemé. Necesito ayuda.”', act: 'Pon la quemadura bajo el agua fría de la llave y avísale a un adulto.', say: true,
-                alts: ["Te salpica {what} en el brazo.",{"front":"Tocas la parte caliente de un rizador de pelo.","act":"Enfría la quemadura con agua fría de la llave. Sin hielo. Avísale a un adulto."}],
+                alts: ["Te salpica {what} en el brazo.",{"front":"Tocas la parte caliente de un rizador de pelo.","act":"Pon la quemadura bajo el agua fresca de la llave. Sin hielo. Avísale a un adulto."}],
                 slots: {"what":["agua caliente de la tetera","chocolate caliente","sopa caliente"]} },
               { front: 'Te pegas en el brazo con la puerta del horno mientras se hornean galletas.', back: '“Me quemé. Necesito ayuda.”', act: 'Ponle agua fría de la llave y avísale a un adulto.', say: true },
             ],
@@ -17833,7 +17874,7 @@ const CONTENT = {
                   { text: 'No es grave ya que todavía puede hacer sonido, así que no hay que hacer nada.', correct: false, outcome: ['Alex decide que no es grave y vuelve a jugar con su amigo.', 'La hermanita sigue tosiendo, y nadie le avisa a un adulto.', 'Si la comida bloquea más aire, ningún adulto estará cerca para ayudar rápido.'],
                     feedback: 'Cualquier atragantamiento necesita la atención de un adulto de inmediato, aunque la niña todavía pueda toser.' },
                   { text: 'Alex debería darle palmadas fuertes en la espalda a la niña, ya que parece leve.', correct: false, outcome: ['Alex empieza a darle palmadas fuertes en la espalda a la hermanita.', 'La niña se asusta y empieza a llorar y a toser más fuerte.', 'Pasa tiempo valioso mientras Alex lo intenta por su cuenta, y la madre del amigo todavía no sabe.'],
-                    feedback: 'Acciones de primeros auxilios como las palmadas en la espalda son trabajo de un adulto entrenado, no algo para hacer por tu cuenta.' },
+                    feedback: 'Si alguien todavía puede toser, deja que siga tosiendo. Los golpes en la espalda son para alguien que no puede toser, y se aprenden en una clase de primeros auxilios. Ahora, tu trabajo es buscar a un adulto.' },
                 ] },
               { type: 'dialogue', illustration: 'firstaid-alert',
                 lines: [
@@ -17874,7 +17915,7 @@ const CONTENT = {
             ],
             recap: [
               'Toser o hacer sonidos al atragantarse significa que está pasando algo de aire — sigue siendo una emergencia, y hay que llamar a un adulto de inmediato.',
-              'Acciones de primeros auxilios como las palmadas en la espalda son trabajo de un adulto entrenado, no algo para intentar por tu cuenta.',
+              'Los golpes en la espalda y otras habilidades de primeros auxilios se enseñan en una clase de primeros auxilios (los adolescentes pueden tomar una). Hasta que tengas esa capacitación, tu trabajo es buscar ayuda rápido.',
               'Si de verdad no hay ningún adulto disponible, llama tú al 911 y quédate en la línea con información clara, incluyendo la dirección.',
               'Tu verdadero trabajo en una emergencia de primeros auxilios es notar, mantener la calma y buscar ayuda rápido.',
               'Dar información clara y calmada ayuda a que el 911 o un adulto ayuden más rápido.',
@@ -17884,7 +17925,7 @@ const CONTENT = {
                 alts: [{"front":"Llamas al 911. {who} se está ahogando y no puede hacer ningún sonido.","act":"Di la dirección. No cuelgues y sigue las instrucciones."}],
                 slots: {"who":["Tu amigo","Tu hermanito","Tu abuelo"]} },
               { front: 'El operador contesta: “911, ¿cuál es su emergencia?” Tu primo se está ahogando y no puede toser.', back: '“Alguien se está ahogando y no puede respirar.”', act: 'Di la dirección. No cuelgues y sigue las instrucciones.', say: true },
-              { front: 'El hermanito de tu amigo se está ahogando con comida, pero todavía puede toser y hacer sonidos.', back: '“Sigue tosiendo. Voy por ayuda.”', act: 'Busca a un adulto de inmediato. No le pegues en la espalda.', say: true,
+              { front: 'El hermanito de tu amigo se está ahogando con comida, pero todavía puede toser y hacer sonidos.', back: '“Sigue tosiendo. Voy por ayuda.”', act: 'Busca a un adulto de inmediato. Deja que siga tosiendo.', say: true,
                 alts: ["En el almuerzo, {who} tose fuerte con un bocado de comida, pero todavía puede hablar un poco."],
                 slots: {"who":["un compañero de clase","una compañera de equipo","tu amigo"]} },
               { front: 'Tu abuelo tose fuerte después de un bocado de carne. Todavía puede hacer sonidos.', back: '“Sigue tosiendo. Voy por ayuda.”', act: 'Busca a otro adulto. Llama al 911 si deja de hacer sonidos.', say: true },
@@ -17907,7 +17948,7 @@ const CONTENT = {
       flashcards: [
         { front: 'Alguien se está atragantando y no puede hablar ni toser. ¿Qué deberías hacer?', back: 'Buscar ayuda de inmediato — un adulto enseguida, o llamar al 911 si no hay ningún adulto disponible.' },
         { front: 'Alguien tose fuerte pero todavía puede hacer sonido. ¿Sigue siendo una emergencia?', back: 'Sí — está pasando algo de aire, pero de todas formas deberías buscar a un adulto de inmediato.' },
-        { front: '¿Deberías intentar por tu cuenta acciones de primeros auxilios como las palmadas en la espalda?', back: 'No — eso es trabajo de un adulto entrenado. Tu trabajo es buscar ayuda rápido.' },
+        { front: '¿Deberías intentar por tu cuenta acciones de primeros auxilios como las palmadas en la espalda?', back: 'Solo si las aprendiste en una clase de primeros auxilios. Sin esa capacitación, tu trabajo es buscar ayuda rápido. Los adolescentes pueden tomar una clase de primeros auxilios y RCP.' },
         { front: 'Alguien tiene una cortada y sangra un poco. ¿Qué deberías hacer?', back: 'Avisarle a un adulto para que la limpie y la cubra — no la limpies por tu cuenta.' },
         { front: '¿Qué es lo más importante que hay que recordar en una emergencia de primeros auxilios?', back: 'Notar, mantener la calma y buscar ayuda rápido — esa es la verdadera habilidad.' },
         { front: 'Si llamas al 911, ¿qué deberías tener listo para decir?', back: 'Qué está pasando y tu dirección, y quedarte en la línea.' },
@@ -18141,7 +18182,7 @@ const CONTENT = {
                 ] },
             ],
             recap: [
-              'Los pasos del lado seguro son: Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala de Lado una vez que el temblor se detiene.',
+              'Los pasos del lado seguro son: Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala con cuidado de Lado si no está despierta.',
               'Pon algo suave bajo la cabeza — pero nunca pongas nada en la boca ni sujetes a la persona.',
               'Llama al 911 si es su primera convulsión, si dura más de 5 minutos, o si la persona tiene problemas para respirar, está lastimada, está en el agua, tiene otra convulsión o no despierta.',
               'Quédate con la persona hasta que esté completamente alerta, y mantén la calma y sé amable mientras se recupera.',
@@ -18151,7 +18192,7 @@ const CONTENT = {
               { front: 'Un compañero de equipo se cae y empieza a temblar en la práctica.', back: '“Quedarme, proteger y poner de lado.”', act: 'Quédate con la persona, aleja las cosas duras y mide cuánto dura.', say: true,
                 alts: ["Alguien {where} se cae y empieza a temblar."],
                 slots: {"where":["en la parada del autobús","en el pasillo","en el centro comercial","en tu trabajo"]} },
-              { front: 'Ves a un desconocido teniendo una convulsión en la acera.', back: '“Quedarme, proteger y poner de lado.”', act: 'Quédate cerca, mantén segura a la persona y ponla de lado cuando pare.', say: true },
+              { front: 'Ves a un desconocido teniendo una convulsión en la acera.', back: '“Quedarme, proteger y poner de lado.”', act: 'Quédate cerca, mantén segura a la persona y ponla de lado con cuidado si no está despierta.', say: true },
               { front: 'Morgan está temblando en el piso duro del gimnasio.', back: '“Necesito algo suave para su cabeza.”', act: 'Pon una chaqueta doblada bajo su cabeza. Nada en la boca.', say: true,
                 alts: ["{who} está teniendo una convulsión sobre {floor}."],
                 slots: {"who":["Tu amigo","Tu compañera de equipo","Tu compañero de clase"],"floor":["el cemento","un piso de baldosas"]} },
@@ -18173,7 +18214,7 @@ const CONTENT = {
         ],
       },
       flashcards: [
-        { front: '¿Cuáles son los tres pasos del “lado seguro” para una convulsión?', back: 'Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala de Lado una vez que el temblor se detiene.' },
+        { front: '¿Cuáles son los tres pasos del “lado seguro” para una convulsión?', back: 'Quédate con la persona y mide cuánto dura la convulsión, mantén el área Segura y gírala con cuidado de Lado si no está despierta.' },
         { front: '¿Deberías poner algo en la boca de alguien durante una convulsión?', back: 'No — nunca. Eso es un mito y puede lastimar a la persona.' },
         { front: '¿Deberías sujetar a alguien durante una convulsión?', back: 'No — nunca sujetes a una persona. Solo mantén el área segura.' },
         { front: '¿Cuándo deberías llamar al 911 por una convulsión?', back: 'Si es su primera convulsión, si dura más de 5 minutos, o si tiene problemas para respirar, está lastimada, está en el agua, tiene otra convulsión o no despierta.' },
@@ -18199,7 +18240,7 @@ const CONTENT = {
     },
 
     'money-safety': {
-      title: 'Seguridad con el Dinero y las Estafas',
+      title: 'Seguridad con el dinero y las estafas',
       tagline: 'Reconocer un engaño de dinero y saber qué hacer al respecto.',
       practicePrompt: 'Esta semana, practica con un adulto: representen qué decir si alguien te pide dinero, tarjetas de regalo o contraseñas.',
       story: {
@@ -18468,9 +18509,9 @@ const CONTENT = {
     },
 
     'dating-safety': {
-      title: 'Relaciones Sanas y Seguridad al Salir con Alguien',
+      title: 'Relaciones sanas y seguridad al salir con alguien',
       tagline: 'Respetar tu propio “no” y el de los demás, en amistades y relaciones.',
-      practicePrompt: 'Esta semana, habla con un adulto de confianza sobre un adulto al que podrías llamar en cualquier momento si una amistad o relación alguna vez se sintiera mal.',
+      practicePrompt: 'Esta semana, habla con un adulto de confianza sobre un adulto al que podrías llamar en cualquier momento si una amistad o relación alguna vez se sintiera mal. También puedes guardar la línea de ayuda love is respect: llama al 1-866-331-9474 o manda el texto LOVEIS al 22522.',
       story: {
         levels: [
           {
@@ -18606,6 +18647,7 @@ const CONTENT = {
               'Una pareja respetuosa acepta tus límites, incluso cuando no es lo que quería al principio.',
               'Hablar con un amigo o adulto de confianza sobre una preocupación en una relación siempre es una buena idea.',
               'La presión es una señal de alerta la primera vez que pasa, no solo si se repite.',
+              'También puedes llamar o mandar un texto a una línea de ayuda para jóvenes: love is respect (llama al 1-866-331-9474 o manda el texto LOVEIS al 22522).',
             ],
             flashcards: [
               { front: 'Riley te dice: “Si de verdad te gustara, dejarías de salir con tus otros amigos.”', back: '“Me gustas, y no voy a dejar a mis amigos.”', act: 'Sigue viendo a tus amigos. Habla con un adulto de confianza si la presión sigue.', say: true,
@@ -18688,6 +18730,7 @@ const CONTENT = {
               'Puedes cambiar de opinión sobre cualquier cosa, en cualquier momento, sin necesidad de explicar por qué.',
               'Tener un plan de seguridad (una persona de confianza, una palabra clave) listo antes de que pase algo es algo inteligente y normal.',
               'Nunca necesitas una razón “suficientemente grande” para pedir ayuda o dejar una situación que se siente insegura — confiar en tu instinto es suficiente.',
+              'Si estás en peligro ahora mismo, llama al 911. Para pedir ayuda en cualquier momento, llama a love is respect al 1-866-331-9474 o manda el texto LOVEIS al 22522.',
             ],
             flashcards: [
               { front: 'Tu pareja quiere ver tu ubicación todo el tiempo.', back: '“Voy a dejar mi ubicación apagada.”', act: 'Puedes dejarla apagada. Cuéntale a un adulto de confianza si se enoja.', say: true,
@@ -18721,6 +18764,7 @@ const CONTENT = {
         { front: 'Una pareja revisa tu ubicación constantemente y se molesta por respuestas lentas. ¿Qué es eso?', back: 'Un patrón de control — las relaciones sanas se construyen con confianza, no vigilancia.' },
         { front: '¿Por qué tener un plan de seguridad, como una palabra clave con un amigo, listo con anticipación?', back: 'Para poder conseguir ayuda rápido sin una explicación larga, si alguna vez la necesitas.' },
         { front: '¿Necesitas una razón “suficientemente grande” para pedir ayuda o dejar una relación?', back: 'No — confiar en tu instinto es suficiente. Nunca necesitas justificar querer sentirte a salvo.' },
+        { front: '¿A quién puedes llamar si una relación se siente insegura?', back: 'A un adulto de confianza. También puedes llamar a love is respect al 1-866-331-9474 o mandar el texto LOVEIS al 22522. Si estás en peligro ahora mismo, llama al 911.' },
       ],
       video: {
         youtubeId: 'EGT8YJE3zC0',

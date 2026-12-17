@@ -4,7 +4,7 @@
 PRACTICE_EXTRAS['emergency-safety'] = {
   motto: { en: 'Stay calm, speak clear, help is near!', es: '¡Con calma y voz clara, la ayuda no tarda!' },
   tips: [
-    { icon: '🔔', en: 'Alarm beeping? Find a grown-up right away and tell them.', es: '¿Suena una alarma? Busca a un adulto de inmediato y avísale.' },
+    { icon: '🔔', en: 'Smoke alarm beeping? Get out and go to your meeting spot. Tell a grown-up on the way.', es: '¿Suena la alarma de humo? Sal y ve a tu punto de encuentro. Avísale a un adulto al salir.' },
     { icon: '📞', en: 'Real emergency and no grown-up near? Call 911.', es: '¿Una emergencia real y ningún adulto cerca? Llama al 911.' },
     { icon: '🏠', en: 'Tell the 911 helper two things: where you are and what is happening.', es: 'Dile dos cosas al operador del 911: dónde estás y qué está pasando.' },
     { icon: '☎️', en: 'Stay on the phone. Hang up only when the 911 helper says it is okay.', es: 'Quédate en la línea. Cuelga solo cuando el operador te diga que está bien.' },
@@ -30,7 +30,7 @@ PRACTICE_EXTRAS['emergency-safety'] = {
   fillBlank: [
     { en: 'In a real emergency, I can call ___.', es: 'En una emergencia real, puedo llamar al ___.', answer: { en: '911', es: '911' } },
     { en: 'The 911 helper needs my ___ so help can find my home.', es: 'El operador del 911 necesita mi ___ para que la ayuda encuentre mi casa.', answer: { en: 'address', es: 'dirección' } },
-    { en: 'When an alarm beeps, I find a ___ right away.', es: 'Cuando suena una alarma, busco a un ___ de inmediato.', answer: { en: 'grown-up', es: 'adulto' } },
+    { en: 'When the smoke alarm beeps, I go ___ to my meeting spot.', es: 'Cuando suena la alarma de humo, voy ___ a mi punto de encuentro.', answer: { en: 'outside', es: 'afuera' } },
     { en: 'I stay on the ___ until the helper says I can hang up.', es: 'Me quedo en la ___ hasta que el operador dice que puedo colgar.', answer: { en: 'phone', es: 'línea' } },
     { en: 'I take a deep breath and stay ___.', es: 'Respiro hondo y mantengo la ___.', answer: { en: 'calm', es: 'calma' } },
   ],

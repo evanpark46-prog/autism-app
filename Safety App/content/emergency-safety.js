@@ -31,12 +31,12 @@
                     "Smoke starts coming from the kitchen.",
                     "No grown-up knows yet. The smoke keeps coming."
                   ],
-                  "feedback": "An alarm going off means something needs a grown-up’s attention right away, even if nothing looks wrong yet."
+                  "feedback": "A smoke alarm means: get out right away, even if nothing looks wrong yet."
                 },
                 {
-                  "text": "Find a grown-up right away and tell them the alarm is going off.",
+                  "text": "Get out of the house right away and go to the family meeting spot. Yell “The alarm is beeping!” on the way.",
                   "correct": true,
-                  "feedback": "Yes! Getting a grown-up right away is the right first move when an alarm goes off. If you ever see smoke or fire, get outside fast."
+                  "feedback": "Yes! When the smoke alarm beeps, get out right away and go to your meeting spot, even if you don’t see smoke. If a grown-up is right there, go out together."
                 },
                 {
                   "text": "Try to turn the alarm off by pulling out the battery.",
@@ -44,9 +44,9 @@
                   "outcome": [
                     "Alex climbs up to pull the battery.",
                     "The alarm is too high. Alex wobbles.",
-                    "Time goes by, and Mom still doesn’t know."
+                    "Time goes by, and Alex is still inside."
                   ],
-                  "feedback": "Alex shouldn’t try to fix or silence an alarm — that’s a job for a grown-up, and every second matters."
+                  "feedback": "Alex shouldn’t try to fix or turn off a smoke alarm. That’s a job for a grown-up. Get out first, because every second matters."
                 }
               ]
             },
@@ -56,11 +56,11 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "Mom! The alarm is beeping!"
+                  "text": "Mom! The smoke alarm is beeping! I’m going outside!"
                 },
                 {
                   "speaker": "Mom",
-                  "text": "Thank you for telling me right away! Stay by the front door while I check the kitchen."
+                  "text": "Thank you! I’m coming out too. Go to our meeting spot."
                 }
               ],
               "choices": [
@@ -70,14 +70,14 @@
                   "outcome": [
                     "Alex ignores the next alarm.",
                     "Mom is in the other room and doesn’t hear it.",
-                    "The smoke grows, and no grown-up knows."
+                    "The smoke grows, and Alex is still inside."
                   ],
-                  "feedback": "Telling a grown-up right away is always correct, even if it turns out to be nothing serious."
+                  "feedback": "When the smoke alarm beeps, getting out and telling a grown-up is always correct, even if it turns out to be nothing serious."
                 },
                 {
-                  "text": "Say telling a grown-up right away was the right move.",
+                  "text": "Say going outside and telling Mom on the way was the right move.",
                   "correct": true,
-                  "feedback": "Yes — that’s exactly right, every time an alarm goes off."
+                  "feedback": "Yes — that’s exactly right, every time the smoke alarm goes off."
                 }
               ]
             },
@@ -85,7 +85,7 @@
               "type": "narrative",
               "illustration": "emergency-help",
               "kicker": "Step 2",
-              "text": "Alex’s grown-up checks the kitchen and finds burning food on the stove — nothing serious, but they turn it off and thank Alex for saying something right away.",
+              "text": "Alex waits at the meeting spot outside, and Alex’s grown-up comes out too. The alarm was for burning food on the stove. The grown-up turned the stove off, and everyone is safe. The grown-up thanks Alex for getting out fast.",
               "cta": "story_next"
             },
             {
@@ -150,8 +150,8 @@
               "text": "Tap an idea on the left, then tap what it means on the right.",
               "pairs": [
                 {
-                  "left": "An alarm going off",
-                  "right": "Always means: find a grown-up right away"
+                  "left": "The smoke alarm beeping",
+                  "right": "Means: get out and go to the meeting spot"
                 },
                 {
                   "left": "Trying to fix or silence an alarm yourself",
@@ -165,7 +165,7 @@
             }
           ],
           "recap": [
-            "An alarm going off always means: find a grown-up right away.",
+            "When the smoke alarm beeps, get out right away and go to your meeting spot.",
             "Don’t try to fix or silence an alarm yourself.",
             "In a real emergency with no grown-up around, call 911 (or your local emergency number).",
             "Telling an adult quickly, even if it turns out to be nothing serious, is always the right choice.",
@@ -175,10 +175,10 @@
             {
               "front": "The smoke alarm starts beeping loudly. Your grown-up is in another room.",
               "back": "“The alarm is beeping!”",
-              "act": "Go find your grown-up right away.",
+              "act": "Get out and go to your meeting spot. Yell it on the way.",
               "say": true,
               "alts": [
-                "You hear a loud alarm beeping in the {room}.",
+                "You hear the smoke alarm beeping in the {room}.",
                 {
                   "front": "You hear the smoke alarm, and you see smoke.",
                   "act": "Get outside fast. Tell a grown-up outside."
@@ -194,15 +194,15 @@
               }
             },
             {
-              "front": "An alarm is beeping, but you don’t see anything wrong.",
+              "front": "The smoke alarm is beeping, but you don’t see any smoke.",
               "back": "“The alarm is beeping!”",
-              "act": "Tell a grown-up anyway. Don’t touch the alarm.",
+              "act": "Get out anyway, and tell your grown-up. Don’t touch the alarm.",
               "say": true
             },
             {
               "front": "The alarm beeps and beeps. You want to cover your ears and hide.",
               "back": "“The alarm is beeping!”",
-              "act": "Don’t hide. Go tell your grown-up.",
+              "act": "Don’t hide. You can cover your ears and walk outside to your meeting spot.",
               "say": true
             },
             {
@@ -449,7 +449,8 @@
             "911 dispatchers are trained to help you stay calm and know what to do next.",
             "The most important information to give is your location and what’s happening.",
             "Staying on the phone and following the dispatcher’s instructions helps them help you.",
-            "Your answers to the dispatcher’s questions help them send exactly the right help."
+            "Your answers to the dispatcher’s questions help them send exactly the right help.",
+            "If you can’t talk on the phone, you can text 911 in many places. Send your address and what is happening. Ask a grown-up if text-to-911 works where you live."
           ],
           "flashcards": [
             {
@@ -731,7 +732,8 @@
             "Text or call a trusted adult first when something unexpected happens, if it’s not an obvious emergency.",
             "If it is a clear emergency, call 911 directly rather than waiting to reach one specific person.",
             "It’s always okay to report something unusual, even if it turns out to be nothing serious.",
-            "Calling 911 directly is the right backup plan if you can’t reach a trusted adult."
+            "Calling 911 directly is the right backup plan if you can’t reach a trusted adult.",
+            "Call 911 if you can. If you can’t talk, text 911 if it works where you live. Send your address first, then what is happening."
           ],
           "flashcards": [
             {
@@ -836,8 +838,8 @@
     },
     "flashcards": [
       {
-        "front": "What should you do if you hear a smoke alarm or another alarm?",
-        "back": "Find a grown-up right away and tell them."
+        "front": "What should you do if you hear the smoke alarm?",
+        "back": "Get out right away and go to your meeting spot. Tell a grown-up on the way."
       },
       {
         "front": "What number do you call for a real emergency if no grown-up is around?",
@@ -858,6 +860,10 @@
       {
         "front": "Is it okay to call 911 even if you’re not totally sure it’s a real emergency?",
         "back": "Yes — it’s always okay to ask for help when you’re unsure."
+      },
+      {
+        "front": "What if you can’t talk on the phone in an emergency?",
+        "back": "Call 911 if you can. In many places you can text 911. Send your address and what is happening first. Ask a grown-up if text-to-911 works where you live."
       }
     ],
     "video": {
@@ -869,7 +875,7 @@
           "question": "An alarm starts going off in the character’s house. What should happen first?",
           "choices": [
             {
-              "text": "Find a grown-up right away.",
+              "text": "Get out, and tell a grown-up on the way.",
               "correct": true
             },
             {
@@ -924,12 +930,12 @@
                     "Empieza a salir humo de la cocina.",
                     "Ningún adulto sabe todavía. El humo sigue saliendo."
                   ],
-                  "feedback": "Que una alarma suene significa que algo necesita la atención de un adulto de inmediato, aunque nada se vea mal todavía."
+                  "feedback": "La alarma de humo significa: sal de inmediato, aunque nada se vea mal todavía."
                 },
                 {
-                  "text": "Buscar a un adulto de inmediato y decirle que la alarma está sonando.",
+                  "text": "Salir de la casa de inmediato e ir al punto de encuentro de la familia. Gritar “¡La alarma está sonando!” al salir.",
                   "correct": true,
-                  "feedback": "¡Sí! Buscar a un adulto de inmediato es lo primero que hay que hacer cuando suena una alarma. Si alguna vez ves humo o fuego, sal afuera rápido."
+                  "feedback": "¡Sí! Cuando suena la alarma de humo, sal de inmediato y ve a tu punto de encuentro, aunque no veas humo. Si hay un adulto ahí contigo, salgan juntos."
                 },
                 {
                   "text": "Intentar apagar la alarma quitándole la batería.",
@@ -937,9 +943,9 @@
                   "outcome": [
                     "Alex se sube para quitar la batería.",
                     "La alarma está muy alta. Alex se tambalea.",
-                    "Pasa el tiempo, y Mamá todavía no sabe."
+                    "Pasa el tiempo, y Alex sigue adentro."
                   ],
-                  "feedback": "Alex no debería intentar arreglar o silenciar una alarma — eso es trabajo de un adulto, y cada segundo importa."
+                  "feedback": "Alex no debería intentar arreglar ni apagar una alarma de humo. Eso es trabajo de un adulto. Primero hay que salir, porque cada segundo importa."
                 }
               ]
             },
@@ -949,11 +955,11 @@
               "lines": [
                 {
                   "speaker": "Alex",
-                  "text": "¡Mamá! ¡La alarma está sonando!"
+                  "text": "¡Mamá! ¡La alarma de humo está sonando! ¡Voy a salir!"
                 },
                 {
                   "speaker": "Mamá",
-                  "text": "¡Gracias por avisarme de inmediato! Quédate junto a la puerta de entrada mientras reviso la cocina."
+                  "text": "¡Gracias! Yo también salgo. Ve a nuestro punto de encuentro."
                 }
               ],
               "choices": [
@@ -963,14 +969,14 @@
                   "outcome": [
                     "Alex ignora la próxima alarma.",
                     "Mamá está en otro cuarto y no la oye.",
-                    "El humo crece, y ningún adulto sabe."
+                    "El humo crece, y Alex sigue adentro."
                   ],
-                  "feedback": "Avisarle a un adulto de inmediato siempre es correcto, aunque resulte no ser grave."
+                  "feedback": "Cuando suena la alarma de humo, salir y avisarle a un adulto siempre es correcto, aunque resulte no ser grave."
                 },
                 {
-                  "text": "Decir que avisarle a un adulto de inmediato fue la decisión correcta.",
+                  "text": "Decir que salir y avisarle a mamá al salir fue la decisión correcta.",
                   "correct": true,
-                  "feedback": "Sí — eso es exactamente correcto, cada vez que suena una alarma."
+                  "feedback": "Sí — eso es exactamente correcto, cada vez que suena la alarma de humo."
                 }
               ]
             },
@@ -978,7 +984,7 @@
               "type": "narrative",
               "illustration": "emergency-help",
               "kicker": "Paso 2",
-              "text": "El adulto de Alex revisa la cocina y encuentra comida quemándose en la estufa — no es grave, pero la apaga y le agradece a Alex por avisar de inmediato.",
+              "text": "Alex espera en el punto de encuentro afuera, y el adulto de Alex también sale. La alarma sonó por comida quemándose en la estufa. El adulto apagó la estufa, y todos están a salvo. El adulto le agradece a Alex por salir rápido.",
               "cta": "story_next"
             },
             {
@@ -1043,8 +1049,8 @@
               "text": "Toca una idea a la izquierda, luego toca lo que significa a la derecha.",
               "pairs": [
                 {
-                  "left": "Que suene una alarma",
-                  "right": "Siempre significa: busca a un adulto de inmediato"
+                  "left": "Que suene la alarma de humo",
+                  "right": "Significa: sal y ve al punto de encuentro"
                 },
                 {
                   "left": "Intentar arreglar o silenciar una alarma por tu cuenta",
@@ -1058,7 +1064,7 @@
             }
           ],
           "recap": [
-            "Que suene una alarma siempre significa: busca a un adulto de inmediato.",
+            "Cuando suena la alarma de humo, sal de inmediato y ve a tu punto de encuentro.",
             "No intentes arreglar o silenciar una alarma por tu cuenta.",
             "En una emergencia real sin ningún adulto cerca, llama al 911 (o tu número de emergencia local).",
             "Avisar rápido a un adulto, aunque resulte no ser grave, siempre es la decisión correcta.",
@@ -1068,10 +1074,10 @@
             {
               "front": "La alarma de humo empieza a sonar muy fuerte. Tu adulto está en otro cuarto.",
               "back": "“¡La alarma está sonando!”",
-              "act": "Ve a buscar a tu adulto de inmediato.",
+              "act": "Sal y ve a tu punto de encuentro. Avisa en voz alta al salir.",
               "say": true,
               "alts": [
-                "Oyes una alarma muy fuerte en {room}.",
+                "Oyes la alarma de humo sonar en {room}.",
                 {
                   "front": "Oyes la alarma de humo y ves humo.",
                   "act": "Sal rápido de la casa. Avísale a un adulto afuera."
@@ -1087,15 +1093,15 @@
               }
             },
             {
-              "front": "Una alarma está sonando, pero no ves nada raro.",
+              "front": "La alarma de humo está sonando, pero no ves humo.",
               "back": "“¡La alarma está sonando!”",
-              "act": "Avísale a un adulto de todos modos. No toques la alarma.",
+              "act": "Sal de todos modos y avísale a tu adulto. No toques la alarma.",
               "say": true
             },
             {
               "front": "La alarma suena y suena. Quieres taparte los oídos y esconderte.",
               "back": "“¡La alarma está sonando!”",
-              "act": "No te escondas. Ve a avisarle a tu adulto.",
+              "act": "No te escondas. Puedes taparte los oídos y caminar afuera a tu punto de encuentro.",
               "say": true
             },
             {
@@ -1342,7 +1348,8 @@
             "Los operadores del 911 están entrenados para ayudarte a mantener la calma y saber qué hacer después.",
             "La información más importante que debes dar es tu ubicación y lo que está pasando.",
             "Quedarte en el teléfono y seguir las instrucciones del operador le ayuda a ayudarte.",
-            "Tus respuestas a las preguntas del operador le ayudan a enviar exactamente la ayuda correcta."
+            "Tus respuestas a las preguntas del operador le ayudan a enviar exactamente la ayuda correcta.",
+            "Si no puedes hablar por teléfono, en muchos lugares puedes mandar un mensaje de texto al 911. Escribe tu dirección y qué está pasando. Pregúntale a un adulto si el texto al 911 funciona donde vives."
           ],
           "flashcards": [
             {
@@ -1624,7 +1631,8 @@
             "Envía un mensaje o llama primero a un adulto de confianza cuando pasa algo inesperado, si no es una emergencia obvia.",
             "Si es una emergencia clara, llama directamente al 911 en lugar de esperar a contactar a una persona específica.",
             "Siempre está bien reportar algo inusual, aunque resulte no ser grave.",
-            "Llamar directamente al 911 es el plan de respaldo correcto si no puedes contactar a un adulto de confianza."
+            "Llamar directamente al 911 es el plan de respaldo correcto si no puedes contactar a un adulto de confianza.",
+            "Llama al 911 si puedes. Si no puedes hablar, manda un mensaje de texto al 911 si funciona donde vives. Escribe primero tu dirección y luego qué está pasando."
           ],
           "flashcards": [
             {
@@ -1729,8 +1737,8 @@
     },
     "flashcards": [
       {
-        "front": "¿Qué debes hacer si escuchas una alarma de humo u otra alarma?",
-        "back": "Buscar a un adulto de inmediato y avisarle."
+        "front": "¿Qué debes hacer si escuchas la alarma de humo?",
+        "back": "Salir de inmediato e ir a tu punto de encuentro. Avisarle a un adulto al salir."
       },
       {
         "front": "¿A qué número llamas en una emergencia real si no hay ningún adulto cerca?",
@@ -1751,6 +1759,10 @@
       {
         "front": "¿Está bien llamar al 911 aunque no sepas con seguridad si es una emergencia real?",
         "back": "Sí — siempre está bien pedir ayuda cuando tienes dudas."
+      },
+      {
+        "front": "¿Qué pasa si no puedes hablar por teléfono en una emergencia?",
+        "back": "Llama al 911 si puedes. En muchos lugares puedes mandar un mensaje de texto al 911. Escribe primero tu dirección y qué está pasando. Pregúntale a un adulto si el texto al 911 funciona donde vives."
       }
     ],
     "video": {
@@ -1762,7 +1774,7 @@
           "question": "Una alarma comienza a sonar en la casa del personaje. ¿Qué debería pasar primero?",
           "choices": [
             {
-              "text": "Buscar a un adulto de inmediato.",
+              "text": "Salir y avisarle a un adulto al salir.",
               "correct": true
             },
             {

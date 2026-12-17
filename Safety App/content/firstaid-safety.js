@@ -46,7 +46,7 @@
                     "Sam jumps and coughs even more.",
                     "Sam pulls away, and still no grown-up is helping."
                   ],
-                  "feedback": "That’s a grown-up’s job, not yours — go get help right away."
+                  "feedback": "Coughing is how Sam’s body pushes the food out. Hitting someone’s back is a first-aid skill that grown-ups learn in a class. Your job is to get a grown-up fast."
                 }
               ]
             },
@@ -466,7 +466,7 @@
                 "{what} splashes on your arm.",
                 {
                   "front": "You touch the hot part of a curling iron.",
-                  "act": "Cool it under running water. No ice. Tell a grown-up."
+                  "act": "Hold the burn under cool running water. No ice. Tell a grown-up."
                 }
               ],
               "slots": {
@@ -523,7 +523,7 @@
                     "The child gets startled and starts crying and coughing harder.",
                     "Precious time passes while Alex tries alone, and the friend’s parent still doesn’t know."
                   ],
-                  "feedback": "First-aid actions like back blows are a trained grown-up’s job, not something to do yourself."
+                  "feedback": "When someone can still cough, let them keep coughing. Back blows are for someone who can’t cough, and they are a skill people learn in a first-aid class. Right now, your job is to get a grown-up."
                 }
               ]
             },
@@ -620,7 +620,7 @@
           ],
           "recap": [
             "Coughing or making sound during choking means some air is getting through — it’s still an emergency, and a grown-up should be called right away.",
-            "First-aid actions like back blows are a trained grown-up’s job, not something to try yourself.",
+            "Back blows and other first-aid skills are taught in a first-aid class (teens can take one). Until you are trained, your job is to get help fast.",
             "If truly no adult is reachable, call 911 yourself and stay on the line with clear information, including the address.",
             "Your real job in a first-aid emergency is noticing, staying calm, and getting help fast.",
             "Giving clear, calm information helps 911 or a grown-up help faster."
@@ -654,7 +654,7 @@
             {
               "front": "Your friend’s little sibling is choking on food but can still cough and make sounds.",
               "back": "“Keep coughing. I’m getting help.”",
-              "act": "Get an adult right away. Don’t hit their back.",
+              "act": "Get an adult right away. Let them keep coughing.",
               "say": true,
               "alts": [
                 "At lunch, a {who} is coughing hard on a bite of food but can still talk a little."
@@ -762,7 +762,7 @@
       },
       {
         "front": "Should you try first-aid actions like back blows yourself?",
-        "back": "No — that’s a trained grown-up’s job. Your job is to get help fast."
+        "back": "Only if you have learned them in a first-aid class. Without training, your job is to get help fast. Teens can take a first-aid and CPR class."
       },
       {
         "front": "Someone has a cut and is bleeding a little. What should you do?",
@@ -856,7 +856,7 @@
                     "Sam se asusta y tose más.",
                     "Sam se aleja, y todavía ningún adulto ayuda."
                   ],
-                  "feedback": "Eso es trabajo de un adulto, no el tuyo — ve a buscar ayuda de inmediato."
+                  "feedback": "Toser es la forma en que el cuerpo de Sam saca la comida. Dar golpes en la espalda es una habilidad de primeros auxilios que los adultos aprenden en una clase. Tu trabajo es buscar a un adulto rápido."
                 }
               ]
             },
@@ -1277,7 +1277,7 @@
                 "Te salpica {what} en el brazo.",
                 {
                   "front": "Tocas la parte caliente de un rizador de pelo.",
-                  "act": "Enfría la quemadura con agua fría de la llave. Sin hielo. Avísale a un adulto."
+                  "act": "Pon la quemadura bajo el agua fresca de la llave. Sin hielo. Avísale a un adulto."
                 }
               ],
               "slots": {
@@ -1334,7 +1334,7 @@
                     "La niña se asusta y empieza a llorar y a toser más fuerte.",
                     "Pasa tiempo valioso mientras Alex lo intenta por su cuenta, y la madre del amigo todavía no sabe."
                   ],
-                  "feedback": "Acciones de primeros auxilios como las palmadas en la espalda son trabajo de un adulto entrenado, no algo para hacer por tu cuenta."
+                  "feedback": "Si alguien todavía puede toser, deja que siga tosiendo. Los golpes en la espalda son para alguien que no puede toser, y se aprenden en una clase de primeros auxilios. Ahora, tu trabajo es buscar a un adulto."
                 }
               ]
             },
@@ -1431,7 +1431,7 @@
           ],
           "recap": [
             "Toser o hacer sonidos al atragantarse significa que está pasando algo de aire — sigue siendo una emergencia, y hay que llamar a un adulto de inmediato.",
-            "Acciones de primeros auxilios como las palmadas en la espalda son trabajo de un adulto entrenado, no algo para intentar por tu cuenta.",
+            "Los golpes en la espalda y otras habilidades de primeros auxilios se enseñan en una clase de primeros auxilios (los adolescentes pueden tomar una). Hasta que tengas esa capacitación, tu trabajo es buscar ayuda rápido.",
             "Si de verdad no hay ningún adulto disponible, llama tú al 911 y quédate en la línea con información clara, incluyendo la dirección.",
             "Tu verdadero trabajo en una emergencia de primeros auxilios es notar, mantener la calma y buscar ayuda rápido.",
             "Dar información clara y calmada ayuda a que el 911 o un adulto ayuden más rápido."
@@ -1465,7 +1465,7 @@
             {
               "front": "El hermanito de tu amigo se está ahogando con comida, pero todavía puede toser y hacer sonidos.",
               "back": "“Sigue tosiendo. Voy por ayuda.”",
-              "act": "Busca a un adulto de inmediato. No le pegues en la espalda.",
+              "act": "Busca a un adulto de inmediato. Deja que siga tosiendo.",
               "say": true,
               "alts": [
                 "En el almuerzo, {who} tose fuerte con un bocado de comida, pero todavía puede hablar un poco."
@@ -1573,7 +1573,7 @@
       },
       {
         "front": "¿Deberías intentar por tu cuenta acciones de primeros auxilios como las palmadas en la espalda?",
-        "back": "No — eso es trabajo de un adulto entrenado. Tu trabajo es buscar ayuda rápido."
+        "back": "Solo si las aprendiste en una clase de primeros auxilios. Sin esa capacitación, tu trabajo es buscar ayuda rápido. Los adolescentes pueden tomar una clase de primeros auxilios y RCP."
       },
       {
         "front": "Alguien tiene una cortada y sangra un poco. ¿Qué deberías hacer?",

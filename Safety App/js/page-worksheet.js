@@ -177,7 +177,7 @@ function renderPracticeWorksheet(id, levelIdx){
           <span>${t('worksheet_name_label')} _______________________</span>
           <span>${t('worksheet_date_label')} _______________________</span>
         </div>
-        <p class="practice-ws-kicker">${t('practice_ws_kicker')} · ${t(`level${levelIdx + 1}_label`)} — ${t(`level${levelIdx + 1}_desc`)}</p>
+        <p class="practice-ws-kicker">${t('practice_ws_kicker')} · ${t(`level${levelIdx + 1}_label`)} — ${t(levelDescKey(levelIdx, id))}</p>
         <h1>${escapeHtml(content.title)}</h1>
         <div class="practice-ws-howto">
           <strong>${t('practice_ws_howto_heading')}</strong>
@@ -409,7 +409,7 @@ function renderFunWorksheet(id, levelIdx){
           <span>${t('worksheet_name_label')} _______________________</span>
           <span>${t('worksheet_date_label')} _______________________</span>
         </div>
-        <p class="practice-ws-kicker">${funT('kicker')} · ${t(`level${levelIdx + 1}_label`)} — ${t(`level${levelIdx + 1}_desc`)}</p>
+        <p class="practice-ws-kicker">${funT('kicker')} · ${t(`level${levelIdx + 1}_label`)} — ${t(levelDescKey(levelIdx, id))}</p>
         <h1>${escapeHtml(content.title)}</h1>
 
         <div class="fun-tips">

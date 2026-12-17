@@ -894,7 +894,7 @@
     }
   },
   "es": {
-    "title": "Encontrar a un Ayudante Seguro",
+    "title": "Encontrar a un ayudante seguro",
     "tagline": "Cómo reconocer al tipo correcto de ayudante cuando necesitas ayuda.",
     "practicePrompt": "Esta semana, practica con un adulto: señala tres ayudantes seguros a quienes podrías pedir ayuda en un lugar que visites, como una tienda o la escuela.",
     "story": {

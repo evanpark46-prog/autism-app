@@ -169,7 +169,9 @@
             "You can always say no to a hug, kiss, or touch you don’t want — even from family.",
             "You can offer something else instead, like a wave or high-five.",
             "It’s your choice, not someone else’s.",
-            "This is true with everyone, including family — it’s always your choice."
+            "This is true with everyone, including family — it’s always your choice.",
+            "The parts of your body your swimsuit covers are private. No one should touch them or ask to see them.",
+            "A parent or doctor may help keep you clean or healthy, with a trusted grown-up there. That is never a secret. If anything else happens, tell a trusted grown-up."
           ],
           "flashcards": [
             {
@@ -286,6 +288,18 @@
               "back": "“Something happened. I didn’t like it.”",
               "act": "Tell your dad what happened.",
               "say": true
+            },
+            {
+              "front": "Someone wants to touch a part of your body that your swimsuit covers.",
+              "back": "“No! That’s private.”",
+              "act": "Get away and tell a trusted grown-up right away.",
+              "say": true
+            },
+            {
+              "front": "Someone asks to see the parts of your body that your swimsuit covers.",
+              "back": "“No! That’s private.”",
+              "act": "Get away and tell a trusted grown-up. It is never a secret.",
+              "say": true
             }
           ]
         },
@@ -346,10 +360,10 @@
               ],
               "choices": [
                 {
-                  "text": "Say Alex should let it go since it’s just messing around.",
+                  "text": "Say Alex should stop saying anything, because the classmate says it is a joke.",
                   "correct": false,
                   "outcome": [
-                    "Alex decides to let it go, since it’s just messing around.",
+                    "Alex stops saying anything, because the classmate says it is a joke.",
                     "The classmate keeps tickling Alex at recess and in line.",
                     "Alex starts eating lunch alone to get away from the classmate."
                   ],
@@ -378,7 +392,7 @@
                 {
                   "text": "Because how a touch feels to you matters, no matter how small it seems to someone else.",
                   "correct": true,
-                  "feedback": "Exactly — your feelings about your own body are what matter, even if someone else thinks it’s not a big deal."
+                  "feedback": "Exactly — your feelings about your own body are what matter, even if someone else thinks it does not matter."
                 },
                 {
                   "text": "Because only big, obviously painful touches are worth mentioning.",
@@ -402,7 +416,7 @@
                 },
                 {
                   "speaker": "Alex",
-                  "text": "I wasn’t sure if it was a big enough deal to mention."
+                  "text": "I wasn’t sure if it was important enough to tell you."
                 }
               ],
               "choices": [
@@ -450,7 +464,9 @@
             "If it keeps happening after you say stop, tell a trusted adult.",
             "How a touch feels to you matters, even if it seems small to someone else.",
             "You never have to just put up with an unwanted touch.",
-            "Touching someone back usually makes things more confusing instead of solving the problem."
+            "Touching someone back usually makes things more confusing instead of solving the problem.",
+            "Your private parts are the parts your swimsuit covers. No one should touch them or ask to see them, except a parent or doctor helping keep you clean or healthy, with a trusted grown-up there.",
+            "A touch on your private parts is never a secret to keep, even if it felt okay or confusing. It is never your fault. Tell a trusted grown-up."
           ],
           "flashcards": [
             {
@@ -763,7 +779,9 @@
             "It doesn’t matter how nice, familiar, or older the person is — that rule still applies.",
             "Leave the situation and tell a trusted adult as soon as you can, even if it feels awkward.",
             "Not all secrets are unsafe (like surprise parties) — the difference is secrets about your body or safety that someone insists you hide from parents.",
-            "That specific kind of secret request is a warning sign no matter how familiar the person seems."
+            "That specific kind of secret request is a warning sign no matter how familiar the person seems.",
+            "The swimsuit rule: no one should touch the parts of your body a swimsuit covers, ask to see them, or show you theirs, except a parent or doctor helping keep you healthy with a trusted grown-up there.",
+            "If it happens, it is never your fault, even if it felt okay or confusing. Tell a trusted adult, and keep telling until someone helps."
           ],
           "flashcards": [
             {
@@ -912,7 +930,7 @@
         "back": "False — you can always offer something else, like a wave or high-five."
       },
       {
-        "front": "Does it matter if a touch is small or doesn’t seem like a big deal to someone else?",
+        "front": "Does a small touch matter if it doesn’t feel okay to you?",
         "back": "Yes — how a touch feels to you is what matters."
       },
       {
@@ -922,6 +940,10 @@
       {
         "front": "Are all secrets unsafe?",
         "back": "No — but secrets about your body or safety that you’re told to hide from parents are a warning sign."
+      },
+      {
+        "front": "What are your private parts, and who can touch them?",
+        "back": "The parts your swimsuit covers. No one should touch them or ask to see them, except a parent or doctor helping keep you clean or healthy, with a trusted grown-up there. It’s never a secret."
       }
     ],
     "video": {
@@ -1140,7 +1162,9 @@
             "Siempre puedes decir que no a un abrazo, beso o toque que no quieres — incluso de la familia.",
             "Puedes ofrecer otra cosa en su lugar, como un saludo o un choque de manos.",
             "Es tu decisión, no la de otra persona.",
-            "Esto es cierto con todos, incluida la familia — siempre es tu decisión."
+            "Esto es cierto con todos, incluida la familia — siempre es tu decisión.",
+            "Las partes de tu cuerpo que cubre el traje de baño son privadas. Nadie debe tocarlas ni pedir verlas.",
+            "Mamá, papá o el médico pueden ayudarte con tu aseo o tu salud, con un adulto de confianza presente. Eso nunca es un secreto. Si pasa otra cosa, cuéntale a un adulto de confianza."
           ],
           "flashcards": [
             {
@@ -1257,6 +1281,18 @@
               "back": "“Pasó algo que no me gustó.”",
               "act": "Cuéntale a tu papá lo que pasó.",
               "say": true
+            },
+            {
+              "front": "Alguien quiere tocar una parte de tu cuerpo que cubre el traje de baño.",
+              "back": "“¡No! Eso es privado.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza enseguida.",
+              "say": true
+            },
+            {
+              "front": "Alguien te pide ver las partes de tu cuerpo que cubre el traje de baño.",
+              "back": "“¡No! Eso es privado.”",
+              "act": "Aléjate y cuéntale a un adulto de confianza. Nunca es un secreto.",
+              "say": true
             }
           ]
         },
@@ -1317,10 +1353,10 @@
               ],
               "choices": [
                 {
-                  "text": "Decir que Alex debería dejarlo pasar porque solo es un juego.",
+                  "text": "Decir que Alex no debería decir nada, porque el compañero dice que es un juego.",
                   "correct": false,
                   "outcome": [
-                    "Alex decide dejarlo pasar, porque solo es un juego.",
+                    "Alex ya no dice nada, porque el compañero dice que es un juego.",
                     "El compañero sigue haciéndole cosquillas a Alex en el recreo y en la fila.",
                     "Alex empieza a almorzar a solas para alejarse del compañero."
                   ],
@@ -1349,7 +1385,7 @@
                 {
                   "text": "Porque cómo se siente un toque para ti importa, sin importar qué tan pequeño le parezca a otra persona.",
                   "correct": true,
-                  "feedback": "Exactamente — tus sentimientos sobre tu propio cuerpo son lo que importa, aunque otra persona piense que no es gran cosa."
+                  "feedback": "Exactamente — tus sentimientos sobre tu propio cuerpo son lo que importa, aunque otra persona piense que no importa."
                 },
                 {
                   "text": "Porque solo los toques grandes y obviamente dolorosos merecen mencionarse.",
@@ -1421,7 +1457,9 @@
             "Si sigue pasando después de decir basta, avísale a un adulto de confianza.",
             "Cómo se siente un toque para ti importa, aunque le parezca pequeño a otra persona.",
             "Nunca tienes que simplemente aguantar un toque que no quieres.",
-            "Tocar de vuelta usualmente confunde más las cosas en lugar de resolver el problema."
+            "Tocar de vuelta usualmente confunde más las cosas en lugar de resolver el problema.",
+            "Tus partes privadas son las que cubre el traje de baño. Nadie debe tocarlas ni pedir verlas, excepto mamá, papá o el médico cuando te ayudan con tu aseo o tu salud, con un adulto de confianza presente.",
+            "Un toque en tus partes privadas nunca es un secreto que se guarda, aunque se haya sentido bien o te haya confundido. Nunca es tu culpa. Cuéntale a un adulto de confianza."
           ],
           "flashcards": [
             {
@@ -1734,7 +1772,9 @@
             "No importa qué tan agradable, conocida, o mayor sea la persona — esa regla sigue aplicando.",
             "Sal de la situación y cuéntale a un adulto de confianza lo antes posible, aunque se sienta incómodo.",
             "No todos los secretos son peligrosos (como las fiestas sorpresa) — la diferencia son los secretos sobre tu cuerpo o seguridad que alguien insiste en que ocultes de tus papás.",
-            "Ese tipo específico de pedido de secreto es una señal de advertencia sin importar qué tan conocida sea la persona."
+            "Ese tipo específico de pedido de secreto es una señal de advertencia sin importar qué tan conocida sea la persona.",
+            "La regla del traje de baño: nadie debe tocar las partes de tu cuerpo que cubre el traje de baño, ni pedir verlas, ni mostrarte las suyas, excepto mamá, papá o el médico cuando te ayudan con tu salud, con un adulto de confianza presente.",
+            "Si pasa, nunca es tu culpa, aunque se haya sentido bien o te haya confundido. Cuéntale a un adulto de confianza, y sigue contando hasta que alguien te ayude."
           ],
           "flashcards": [
             {
@@ -1883,7 +1923,7 @@
         "back": "Falso — siempre puedes ofrecer otra cosa, como un saludo o choque de manos."
       },
       {
-        "front": "¿Importa si un toque es pequeño o no le parece gran cosa a otra persona?",
+        "front": "¿Importa un toque pequeño si no se siente bien para ti?",
         "back": "Sí — lo que importa es cómo se siente el toque para ti."
       },
       {
@@ -1893,6 +1933,10 @@
       {
         "front": "¿Son todos los secretos peligrosos?",
         "back": "No — pero los secretos sobre tu cuerpo o seguridad que te dicen que ocultes de tus papás son una señal de advertencia."
+      },
+      {
+        "front": "¿Cuáles son tus partes privadas y quién puede tocarlas?",
+        "back": "Las partes que cubre el traje de baño. Nadie debe tocarlas ni pedir verlas, excepto mamá, papá o el médico cuando te ayudan con tu aseo o tu salud, con un adulto de confianza presente. Nunca es un secreto."
       }
     ],
     "video": {
