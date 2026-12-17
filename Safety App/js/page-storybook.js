@@ -63,6 +63,11 @@ const BOOK_EXTRA = {
     { id: 'fire-drill', band: 1, title: { en: 'Alex’s Fire Drill', es: 'El simulacro de incendio de Alex' } },
     { id: 'two-ways-out', band: 2, title: { en: 'Two Ways Out', es: 'Dos salidas' } },
   ],
+  'lost-safety': [
+    { id: 'stop-and-stay', band: 0, title: { en: 'Alex Stops and Stays', es: 'Alex se detiene y espera' } },
+    { id: 'meeting-spot', band: 1, title: { en: 'Meet Me at the Big Clock', es: 'Nos vemos en el reloj grande' } },
+    { id: 'field-trip', band: 2, title: { en: 'Three Whistles on the Trail', es: 'Tres silbidos en el sendero' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
