@@ -57,10 +57,10 @@
       shows: 'At the front desk, Alex talks to Ms. Rosa, who holds a phone to her ear.',
       alt: { en: 'Ms. Rosa calls Mom for Alex.', es: 'La señora Rosa llama a mamá por Alex.' } },
     mom: { file: '10-mom.webp',
-      shows: 'The clock shows 4:00. Mom and Alex laugh and high-five by the desk. Ms. Rosa gives a thumbs-up.',
+      shows: 'The clock shows 4:00. Mom and Alex laugh and high-five by the desk. Ms. Rosa cheers with a raised fist.',
       alt: { en: 'Mom comes back at 4:00. Alex and Mom high-five.', es: 'Mamá vuelve a las 4:00. Alex y mamá chocan la mano.' } },
     home: { file: '11-home.webp',
-      shows: 'In the kitchen, Alex holds the phone and smiles. Mom gives a thumbs-up. On the wall, the plan card has a new green line: + CHARGE MY PHONE.',
+      shows: 'In the kitchen, Alex holds the phone and smiles. Mom cheers with a raised fist. On the wall, the plan card has a new green line: + CHARGE MY PHONE.',
       alt: { en: 'The plan card has a new line: charge my phone.', es: 'La tarjeta del plan tiene una línea nueva: cargar el teléfono.' } },
   };
 
