@@ -10,7 +10,7 @@
    returning visitors pick up the change instead of an old cached copy.
    ========================================================================== */
 
-const CACHE_NAME = 'safety-superheroes-shell-v83';
+const CACHE_NAME = 'safety-superheroes-shell-v84';
 
 // Recorded read-aloud voice clips (audio/voice/<lang>/*.mp3) live in their
 // own cache that survives shell updates -- a clip never changes (its file
@@ -49,7 +49,7 @@ const SHELL_FILES = [
   'sort-it-out.html',
   '404.html',
   'manifest.json',
-  'css/styles.css',
+  'css/styles.css', 'css/fonts.css', 'fonts/atkinson-hyperlegible-7cd82a.woff2', 'fonts/atkinson-hyperlegible-fd943e.woff2', 'fonts/dancing-script-b73242.woff2', 'fonts/dm-sans-a70727.woff2', 'fonts/fredoka-05536e.woff2', 'fonts/nunito-e45092.woff2',
   'css/storybook.css',
   'js/i18n.js',
   'js/theme.js',

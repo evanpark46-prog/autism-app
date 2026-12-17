@@ -10,9 +10,7 @@
   <script>(function(){try{var p=JSON.parse(localStorage.getItem('safetylib_profile_v1')||'{}')||{};var r=document.documentElement;r.setAttribute('data-look',p.look==='calm'?'calm':'playful');if(p.contrast)r.setAttribute('data-contrast','');if(p.easyFont)r.setAttribute('data-easy-font','');}catch(e){document.documentElement.setAttribute('data-look','playful');}})();</script>
   <script>(function(){try{var n=+sessionStorage.getItem("safetylib_hero_nav");sessionStorage.removeItem("safetylib_hero_nav");if(n&&Date.now()-n<4000&&localStorage.getItem("safetylib_calm_mode")!=="on")document.documentElement.setAttribute("data-hero-enter","");}catch(e){}})();</script>
   <title>Privacy Policy — Safety Superheroes</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Atkinson+Hyperlegible:wght@400;700&family=Nunito:wght@600;700;800;900&family=DM+Sans:wght@400;500;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#c8460a">
@@ -112,6 +110,21 @@
     <section class="section">
       <h2 data-i18n="privacy_offline_heading">Works offline, by design</h2>
       <p data-i18n="privacy_offline_body">Once you've visited the site, a service worker saves the app's files so it keeps working without an internet connection. This is a standard web feature (a Progressive Web App) and does not involve sending any additional information anywhere.</p>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="privacy_outside_heading">Outside services</h2>
+      <p data-i18n="privacy_outside_body">Everything the app needs (pages, pictures, fonts, voices, songs, movies) is served from this website. The only exception: some lessons offer a YouTube video. Nothing is loaded from YouTube until the learner presses play on that video; after that, YouTube’s own privacy policy applies. Schools that block YouTube can still use every other part of the app.</p>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="privacy_class_heading">Sharing with a teacher</h2>
+      <p data-i18n="privacy_class_body">A teacher’s practice link only holds the lessons picked, an age group, and the teacher’s optional name and note. The progress report is made on the learner’s device and is only shared if the family chooses to send it (by QR code or link). It contains the lesson results and, if one was typed into My Profile, the learner’s first name. The app never sends it anywhere by itself.</p>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="privacy_laws_heading">For schools: COPPA and FERPA</h2>
+      <p data-i18n="privacy_laws_body">The app collects no personal information from children (COPPA) and stores no education records on any server (FERPA): there is no account, no database and nothing uploaded. Progress stays on the device it was made on. A progress report a family chooses to share with a teacher becomes part of what the school keeps, under the school’s own policies.</p>
     </section>
 
     <section class="section">

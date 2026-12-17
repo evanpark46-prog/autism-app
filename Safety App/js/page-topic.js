@@ -1979,7 +1979,7 @@ function initTopicPage(){
   function renderVideoPlayerMode(panel, video){
     videoState.embedRetried = false;
     const chips = video.checkpoints.map(cp => `<span class="checkpoint-chip">${t('video_checkpoint_label', { time: formatTime(cp.time) })}</span>`).join('');
-    const thumbUrl = `https://img.youtube.com/vi/${encodeURIComponent(video.youtubeId)}/hqdefault.jpg`;
+    const thumbUrl = (meta && meta.image) || 'img/generated/park-safe.webp';   // local picture: nothing loads from YouTube until the learner presses play
     panel.innerHTML = `
       <div class="video-frame-wrap">
         <button type="button" class="video-play-facade" data-video-play aria-label="${t('video_play_label')}">
