@@ -240,9 +240,9 @@
     });
   })();
 
-  // ---- citizenship-safety.js (no audio yet)
+  // ---- citizenship-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'citizenship-safety',
       tune: 'farmer-dell',
@@ -282,9 +282,9 @@
     });
   })();
 
-  // ---- cyberbullying-safety.js (no audio yet)
+  // ---- cyberbullying-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'cyberbullying-safety',
       tune: 'this-old-man',
@@ -324,9 +324,9 @@
     });
   })();
 
-  // ---- dating-safety.js (no audio yet)
+  // ---- dating-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'dating-safety',
       tune: 'muffin-man',
@@ -751,9 +751,9 @@
     });
   })();
 
-  // ---- money-safety.js (no audio yet)
+  // ---- money-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'money-safety',
       tune: 'frere-jacques',
@@ -793,9 +793,9 @@
     });
   })();
 
-  // ---- online-safety.js (no audio yet)
+  // ---- online-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'online-safety',
       tune: 'frere-jacques',
@@ -835,9 +835,9 @@
     });
   })();
 
-  // ---- peer-pressure-safety.js (no audio yet)
+  // ---- peer-pressure-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     // "The Muffin Man" (traditional English nursery song, written down c. 1820).
     // In G (D4 to B4). Five phrases: "Do you know the muffin man, / the muffin
     // man, / the muffin man? / Do you know the muffin man / who lives on Drury
@@ -1099,9 +1099,9 @@
     });
   })();
 
-  // ---- rights-safety.js (no audio yet)
+  // ---- rights-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'rights-safety',
       tune: 'mulberry-bush',
@@ -1245,9 +1245,9 @@
     });
   })();
 
-  // ---- seizure-safety.js (no audio yet)
+  // ---- seizure-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'seizure-safety',
       tune: 'clementine',
@@ -1320,9 +1320,9 @@
     });
   })();
 
-  // ---- selfregulation-safety.js (no audio yet)
+  // ---- selfregulation-safety.js (ready)
   (function(){
-    const addSong = (song) => add(song, false);
+    const addSong = (song) => add(song, true);
     addSong({
       id: 'selfregulation-safety',
       tune: 'los-pollitos',
