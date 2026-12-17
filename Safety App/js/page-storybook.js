@@ -58,6 +58,11 @@ const BOOK_EXTRA = {
     { id: 'check-first', band: 1, title: { en: 'Alex Checks First', es: 'Alex pregunta primero' } },
     { id: 'code-word', band: 2, title: { en: 'Alex Knows the Code Word', es: 'Alex sabe la palabra clave' } },
   ],
+  'fire-safety': [
+    { id: 'hot-stay-back', band: 0, title: { en: 'Hot Means Stay Back', es: 'Caliente quiere decir: atrás' } },
+    { id: 'fire-drill', band: 1, title: { en: 'Alex’s Fire Drill', es: 'El simulacro de incendio de Alex' } },
+    { id: 'two-ways-out', band: 2, title: { en: 'Two Ways Out', es: 'Dos salidas' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
