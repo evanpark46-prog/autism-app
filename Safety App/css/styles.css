@@ -413,6 +413,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 }
 .age-gate__card:hover{border-color:var(--rose); transform:translateY(-4px); box-shadow:var(--shadow-lift);}
 .age-gate__card:active{transform:translateY(-1px) scale(.98);}
+.age-gate__card:focus-visible{outline:4px solid var(--blue, #2f5fb3); outline-offset:4px;}
 .age-gate__card:nth-child(1){--age-accent:var(--green); --age-tint:var(--green-tint);}
 .age-gate__card:nth-child(2){--age-accent:var(--blue); --age-tint:var(--blue-tint);}
 .age-gate__card:nth-child(3){--age-accent:var(--purple); --age-tint:var(--purple-tint);}
@@ -1688,6 +1689,7 @@ div.sort-bin{cursor:default;}
   box-shadow:var(--shadow-lift); cursor:pointer; font-family:inherit;
 }
 .calmspace-btn:hover{background:var(--green-tint);}
+.calmspace-btn:focus-visible{outline:4px solid var(--blue, #2f5fb3); outline-offset:3px;}
 .calmspace-btn:active{transform:scale(.97);}
 
 .calmspace-overlay{

@@ -62,7 +62,7 @@
       alt: { en: 'Grandma nods yes. Alex holds an orange slice.', es: 'La abuela dice que sí. Alex tiene un gajo de naranja.' } },
     saying: { file: '11-saying.webp',
       shows: 'Grandma and Alex side by side by the bench, each with a hand raised high, saying the check-first saying together.',
-      alt: { en: 'Grandma and Alex say the check-first saying together.', es: 'La abuela y Alex dicen juntos el dicho de preguntar primero.' } },
+      alt: { en: 'Grandma and Alex say the check-first saying together.', es: 'La abuela y Alex dicen al mismo tiempo el dicho de preguntar primero.' } },
     porch: { file: '12-porch.webp',
       shows: 'At home on the front porch, Mom hugs Alex. Grandma smiles beside them.',
       alt: { en: 'Mom hugs Alex on the front porch. Grandma smiles.', es: 'Mamá abraza a Alex en el porche. La abuela sonríe.' } },
