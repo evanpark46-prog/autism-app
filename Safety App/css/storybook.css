@@ -35,6 +35,10 @@
   clip-path:polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
 }
 .sb-shelf .book-spine__levels{row-gap:1.2rem; padding-top:.6rem;}
+/* A lesson with an extra original story: a small label over each row of books */
+.sb-extra__title{margin:.7rem 0 0; font-weight:800; font-size:.95rem; color:var(--ink-soft);}
+.sb-extra__tag{display:inline-block; margin-right:.35rem; padding:.05rem .5rem; border-radius:999px;
+  background:var(--sb-deep, #a33e32); color:#fff; font-size:.8rem; letter-spacing:.02em; vertical-align:.08em;}
 .sb-shelf-book{position:relative; overflow:visible;}
 .sb-shelf-book.is-reading{padding-right:2.3rem; border-color:var(--sb-accent); border-width:3px;}
 .sb-shelf-book.is-reading .sb-shelf-book__icon{display:none;}   /* the ribbon stands in for the book icon */
