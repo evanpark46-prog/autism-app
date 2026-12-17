@@ -36,7 +36,7 @@ for (const f of fs.readdirSync(ROOT).filter(f => f.endsWith('.html') && !SKIP.ha
     `<meta property="og:image" content="${IMAGE}">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
-    `<meta property="og:image:alt" content="Safety Superheroes: calm, free safety lessons for autistic learners, with five friendly animal superheroes.">`,
+    `<meta property="og:image:alt" content="Safety Superheroes: calm, free safety lessons for neurodivergent learners, with five friendly animal superheroes.">`,
     `<meta name="twitter:card" content="summary_large_image">`,
     '<!-- /share -->',
   ].filter(Boolean).map(l => '  ' + l).join('\n');

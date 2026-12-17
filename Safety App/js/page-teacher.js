@@ -9,7 +9,7 @@
 const TG = {
   en: {
     title: 'Teacher Guide', kicker: 'Safety Superheroes · For Teachers',
-    lead: 'Free safety lessons for autistic learners and every young learner, in English and Spanish.',
+    lead: 'Free safety lessons for neurodivergent learners and every young learner, in English and Spanish.',
     print: 'Print this page', back: '← All lessons', plans: 'One-page lesson plans', plans_lead: 'Pick a lesson to print its one-page plan.',
     certs: 'Class certificates', certs_lead: 'Type your students’ names and print a certificate for each one.', certs_btn: 'Make class certificates',
     what: 'What’s inside',
@@ -57,7 +57,7 @@ const TG = {
   },
   es: {
     title: 'Guía para docentes', kicker: 'Safety Superheroes · Para docentes',
-    lead: 'Lecciones gratuitas de seguridad para estudiantes autistas y para todos los niños, en inglés y español.',
+    lead: 'Lecciones gratuitas de seguridad para estudiantes neurodivergentes y para todos los niños, en inglés y español.',
     print: 'Imprimir esta página', back: '← Todas las lecciones', plans: 'Planes de lección de una página', plans_lead: 'Elige una lección para imprimir su plan de una página.',
     certs: 'Certificados para la clase', certs_lead: 'Escribe los nombres de tus estudiantes e imprime un certificado para cada uno.', certs_btn: 'Hacer certificados para la clase',
     what: 'Qué incluye',

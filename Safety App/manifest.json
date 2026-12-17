@@ -1,7 +1,7 @@
 {
   "name": "Safety Superheroes",
   "short_name": "Safety Superheroes",
-  "description": "A calm place to practice staying safe — safety lessons for autistic learners.",
+  "description": "A calm place to practice staying safe — safety lessons for neurodivergent learners.",
   "start_url": "index.html",
   "scope": ".",
   "display": "standalone",
