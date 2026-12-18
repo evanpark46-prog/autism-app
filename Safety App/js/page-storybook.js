@@ -88,6 +88,11 @@ const BOOK_EXTRA = {
     { id: 'alex-rides-the-bus', band: 1, title: { en: 'Alex Rides the Bus', es: 'Alex va en el autobús' } },
     { id: 'eyes-up', band: 2, title: { en: 'Eyes Up, Phone Down', es: 'Ojos arriba, teléfono abajo' } },
   ],
+  'selfregulation-safety': [
+    { id: 'blow-out-the-candle', band: 0, title: { en: 'Blow Out the Candle', es: 'Apaga la vela' } },
+    { id: 'hard-homework', band: 1, title: { en: 'The Hard Homework', es: 'La tarea difícil' } },
+    { id: 'change-of-plans', band: 2, title: { en: 'Change of Plans', es: 'Cambio de planes' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
