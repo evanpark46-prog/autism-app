@@ -93,6 +93,11 @@ const BOOK_EXTRA = {
     { id: 'hard-homework', band: 1, title: { en: 'The Hard Homework', es: 'La tarea difícil' } },
     { id: 'change-of-plans', band: 2, title: { en: 'Change of Plans', es: 'Cambio de planes' } },
   ],
+  'safehelper-safety': [
+    { id: 'helper-in-the-vest', band: 0, title: { en: 'The Helper in the Vest', es: 'La ayudante del chaleco' } },
+    { id: 'help-for-grandma', band: 1, title: { en: 'Help for Grandma', es: 'Ayuda para la abuela' } },
+    { id: 'you-choose-the-helper', band: 2, title: { en: 'You Choose the Helper', es: 'Tú escoges al ayudante' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
