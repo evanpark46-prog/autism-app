@@ -98,6 +98,11 @@ const BOOK_EXTRA = {
     { id: 'help-for-grandma', band: 1, title: { en: 'Help for Grandma', es: 'Ayuda para la abuela' } },
     { id: 'you-choose-the-helper', band: 2, title: { en: 'You Choose the Helper', es: 'Tú escoges al ayudante' } },
   ],
+  'body-boundaries-safety': [
+    { id: 'hug-high-five-or-wave', band: 0, title: { en: 'Hug, High-Five, or Wave?', es: '¿Abrazo, chócala o saludo?' } },
+    { id: 'stop-means-stop', band: 1, title: { en: 'Stop Means Stop', es: 'Alto quiere decir alto' } },
+    { id: 'my-safety-hand', band: 2, title: { en: 'My Safety Hand', es: 'Mi mano de seguridad' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
