@@ -123,6 +123,11 @@ const BOOK_EXTRA = {
     { id: 'the-shake-drill', band: 1, title: { en: 'The Shake Drill', es: 'El simulacro de terremoto' } },
     { id: 'ready-before-the-shake', band: 2, title: { en: 'Ready Before the Shake', es: 'Un plan antes del terremoto' } },
   ],
+  'rainyweather-safety': [
+    { id: 'when-thunder-roars', band: 0, title: { en: 'When Thunder Roars', es: 'Cuando truena' } },
+    { id: 'the-rainy-walk', band: 1, title: { en: 'The Rainy Walk', es: 'Una caminata bajo la lluvia' } },
+    { id: 'flood-warning', band: 2, title: { en: 'Flood Warning', es: 'Aviso de inundación' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));

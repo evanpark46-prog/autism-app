@@ -36,6 +36,7 @@ server.listen(0, async () => {
       'bike-safety': [['eyes-ears-mouth', 0, /(Eyes, Ears, Mouth|Ojos, orejas, boca)/], ['abc-quick-check', 1, /(The ABC Quick Check|La revisión rápida de la bici)/], ['ride-right', 2, /(Ride Right|Anda por la derecha)/]],
       'firstaid-safety': [['the-first-aid-kit', 0, /(Where’s the First Aid Kit|Dónde está el botiquín)/], ['lean-forward-pinch', 1, /(Lean Forward, Pinch|Inclínate y aprieta)/], ['the-allergy-plan', 2, /(The Allergy Plan|El plan de alergia)/]],
       'earthquake-safety': [['be-a-turtle', 0, /(Be a Turtle|Sé una tortuga)/], ['the-shake-drill', 1, /(The Shake Drill|El simulacro de terremoto)/], ['ready-before-the-shake', 2, /(Ready Before the Shake|Un plan antes del terremoto)/]],
+      'rainyweather-safety': [['when-thunder-roars', 0, /(When Thunder Roars|Cuando truena)/], ['the-rainy-walk', 1, /(The Rainy Walk|Una caminata bajo la lluvia)/], ['flood-warning', 2, /(Flood Warning|Aviso de inundación)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
