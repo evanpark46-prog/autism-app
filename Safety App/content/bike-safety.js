@@ -126,12 +126,35 @@
                   "feedback": "Falls can happen on short rides too — the rule is every ride, every time."
                 },
                 {
-                  "text": "Say yes, every time, no matter how short the ride.",
+                  "text": "Yes, every time, no matter how short the ride.",
                   "correct": true,
                   "feedback": "Exactly right — the rule never changes based on distance."
                 }
               ],
               "replySpeaker": "Grown-up"
+            },
+            {
+              "type": "decision",
+              "illustration": "bike-safe",
+              "kicker": "One more check",
+              "text": "The next day, Alex puts on the helmet, but the strap under the chin is not buckled. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Ride with the strap open.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex starts to ride.",
+                    "The helmet wobbles and slides on Alex’s head.",
+                    "Alex has to stop and fix it."
+                  ],
+                  "feedback": "A helmet must be buckled so it stays on. Buckle the strap before you ride."
+                },
+                {
+                  "text": "Buckle the strap, then ride.",
+                  "correct": true,
+                  "feedback": "Yes — buckle the strap so the helmet stays in place."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -418,6 +441,39 @@
                 }
               ],
               "replySpeaker": "Driver"
+            },
+            {
+              "type": "decision",
+              "illustration": "bike-ride",
+              "kicker": "One more check",
+              "text": "Later on the same ride, Alex comes to another driveway. A car is there with its engine running, but it is not moving yet. What is the safest choice?",
+              "choices": [
+                {
+                  "text": "Ride past fast before the car starts moving.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex speeds up to get past.",
+                    "The car starts to back out at the same moment.",
+                    "The driver stops, and Alex has to brake hard."
+                  ],
+                  "feedback": "A car with its engine running can back out at any second. Slow down or stop until you know the driver sees you."
+                },
+                {
+                  "text": "Ring the bell and keep riding at the same speed.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex rings the bell and keeps going.",
+                    "The driver does not hear the bell from inside the car.",
+                    "The car starts to move, and Alex has to stop fast."
+                  ],
+                  "feedback": "A bell is not enough if the driver has not seen you. Slow down or stop until you know the driver sees you."
+                },
+                {
+                  "text": "Slow down or stop, and wait until the driver sees you or the car has gone.",
+                  "correct": true,
+                  "feedback": "Yes — a running car in a driveway may back out. Wait until you know the driver sees you."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1136,6 +1192,29 @@
               "replySpeaker": "Adulto"
             },
             {
+              "type": "decision",
+              "illustration": "bike-safe",
+              "kicker": "Una pregunta más",
+              "text": "Al día siguiente, Alex se pone el casco, pero la correa debajo de la barbilla no está abrochada. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Andar con la correa suelta.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex empieza a andar.",
+                    "El casco se mueve y se resbala en la cabeza de Alex.",
+                    "Alex tiene que detenerse para arreglarlo."
+                  ],
+                  "feedback": "El casco debe estar abrochado para que no se mueva. Abrocha la correa antes de andar."
+                },
+                {
+                  "text": "Abrochar la correa y luego andar.",
+                  "correct": true,
+                  "feedback": "Sí — abrocha la correa para que el casco se quede en su lugar."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "bike-safe",
               "kicker": "¡Empareja!",
@@ -1420,6 +1499,39 @@
                 }
               ],
               "replySpeaker": "Conductor"
+            },
+            {
+              "type": "decision",
+              "illustration": "bike-ride",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde en el mismo paseo, Alex llega a otra entrada de auto. Hay un carro con el motor encendido, pero todavía no se mueve. ¿Cuál es la opción más segura?",
+              "choices": [
+                {
+                  "text": "Pasar rápido antes de que el carro empiece a moverse.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex acelera para pasar.",
+                    "El carro empieza a salir en reversa en ese mismo momento.",
+                    "El conductor se detiene, y Alex tiene que frenar fuerte."
+                  ],
+                  "feedback": "Un carro con el motor encendido puede salir en reversa en cualquier momento. Baja la velocidad o detente hasta saber que el conductor te ve."
+                },
+                {
+                  "text": "Tocar el timbre y seguir andando a la misma velocidad.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex toca el timbre y sigue andando.",
+                    "El conductor no oye el timbre desde adentro del carro.",
+                    "El carro empieza a moverse, y Alex tiene que detenerse rápido."
+                  ],
+                  "feedback": "Un timbre no es suficiente si el conductor no te ha visto. Baja la velocidad o detente hasta saber que el conductor te ve."
+                },
+                {
+                  "text": "Bajar la velocidad o detenerse, y esperar a que el conductor te vea o a que el carro se vaya.",
+                  "correct": true,
+                  "feedback": "Sí — un carro encendido en una entrada puede salir en reversa. Espera hasta saber que el conductor te ve."
+                }
+              ]
             },
             {
               "type": "matching",

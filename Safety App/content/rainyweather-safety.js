@@ -144,6 +144,29 @@
               "replySpeaker": "Mom"
             },
             {
+              "type": "decision",
+              "illustration": "storm-safe",
+              "kicker": "One more check",
+              "text": "The rain stops, but Alex can still hear thunder. A friend asks, “Can we go back outside now?” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Go back outside to play.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex goes outside.",
+                    "Alex hears more thunder.",
+                    "Mom calls Alex to come back inside."
+                  ],
+                  "feedback": "If you can still hear thunder, stay inside. Wait for a grown-up to say it is safe."
+                },
+                {
+                  "text": "Stay inside until a grown-up says it is safe.",
+                  "correct": true,
+                  "feedback": "Yes — if you can still hear thunder, stay inside. A grown-up will tell you when it is safe."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "storm-safe",
               "kicker": "Match them up!",
@@ -437,6 +460,39 @@
                 }
               ],
               "replySpeaker": "Mom"
+            },
+            {
+              "type": "decision",
+              "illustration": "storm-outside",
+              "kicker": "One more check",
+              "text": "On another rainy walk, Alex comes to a spot where water is running across the sidewalk and covering it. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Walk through the water quickly, since it looks shallow.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex steps into the water.",
+                    "It is deeper and moving faster than it looked.",
+                    "Alex’s shoes fill with water, and Alex almost slips."
+                  ],
+                  "feedback": "Never walk through water that covers the path. It can be deeper or faster than it looks. Turn around and find another way."
+                },
+                {
+                  "text": "Turn around and take a different path, or call a grown-up for help.",
+                  "correct": true,
+                  "feedback": "Yes — turn around and find another way. Never walk through water that covers the path."
+                },
+                {
+                  "text": "Jump into the water to make a big splash.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex jumps in with a big splash.",
+                    "The water is deeper than it looked, and Alex slips.",
+                    "Alex gets home soaked, with a scraped knee."
+                  ],
+                  "feedback": "Water running across the path is not a puddle to play in. Turn around and find another way."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1088,6 +1144,29 @@
               "replySpeaker": "Mamá"
             },
             {
+              "type": "decision",
+              "illustration": "storm-safe",
+              "kicker": "Una pregunta más",
+              "text": "La lluvia para, pero Alex todavía escucha truenos. Un amigo pregunta: “¿Ya podemos salir otra vez?” ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Salir otra vez a jugar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sale.",
+                    "Alex escucha otro trueno.",
+                    "Mamá le dice a Alex que vuelva a entrar."
+                  ],
+                  "feedback": "Si todavía escuchas truenos, quédate adentro. Espera a que un adulto diga que es seguro."
+                },
+                {
+                  "text": "Quedarse adentro hasta que un adulto diga que es seguro.",
+                  "correct": true,
+                  "feedback": "Sí — si todavía escuchas truenos, quédate adentro. Un adulto te dirá cuándo es seguro."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "storm-safe",
               "kicker": "¡Empareja!",
@@ -1381,6 +1460,39 @@
                 }
               ],
               "replySpeaker": "Mamá"
+            },
+            {
+              "type": "decision",
+              "illustration": "storm-outside",
+              "kicker": "Una pregunta más",
+              "text": "En otra caminata con lluvia, Alex llega a un lugar donde el agua corre por encima de la acera y la cubre. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Cruzar el agua rápido, porque se ve poco profunda.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex pisa el agua.",
+                    "Está más profunda y corre más rápido de lo que parecía.",
+                    "Los zapatos de Alex se llenan de agua, y Alex casi se resbala."
+                  ],
+                  "feedback": "Nunca camines por agua que cubre el camino. Puede estar más profunda o correr más rápido de lo que parece. Da la vuelta y busca otro camino."
+                },
+                {
+                  "text": "Dar la vuelta y tomar otro camino, o llamar a un adulto para pedir ayuda.",
+                  "correct": true,
+                  "feedback": "Sí — da la vuelta y busca otro camino. Nunca camines por agua que cubre el camino."
+                },
+                {
+                  "text": "Saltar al agua para salpicar mucho.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex salta y salpica mucho.",
+                    "El agua está más profunda de lo que parecía, y Alex se resbala.",
+                    "Alex llega a casa con la ropa empapada y un raspón en la rodilla."
+                  ],
+                  "feedback": "El agua que corre por el camino no es un charco para jugar. Da la vuelta y busca otro camino."
+                }
+              ]
             },
             {
               "type": "matching",

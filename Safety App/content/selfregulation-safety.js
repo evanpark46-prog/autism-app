@@ -134,6 +134,29 @@
               "replySpeaker": "Teacher"
             },
             {
+              "type": "decision",
+              "illustration": "classroom-breathing",
+              "kicker": "One more check",
+              "text": "Later, the lunchroom gets very loud, and Alex’s hands start to feel tight again. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Yell at everyone to be quiet.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex yells, “Be quiet!”",
+                    "The lunchroom gets even louder.",
+                    "Alex’s hands still feel tight."
+                  ],
+                  "feedback": "Yelling does not help the feeling. Take slow breaths, or ask a grown-up for a break."
+                },
+                {
+                  "text": "Take slow breaths, in through the nose and out through the mouth.",
+                  "correct": true,
+                  "feedback": "Yes — slow breaths are a calming tool you can use almost anywhere, even at lunch."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "classroom-breathing",
               "kicker": "Match them up!",
@@ -386,6 +409,39 @@
                 }
               ],
               "replySpeaker": "Mom"
+            },
+            {
+              "type": "decision",
+              "illustration": "party-overwhelm",
+              "kicker": "One more check",
+              "text": "The next week, Alex is at a busy, noisy store with Mom. The tight, hot feeling starts, but the stress ball is at home. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Wait and hope the feeling goes away by itself.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex waits and says nothing.",
+                    "The noise keeps going, and the tight, hot feeling gets bigger.",
+                    "Now it is harder to calm down."
+                  ],
+                  "feedback": "Waiting lets the feeling grow. Use a different calm-down tool right away."
+                },
+                {
+                  "text": "Use a different tool, like slow breaths, and tell Mom, “I need a quiet minute.”",
+                  "correct": true,
+                  "feedback": "Yes — having more than one tool means you can still calm down when one tool is not there."
+                },
+                {
+                  "text": "Decide that nothing will help without the stress ball.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex thinks, “My stress ball is at home, so nothing will help.”",
+                    "Alex does not try any other tool.",
+                    "The feeling keeps growing."
+                  ],
+                  "feedback": "One tool is not the only tool. Slow breaths or asking for a quiet minute can help too."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1011,6 +1067,29 @@
               "replySpeaker": "Maestro"
             },
             {
+              "type": "decision",
+              "illustration": "classroom-breathing",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, el comedor se pone muy ruidoso, y Alex siente otra vez que sus manos se aprietan. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "Gritarles a todos que se callen.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex grita: “¡Silencio!”",
+                    "El comedor se pone todavía más ruidoso.",
+                    "Las manos de Alex siguen apretadas."
+                  ],
+                  "feedback": "Gritar no ayuda con el sentimiento. Respira despacio, o pídele un descanso a un adulto."
+                },
+                {
+                  "text": "Respirar despacio, inhalando por la nariz y exhalando por la boca.",
+                  "correct": true,
+                  "feedback": "Sí — respirar despacio es una herramienta calmante que puedes usar casi en cualquier lugar, incluso en el almuerzo."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "classroom-breathing",
               "kicker": "¡Empareja!",
@@ -1263,6 +1342,39 @@
                 }
               ],
               "replySpeaker": "Mamá"
+            },
+            {
+              "type": "decision",
+              "illustration": "party-overwhelm",
+              "kicker": "Una pregunta más",
+              "text": "La semana siguiente, Alex está con mamá en una tienda llena de gente y de ruido. Empieza la sensación de tensión y calor, pero la pelota antiestrés está en casa. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "Esperar y desear que el sentimiento se vaya solo.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex espera y no dice nada.",
+                    "El ruido sigue, y la sensación de tensión y calor crece.",
+                    "Ahora es más difícil calmarse."
+                  ],
+                  "feedback": "Esperar deja que el sentimiento crezca. Usa otra herramienta calmante de inmediato."
+                },
+                {
+                  "text": "Usar otra herramienta, como respirar despacio, y decirle a mamá: “Necesito un minuto tranquilo”.",
+                  "correct": true,
+                  "feedback": "Sí — tener más de una herramienta significa que puedes calmarte aunque una herramienta no esté."
+                },
+                {
+                  "text": "Pensar que nada va a ayudar sin la pelota antiestrés.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex piensa: “Mi pelota antiestrés está en casa, así que nada va a ayudar”.",
+                    "Alex no intenta ninguna otra herramienta.",
+                    "El sentimiento sigue creciendo."
+                  ],
+                  "feedback": "Una herramienta no es la única. Respirar despacio o pedir un minuto tranquilo también puede ayudar."
+                }
+              ]
             },
             {
               "type": "matching",

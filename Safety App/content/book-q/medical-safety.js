@@ -12,6 +12,14 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! Asking is a great way to feel less unsure.', es: '¡Bien pensado! Preguntar es una gran manera de tener menos dudas.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'What could Alex bring to feel better at the visit?', es: '¿Qué podía traer Alex para sentirse mejor en la visita?' },
+        choices: [
+          { ok: true, icon: '🧸', en: 'A favorite toy', es: 'Un juguete favorito' },
+          { icon: '🥁', en: 'A loud drum', es: 'Un tambor ruidoso' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Something comforting, like a favorite toy, can help a visit feel less scary.', es: '¡Sí! Algo que dé consuelo, como un juguete favorito, puede ayudar a que una visita dé menos miedo.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'Mom said what the doctor will check. What will the doctor check?', es: 'Mamá dijo lo que el médico va a revisar. ¿Qué va a revisar?' },
         choices: [
@@ -20,6 +28,14 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what Mom said.', es: '¡Buen intento! Mira lo que dijo Mamá.' },
         why: { en: 'Yes! Mom said the doctor will check Alex’s ears, heart, and height.', es: '¡Sí! Mamá dijo que el médico revisará los oídos, el corazón y la estatura de Alex.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Mom said the checkup “won’t hurt.” How could that help Alex?', es: 'Mamá dijo que el chequeo “no dolerá”. ¿Cómo podía ayudar eso a Alex?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'Alex could feel less scared', es: 'Alex podía sentir menos miedo' },
+          { icon: '🏠', en: 'Alex could skip the checkup', es: 'Alex podía no ir al chequeo' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Knowing what will happen, and that it won’t hurt, helps a visit feel less scary.', es: '¡Sí! Saber qué pasará, y que no dolerá, ayuda a que una visita dé menos miedo.' } },
       { kind: 'vocab', after: 3, look: 3,
         q: { en: 'The doctor used a “stethoscope.” What is it for?', es: 'El médico usó un “estetoscopio”. ¿Para qué sirve?' },
         choices: [
@@ -28,6 +44,14 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the doctor did with it.', es: '¡Buen intento! Mira lo que hizo el médico con él.' },
         why: { en: 'Yes! The doctor used the stethoscope to listen to Alex’s heart.', es: '¡Sí! El médico usó el estetoscopio para escuchar el corazón de Alex.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'Who stayed with Alex the whole time?', es: '¿Quién se quedó con Alex todo el tiempo?' },
+        choices: [
+          { ok: true, icon: '👩', en: 'Mom', es: 'Mamá' },
+          { icon: '🧑‍🍳', en: 'A cook', es: 'Un cocinero' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Mom was right there the whole time.', es: '¡Sí! Mamá estuvo ahí todo el tiempo.' } },
       { kind: 'cause', after: 5, look: 4,
         q: { en: 'Why might Alex ask for a short break?', es: '¿Por qué Alex podría pedir un descanso corto?' },
         choices: [
@@ -67,6 +91,15 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about the bright light and the buzzing sound.', es: '¡Buen intento! Piensa en la luz brillante y el sonido que zumbaba.' },
         why: { en: 'Yes! The light and new sounds felt like too much for Alex.', es: '¡Sí! La luz y los sonidos nuevos eran demasiado para Alex.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The sounds and light feel like too much. What do you think Alex will do?', es: 'Los sonidos y la luz son demasiado. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Tell the dentist what feels like too much', es: 'Decirle al dentista lo que es demasiado' },
+          { icon: '🚪', en: 'Leave the dentist’s office', es: 'Irse del consultorio del dentista' },
+          { icon: '🤐', en: 'Say nothing and hope it ends', es: 'No decir nada y esperar que termine' },
+        ],
+        clueWhy: { en: 'Good thinking! Telling the dentist can really help.', es: '¡Bien pensado! Decirle al dentista puede ayudar mucho.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'What did Alex ask the dentist to do?', es: '¿Qué le pidió Alex al dentista?' },
         choices: [
@@ -94,6 +127,24 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
           ],
           hint: { en: 'Look at what the dentist said about the tools.', es: 'Mira lo que dijo el dentista sobre las herramientas.' },
           why: { en: 'Right! The dentist told Alex about each tool first.', es: '¡Correcto! El dentista le explicó cada herramienta a Alex primero.' } } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'The dentist explained the tools. What did one tool do?', es: 'El dentista explicó las herramientas. ¿Qué hacía una de ellas?' },
+        choices: [
+          { ok: true, icon: '🦷', en: 'It counted Alex’s teeth', es: 'Contaba los dientes de Alex' },
+          { icon: '🎨', en: 'It painted Alex’s teeth blue', es: 'Pintaba de azul los dientes de Alex' },
+          { icon: '🎵', en: 'It played music', es: 'Tocaba música' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The dentist said, “This one counts your teeth.” Another one sprays a little water.', es: '¡Sí! El dentista dijo: “Esta cuenta tus dientes.” Otra rocía un poco de agua.' } },
+      { kind: 'vocab', after: 4, look: 4,
+        q: { en: 'Alex can ask the dentist to “pause.” What does pause mean?', es: 'Alex puede pedirle al dentista que haga una “pausa”. ¿Qué quiere decir pausa?' },
+        choices: [
+          { ok: true, icon: '✋', en: 'Stop for a short time', es: 'Parar por un ratito' },
+          { icon: '⏩', en: 'Go faster', es: 'Ir más rápido' },
+          { icon: '🔄', en: 'Start all over again', es: 'Empezar todo otra vez' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}. You can raise your hand or say “wait.”', es: '¡Buen intento! Mira la página {page:4}. Puedes levantar la mano o decir “espera”.' },
+        why: { en: 'Yes! A pause is a short stop. Alex can raise a hand or say “wait” almost any time.', es: '¡Sí! Una pausa es parar un ratito. Alex puede levantar la mano o decir “espera” casi en cualquier momento.' } },
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How did Alex feel when the dentist said to raise a hand to pause?', es: '¿Cómo se sintió Alex cuando el dentista dijo que levantara la mano para pausar?' },
         choices: [
@@ -127,6 +178,15 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
 
   // ---------- Level 2 (grade 4+): the rash check ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where was the rash the doctor needed to check?', es: '¿Dónde estaba el sarpullido que el médico necesitaba revisar?' },
+        choices: [
+          { ok: true, icon: '👕', en: 'On Alex’s back, under the shirt', es: 'En la espalda de Alex, debajo de la camisa' },
+          { icon: '✋', en: 'On Alex’s hand', es: 'En la mano de Alex' },
+          { icon: '👃', en: 'On Alex’s nose', es: 'En la nariz de Alex' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! The rash was on Alex’s back, under the shirt. That is why Alex felt unsure.', es: '¡Sí! El sarpullido estaba en la espalda de Alex, debajo de la camisa. Por eso Alex tenía dudas.' } },
       { kind: 'predict', after: 0, reveal: 1,
         q: { en: 'The doctor needs to check under Alex’s shirt, and Alex feels unsure. What do you predict Alex will do?', es: 'El médico necesita revisar debajo de la camisa de Alex, y Alex tiene dudas. ¿Qué predices que hará Alex?' },
         choices: [
@@ -145,6 +205,15 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at the doctor’s answer.', es: '¡Buen intento! Mira la respuesta del médico.' },
         why: { en: 'Yes! The doctor gave a real health reason: “to help it get better.”', es: '¡Sí! El médico dio una razón de salud real: “para ayudar a que mejore”.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What did the doctor do before checking the rash?', es: '¿Qué hizo el médico antes de revisar el sarpullido?' },
+        choices: [
+          { ok: true, icon: '💬', en: 'Explained everything', es: 'Explicó todo' },
+          { icon: '🚪', en: 'Asked Mom to wait outside', es: 'Le pidió a Mamá que esperara afuera' },
+          { icon: '💉', en: 'Gave Alex a shot', es: 'Le puso una vacuna a Alex' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The doctor explained everything first, and Mom stayed in the room.', es: '¡Sí! El médico explicó todo primero, y Mamá se quedó en la sala.' } },
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How did the rash check feel to Alex?', es: 'Para Alex, ¿cómo fue la revisión del sarpullido?' },
         choices: [
@@ -172,6 +241,15 @@ BOOK_QUESTIONS['medical-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what usually happens at a checkup.', es: '¡Buen intento! Piensa en lo que pasa siempre en un chequeo.' },
         why: { en: 'Yes! A routine shot is a usual part of checkups. Even then, Alex could still speak up.', es: '¡Sí! Una vacuna de rutina es parte normal de los chequeos. Aun así, Alex podía hablar.' } },
+      { kind: 'recall', after: 6, look: 6,
+        q: { en: 'The shot pinched, and the nurse had not explained it. What did Alex do?', es: 'La vacuna dio un pinchazo, y la enfermera no la había explicado. ¿Qué hizo Alex?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Said “ouch, that hurt” and asked what it was for', es: 'Dijo “ay, eso dolió” y preguntó para qué era' },
+          { icon: '🤐', en: 'Stayed quiet', es: 'Se quedó en silencio' },
+          { icon: '🏃', en: 'Ran out of the room', es: 'Salió corriendo de la sala' },
+        ],
+        hint: { en: 'Good try! Look at page {page:6}.', es: '¡Buen intento! Mira la página {page:6}.' },
+        why: { en: 'Yes! It is always okay to speak up, even during a checkup.', es: '¡Sí! Siempre está bien hablar, incluso durante un chequeo.' } },
     ],
     recap: [
       { kind: 'sequence', look: 2,

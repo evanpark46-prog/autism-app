@@ -136,12 +136,35 @@
                   "feedback": "That’s not true — it’s always your choice, even with family."
                 },
                 {
-                  "text": "Say yes, it’s always your choice, even with family.",
+                  "text": "Yes, it’s always your choice, even with family.",
                   "correct": true,
                   "feedback": "Exactly right — your body belongs to you, always."
                 }
               ],
               "replySpeaker": "Aunt"
+            },
+            {
+              "type": "decision",
+              "illustration": "boundaries-safe",
+              "kicker": "One more check",
+              "text": "At the end of the party, a grown-up says, “Give your uncle a kiss goodbye.” Alex does not want to. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Kiss the uncle anyway.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex kisses the uncle.",
+                    "Alex does not feel happy inside.",
+                    "Alex did not get to choose."
+                  ],
+                  "feedback": "Your body belongs to you. You can say no to a kiss and wave goodbye instead."
+                },
+                {
+                  "text": "Say, “No, thank you. I can wave goodbye!”",
+                  "correct": true,
+                  "feedback": "Yes — you can say no and wave instead. Your body belongs to you."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -439,6 +462,39 @@
               "replySpeaker": "Teacher"
             },
             {
+              "type": "decision",
+              "illustration": "boundaries-uncomfortable",
+              "kicker": "One more check",
+              "text": "A few days later, the same classmate grabs Alex’s arm at recess to pull Alex into a game. Alex does not like it. Then the classmate says, “Don’t tell the teacher, okay?” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Keep it a secret so the classmate does not get in trouble.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex says nothing.",
+                    "The classmate keeps grabbing Alex’s arm at recess.",
+                    "Alex feels worried every day."
+                  ],
+                  "feedback": "Never keep a secret about touching you don’t like. Say stop, and tell a trusted adult."
+                },
+                {
+                  "text": "Say “Stop, I don’t like that,” and tell the teacher anyway.",
+                  "correct": true,
+                  "feedback": "Yes — no secrets about touching. Saying stop and telling a trusted adult is always okay."
+                },
+                {
+                  "text": "Grab the classmate’s arm back.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex grabs the classmate’s arm.",
+                    "Now both kids are pulling and upset.",
+                    "The problem is not fixed."
+                  ],
+                  "feedback": "Touching back makes things more confusing. Say stop clearly, and tell a trusted adult."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "boundaries-safe",
               "kicker": "Match them up!",
@@ -636,7 +692,7 @@
                   "feedback": "Being asked to keep something secret from your parents, especially about how someone is acting toward you, is exactly the kind of thing to tell a trusted adult about instead."
                 },
                 {
-                  "text": "Alex needs to leave, and tell a trusted adult what happened, including the request to keep it secret.",
+                  "text": "Leave, and tell a trusted adult what happened, including the request to keep it secret.",
                   "correct": true,
                   "feedback": "Yes — leaving the situation and telling a trusted adult, especially about being asked to keep a secret, is exactly the right response."
                 },
@@ -728,7 +784,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, every single secret is dangerous, even surprise parties.",
+                  "text": "Yes, every single secret is dangerous, even surprise parties.",
                   "correct": false,
                   "outcome": [
                     "Alex decides every secret must be dangerous, even surprise parties.",
@@ -738,7 +794,7 @@
                   "feedback": "That’s not true — surprise parties are a fun, safe kind of secret."
                 },
                 {
-                  "text": "Say no, but secrets about your body or safety that hide things from parents are a warning sign.",
+                  "text": "No, but secrets about your body or safety that hide things from parents are a warning sign.",
                   "correct": true,
                   "feedback": "Exactly right — that specific kind of secret is what matters here."
                 }
@@ -1137,6 +1193,29 @@
               "replySpeaker": "Tía"
             },
             {
+              "type": "decision",
+              "illustration": "boundaries-safe",
+              "kicker": "Una pregunta más",
+              "text": "Al final de la fiesta, un adulto dice: “Dale un beso de despedida a tu tío.” Alex no quiere. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "Darle el beso al tío de todos modos.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le da el beso al tío.",
+                    "Alex no se siente feliz por dentro.",
+                    "Alex no pudo decidir."
+                  ],
+                  "feedback": "Tu cuerpo es tuyo. Puedes decir que no a un beso y despedirte con la mano."
+                },
+                {
+                  "text": "Decir: “No, gracias. ¡Puedo decir adiós con la mano!”",
+                  "correct": true,
+                  "feedback": "Sí — puedes decir que no y despedirte con la mano. Tu cuerpo es tuyo."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "boundaries-safe",
               "kicker": "¡Empareja!",
@@ -1432,6 +1511,39 @@
               "replySpeaker": "Maestra"
             },
             {
+              "type": "decision",
+              "illustration": "boundaries-uncomfortable",
+              "kicker": "Una pregunta más",
+              "text": "Unos días después, el mismo compañero agarra a Alex del brazo en el recreo para que Alex se una a un juego. A Alex no le gusta. Luego el compañero dice: “No le digas a la maestra, ¿sí?” ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Guardar el secreto para que el compañero no tenga problemas.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex no dice nada.",
+                    "El compañero sigue agarrando a Alex del brazo en el recreo.",
+                    "Alex siente preocupación todos los días."
+                  ],
+                  "feedback": "Nunca guardes un secreto sobre un toque que no te gusta. Di basta y cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "Decir “Basta, no me gusta eso” y contarle a la maestra de todos modos.",
+                  "correct": true,
+                  "feedback": "Sí — no hay secretos sobre los toques. Decir basta y contarle a un adulto de confianza siempre está bien."
+                },
+                {
+                  "text": "Agarrar al compañero del brazo también.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex agarra al compañero del brazo.",
+                    "Ahora los dos están jalando y molestos.",
+                    "El problema no se resuelve."
+                  ],
+                  "feedback": "Tocar de vuelta hace todo más confuso. Di basta con claridad y cuéntale a un adulto de confianza."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "boundaries-safe",
               "kicker": "¡Empareja!",
@@ -1629,7 +1741,7 @@
                   "feedback": "Que te pidan ocultarles algo a tus papás, especialmente sobre cómo alguien te está tratando, es justo el tipo de cosa que debes contarle a un adulto de confianza."
                 },
                 {
-                  "text": "Alex necesita irse, y contarle a un adulto de confianza lo que pasó, incluyendo la petición de guardar el secreto.",
+                  "text": "Irse, y contarle a un adulto de confianza lo que pasó, incluyendo la petición de guardar el secreto.",
                   "correct": true,
                   "feedback": "Sí — salir de la situación y contarle a un adulto de confianza, especialmente sobre que te pidieron guardar un secreto, es exactamente la respuesta correcta."
                 },
@@ -1731,7 +1843,7 @@
                   "feedback": "Eso no es cierto — las fiestas sorpresa son un tipo de secreto divertido y seguro."
                 },
                 {
-                  "text": "Decir que no, pero que los secretos sobre tu cuerpo o tu seguridad que te piden ocultarles a tus papás son una señal de advertencia.",
+                  "text": "No, pero los secretos sobre tu cuerpo o tu seguridad que te piden ocultarles a tus papás son una señal de advertencia.",
                   "correct": true,
                   "feedback": "¡Así es! Ese tipo específico de secreto es lo que importa aquí."
                 }

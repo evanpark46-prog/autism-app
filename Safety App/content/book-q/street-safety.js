@@ -4,6 +4,14 @@
 BOOK_QUESTIONS['street-safety'] = { levels: [
   // ---------- Level 0 (Pre-K–K): the walk to the library ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where were Alex and the grown-up going?', es: '¿Adónde iban Alex y su adulto?' },
+        choices: [
+          { ok: true, icon: '📚', en: 'To the library', es: 'A la biblioteca' },
+          { icon: '🦁', en: 'To the zoo', es: 'Al zoológico' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! They had to cross a busy street to get to the library.', es: '¡Sí! Tenían que cruzar una calle transitada para llegar a la biblioteca.' } },
       { kind: 'predict', after: 0, reveal: 1,
         q: { en: 'Alex has to cross a busy street. What do you think Alex will do first?', es: 'Alex tiene que cruzar una calle transitada. ¿Qué crees que hará Alex primero?' },
         choices: [
@@ -12,6 +20,14 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! Busy streets have lots of cars, so Alex needs a safe place to cross.', es: '¡Bien pensado! En las calles transitadas hay muchos carros, así que Alex necesita un lugar seguro para cruzar.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'cause', after: 1, look: 1,
+        q: { en: 'Why is it safer to cross at a crosswalk?', es: '¿Por qué es más seguro cruzar en el cruce peatonal?' },
+        choices: [
+          { ok: true, icon: '🚸', en: 'Drivers expect people to cross there', es: 'Los conductores esperan que la gente cruce ahí' },
+          { icon: '🎨', en: 'It has pretty colors', es: 'Tiene colores bonitos' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Drivers look for people at crosswalks.', es: '¡Sí! Los conductores buscan a la gente en los cruces peatonales.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'Who did Alex talk to?', es: '¿Con quién habló Alex?' },
         choices: [
@@ -36,6 +52,14 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about why Alex looked at the driver.', es: '¡Buen intento! Piensa en para qué miró Alex al conductor.' },
         why: { en: 'Yes! When you and the driver look at each other, you know the driver sees you.', es: '¡Sí! Cuando tú y el conductor se miran, sabes que el conductor te ve.' } },
+      { kind: 'recall', after: 5, look: 5,
+        q: { en: 'What should you do if you are not sure a driver has seen you?', es: '¿Qué debes hacer si no sabes con certeza si un conductor te vio?' },
+        choices: [
+          { ok: true, icon: '✋', en: 'Wait until the driver has stopped', es: 'Esperar hasta que el conductor se detenga' },
+          { icon: '🚶', en: 'Keep walking and hope', es: 'Seguir caminando y esperar que te vea' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! Waiting until you are sure is always the safe choice.', es: '¡Sí! Esperar hasta tenerlo claro siempre es la opción segura.' } },
     ],
     recap: [
       { kind: 'feeling', look: 5,
@@ -67,6 +91,15 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what was parked by the road.', es: '¡Buen intento! Mira lo que estaba estacionado junto a la calle.' },
         why: { en: 'Yes! A big truck was parked there, so Alex could not see the road ahead.', es: '¡Sí! Un camión grande estaba estacionado ahí, así que Alex no podía ver la calle.' } },
+      { kind: 'recall', after: 1, look: 0,
+        q: { en: 'Where were Alex and the grown-up walking to?', es: '¿Adónde caminaban Alex y su adulto?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'To a friend’s house', es: 'A la casa de un amigo' },
+          { icon: '🏫', en: 'To school', es: 'A la escuela' },
+          { icon: '🏖️', en: 'To the beach', es: 'A la playa' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! They were walking to a friend’s house.', es: '¡Sí! Caminaban hacia la casa de un amigo.' } },
       { kind: 'cause', after: 2, look: 2,
         q: { en: 'Why did Alex keep walking past the truck?', es: '¿Por qué Alex siguió caminando más allá del camión?' },
         choices: [
@@ -85,6 +118,15 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
           ],
           hint: { en: 'Look at what Alex said to the grown-up.', es: 'Mira lo que Alex le dijo al adulto.' },
           why: { en: 'Right! Alex’s own words tell us why.', es: '¡Correcto! Las mismas palabras de Alex nos dicen por qué.' } } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'Where did Alex and the grown-up find a clear view both ways?', es: '¿Dónde encontraron Alex y su adulto buena vista en ambas direcciones?' },
+        choices: [
+          { ok: true, icon: '📍', en: 'At a corner farther down', es: 'En una esquina más adelante' },
+          { icon: '🚚', en: 'Right next to the truck', es: 'Justo al lado del camión' },
+          { icon: '🚗', en: 'Between two parked cars', es: 'Entre dos carros estacionados' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! They walked farther down to a corner where they could see both ways.', es: '¡Sí! Caminaron más adelante hasta una esquina donde podían ver en ambas direcciones.' } },
       { kind: 'predict', after: 4, reveal: 5,
         q: { en: 'Alex hears a siren getting louder. What do you think is coming?', es: 'Alex escucha una sirena que se hace más fuerte. ¿Qué crees que viene?' },
         choices: [
@@ -103,6 +145,15 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about where Alex was safe from the ambulance.', es: '¡Buen intento! Piensa en dónde estaba Alex a salvo de la ambulancia.' },
         why: { en: 'Yes! At the curb, Alex was off the road before the ambulance passed.', es: '¡Sí! En la acera, Alex ya estaba fuera de la calle antes de que pasara la ambulancia.' } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'Why is it smart to get off the street first when you hear a siren?', es: '¿Por qué es inteligente salir de la calle primero cuando escuchas una sirena?' },
+        choices: [
+          { ok: true, icon: '🚑', en: 'Emergency vehicles need room to move fast', es: 'Los vehículos de emergencia necesitan espacio para moverse rápido' },
+          { icon: '👂', en: 'Sirens are too loud to walk with', es: 'Las sirenas son demasiado fuertes para caminar' },
+          { icon: '🏠', en: 'A siren means it is time to go home', es: 'Una sirena quiere decir que es hora de ir a casa' },
+        ],
+        hint: { en: 'Good try! Look at what the grown-up asked on page {page:5}.', es: '¡Buen intento! Mira lo que preguntó el adulto en la página {page:5}.' },
+        why: { en: 'Yes! Emergency vehicles can move fast and in ways you don’t expect, so get clear first.', es: '¡Sí! Los vehículos de emergencia pueden moverse rápido y de formas inesperadas, así que primero sal del camino.' } },
     ],
     recap: [
       { kind: 'sequence', look: 3,
@@ -145,6 +196,15 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about where the driver was looking.', es: '¡Buen intento! Piensa en adónde miraba el conductor.' },
         why: { en: 'Yes! The driver was focused on the phone instead of the road.', es: '¡Sí! El conductor estaba concentrado en el teléfono en vez de en la calle.' } },
+      { kind: 'predict', after: 1, reveal: 2,
+        q: { en: 'Alex waits and tries to catch the driver’s eye. What do you predict will happen?', es: 'Alex espera e intenta hacer contacto visual con el conductor. ¿Qué predices que pasará?' },
+        choices: [
+          { clue: true, icon: '👋', en: 'The driver notices Alex and lets Alex cross', es: 'El conductor nota a Alex y le deja cruzar' },
+          { icon: '🏠', en: 'Alex gives up and goes home', es: 'Alex se rinde y se va a casa' },
+          { icon: '📱', en: 'The driver never looks up', es: 'El conductor nunca levanta la vista' },
+        ],
+        clueWhy: { en: 'Good thinking! Waving and waiting help a driver notice you.', es: '¡Bien pensado! Saludar y esperar ayudan a que un conductor te note.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
       { kind: 'feeling', after: 2, look: 2,
         q: { en: 'How did the driver feel after noticing Alex?', es: '¿Cómo se sintió el conductor cuando notó a Alex?' },
         choices: [
@@ -163,6 +223,24 @@ BOOK_QUESTIONS['street-safety'] = { levels: [
           ],
           hint: { en: 'Look at what the driver said.', es: 'Mira lo que dijo el conductor.' },
           why: { en: 'Right! The driver’s words show how the driver felt.', es: '¡Correcto! Las palabras del conductor muestran cómo se sentía.' } } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What did Alex do while crossing?', es: '¿Qué hizo Alex mientras cruzaba?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'Kept watching the car', es: 'Siguió observando el carro' },
+          { icon: '📱', en: 'Looked at a phone', es: 'Miró un teléfono' },
+          { icon: '🏃', en: 'Ran with eyes on the ground', es: 'Corrió mirando al suelo' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Even after the driver waved, Alex kept watching the car.', es: '¡Sí! Aun después de que el conductor saludó, Alex siguió observando el carro.' } },
+      { kind: 'recall', after: 4, look: 4,
+        q: { en: 'Who was Alex walking with later?', es: '¿Con quién caminaba Alex después?' },
+        choices: [
+          { ok: true, icon: '🧒', en: 'A younger sibling', es: 'Con un hermano menor' },
+          { icon: '🦺', en: 'A crossing guard', es: 'Con un guardia de cruce' },
+          { icon: '🧑‍🏫', en: 'A teacher', es: 'Con un maestro' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}.', es: '¡Buen intento! Mira la página {page:4}.' },
+        why: { en: 'Yes! Alex was walking with a younger sibling who wanted to run ahead.', es: '¡Sí! Alex caminaba con un hermano menor que quería correr adelante.' } },
       { kind: 'infer', after: 5, look: 5,
         q: { en: 'Alex said, “Let’s hold hands and cross together instead.” What does this show about Alex?', es: 'Alex dijo: “Mejor tomémonos de la mano y crucemos juntos.” ¿Qué muestra esto de Alex?' },
         choices: [

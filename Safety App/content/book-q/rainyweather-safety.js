@@ -12,6 +12,22 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! Thunder is a big clue to go inside.', es: '¡Bien pensado! El trueno es una gran pista para entrar.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did Alex hear while playing outside?', es: '¿Qué escuchó Alex mientras jugaba afuera?' },
+        choices: [
+          { ok: true, icon: '⛈️', en: 'Thunder', es: 'Un trueno' },
+          { icon: '🐦', en: 'A bird singing', es: 'Un pájaro cantando' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! Alex heard thunder rumble far away.', es: '¡Sí! Alex escuchó un trueno retumbar a la distancia.' } },
+      { kind: 'infer', after: 1, look: 1,
+        q: { en: 'Is it safe to stand under a tall tree in a storm?', es: '¿Es seguro quedarse debajo de un árbol alto en una tormenta?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'No, go inside instead', es: 'No, mejor hay que entrar' },
+          { icon: '🌳', en: 'Yes, the tree keeps you dry', es: 'Sí, el árbol te protege de la lluvia' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Tall trees are not safe in a storm. Going inside is best.', es: '¡Sí! Los árboles altos no son seguros en una tormenta. Lo mejor es entrar.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'What did Alex’s friend want to do?', es: '¿Qué quería hacer el amigo de Alex?' },
         choices: [
@@ -36,6 +52,14 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what thunder tells us.', es: '¡Buen intento! Piensa en lo que nos dice el trueno.' },
         why: { en: 'Yes! If you can hear thunder, lightning is close enough to be dangerous.', es: '¡Sí! Si puedes escuchar un trueno, el rayo está tan cerca que es peligroso.' } },
+      { kind: 'recall', after: 5, look: 5,
+        q: { en: 'What if Alex sees lightning but does not hear thunder yet?', es: '¿Y si Alex ve un rayo pero todavía no escucha un trueno?' },
+        choices: [
+          { ok: true, icon: '🏠', en: 'Go inside anyway', es: 'Entrar de todos modos' },
+          { icon: '⚽', en: 'Keep playing outside', es: 'Seguir jugando afuera' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! If you can see lightning, it is close enough to go inside.', es: '¡Sí! Si puedes ver un rayo, está lo bastante cerca para entrar.' } },
     ],
     recap: [
       { kind: 'sequence', look: 3,
@@ -58,6 +82,15 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
 
   // ---------- Level 1 (grades 1–3): walking home in the rain ----------
   { questions: [
+      { kind: 'predict', after: 0, reveal: 2,
+        q: { en: 'The sidewalk is wet and slippery. What do you think Alex will do?', es: 'La acera está mojada y resbalosa. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🚶', en: 'Walk carefully', es: 'Caminar con cuidado' },
+          { icon: '🏃', en: 'Run home fast', es: 'Correr rápido a casa' },
+          { icon: '🌱', en: 'Cut across a grassy area', es: 'Cortar camino por un área con pasto' },
+        ],
+        clueWhy: { en: 'Good thinking! Slippery ground is a clue to slow down.', es: '¡Bien pensado! El suelo resbaloso es una pista para ir más despacio.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
       { kind: 'vocab', after: 0, look: 0,
         q: { en: 'The sidewalk got “slippery.” What does slippery mean?', es: 'La acera se volvió “resbalosa”. ¿Qué quiere decir resbalosa?' },
         choices: [
@@ -67,6 +100,24 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what rain and puddles do to a sidewalk.', es: '¡Buen intento! Piensa en lo que la lluvia y los charcos le hacen a la acera.' },
         why: { en: 'Yes! Wet ground is slippery, so feet can slide out from under you.', es: '¡Sí! El suelo mojado es resbaloso, así que los pies se pueden resbalar.' } },
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'The ground was slippery. What else made the walk hard?', es: 'El suelo estaba resbaloso. ¿Qué más hacía difícil la caminata?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'It was hard to see', es: 'Era difícil ver' },
+          { icon: '☀️', en: 'It was very hot', es: 'Hacía mucho calor' },
+          { icon: '❄️', en: 'It was snowing', es: 'Estaba nevando' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! The rain made it hard to see, and that is true for drivers too.', es: '¡Sí! La lluvia hacía difícil ver, y eso también les pasa a los conductores.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex’s friend want to do?', es: '¿Qué quería hacer el amigo de Alex?' },
+        choices: [
+          { ok: true, icon: '🏃', en: 'Race home', es: 'Correr a casa' },
+          { icon: '🌳', en: 'Wait under a tree', es: 'Esperar debajo de un árbol' },
+          { icon: '💦', en: 'Jump in the puddles', es: 'Saltar en los charcos' },
+        ],
+        hint: { en: 'Good try! Look at what the friend said.', es: '¡Buen intento! Mira lo que dijo el amigo.' },
+        why: { en: 'Yes! The friend said, “Race you home before we get soaked!”', es: '¡Sí! El amigo dijo: “¡Corramos a casa antes de mojarnos más!”' } },
       { kind: 'cause', after: 2, look: 2,
         q: { en: 'Why did Alex want to walk instead of race home?', es: '¿Por qué Alex quería caminar en vez de correr a casa?' },
         choices: [
@@ -136,6 +187,24 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what Alex heard and what Alex saw.', es: '¡Buen intento! Mira lo que Alex escuchó y lo que Alex vio.' },
         why: { en: 'Yes! The TV alert and the water by the door were both warning signs.', es: '¡Sí! La alerta en la televisión y el agua junto a la puerta eran señales de aviso.' } },
+      { kind: 'predict', after: 0, reveal: 2,
+        q: { en: 'Water is pooling near the door. What do you predict Alex will do?', es: 'Se está acumulando agua cerca de la puerta. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Tell a grown-up right away', es: 'Avisarle a un adulto de inmediato' },
+          { icon: '📏', en: 'Go outside to check the water', es: 'Salir a revisar el agua' },
+          { icon: '📺', en: 'Ignore it and keep watching TV', es: 'No hacerle caso y seguir viendo la televisión' },
+        ],
+        clueWhy: { en: 'Good thinking! A flood warning plus water outside is a reason to tell a grown-up.', es: '¡Bien pensado! Una alerta de inundación y agua afuera son razón para avisarle a un adulto.' },
+        guessWhy: { en: 'That’s a guess! Keep reading to check.', es: '¡Es una idea! Sigue leyendo para comprobarlo.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex’s sibling want to do?', es: '¿Qué quería hacer el hermano de Alex?' },
+        choices: [
+          { ok: true, icon: '📏', en: 'Go outside to see how deep the water was', es: 'Salir a ver qué tan profunda estaba el agua' },
+          { icon: '🎬', en: 'Watch a movie', es: 'Ver una película' },
+          { icon: '🏰', en: 'Build a blanket fort', es: 'Hacer un fuerte con cobijas' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! The sibling wanted to check the water, but Alex said to tell Mom and Dad instead.', es: '¡Sí! El hermano quería revisar el agua, pero Alex dijo que mejor les avisaran a mamá y papá.' } },
       { kind: 'cause', after: 3, look: 3,
         q: { en: 'Why did the family move important things away from low areas?', es: '¿Por qué la familia movió las cosas importantes lejos de las áreas bajas?' },
         choices: [
@@ -172,6 +241,15 @@ BOOK_QUESTIONS['rainyweather-safety'] = { levels: [
           ],
           hint: { en: 'Look at what Dad said.', es: 'Mira lo que dijo papá.' },
           why: { en: 'Right! “Good thing you told us” shows Dad was glad.', es: '¡Correcto! “Qué bueno que nos avisaste” muestra que papá estaba contento.' } } },
+      { kind: 'cause', after: 5, look: 4,
+        q: { en: 'Why can’t you guess how deep floodwater is just by looking?', es: '¿Por qué no puedes adivinar qué tan profunda está el agua de una inundación con solo mirarla?' },
+        choices: [
+          { ok: true, icon: '🌊', en: 'It can be deeper or move faster than it looks', es: 'Puede estar más profunda o correr más rápido de lo que parece' },
+          { icon: '🌙', en: 'It is only dangerous at night', es: 'Solo es peligrosa de noche' },
+          { icon: '😌', en: 'Floodwater is always still and calm', es: 'El agua de inundación siempre está quieta y tranquila' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}.', es: '¡Buen intento! Mira la página {page:4}.' },
+        why: { en: 'Yes! Floodwater can hide drop-offs and fast currents, so stay away from it.', es: '¡Sí! El agua de inundación puede ocultar hoyos y corrientes rápidas, así que mantente lejos.' } },
     ],
     recap: [
       { kind: 'infer', look: 6,

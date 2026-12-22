@@ -12,6 +12,14 @@ BOOK_QUESTIONS['privacy-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! The door was closed, and Alex was changing clothes.', es: '¡Bien pensado! La puerta estaba cerrada, y Alex se estaba cambiando de ropa.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was Alex doing in the bedroom?', es: '¿Qué estaba haciendo Alex en su habitación?' },
+        choices: [
+          { ok: true, icon: '👕', en: 'Changing clothes', es: 'Cambiándose de ropa' },
+          { icon: '📖', en: 'Reading a book', es: 'Leyendo un libro' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! Alex was changing clothes with the door closed.', es: '¡Sí! Alex se estaba cambiando de ropa con la puerta cerrada.' } },
       { kind: 'vocab', after: 1, look: 1,
         q: { en: 'Alex asked for privacy. What is privacy?', es: 'Alex pidió privacidad. ¿Qué es la privacidad?' },
         choices: [
@@ -36,6 +44,22 @@ BOOK_QUESTIONS['privacy-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the cousin did outside the door.', es: '¡Buen intento! Mira lo que hizo el primo afuera de la puerta.' },
         why: { en: 'Yes! The cousin knocked and waited outside until Alex was ready.', es: '¡Sí! El primo tocó la puerta y esperó afuera hasta que Alex terminó.' } },
+      { kind: 'recall', after: 4, look: 4,
+        q: { en: 'Is it okay to ask for privacy in the bathroom?', es: '¿Está bien pedir privacidad en el baño?' },
+        choices: [
+          { ok: true, icon: '✅', en: 'Yes, it is normal', es: 'Sí, es normal' },
+          { icon: '🚫', en: 'No, never', es: 'No, nunca' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}.', es: '¡Buen intento! Mira la página {page:4}.' },
+        why: { en: 'Yes! Asking for privacy in the bathroom or while changing clothes is normal and healthy.', es: '¡Sí! Pedir privacidad en el baño o al cambiarse de ropa es normal y saludable.' } },
+      { kind: 'feeling', after: 5, look: 5,
+        q: { en: 'Alex asked, “Is it weird?” The parent said, “Not at all.” How do you think Alex felt then?', es: 'Alex preguntó: “¿Es raro?”. Su mamá o papá dijo: “Para nada”. ¿Cómo crees que se sintió Alex?' },
+        choices: [
+          { ok: true, icon: '😌', en: 'Calm, because it is normal', es: 'Con calma, porque es normal' },
+          { icon: '😨', en: 'Scared', es: 'Con miedo' },
+        ],
+        hint: { en: 'Good try! Look at what the parent said.', es: '¡Buen intento! Mira lo que dijo su mamá o papá.' },
+        why: { en: 'Yes! The parent said everyone deserves privacy, so Alex knew it was okay.', es: '¡Sí! Su mamá o papá dijo que todos merecen privacidad, así que Alex supo que estaba bien.' } },
     ],
     recap: [
       { kind: 'feeling', look: 3,
@@ -58,6 +82,15 @@ BOOK_QUESTIONS['privacy-safety'] = { levels: [
 
   // ---------- Level 1 (grades 1–3): a question in an online game ----------
   { questions: [
+      { kind: 'predict', after: 0, reveal: 2,
+        q: { en: 'The online friend wants Alex’s address and school. What do you think Alex will do?', es: 'El amigo en línea quiere la dirección y la escuela de Alex. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🔒', en: 'Keep that information private', es: 'Mantener esa información privada' },
+          { icon: '🏠', en: 'Type the address', es: 'Escribir la dirección' },
+          { icon: '🎲', en: 'Make up a fake address', es: 'Inventar una dirección falsa' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex only knows this friend from a game.', es: '¡Bien pensado! Alex solo conoce a este amigo de un juego.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
       { kind: 'recall', after: 0, look: 0,
         q: { en: 'What did the online friend in the game want to know?', es: '¿Qué quería saber el amigo en línea del juego?' },
         choices: [
@@ -76,6 +109,24 @@ BOOK_QUESTIONS['privacy-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what the online friend asked for.', es: '¡Buen intento! Piensa en lo que pidió el amigo en línea.' },
         why: { en: 'Yes! An address and a school are personal information. They are about you.', es: '¡Sí! La dirección y la escuela son información personal. Son datos sobre ti.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex say to the online friend?', es: '¿Qué le dijo Alex al amigo en línea?' },
+        choices: [
+          { ok: true, icon: '🔒', en: '“I don’t share that kind of info online.”', es: '“No comparto ese tipo de información en línea.”' },
+          { icon: '🏠', en: '“Here is my address.”', es: '“Esta es mi dirección.”' },
+          { icon: '⏰', en: '“I will tell you tomorrow.”', es: '“Te lo digo mañana.”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Alex said no in a calm, clear way.', es: '¡Sí! Alex dijo que no de una manera tranquila y clara.' } },
+      { kind: 'recall', after: 4, look: 4,
+        q: { en: 'Which one is private information that should not be shared online?', es: '¿Cuál es información privada que no se debe compartir en línea?' },
+        choices: [
+          { ok: true, icon: '📞', en: 'Your phone number', es: 'Tu número de teléfono' },
+          { icon: '🍿', en: 'Your favorite snack', es: 'Tu botana favorita' },
+          { icon: '🎨', en: 'Your favorite color', es: 'Tu color favorito' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}.', es: '¡Buen intento! Mira la página {page:4}.' },
+        why: { en: 'Yes! A phone number, like an address or school name, stays private online.', es: '¡Sí! El número de teléfono, como la dirección o el nombre de la escuela, se mantiene privado en línea.' } },
       { kind: 'cause', after: 4, look: 4,
         q: { en: 'Why should your address and phone number stay private online?', es: '¿Por qué tu dirección y tu número de teléfono deben mantenerse privados en línea?' },
         choices: [
@@ -136,6 +187,15 @@ BOOK_QUESTIONS['privacy-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about who could see a public post.', es: '¡Buen intento! Piensa en quién podría ver una publicación pública.' },
         why: { en: 'Yes! On a public account, anyone, even strangers, can see the photo.', es: '¡Sí! En una cuenta pública, cualquiera, hasta desconocidos, puede ver la foto.' } },
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What could people see in the background of the photo?', es: '¿Qué se podía ver en el fondo de la foto?' },
+        choices: [
+          { ok: true, icon: '🏫', en: 'The school name', es: 'El nombre de la escuela' },
+          { icon: '🐕', en: 'A big dog', es: 'Un perro grande' },
+          { icon: '🎂', en: 'A birthday cake', es: 'Un pastel de cumpleaños' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! The school name was in the background, so the photo could show where Alex spends time.', es: '¡Sí! El nombre de la escuela estaba en el fondo, así que la foto podía mostrar dónde pasa tiempo Alex.' } },
       { kind: 'predict', after: 1, reveal: 3,
         q: { en: 'Alex asked the friend to check first and crop out the school name. What do you predict the friend will do?', es: 'Alex le pidió al amigo que consultara primero y recortara el nombre de la escuela. ¿Qué predices que hará el amigo?' },
         choices: [
@@ -163,6 +223,15 @@ BOOK_QUESTIONS['privacy-safety'] = { levels: [
           ],
           hint: { en: 'Look at what Alex said.', es: 'Mira lo que dijo Alex.' },
           why: { en: 'Right! “Sure” shows Alex said yes, with two smart conditions.', es: '¡Correcto! “Claro” muestra que Alex dijo que sí, con dos condiciones inteligentes.' } } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What did the friend agree to always do?', es: '¿Qué aceptó hacer siempre el amigo?' },
+        choices: [
+          { ok: true, icon: '🙋', en: 'Ask first before posting', es: 'Preguntar primero antes de publicar' },
+          { icon: '📤', en: 'Post every photo right away', es: 'Publicar todas las fotos enseguida' },
+          { icon: '📵', en: 'Never take photos again', es: 'No volver a tomar fotos nunca' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The friend agreed to always ask first, and cropped out the school name.', es: '¡Sí! El amigo aceptó preguntar siempre primero, y recortó el nombre de la escuela.' } },
       { kind: 'cause', after: 4, look: 4,
         q: { en: 'Why does a school name in the background of a public photo matter?', es: '¿Por qué importa el nombre de una escuela en el fondo de una foto pública?' },
         choices: [
@@ -172,6 +241,15 @@ BOOK_QUESTIONS['privacy-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about who could see a public photo.', es: '¡Buen intento! Piensa en quién podría ver una foto pública.' },
         why: { en: 'Yes! Even a harmless photo can show where you spend time, without meaning to.', es: '¡Sí! Hasta una foto inofensiva puede mostrar dónde pasas tiempo, sin querer.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'The friend said, “I cropped out the school name like you asked.” What does that show about the friend?', es: 'El amigo dijo: “Recorté el nombre de la escuela como pediste”. ¿Qué muestra eso sobre el amigo?' },
+        choices: [
+          { ok: true, icon: '🤝', en: 'The friend respected what Alex asked', es: 'Que el amigo respetó lo que Alex pidió' },
+          { icon: '🙄', en: 'The friend did not listen to Alex', es: 'Que el amigo no escuchó a Alex' },
+          { icon: '😠', en: 'The friend was angry at Alex', es: 'Que el amigo estaba enojado con Alex' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! A good friend listens and does what you ask about your privacy.', es: '¡Sí! Un buen amigo escucha y hace lo que le pides sobre tu privacidad.' } },
     ],
     recap: [
       { kind: 'vocab', look: 5,

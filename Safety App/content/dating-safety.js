@@ -112,6 +112,52 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "dating-safe",
+              "kicker": "One more check",
+              "text": "After school, Jamie wants a hug goodbye. Alex does not want a hug today. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Hug Jamie anyway so Jamie is not sad.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex gives Jamie a hug.",
+                    "Alex feels uncomfortable on the walk home.",
+                    "Jamie does not know how Alex really felt."
+                  ],
+                  "feedback": "Your body is your choice. You can say no to a hug, even with someone you like."
+                },
+                {
+                  "text": "Say “No hug today. How about a high five?”",
+                  "correct": true,
+                  "feedback": "Yes — you can say no to a hug and still be kind. A respectful friend says okay."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "dating-safe",
+              "kicker": "One more check",
+              "text": "The next day, Alex wants to give Jamie a hug. What should Alex do first?",
+              "choices": [
+                {
+                  "text": "Hug Jamie right away as a surprise.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex hugs Jamie from behind.",
+                    "Jamie jumps and steps back.",
+                    "Jamie did not get to choose."
+                  ],
+                  "feedback": "Ask first, every time. Then wait for the answer, just like Jamie did."
+                },
+                {
+                  "text": "Ask “Can I give you a hug?” and wait for the answer.",
+                  "correct": true,
+                  "feedback": "Yes — asking first lets Jamie choose. Yes, no and not yet are all okay answers."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "dating-safe",
               "kicker": "Match them up!",
@@ -390,6 +436,39 @@
                   "feedback": "That phrasing is actually a common pressure tactic, not proof of caring."
                 }
               ]
+            },
+            {
+              "type": "decision",
+              "illustration": "dating-alert",
+              "kicker": "One more check",
+              "text": "A week later, Riley texts: “You’d skip game night with your friends if you really cared about me.” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Skip game night to prove caring.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex stays home.",
+                    "Alex misses the friends.",
+                    "The next week, Riley asks Alex to skip something else."
+                  ],
+                  "feedback": "Giving in to pressure usually leads to more pressure. Keep your friends, and tell a trusted friend or adult."
+                },
+                {
+                  "text": "Send Riley a mean text back.",
+                  "correct": false,
+                  "outcome": [
+                    "Riley sends a mean text back.",
+                    "They argue for an hour.",
+                    "Alex still feels the pressure and feels worse."
+                  ],
+                  "feedback": "Mean words make things worse. Keep your plans calmly, and talk to a trusted friend or adult."
+                },
+                {
+                  "text": "Go to game night, and tell a trusted adult about Riley’s text.",
+                  "correct": true,
+                  "feedback": "Yes — you can keep your friendships. A trusted adult can help you think about what to do next."
+                }
+              ]
             }
           ],
           "recap": [
@@ -654,6 +733,39 @@
                     "Alex stays on the date for hours, and no trusted adult knows where Alex is or that anything was wrong."
                   ],
                   "feedback": "That’s not true — you’re always allowed to ask for help or leave a situation, for any reason, including just a feeling that something’s wrong."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "dating-alert",
+              "kicker": "One more check",
+              "text": "A month later, the partner asks for Alex’s phone password “to prove there are no secrets.” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Give the password so the partner will stop asking.",
+                  "correct": false,
+                  "outcome": [
+                    "The partner reads Alex’s messages.",
+                    "The partner gets upset about a text from a friend.",
+                    "Now the partner wants to check the phone every day."
+                  ],
+                  "feedback": "Your password and messages are private. Asking for them is more monitoring, not trust. Tell your trusted adult."
+                },
+                {
+                  "text": "Turn on location sharing all the time so the partner calms down.",
+                  "correct": false,
+                  "outcome": [
+                    "The partner watches every place Alex goes.",
+                    "The partner texts each time Alex stops somewhere new.",
+                    "The partner is still upset."
+                  ],
+                  "feedback": "Giving more control does not fix a controlling pattern. Keep your privacy and talk to your trusted adult."
+                },
+                {
+                  "text": "Keep the password private, and tell the trusted adult about the request.",
+                  "correct": true,
+                  "feedback": "Yes — trust does not need your password. Telling your trusted adult keeps your safety plan up to date."
                 }
               ]
             }
@@ -968,6 +1080,52 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "dating-safe",
+              "kicker": "Una pregunta más",
+              "text": "Después de la escuela, Jamie quiere un abrazo de despedida. Alex no quiere un abrazo hoy. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "Abrazar a Jamie de todas formas para que Jamie no se ponga triste.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex abraza a Jamie.",
+                    "Alex no se siente a gusto camino a casa.",
+                    "Jamie no sabe cómo se sentía Alex de verdad."
+                  ],
+                  "feedback": "Tu cuerpo es tu decisión. Puedes decir que no a un abrazo, incluso con alguien que te gusta."
+                },
+                {
+                  "text": "Decir “Hoy no quiero abrazo. ¿Chocamos los cinco?”",
+                  "correct": true,
+                  "feedback": "Sí — puedes decir que no a un abrazo y seguir siendo amable. Un amigo respetuoso dice que está bien."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "dating-safe",
+              "kicker": "Una pregunta más",
+              "text": "Al día siguiente, Alex quiere darle un abrazo a Jamie. ¿Qué debe hacer Alex primero?",
+              "choices": [
+                {
+                  "text": "Abrazar a Jamie enseguida, como sorpresa.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex abraza a Jamie por la espalda.",
+                    "Jamie se asusta y da un paso atrás.",
+                    "Jamie no pudo elegir."
+                  ],
+                  "feedback": "Pregunta primero, cada vez. Después espera la respuesta, como hizo Jamie."
+                },
+                {
+                  "text": "Preguntar “¿Te puedo dar un abrazo?” y esperar la respuesta.",
+                  "correct": true,
+                  "feedback": "Sí — preguntar primero deja que Jamie elija. Sí, no y todavía no son respuestas que están bien."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "dating-safe",
               "kicker": "¡Empareja!",
@@ -1246,6 +1404,39 @@
                   "feedback": "Esa frase en realidad es una táctica de presión común, no prueba de cariño."
                 }
               ]
+            },
+            {
+              "type": "decision",
+              "illustration": "dating-alert",
+              "kicker": "Una pregunta más",
+              "text": "Una semana después, Riley escribe: “Si de verdad te importara, no irías a la noche de juegos con tus amigos”. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "No ir a la noche de juegos para demostrar cariño.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se queda en casa.",
+                    "Alex extraña a sus amigos.",
+                    "La semana siguiente, Riley le pide a Alex que falte a otra cosa."
+                  ],
+                  "feedback": "Ceder a la presión por lo general trae más presión. Sigue con tus amigos y cuéntale a un amigo o adulto de confianza."
+                },
+                {
+                  "text": "Mandarle a Riley un mensaje grosero.",
+                  "correct": false,
+                  "outcome": [
+                    "Riley contesta con otro mensaje grosero.",
+                    "Discuten durante una hora.",
+                    "Alex sigue sintiendo la presión y se siente peor."
+                  ],
+                  "feedback": "Las palabras groseras empeoran las cosas. Mantén tus planes con calma y habla con un amigo o adulto de confianza."
+                },
+                {
+                  "text": "Ir a la noche de juegos y contarle a un adulto de confianza sobre el mensaje de Riley.",
+                  "correct": true,
+                  "feedback": "Sí — puedes mantener tus amistades. Un adulto de confianza te puede ayudar a pensar qué hacer después."
+                }
+              ]
             }
           ],
           "recap": [
@@ -1510,6 +1701,39 @@
                     "Alex se queda en la cita por horas, y ningún adulto de confianza sabe dónde está ni que algo andaba mal."
                   ],
                   "feedback": "Eso no es cierto — siempre puedes pedir ayuda o dejar una situación, por cualquier razón, incluyendo solo un presentimiento de que algo está mal."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "dating-alert",
+              "kicker": "Una pregunta más",
+              "text": "Un mes después, la pareja le pide a Alex la contraseña del teléfono “para demostrar que no hay secretos”. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Darle la contraseña para que la pareja deje de pedirla.",
+                  "correct": false,
+                  "outcome": [
+                    "La pareja lee los mensajes de Alex.",
+                    "La pareja se molesta por un mensaje de un amigo.",
+                    "Ahora la pareja quiere revisar el teléfono todos los días."
+                  ],
+                  "feedback": "Tu contraseña y tus mensajes son privados. Pedirlos es más vigilancia, no confianza. Cuéntale a tu adulto de confianza."
+                },
+                {
+                  "text": "Compartir la ubicación todo el tiempo para que la pareja se calme.",
+                  "correct": false,
+                  "outcome": [
+                    "La pareja mira cada lugar adonde va Alex.",
+                    "La pareja escribe cada vez que Alex se detiene en un lugar nuevo.",
+                    "La pareja sigue molesta."
+                  ],
+                  "feedback": "Dar más control no arregla un patrón de control. Cuida tu privacidad y habla con tu adulto de confianza."
+                },
+                {
+                  "text": "No compartir la contraseña y contarle al adulto de confianza sobre el pedido.",
+                  "correct": true,
+                  "feedback": "Sí — la confianza no necesita tu contraseña. Contarle a tu adulto de confianza mantiene al día tu plan de seguridad."
                 }
               ]
             }

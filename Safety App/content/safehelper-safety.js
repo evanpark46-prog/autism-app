@@ -134,6 +134,29 @@
               "replySpeaker": "Mom"
             },
             {
+              "type": "decision",
+              "illustration": "store-lost",
+              "kicker": "One more check",
+              "text": "While they wait for Mom, Alex sees the toy aisle nearby and wants to go look. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Go look at the toys.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex walks to the toy aisle.",
+                    "Mom comes to the worker, but Alex is not there.",
+                    "Now Mom has to look for Alex again."
+                  ],
+                  "feedback": "Stay with the safe helper until your grown-up comes. That way your grown-up can find you."
+                },
+                {
+                  "text": "Stay with the worker until Mom comes.",
+                  "correct": true,
+                  "feedback": "Yes — stay with the safe helper until your grown-up comes. That way your grown-up can find you."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "store-reunion",
               "kicker": "Match them up!",
@@ -383,6 +406,39 @@
                 }
               ],
               "replySpeaker": "Park ranger"
+            },
+            {
+              "type": "decision",
+              "illustration": "park-ranger",
+              "kicker": "One more check",
+              "text": "Before they leave, Dad asks, “If we get separated here again and the ranger is not nearby, who could you ask?” What is the best answer?",
+              "choices": [
+                {
+                  "text": "Any person walking by who looks nice.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex picks someone who smiles.",
+                    "That person is not a worker and is not with any kids.",
+                    "Alex has no way to know if the person will help safely."
+                  ],
+                  "feedback": "Looking nice does not tell you who is a safe helper. Look for a job or role, like a worker with a name tag or a parent with kids."
+                },
+                {
+                  "text": "A worker at the snack stand with a name tag, or a parent with kids.",
+                  "correct": true,
+                  "feedback": "Yes — a worker with a name tag or a parent with kids are both good safe helpers to ask."
+                },
+                {
+                  "text": "Nobody. Walk around the whole park alone to look.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex walks all over the big park.",
+                    "Dad looks in one place, and Alex is in another.",
+                    "It takes much longer for Dad to find Alex."
+                  ],
+                  "feedback": "Walking all over makes it harder to be found. Stay in one place and ask a safe helper."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1025,6 +1081,29 @@
               "replySpeaker": "Mamá"
             },
             {
+              "type": "decision",
+              "illustration": "store-lost",
+              "kicker": "Una pregunta más",
+              "text": "Mientras esperan a Mamá, Alex ve el pasillo de juguetes cerca y quiere ir a mirar. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Ir a mirar los juguetes.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex camina al pasillo de juguetes.",
+                    "Mamá llega con el trabajador, pero Alex no está ahí.",
+                    "Ahora Mamá tiene que buscar a Alex otra vez."
+                  ],
+                  "feedback": "Quédate con el ayudante seguro hasta que llegue tu adulto. Así tu adulto te puede encontrar."
+                },
+                {
+                  "text": "Quedarse con el trabajador hasta que llegue Mamá.",
+                  "correct": true,
+                  "feedback": "Sí — quédate con el ayudante seguro hasta que llegue tu adulto. Así tu adulto te puede encontrar."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "store-reunion",
               "kicker": "¡Empareja!",
@@ -1274,6 +1353,39 @@
                 }
               ],
               "replySpeaker": "Guardabosques"
+            },
+            {
+              "type": "decision",
+              "illustration": "park-ranger",
+              "kicker": "Una pregunta más",
+              "text": "Antes de irse, Papá pregunta: “Si nos separamos aquí otra vez y el guardabosques no está cerca, ¿a quién le podrías preguntar?” ¿Cuál es la mejor respuesta?",
+              "choices": [
+                {
+                  "text": "A cualquier persona que pase y se vea amable.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex escoge a alguien que sonríe.",
+                    "Esa persona no es trabajador y no está con niños.",
+                    "Alex no tiene forma de saber si esa persona ayudará de forma segura."
+                  ],
+                  "feedback": "Verse amable no te dice quién es un ayudante seguro. Busca un trabajo o un rol, como un trabajador con gafete o una mamá o un papá con hijos."
+                },
+                {
+                  "text": "A un trabajador del puesto de comida con gafete, o a una mamá o un papá con hijos.",
+                  "correct": true,
+                  "feedback": "Sí — un trabajador con gafete o una mamá o un papá con hijos son buenos ayudantes seguros para pedir ayuda."
+                },
+                {
+                  "text": "A nadie. Caminar por todo el parque sin compañía para buscar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex camina por todo el parque grande.",
+                    "Papá busca en un lugar, y Alex está en otro.",
+                    "Papá tarda mucho más en encontrar a Alex."
+                  ],
+                  "feedback": "Caminar por todos lados hace más difícil que te encuentren. Quédate en un lugar y pídele ayuda a un ayudante seguro."
+                }
+              ]
             },
             {
               "type": "matching",

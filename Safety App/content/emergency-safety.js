@@ -144,6 +144,29 @@
               "replySpeaker": "Mom"
             },
             {
+              "type": "decision",
+              "illustration": "emergency-help",
+              "kicker": "One more check",
+              "text": "Alex is at the meeting spot. Then Alex remembers a favorite toy is still in the bedroom. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Run back inside to get the toy.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex runs back toward the house.",
+                    "Mom calls Alex back right away.",
+                    "Mom has to leave the meeting spot to stop Alex."
+                  ],
+                  "feedback": "Once you are out, stay out. Toys can wait. Grown-ups and firefighters take care of the house."
+                },
+                {
+                  "text": "Stay at the meeting spot with the grown-up.",
+                  "correct": true,
+                  "feedback": "Yes — once you are out, stay out. The toy can wait, and you are safe at the meeting spot."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "emergency-help",
               "kicker": "Match them up!",
@@ -422,6 +445,39 @@
                 }
               ],
               "replySpeaker": "Dispatcher"
+            },
+            {
+              "type": "decision",
+              "illustration": "emergency-help",
+              "kicker": "One more check",
+              "text": "The dispatcher asks, “Is your grandma awake and talking to you?” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Say “I don’t know” without looking.",
+                  "correct": false,
+                  "outcome": [
+                    "The dispatcher asks the question again.",
+                    "It takes longer to learn how Grandma is doing.",
+                    "Alex looks at Grandma and answers the second time."
+                  ],
+                  "feedback": "The dispatcher’s questions help send the right help. Look, then answer as best you can."
+                },
+                {
+                  "text": "Put the phone down to get Grandma a snack.",
+                  "correct": false,
+                  "outcome": [
+                    "The dispatcher hears nothing.",
+                    "The dispatcher says “Hello? Hello?”",
+                    "Alex has to run back to the phone."
+                  ],
+                  "feedback": "Stay on the line. The dispatcher will tell you how to help Grandma."
+                },
+                {
+                  "text": "Look at Grandma, then answer the question.",
+                  "correct": true,
+                  "feedback": "Yes — answering the dispatcher’s questions helps them send exactly the right kind of help."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1043,6 +1099,29 @@
               "replySpeaker": "Mamá"
             },
             {
+              "type": "decision",
+              "illustration": "emergency-help",
+              "kicker": "Una pregunta más",
+              "text": "Alex está en el punto de encuentro. Entonces Alex se acuerda de que su juguete favorito sigue en la habitación. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Volver adentro corriendo para buscar el juguete.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex corre de vuelta hacia la casa.",
+                    "Mamá llama a Alex para que regrese de inmediato.",
+                    "Mamá tiene que dejar el punto de encuentro para detener a Alex."
+                  ],
+                  "feedback": "Cuando ya saliste, quédate afuera. Los juguetes pueden esperar. Los adultos y los bomberos se encargan de la casa."
+                },
+                {
+                  "text": "Quedarse en el punto de encuentro con el adulto.",
+                  "correct": true,
+                  "feedback": "Sí — cuando ya saliste, quédate afuera. El juguete puede esperar, y en el punto de encuentro estás a salvo."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "emergency-help",
               "kicker": "¡Empareja!",
@@ -1321,6 +1400,39 @@
                 }
               ],
               "replySpeaker": "Operador"
+            },
+            {
+              "type": "decision",
+              "illustration": "emergency-help",
+              "kicker": "Una pregunta más",
+              "text": "El operador pregunta: “¿Tu abuela está despierta y te habla?” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Decir “No sé” sin mirar.",
+                  "correct": false,
+                  "outcome": [
+                    "El operador hace la pregunta otra vez.",
+                    "Tarda más en saber cómo está la abuela.",
+                    "Alex mira a la abuela y responde la segunda vez."
+                  ],
+                  "feedback": "Las preguntas del operador ayudan a enviar la ayuda correcta. Mira, y luego responde lo mejor que puedas."
+                },
+                {
+                  "text": "Dejar el teléfono para traerle algo de comer a la abuela.",
+                  "correct": false,
+                  "outcome": [
+                    "El operador no oye nada.",
+                    "El operador dice “¿Hola? ¿Hola?”",
+                    "Alex tiene que volver corriendo al teléfono."
+                  ],
+                  "feedback": "Quédate en la línea. El operador te dirá cómo ayudar a la abuela."
+                },
+                {
+                  "text": "Mirar a la abuela, y luego responder la pregunta.",
+                  "correct": true,
+                  "feedback": "Sí — responder las preguntas del operador le ayuda a enviar exactamente el tipo correcto de ayuda."
+                }
+              ]
             },
             {
               "type": "matching",

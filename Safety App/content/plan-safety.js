@@ -134,6 +134,29 @@
               "replySpeaker": "Grown-up"
             },
             {
+              "type": "decision",
+              "illustration": "plan-safe",
+              "kicker": "One more check",
+              "text": "Alex is playing at the friend’s house. The friend says, “Let’s walk to the park down the street!” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Go to the park without asking.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex walks to the park.",
+                    "Alex’s grown-up comes to the friend’s house for pickup.",
+                    "Alex is not there, and the grown-up doesn’t know where Alex went."
+                  ],
+                  "feedback": "When plans change, ask a grown-up first. Your grown-up needs to know where you are."
+                },
+                {
+                  "text": "Ask a grown-up first before going anywhere new.",
+                  "correct": true,
+                  "feedback": "Yes — asking first means your grown-up always knows where you are."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "plan-safe",
               "kicker": "Match them up!",
@@ -403,6 +426,39 @@
                 }
               ],
               "replySpeaker": "Parent"
+            },
+            {
+              "type": "decision",
+              "illustration": "plan-safe",
+              "kicker": "One more check",
+              "text": "At the new friend’s house, the friend’s mom says, “Let’s all go get ice cream at the mall!” That was not part of the plan. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Go, since a grown-up is driving.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex rides to the mall.",
+                    "Alex’s parent thinks Alex is still at the friend’s house.",
+                    "If Alex’s parent needed to find Alex, they would look in the wrong place."
+                  ],
+                  "feedback": "Even with a grown-up, a new place means a new plan. Check with your parent first."
+                },
+                {
+                  "text": "Ask to call Alex’s parent to check that the new plan is okay.",
+                  "correct": true,
+                  "feedback": "Yes — the Location changed, so Alex’s parent needs to give Permission for the new plan."
+                },
+                {
+                  "text": "Go, and tell the parent about it at pickup time.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex has fun at the mall.",
+                    "For the whole trip, Alex’s parent doesn’t know where Alex is.",
+                    "Telling later doesn’t help Alex’s parent during the trip."
+                  ],
+                  "feedback": "Tell your parent before the plan changes, not after. Then they always know where you are."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1050,6 +1106,29 @@
               "replySpeaker": "Adulto"
             },
             {
+              "type": "decision",
+              "illustration": "plan-safe",
+              "kicker": "Una pregunta más",
+              "text": "Alex está jugando en la casa del amigo. El amigo dice: “¡Vamos caminando al parque de la otra calle!” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Ir al parque sin preguntar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex va caminando al parque.",
+                    "El adulto de Alex llega a la casa del amigo para recoger a Alex.",
+                    "Alex no está, y el adulto no sabe adónde fue Alex."
+                  ],
+                  "feedback": "Cuando los planes cambian, pregúntale primero a un adulto. Tu adulto necesita saber dónde estás."
+                },
+                {
+                  "text": "Preguntarle a un adulto primero antes de ir a otro lugar.",
+                  "correct": true,
+                  "feedback": "Sí — preguntar primero hace que tu adulto siempre sepa dónde estás."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "plan-safe",
               "kicker": "¡Empareja!",
@@ -1319,6 +1398,39 @@
                 }
               ],
               "replySpeaker": "Mamá o papá"
+            },
+            {
+              "type": "decision",
+              "illustration": "plan-safe",
+              "kicker": "Una pregunta más",
+              "text": "En la casa del nuevo amigo, la mamá del amigo dice: “¡Vamos todos a comer helado al centro comercial!” Eso no era parte del plan. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Ir, porque un adulto va a manejar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex va al centro comercial.",
+                    "La mamá o el papá de Alex cree que Alex sigue en la casa del amigo.",
+                    "Si necesitara encontrar a Alex, buscaría en el lugar equivocado."
+                  ],
+                  "feedback": "Aunque haya un adulto, un lugar nuevo es un plan nuevo. Consulta primero con tu mamá o papá."
+                },
+                {
+                  "text": "Pedir llamar a su mamá o papá para preguntar si el plan nuevo está bien.",
+                  "correct": true,
+                  "feedback": "Sí — el Lugar cambió, así que la mamá o el papá de Alex tiene que dar Permiso para el plan nuevo."
+                },
+                {
+                  "text": "Ir, y contárselo a su mamá o papá a la hora de recogida.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se divierte en el centro comercial.",
+                    "Durante todo el paseo, la mamá o el papá de Alex no sabe dónde está Alex.",
+                    "Contarlo después no le ayuda durante el paseo."
+                  ],
+                  "feedback": "Avísale a tu mamá o papá antes de que cambie el plan, no después. Así siempre sabrá dónde estás."
+                }
+              ]
             },
             {
               "type": "matching",

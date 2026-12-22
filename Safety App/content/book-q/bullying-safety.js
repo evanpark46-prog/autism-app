@@ -12,6 +12,14 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! It keeps happening, so Alex needs help to make it stop.', es: '¡Bien pensado! Sigue pasando, así que Alex necesita ayuda para que pare.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'vocab', after: 0, look: 0,
+        q: { en: 'The bigger kid calls Alex a “mean name.” What is a mean name?', es: 'El niño más grande llama a Alex con un “apodo feo”. ¿Qué es un apodo feo?' },
+        choices: [
+          { ok: true, icon: '😞', en: 'An unkind word that hurts feelings', es: 'Una palabra que lastima los sentimientos' },
+          { icon: '📛', en: 'Your real name', es: 'Tu nombre de verdad' },
+        ],
+        hint: { en: 'Good try! Think about how it made Alex feel.', es: '¡Buen intento! Piensa en cómo se sintió Alex.' },
+        why: { en: 'Yes! A mean name is an unkind word used to hurt someone.', es: '¡Sí! Un apodo feo es una palabra que se usa para lastimar a alguien.' } },
       { kind: 'feeling', after: 1, look: 1,
         q: { en: 'How did the mean name make Alex feel?', es: '¿Cómo se sintió Alex con el apodo feo?' },
         choices: [
@@ -28,6 +36,14 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at Alex’s words.', es: '¡Buen intento! Mira las palabras de Alex.' },
         why: { en: 'Yes! Alex said, “Stop, that’s not nice,” and then told the teacher.', es: '¡Sí! Alex dijo: “Basta, eso no es amable”, y luego le contó a la maestra.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Alex said, “I’m telling my teacher.” Why tell a teacher?', es: 'Alex dijo: “Le voy a contar a mi maestra.” ¿Por qué contarle a una maestra?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'A teacher can help make it stop', es: 'Una maestra puede ayudar a que se detenga' },
+          { icon: '⭐', en: 'To get a sticker', es: 'Para ganarse una calcomanía' },
+        ],
+        hint: { en: 'Good try! Look at what happened on the next page.', es: '¡Buen intento! Mira lo que pasó en la página siguiente.' },
+        why: { en: 'Yes! Trusted adults can help stop bullying.', es: '¡Sí! Los adultos de confianza pueden ayudar a detener el acoso.' } },
       { kind: 'sequence', after: 3, look: 3,
         q: { en: 'What happened after the teacher talked to the other kid?', es: '¿Qué pasó después de que la maestra habló con el otro niño?' },
         choices: [
@@ -36,6 +52,14 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at the end of that page.', es: '¡Buen intento! Mira el final de esa página.' },
         why: { en: 'Yes! The teacher talked to the other kid, and the name-calling stopped.', es: '¡Sí! La maestra habló con el otro niño, y los apodos se detuvieron.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'Who did Alex tell?', es: '¿A quién le contó Alex?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'The teacher', es: 'A la maestra' },
+          { icon: '🙊', en: 'Nobody', es: 'A nadie' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Alex told the teacher, and the teacher talked to the other kid.', es: '¡Sí! Alex le contó a la maestra, y la maestra habló con el otro niño.' } },
     ],
     recap: [
       { kind: 'cause', look: 3,
@@ -67,6 +91,15 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at the first page again.', es: '¡Buen intento! Mira otra vez la primera página.' },
         why: { en: 'Yes! They left Alex out on purpose and whispered where Alex could see.', es: '¡Sí! Dejaban a Alex fuera a propósito y susurraban donde Alex podía verlos.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The group keeps leaving Alex out, day after day. What do you predict Alex will do?', es: 'El grupo sigue dejando fuera a Alex, día tras día. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Tell a trusted adult', es: 'Contarle a un adulto de confianza' },
+          { icon: '💪', en: 'Push into the group anyway', es: 'Meterse al grupo a la fuerza' },
+          { icon: '🔁', en: 'Leave the group out too', es: 'Dejarlos fuera también' },
+        ],
+        clueWhy: { en: 'Good thinking! A trusted adult can help with a pattern like this.', es: '¡Bien pensado! Un adulto de confianza puede ayudar con un patrón así.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
       { kind: 'vocab', after: 1, look: 1,
         q: { en: 'The story says this is a “pattern,” not a one-time thing. What does pattern mean here?', es: 'El cuento dice que esto es un “patrón”, no algo de una vez. ¿Qué quiere decir patrón aquí?' },
         choices: [
@@ -94,6 +127,15 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
           ],
           hint: { en: 'Look at the friend’s words.', es: 'Mira las palabras del amigo.' },
           why: { en: 'Right! The friend’s words show how the friend felt.', es: '¡Correcto! Las palabras del amigo muestran cómo se sentía.' } } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'Who was Alex going to tell?', es: '¿A quién le iba a contar Alex?' },
+        choices: [
+          { ok: true, icon: '🧑‍💼', en: 'The counselor', es: 'Al consejero' },
+          { icon: '👥', en: 'The group that was whispering', es: 'Al grupo que susurraba' },
+          { icon: '🙊', en: 'Nobody', es: 'A nadie' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said on page {page:2}.', es: '¡Buen intento! Mira lo que dijo Alex en la página {page:2}.' },
+        why: { en: 'Yes! Alex said, “I’m going to tell the counselor.”', es: '¡Sí! Alex dijo: “Voy a contarle al consejero.”' } },
       { kind: 'sequence', after: 3, look: 3,
         q: { en: 'What happened after Alex told the school counselor?', es: '¿Qué pasó después de que Alex le contó al consejero escolar?' },
         choices: [
@@ -103,6 +145,15 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the counselor did.', es: '¡Buen intento! Mira lo que hizo el consejero.' },
         why: { en: 'Yes! The counselor worked with the group and helped Alex connect with kinder friends.', es: '¡Sí! El consejero trabajó con el grupo y ayudó a Alex a conectar con amigos más amables.' } },
+      { kind: 'infer', after: 3, look: 3,
+        q: { en: 'The counselor helped Alex connect with a kinder group of friends. Why does that help?', es: 'El consejero ayudó a Alex a conectar con un grupo de amigos más amable. ¿Por qué ayuda eso?' },
+        choices: [
+          { ok: true, icon: '🤗', en: 'Alex gets to spend time with friends who include Alex', es: 'Alex puede pasar tiempo con amigos que sí incluyen a Alex' },
+          { icon: '🪑', en: 'Alex has to sit alone', es: 'Alex tiene que sentarse sin nadie' },
+          { icon: '🤫', en: 'The new group whispers about Alex', es: 'El grupo nuevo susurra sobre Alex' },
+        ],
+        hint: { en: 'Good try! Think about the word “kinder.”', es: '¡Buen intento! Piensa en las palabras “más amable”.' },
+        why: { en: 'Yes! Friends who treat you well make school feel better.', es: '¡Sí! Los amigos que te tratan bien hacen que la escuela se sienta mejor.' } },
     ],
     recap: [
       { kind: 'infer', look: 5,
@@ -127,6 +178,24 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
 
   // ---------- Level 2 (grade 4+): Alex the bystander ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'How often did Alex see the classmate being bullied?', es: '¿Con qué frecuencia veía Alex que acosaban al compañero?' },
+        choices: [
+          { ok: true, icon: '🔁', en: 'Regularly, again and again', es: 'Seguido, una y otra vez' },
+          { icon: '1️⃣', en: 'Only one time', es: 'Solo una vez' },
+          { icon: '🚫', en: 'Never', es: 'Nunca' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! Alex was one of the bystanders who saw it regularly.', es: '¡Sí! Alex era una de las personas que lo veían seguido.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The bullying isn’t happening to Alex. What do you predict Alex will do?', es: 'El acoso no le está pasando a Alex. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🤝', en: 'Tell a trusted adult and support the classmate', es: 'Contarle a un adulto de confianza y apoyar al compañero' },
+          { icon: '🙈', en: 'Ignore it', es: 'Ignorarlo' },
+          { icon: '👥', en: 'Join in with the group', es: 'Unirse al grupo' },
+        ],
+        clueWhy: { en: 'Good thinking! Bystanders can help, even when it isn’t happening to them.', es: '¡Bien pensado! Los testigos pueden ayudar, aunque no les esté pasando a ellos.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
       { kind: 'vocab', after: 1, look: 1,
         q: { en: 'The story calls Alex a “bystander.” What is a bystander?', es: 'El cuento dice que Alex es un “testigo”. ¿Qué es un testigo?' },
         choices: [
@@ -145,6 +214,15 @@ BOOK_QUESTIONS['bullying-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about how being bullied by a group might feel.', es: '¡Buen intento! Piensa en cómo se sentiría ser acosado por un grupo.' },
         why: { en: 'Yes! “At least” hints that even a little kindness was rare for the classmate.', es: '¡Sí! “Al menos” da una pista de que hasta un poco de amabilidad era raro para el compañero.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'Besides talking to the classmate, what else did Alex plan to do?', es: 'Además de hablar con el compañero, ¿qué más pensaba hacer Alex?' },
+        choices: [
+          { ok: true, icon: '🧑‍💼', en: 'Tell the counselor what Alex had seen', es: 'Contarle al consejero lo que Alex había visto' },
+          { icon: '📱', en: 'Post about it online', es: 'Publicarlo en internet' },
+          { icon: '🗯️', en: 'Yell at the group', es: 'Gritarle al grupo' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said on page {page:2}.', es: '¡Buen intento! Mira lo que dijo Alex en la página {page:2}.' },
+        why: { en: 'Yes! Alex said, “I’m going to tell the counselor what I’ve seen too.”', es: '¡Sí! Alex dijo: “También le voy a contar al consejero lo que he visto.”' } },
       { kind: 'feeling', after: 3, look: 3,
         q: { en: 'How did the classmate feel about Alex’s support?', es: '¿Cómo se sintió el compañero con el apoyo de Alex?' },
         choices: [

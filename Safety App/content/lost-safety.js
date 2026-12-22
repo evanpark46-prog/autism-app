@@ -145,6 +145,29 @@
               "replySpeaker": "Cashier"
             },
             {
+              "type": "decision",
+              "illustration": "store-helper",
+              "kicker": "One more check",
+              "text": "Mom comes to the help desk and gives Alex a big hug. Now they will finish shopping. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Run ahead to the toy aisle alone.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex runs to the toy aisle.",
+                    "Mom can’t see Alex anymore.",
+                    "Mom has to stop shopping and look for Alex."
+                  ],
+                  "feedback": "Stay close to your grown-up, where you can see each other. If you get lost, find a worker."
+                },
+                {
+                  "text": "Stay next to Mom and the cart.",
+                  "correct": true,
+                  "feedback": "Yes — staying close to your grown-up helps you stay together."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "store-helper",
               "kicker": "Match them up!",
@@ -364,7 +387,7 @@
                   "feedback": "It’s safer to explain what happened, even if you feel like you can handle it alone."
                 },
                 {
-                  "text": "Explain that Alex got separated from the group.",
+                  "text": "Say, “I got separated from my group. Can you help me?”",
                   "correct": true,
                   "feedback": "Yes — explaining clearly helps staff help you faster."
                 }
@@ -431,6 +454,39 @@
                 }
               ],
               "replySpeaker": "Park Staff"
+            },
+            {
+              "type": "decision",
+              "illustration": "store-helper",
+              "kicker": "One more check",
+              "text": "While Alex waits at the help point, a person in regular clothes walks up and says, “I saw your group. Come with me.” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Go with the person to find the group faster.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex leaves the help point with the person.",
+                    "The chaperone arrives, and Alex is not there.",
+                    "Now the staff and the chaperone have to search for Alex."
+                  ],
+                  "feedback": "Stay at the help point with the staff member. Only leave with your chaperone or with staff."
+                },
+                {
+                  "text": "Stay with the staff member and say, “I am waiting here for my chaperone.”",
+                  "correct": true,
+                  "feedback": "Yes — stay put with the staff member. Your chaperone knows where to find you."
+                },
+                {
+                  "text": "Walk back to the last ride alone to see if the group is there.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex walks to the ride, but the group is not there.",
+                    "The chaperone gets to the help point and can’t find Alex.",
+                    "Everyone has to start looking again."
+                  ],
+                  "feedback": "Moving to a new spot makes you harder to find. Stay with the staff member until your chaperone comes."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1078,6 +1134,29 @@
               "replySpeaker": "Cajera"
             },
             {
+              "type": "decision",
+              "illustration": "store-helper",
+              "kicker": "Una pregunta más",
+              "text": "Mamá llega al mostrador de ayuda y le da a Alex un gran abrazo. Ahora van a terminar las compras. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Correr al pasillo de los juguetes sin mamá.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex corre al pasillo de los juguetes.",
+                    "Mamá ya no puede ver a Alex.",
+                    "Mamá tiene que dejar las compras y buscar a Alex."
+                  ],
+                  "feedback": "Quédate cerca de tu adulto, donde se puedan ver. Si te pierdes, busca a un trabajador."
+                },
+                {
+                  "text": "Quedarse junto a mamá y el carrito.",
+                  "correct": true,
+                  "feedback": "Sí — quedarte cerca de tu adulto les ayuda a seguir juntos."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "store-helper",
               "kicker": "¡Empareja!",
@@ -1297,7 +1376,7 @@
                   "feedback": "Es más seguro explicar lo que pasó, aunque sientas que puedes resolverlo por tu cuenta."
                 },
                 {
-                  "text": "Explicar que Alex se separó del grupo.",
+                  "text": "Decir: “Me separé de mi grupo. ¿Me puede ayudar?”",
                   "correct": true,
                   "feedback": "Sí — explicar claramente ayuda al personal a ayudarte más rápido."
                 }
@@ -1364,6 +1443,39 @@
                 }
               ],
               "replySpeaker": "Personal del parque"
+            },
+            {
+              "type": "decision",
+              "illustration": "store-helper",
+              "kicker": "Una pregunta más",
+              "text": "Mientras Alex espera en el punto de ayuda, una persona con ropa normal se acerca y dice: “Vi a tu grupo. Ven conmigo.” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Irse con la persona para encontrar al grupo más rápido.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se va del punto de ayuda con la persona.",
+                    "El acompañante llega, y Alex no está.",
+                    "Ahora el personal y el acompañante tienen que buscar a Alex."
+                  ],
+                  "feedback": "Quédate en el punto de ayuda con el miembro del personal. Solo vete con tu acompañante o con el personal."
+                },
+                {
+                  "text": "Quedarse con el miembro del personal y decir: “Estoy esperando aquí a mi acompañante.”",
+                  "correct": true,
+                  "feedback": "Sí — quédate en un lugar con el miembro del personal. Tu acompañante sabe dónde encontrarte."
+                },
+                {
+                  "text": "Caminar sin ayuda a la última atracción para ver si el grupo está ahí.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex camina a la atracción, pero el grupo no está ahí.",
+                    "El acompañante llega al punto de ayuda y no encuentra a Alex.",
+                    "Todos tienen que empezar a buscar otra vez."
+                  ],
+                  "feedback": "Moverte a un lugar nuevo hace más difícil que te encuentren. Quédate con el miembro del personal hasta que llegue tu acompañante."
+                }
+              ]
             },
             {
               "type": "matching",

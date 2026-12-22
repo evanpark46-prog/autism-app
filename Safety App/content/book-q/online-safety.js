@@ -4,6 +4,14 @@
 BOOK_QUESTIONS['online-safety'] = { levels: [
   // ---------- Level 0 (Pre-K–K): a message from someone new ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What was Alex doing when the message popped up?', es: '¿Qué estaba haciendo Alex cuando apareció el mensaje?' },
+        choices: [
+          { ok: true, icon: '🎮', en: 'Playing a game on a tablet', es: 'Jugando en una tablet' },
+          { icon: '🥪', en: 'Eating lunch', es: 'Comiendo el almuerzo' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! Alex was playing a game on a tablet.', es: '¡Sí! Alex estaba jugando en una tablet.' } },
       { kind: 'predict', after: 0, reveal: 1,
         q: { en: 'A message pops up from someone Alex doesn’t know! What do you think Alex will do?', es: '¡Aparece un mensaje de alguien que Alex no conoce! ¿Qué crees que hará Alex?' },
         choices: [
@@ -12,6 +20,22 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! A grown-up can help with a message from someone new.', es: '¡Bien pensado! Un adulto puede ayudar con un mensaje de alguien desconocido.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'Did Alex write back to the message?', es: '¿Alex le contestó al mensaje?' },
+        choices: [
+          { ok: true, icon: '🙅', en: 'No, Alex showed a grown-up instead', es: 'No, Alex se lo mostró a un adulto' },
+          { icon: '⌨️', en: 'Yes, Alex wrote “Okay!”', es: 'Sí, Alex escribió “¡Está bien!”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Alex did not respond and showed a grown-up the message.', es: '¡Sí! Alex no respondió y le mostró el mensaje a un adulto.' } },
+      { kind: 'vocab', after: 2, look: 2,
+        q: { en: 'The story calls the person a “stranger.” What is a stranger?', es: 'El cuento llama a la persona un “desconocido”. ¿Qué es un desconocido?' },
+        choices: [
+          { ok: true, icon: '❓', en: 'Someone you don’t know', es: 'Alguien que no conoces' },
+          { icon: '👪', en: 'Someone in your family', es: 'Alguien de tu familia' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}. Alex didn’t know this person.', es: '¡Buen intento! Mira la página {page:2}. Alex no conocía a esta persona.' },
+        why: { en: 'Yes! A stranger is someone you don’t know, so Alex showed the message to a grown-up.', es: '¡Sí! Un desconocido es alguien que no conoces, por eso Alex le mostró el mensaje a un adulto.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'Who did Alex say they would show the message to?', es: '¿A quién dijo Alex que le iba a mostrar el mensaje?' },
         choices: [
@@ -58,6 +82,24 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
 
   // ---------- Level 1 (grades 1–3): a secret app ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Had Alex ever met this online friend in person?', es: '¿Alex había visto alguna vez en persona a este amigo en línea?' },
+        choices: [
+          { ok: true, icon: '🚫', en: 'No, never', es: 'No, nunca' },
+          { icon: '🏫', en: 'Yes, at school', es: 'Sí, en la escuela' },
+          { icon: '🛝', en: 'Yes, at the park', es: 'Sí, en el parque' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! Alex had never met this online friend in person.', es: '¡Sí! Alex nunca había visto en persona a este amigo en línea.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The online friend wants to chat on an app Alex’s parents don’t know about. What do you think Alex will do?', es: 'El amigo en línea quiere chatear en una app que los papás de Alex no conocen. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Say no and tell a trusted adult', es: 'Decir que no y contarle a un adulto de confianza' },
+          { icon: '📲', en: 'Move to the new app', es: 'Pasarse a la app nueva' },
+          { icon: '🤐', en: 'Keep chatting and tell no one', es: 'Seguir chateando y no decirle a nadie' },
+        ],
+        clueWhy: { en: 'Good thinking! A chat that parents can’t know about is a warning sign.', es: '¡Bien pensado! Un chat que los papás no pueden conocer es una señal de advertencia.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
       { kind: 'recall', after: 1, look: 0,
         q: { en: 'Where did the online friend want to move the chat?', es: '¿A dónde quería pasar la conversación el amigo en línea?' },
         choices: [
@@ -67,6 +109,15 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at the first page again.', es: '¡Buen intento! Mira otra vez la primera página.' },
         why: { en: 'Yes! The friend wanted an app Alex’s parents don’t know about.', es: '¡Sí! El amigo quería una app que los papás de Alex no conocen.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex say to the online friend?', es: '¿Qué le dijo Alex al amigo en línea?' },
+        choices: [
+          { ok: true, icon: '🙅', en: '“No thanks, I’ll tell my parent about this.”', es: '“No, gracias. Le voy a contar esto a mi papá.”' },
+          { icon: '👍', en: '“Okay, see you on the new app.”', es: '“Está bien, nos vemos en la app nueva.”' },
+          { icon: '🤔', en: '“Let me think about it tomorrow.”', es: '“Lo voy a pensar mañana.”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Alex said no and told a parent about the request.', es: '¡Sí! Alex dijo que no y le contó a su papá sobre la petición.' } },
       { kind: 'feeling', after: 3, look: 3,
         q: { en: 'How did the parent feel when Alex told?', es: '¿Cómo se sintió el papá cuando Alex le contó?' },
         choices: [
@@ -154,6 +205,24 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
           ],
           hint: { en: 'Look at the words on the first page.', es: 'Mira las palabras de la primera página.' },
           why: { en: 'Right! The page names the feeling.', es: '¡Correcto! La página nombra el sentimiento.' } } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'Alex can show a trusted adult “screenshots.” What is a screenshot?', es: 'Alex puede mostrarle a un adulto de confianza “capturas de pantalla”. ¿Qué es una captura de pantalla?' },
+        choices: [
+          { ok: true, icon: '📸', en: 'A picture of what is on your screen', es: 'Una foto de lo que está en tu pantalla' },
+          { icon: '💥', en: 'A cracked screen', es: 'Una pantalla rota' },
+          { icon: '🎬', en: 'A movie ticket', es: 'Un boleto de cine' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}. Think about how Alex could show the messages.', es: '¡Buen intento! Mira la página {page:1}. Piensa en cómo Alex podía mostrar los mensajes.' },
+        why: { en: 'Yes! Screenshots save the messages as pictures, so a trusted adult can see the whole conversation.', es: '¡Sí! Las capturas guardan los mensajes como fotos, así un adulto de confianza puede ver toda la conversación.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'How did Alex answer the online contact?', es: '¿Cómo le contestó Alex al contacto en línea?' },
+        choices: [
+          { ok: true, icon: '🙅', en: '“No, and I’m going to show my parent this conversation.”', es: '“No, y le voy a mostrar esta conversación a mi papá.”' },
+          { icon: '👥', en: '“Let me ask my friends first.”', es: '“Primero les voy a preguntar a mis amigos.”' },
+          { icon: '⏳', en: '“Maybe later.”', es: '“Tal vez después.”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Alex refused and planned to tell a trusted adult right away.', es: '¡Sí! Alex se negó y decidió contarle enseguida a un adulto de confianza.' } },
       { kind: 'sequence', after: 3, look: 3,
         q: { en: 'What did the parent do after Alex showed the messages?', es: '¿Qué hizo el papá después de que Alex le mostró los mensajes?' },
         choices: [
@@ -172,6 +241,15 @@ BOOK_QUESTIONS['online-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what Alex did, even while almost believing.', es: '¡Buen intento! Piensa en lo que hizo Alex, aunque casi lo creyó.' },
         why: { en: 'Yes! Pressure can feel convincing. Alex still said no and told a parent.', es: '¡Sí! La presión puede convencer. Aun así, Alex dijo que no y le contó a su papá.' } },
+      { kind: 'cause', after: 6, look: 6,
+        q: { en: 'Why was a trusted adult a better person to tell than other kids?', es: '¿Por qué era mejor contarle a un adulto de confianza que a otros niños?' },
+        choices: [
+          { ok: true, icon: '🧑', en: 'Trusted adults have the experience and ability to act on it', es: 'Los adultos de confianza tienen la experiencia y la capacidad de actuar' },
+          { icon: '🙊', en: 'Kids are not allowed to talk about the internet', es: 'Los niños no pueden hablar de internet' },
+          { icon: '📵', en: 'Other kids don’t have phones', es: 'Los otros niños no tienen teléfono' },
+        ],
+        hint: { en: 'Good try! Look at page {page:6}.', es: '¡Buen intento! Mira la página {page:6}.' },
+        why: { en: 'Yes! A trusted adult can block, report, and get more help. Other kids usually can’t.', es: '¡Sí! Un adulto de confianza puede bloquear, reportar y buscar más ayuda. Otros niños casi nunca pueden.' } },
     ],
     recap: [
       { kind: 'cause', look: 4,

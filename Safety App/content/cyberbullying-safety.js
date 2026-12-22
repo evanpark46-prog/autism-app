@@ -134,6 +134,29 @@
               "replySpeaker": "Grown-up"
             },
             {
+              "type": "decision",
+              "illustration": "cyberbully-help",
+              "kicker": "One more check",
+              "text": "Later, Alex sees a mean message about a friend in the game chat. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Send a mean message to that player.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex types a mean message.",
+                    "The other player types more mean things.",
+                    "Now the chat is full of mean words."
+                  ],
+                  "feedback": "Mean messages back make it worse. Show a grown-up so they can help."
+                },
+                {
+                  "text": "Show a grown-up the message.",
+                  "correct": true,
+                  "feedback": "Yes — when you see a mean message, show a grown-up."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "cyberbully-help",
               "kicker": "Match them up!",
@@ -405,6 +428,39 @@
               "replySpeaker": "Mom"
             },
             {
+              "type": "decision",
+              "illustration": "cyberbully-uncomfortable",
+              "kicker": "One more check",
+              "text": "A few days later, a classmate sends Alex a silly photo of another kid and writes, “Share this so everyone can laugh!” What is the best choice?",
+              "choices": [
+                {
+                  "text": "Share it with the group chat, because everyone else is sharing it.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex shares the photo.",
+                    "More classmates add mean comments.",
+                    "The other kid feels the same hurt Alex felt."
+                  ],
+                  "feedback": "Sharing a photo to make fun of someone is cyberbullying. Don’t share it, and tell a trusted adult."
+                },
+                {
+                  "text": "Write a mean comment about the photo, then delete it later.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex writes a mean comment.",
+                    "Other people see it before it is deleted.",
+                    "Some of them take screenshots of it."
+                  ],
+                  "feedback": "Mean comments can be seen and saved fast, even if you delete them. Don’t share or comment, and tell a trusted adult."
+                },
+                {
+                  "text": "Don’t share it. Write back, “No, that’s mean,” and tell a trusted adult.",
+                  "correct": true,
+                  "feedback": "Yes — not sharing, saying no, and telling a trusted adult helps stop a pile-on before it starts."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "cyberbully-help",
               "kicker": "Match them up!",
@@ -674,7 +730,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, reporting to the platform alone fixes everything immediately.",
+                  "text": "Yes, reporting to the platform alone fixes everything immediately.",
                   "correct": false,
                   "outcome": [
                     "Alex decides the platform report fixed everything and doesn’t tell the school.",
@@ -1093,6 +1149,29 @@
               "replySpeaker": "Adulto"
             },
             {
+              "type": "decision",
+              "illustration": "cyberbully-help",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Alex ve un mensaje cruel sobre un amigo en el chat del juego. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Mandarle un mensaje cruel a ese jugador.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex escribe un mensaje cruel.",
+                    "El otro jugador escribe más cosas crueles.",
+                    "Ahora el chat está lleno de palabras crueles."
+                  ],
+                  "feedback": "Responder con mensajes crueles lo empeora. Muéstrale el mensaje a un adulto para que pueda ayudar."
+                },
+                {
+                  "text": "Mostrarle el mensaje a un adulto.",
+                  "correct": true,
+                  "feedback": "Sí — cuando veas un mensaje cruel, muéstraselo a un adulto."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "cyberbully-help",
               "kicker": "¡Empareja!",
@@ -1362,6 +1441,39 @@
                 }
               ],
               "replySpeaker": "Mamá"
+            },
+            {
+              "type": "decision",
+              "illustration": "cyberbully-uncomfortable",
+              "kicker": "Una pregunta más",
+              "text": "Unos días después, un compañero le manda a Alex una foto chistosa de otro niño y escribe: “¡Compártela para que todos se rían!” ¿Cuál es la mejor opción?",
+              "choices": [
+                {
+                  "text": "Compartirla en el chat de grupo, porque todos los demás la están compartiendo.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex comparte la foto.",
+                    "Más compañeros agregan comentarios crueles.",
+                    "El otro niño siente el mismo dolor que sintió Alex."
+                  ],
+                  "feedback": "Compartir una foto para burlarse de alguien es ciberacoso. No la compartas y cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "Escribir un comentario cruel sobre la foto y borrarlo después.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex escribe un comentario cruel.",
+                    "Otras personas lo ven antes de que se borre.",
+                    "Algunas le toman capturas de pantalla."
+                  ],
+                  "feedback": "Los comentarios crueles se pueden ver y guardar rápido, aunque los borres. No compartas ni comentes, y cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "No compartirla. Responder: “No, eso es cruel”, y contarle a un adulto de confianza.",
+                  "correct": true,
+                  "feedback": "Sí — no compartir, decir que no y contarle a un adulto de confianza ayuda a detener las burlas antes de que empiecen."
+                }
+              ]
             },
             {
               "type": "matching",

@@ -4,6 +4,14 @@
 BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
   // ---------- Level 0 (Pre-K–K): climbing too high at the playground ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where were the classmates climbing?', es: '¿Dónde estaban subiendo los compañeros?' },
+        choices: [
+          { ok: true, icon: '🛝', en: 'On the playground', es: 'En el equipo del patio' },
+          { icon: '🍳', en: 'In the kitchen', es: 'En la cocina' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! They were climbing higher than allowed on the playground.', es: '¡Sí! Estaban subiendo más alto de lo permitido en el equipo del patio.' } },
       { kind: 'predict', after: 0, reveal: 1,
         q: { en: 'The kids say climbing up high is fun. What do you think Alex will do?', es: 'Los niños dicen que subir alto es divertido. ¿Qué crees que hará Alex?' },
         choices: [
@@ -12,6 +20,14 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! The kids are climbing higher than allowed, and that is a big clue.', es: '¡Bien pensado! Los niños suben más alto de lo permitido, y esa es una gran pista.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'infer', after: 1, look: 1,
+        q: { en: 'Alex could get a teacher. How could a teacher help?', es: 'Alex podía buscar a un maestro. ¿Cómo podía ayudar un maestro?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'Help everyone get down safely', es: 'Ayudar a que todos bajen de forma segura' },
+          { icon: '🧗', en: 'Climb up even higher', es: 'Subir todavía más alto' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! A teacher can help keep everyone safe.', es: '¡Sí! Un maestro puede ayudar a que todos estén a salvo.' } },
       { kind: 'vocab', after: 2, look: 2,
         q: { en: 'Alex said, “That’s not allowed.” What does “not allowed” mean?', es: 'Alex dijo: “Eso no está permitido.” ¿Qué quiere decir “no está permitido”?' },
         choices: [
@@ -20,6 +36,14 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about the playground rules.', es: '¡Buen intento! Piensa en las reglas del patio.' },
         why: { en: 'Yes! Not allowed means the rules say no, so Alex stayed down.', es: '¡Sí! No está permitido quiere decir que las reglas dicen que no, así que Alex se quedó abajo.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did the classmate say to get Alex to climb?', es: '¿Qué dijo el compañero para que Alex subiera?' },
+        choices: [
+          { ok: true, icon: '🧗', en: '“Come on, climb up, it’s fun!”', es: '“¡Vamos, sube, es divertido!”' },
+          { icon: '🍎', en: '“Let’s go eat lunch.”', es: '“Vamos a almorzar.”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! The classmate said it was fun, but Alex knew it was not allowed.', es: '¡Sí! El compañero dijo que era divertido, pero Alex sabía que no estaba permitido.' } },
       { kind: 'recall', after: 3, look: 3,
         q: { en: 'Who asked everyone to come down?', es: '¿Quién les pidió a todos que bajaran?' },
         choices: [
@@ -67,6 +91,33 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what the friends wanted Alex to do.', es: '¡Buen intento! Piensa en lo que los amigos querían que hiciera Alex.' },
         why: { en: 'Yes! A dare is trying to get someone to do something, here skipping the assignment.', es: '¡Sí! Retar es tratar de que alguien haga algo, aquí saltarse la tarea.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The friends say everyone already skipped it. What do you think Alex will do?', es: 'Los amigos dicen que todos ya se la saltaron. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '📝', en: 'Do the assignment anyway', es: 'Hacer la tarea de todos modos' },
+          { icon: '🙈', en: 'Skip it too', es: 'Saltársela también' },
+          { icon: '📋', en: 'Copy a friend’s work', es: 'Copiar el trabajo de un amigo' },
+        ],
+        clueWhy: { en: 'Good thinking! Alex can make a different choice from the group.', es: '¡Bien pensado! Alex puede tomar una decisión diferente a la del grupo.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
+      { kind: 'infer', after: 1, look: 1,
+        q: { en: 'Alex did the assignment even when the friends pushed. What does that show?', es: 'Alex hizo la tarea aunque los amigos insistieron. ¿Qué muestra eso?' },
+        choices: [
+          { ok: true, icon: '💪', en: 'Alex has real independence', es: 'Que Alex tiene independencia real' },
+          { icon: '👂', en: 'Alex did not hear the friends', es: 'Que Alex no escuchó a los amigos' },
+          { icon: '😢', en: 'Alex wanted to make the friends sad', es: 'Que Alex quería poner tristes a los amigos' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Sticking with your own choice, even when others push back, shows real independence.', es: '¡Sí! Mantener tu propia decisión, aunque otros insistan, muestra independencia real.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex say to the classmate?', es: '¿Qué le dijo Alex al compañero?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: '“I’d rather just do it.”', es: '“Prefiero hacerla.”' },
+          { icon: '👍', en: '“Okay, I’ll skip it too.”', es: '“Está bien, yo también me la salto.”' },
+          { icon: '❓', en: '“Can I copy yours?”', es: '“¿Puedo copiar la tuya?”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Alex said, “I’d rather just do it,” and stuck with that choice.', es: '¡Sí! Alex dijo: “Prefiero hacerla”, y mantuvo esa decisión.' } },
       { kind: 'recall', after: 3, look: 3,
         q: { en: 'Did everyone really skip the assignment?', es: '¿De verdad todos se saltaron la tarea?' },
         choices: [
@@ -136,6 +187,24 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Alex knew it wasn’t a good idea.', es: '¡Buen intento! Alex sabía que no era una buena idea.' },
         why: { en: 'Yes! Risky means it could lead to harm or trouble, which is why Alex knew it wasn’t a good idea.', es: '¡Sí! Riesgoso quiere decir que puede causar daño o problemas, por eso Alex sabía que no era una buena idea.' } },
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What did the group say to pressure Alex?', es: '¿Qué decía el grupo para presionar a Alex?' },
+        choices: [
+          { ok: true, icon: '💬', en: '“Don’t be a baby” and “it’s just this once”', es: '“No seas bebé” y “es solo esta vez”' },
+          { icon: '👏', en: '“Good job” and “thank you”', es: '“Buen trabajo” y “gracias”' },
+          { icon: '👋', en: '“Let’s go home” and “see you later”', es: '“Vámonos a casa” y “nos vemos luego”' },
+        ],
+        hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
+        why: { en: 'Yes! The group used teasing phrases to push Alex.', es: '¡Sí! El grupo usó frases de burla para presionar a Alex.' } },
+      { kind: 'vocab', after: 1, look: 1,
+        q: { en: 'Alex said no “calmly but firmly.” What does firmly mean?', es: 'Alex dijo que no “con calma pero firmeza”. ¿Qué quiere decir con firmeza?' },
+        choices: [
+          { ok: true, icon: '🧱', en: 'In a strong, sure way that doesn’t change', es: 'De una forma fuerte y segura que no cambia' },
+          { icon: '🤏', en: 'In a quiet, unsure way', es: 'De una forma bajita y con dudas' },
+          { icon: '😜', en: 'In a silly, joking way', es: 'De una forma chistosa, en broma' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! A firm no is sure and steady. Alex did not change the answer.', es: '¡Sí! Un no firme es seguro y constante. Alex no cambió su respuesta.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'After saying no, what did Alex plan to do?', es: 'Después de decir que no, ¿qué planeaba hacer Alex?' },
         choices: [
@@ -154,6 +223,15 @@ BOOK_QUESTIONS['peer-pressure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look for the word “briefly.”', es: '¡Buen intento! Busca la palabra “brevemente”.' },
         why: { en: 'Yes! The teasing was brief. Alex found another friend nearby, and the moment passed.', es: '¡Sí! Las burlas fueron breves. Alex encontró a otro amigo cerca, y el momento pasó.' } },
+      { kind: 'cause', after: 4, look: 4,
+        q: { en: 'Why do people say “don’t be a baby” when they push someone to do something risky?', es: '¿Por qué la gente dice “no seas bebé” cuando presiona a alguien para hacer algo riesgoso?' },
+        choices: [
+          { ok: true, icon: '😳', en: 'To make saying no feel embarrassing', es: 'Para que decir que no dé vergüenza' },
+          { icon: '👶', en: 'Because they really think the person is a baby', es: 'Porque de verdad creen que la persona es un bebé' },
+          { icon: '💡', en: 'To give helpful advice', es: 'Para dar un consejo útil' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}.', es: '¡Buen intento! Mira la página {page:4}.' },
+        why: { en: 'Yes! Those phrases try to make no feel embarrassing. Knowing the pattern ahead of time makes it easier to stay firm.', es: '¡Sí! Esas frases buscan que decir no dé vergüenza. Conocer el patrón de antemano ayuda a mantenerte firme.' } },
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How did Alex feel while the group was pushing?', es: '¿Cómo se sintió Alex mientras el grupo presionaba?' },
         choices: [

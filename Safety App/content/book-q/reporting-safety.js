@@ -12,6 +12,14 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! Alex can use words to ask.', es: '¡Bien pensado! Alex puede usar palabras para pedir.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex say to the classmate?', es: '¿Qué le dijo Alex al compañero?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: '“Can I have my turn now?”', es: '“¿Ya me toca a mí?”' },
+          { icon: '🏠', en: '“I want to go home.”', es: '“Quiero irme a casa.”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Alex used words to ask for a turn.', es: '¡Sí! Alex usó sus palabras para pedir su turno.' } },
       { kind: 'feeling', after: 2, look: 2,
         q: { en: 'How did the classmate feel when Alex asked?', es: '¿Cómo se sintió el compañero cuando Alex pidió su turno?' },
         choices: [
@@ -20,6 +28,14 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the classmate said.', es: '¡Buen intento! Mira lo que dijo el compañero.' },
         why: { en: 'Yes! The classmate said, “Oh sorry, here you go!”', es: '¡Sí! El compañero dijo: “Ay, perdón, aquí tienes.”' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What did the classmate do after saying sorry?', es: '¿Qué hizo el compañero después de disculparse?' },
+        choices: [
+          { ok: true, icon: '🛝', en: 'Got off the swing', es: 'Se bajó del columpio' },
+          { icon: '🔁', en: 'Kept swinging', es: 'Siguió columpiándose' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The classmate hopped off so Alex could have a turn.', es: '¡Sí! El compañero se bajó para que Alex tuviera su turno.' } },
       { kind: 'sequence', after: 3, look: 3,
         q: { en: 'What did Alex and the classmate do next?', es: '¿Qué hicieron Alex y el compañero después?' },
         choices: [
@@ -36,6 +52,14 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the teacher said.', es: '¡Buen intento! Mira lo que dijo la maestra.' },
         why: { en: 'Yes! The teacher was glad Alex let her know someone got hurt.', es: '¡Sí! La maestra se alegró de que Alex le avisara que alguien se lastimó.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'Alex told the teacher that someone got hurt. Was that tattling?', es: 'Alex le avisó a la maestra que alguien se lastimó. ¿Eso fue acusar?' },
+        choices: [
+          { ok: true, icon: '🛟', en: 'No, it was telling to keep someone safe', es: 'No, fue contar para mantener a alguien seguro' },
+          { icon: '👎', en: 'Yes, it was tattling', es: 'Sí, fue acusar' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! Telling about someone getting hurt is never tattling.', es: '¡Sí! Avisar que alguien se lastimó nunca es acusar.' } },
     ],
     recap: [
       { kind: 'recall', look: 0,
@@ -76,6 +100,15 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
           ],
           hint: { en: 'Look at what Alex saw.', es: 'Mira lo que vio Alex.' },
           why: { en: 'Right! Crying is a clue that someone feels sad.', es: '¡Correcto! Llorar es una pista de que alguien está triste.' } } },
+      { kind: 'infer', after: 1, look: 1,
+        q: { en: 'The page says this is not something small like a swing turn. Why not?', es: 'La página dice que esto no es algo pequeño como un turno de columpio. ¿Por qué no?' },
+        choices: [
+          { ok: true, icon: '💔', en: 'A classmate’s feelings got really hurt', es: 'A un compañero le lastimaron mucho los sentimientos' },
+          { icon: '🛝', en: 'The classmate wanted the swing', es: 'El compañero quería el columpio' },
+          { icon: '🌧️', en: 'It started to rain', es: 'Empezó a llover' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Hurt feelings are a bigger problem, so it is worth telling a trusted adult.', es: '¡Sí! Los sentimientos lastimados son un problema más grande, así que vale la pena contarle a un adulto de confianza.' } },
       { kind: 'cause', after: 2, look: 0,
         q: { en: 'Why was the classmate crying?', es: '¿Por qué lloraba el compañero?' },
         choices: [
@@ -85,6 +118,15 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what happened earlier.', es: '¡Buen intento! Mira lo que pasó antes.' },
         why: { en: 'Yes! Mean words really hurt the classmate’s feelings.', es: '¡Sí! Las palabras hirientes le lastimaron mucho los sentimientos.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'What did Alex ask the classmate?', es: '¿Qué le preguntó Alex al compañero?' },
+        choices: [
+          { ok: true, icon: '💛', en: '“Are you okay?”', es: '“¿Estás bien?”' },
+          { icon: '✏️', en: '“Can I borrow your pencil?”', es: '“¿Me prestas tu lápiz?”' },
+          { icon: '🏃', en: '“Want to race?”', es: '“¿Echamos una carrera?”' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Alex checked on the classmate. That is a caring thing to do.', es: '¡Sí! Alex vio cómo estaba el compañero. Eso es algo amable.' } },
       { kind: 'predict', after: 2, reveal: 3,
         q: { en: 'Alex checked on the classmate. What do you predict Alex will do next?', es: 'Alex vio cómo estaba el compañero. ¿Qué predices que hará Alex después?' },
         choices: [
@@ -94,6 +136,15 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! Hurt feelings are a reason to get a trusted adult.', es: '¡Bien pensado! Los sentimientos lastimados son una razón para buscar a un adulto de confianza.' },
         guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What did the teacher do after Alex told?', es: '¿Qué hizo la maestra después de que Alex le contó?' },
+        choices: [
+          { ok: true, icon: '🗣️', en: 'Talked with both students', es: 'Habló con ambos estudiantes' },
+          { icon: '📣', en: 'Told the whole class', es: 'Se lo contó a toda la clase' },
+          { icon: '🙈', en: 'Did nothing', es: 'No hizo nada' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The teacher talked with both students, and the classmate felt supported.', es: '¡Sí! La maestra habló con ambos estudiantes, y el compañero se sintió apoyado.' } },
       { kind: 'vocab', after: 3, look: 3,
         q: { en: 'At the end, the classmate “feels supported.” What does supported mean?', es: 'Al final, el compañero “se siente apoyado”. ¿Qué quiere decir apoyado?' },
         choices: [
@@ -127,6 +178,15 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
 
   // ---------- Level 2 (grade 4+): a worry about a classmate ----------
   { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex is worried about the classmate. What do you predict Alex will do?', es: 'A Alex le preocupa el compañero. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🔒', en: 'Tell a trusted adult privately', es: 'Contarle a un adulto de confianza en privado' },
+          { icon: '🤐', en: 'Say nothing', es: 'No decir nada' },
+          { icon: '📢', en: 'Ask the classmate about it in front of everyone', es: 'Preguntarle al compañero frente a todos' },
+        ],
+        clueWhy: { en: 'Good thinking! A worry like this is one to tell a trusted adult about.', es: '¡Bien pensado! Una preocupación así es algo que se le cuenta a un adulto de confianza.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
       { kind: 'recall', after: 1, look: 0,
         q: { en: 'What did Alex notice about the classmate?', es: '¿Qué notó Alex sobre el compañero?' },
         choices: [
@@ -145,6 +205,15 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about how the classmate might feel if everyone knew.', es: '¡Buen intento! Piensa en cómo se sentiría el compañero si todos lo supieran.' },
         why: { en: 'Yes! Telling privately protects the classmate, and the counselor thanked Alex for it.', es: '¡Sí! Contarlo en privado protege al compañero, y el consejero se lo agradeció a Alex.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'Who did Alex tell about the worry?', es: '¿A quién le contó Alex su preocupación?' },
+        choices: [
+          { ok: true, icon: '🧑‍💼', en: 'The school counselor', es: 'Al consejero escolar' },
+          { icon: '🏫', en: 'The whole class', es: 'A toda la clase' },
+          { icon: '🍎', en: 'A friend at lunch', es: 'A un amigo en el almuerzo' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Alex told the school counselor privately.', es: '¡Sí! Alex le contó al consejero escolar en privado.' } },
       { kind: 'vocab', after: 3, look: 3,
         q: { en: 'The counselor looked into it “confidentially.” What does confidentially mean?', es: 'El consejero lo investigó “con confidencialidad”. ¿Qué quiere decir con confidencialidad?' },
         choices: [
@@ -172,6 +241,15 @@ BOOK_QUESTIONS['reporting-safety'] = { levels: [
           ],
           hint: { en: 'Look at Alex’s words.', es: 'Mira las palabras de Alex.' },
           why: { en: 'Right! Alex’s own words show the feeling.', es: '¡Correcto! Las propias palabras de Alex muestran lo que sentía.' } } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'The counselor said, “We’re looking into this carefully now.” What does that tell you?', es: 'El consejero dijo: “Ya estamos investigando esto con cuidado”. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '👂', en: 'The counselor took Alex’s worry seriously', es: 'Que el consejero tomó en serio la preocupación de Alex' },
+          { icon: '🙅', en: 'The counselor thought Alex was wrong', es: 'Que el consejero pensó que Alex se equivocaba' },
+          { icon: '⏰', en: 'The counselor was too busy to help', es: 'Que el consejero estaba demasiado ocupado para ayudar' },
+        ],
+        hint: { en: 'Good try! Look at what the counselor said.', es: '¡Buen intento! Mira lo que dijo el consejero.' },
+        why: { en: 'Yes! Telling gave the counselor the chance to help, even though Alex was not sure.', es: '¡Sí! Contarlo le dio al consejero la oportunidad de ayudar, aunque Alex no tenía la certeza.' } },
     ],
     recap: [
       { kind: 'cause', look: 6,

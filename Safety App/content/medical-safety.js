@@ -134,6 +134,29 @@
               "replySpeaker": "Doctor"
             },
             {
+              "type": "decision",
+              "illustration": "doctor-checkup",
+              "kicker": "One more check",
+              "text": "The doctor holds up a little flat stick and says, “Now I will look in your mouth.” Alex is not sure what the stick is for. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Keep lips shut tight and turn away.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex turns away with lips shut tight.",
+                    "The doctor can’t check Alex’s throat.",
+                    "Alex still doesn’t know what the stick is for."
+                  ],
+                  "feedback": "When you are not sure, you can ask, “What is that for?” The doctor will tell you."
+                },
+                {
+                  "text": "Ask, “What is that stick for?”",
+                  "correct": true,
+                  "feedback": "Yes — asking what something is for helps a checkup feel less scary."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "doctor-checkup",
               "kicker": "Match them up!",
@@ -395,6 +418,39 @@
                 }
               ],
               "replySpeaker": "Dentist"
+            },
+            {
+              "type": "decision",
+              "illustration": "dentist-explain",
+              "kicker": "One more check",
+              "text": "At the end, the dentist says, “Next time, we will take pictures of your teeth.” Alex starts to worry about what that will be like. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Decide to skip the next visit.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex does not go to the next visit.",
+                    "Alex’s teeth do not get checked.",
+                    "The worry is still there."
+                  ],
+                  "feedback": "Checkups keep your teeth healthy. Ask questions about what worries you instead of skipping the visit."
+                },
+                {
+                  "text": "Keep the worry a secret until next time.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex worries about the pictures for weeks.",
+                    "At the next visit, the pictures feel like a surprise.",
+                    "Alex feels overwhelmed again."
+                  ],
+                  "feedback": "It helps to ask ahead. Tell the dentist or your grown-up what worries you."
+                },
+                {
+                  "text": "Ask the dentist to explain how the tooth pictures work.",
+                  "correct": true,
+                  "feedback": "Yes — asking what will happen ahead of time helps the next visit feel less surprising."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1020,6 +1076,29 @@
               "replySpeaker": "Médico"
             },
             {
+              "type": "decision",
+              "illustration": "doctor-checkup",
+              "kicker": "Una pregunta más",
+              "text": "El médico muestra un palito plano y dice: “Ahora voy a ver tu boca.” Alex no sabe para qué es el palito. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "Cerrar la boca fuerte y voltear la cara.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex voltea la cara con la boca bien cerrada.",
+                    "El médico no puede revisar la garganta de Alex.",
+                    "Alex todavía no sabe para qué es el palito."
+                  ],
+                  "feedback": "Cuando tienes dudas, puedes preguntar: “¿Para qué es eso?” El médico te lo dirá."
+                },
+                {
+                  "text": "Preguntar: “¿Para qué es ese palito?”",
+                  "correct": true,
+                  "feedback": "Sí — preguntar para qué es algo ayuda a que un chequeo dé menos miedo."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "doctor-checkup",
               "kicker": "¡Empareja!",
@@ -1281,6 +1360,39 @@
                 }
               ],
               "replySpeaker": "Dentista"
+            },
+            {
+              "type": "decision",
+              "illustration": "dentist-explain",
+              "kicker": "Una pregunta más",
+              "text": "Al final, el dentista dice: “La próxima vez, vamos a tomar fotos de tus dientes.” Alex empieza a preocuparse por cómo será eso. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "Decidir no ir a la próxima visita.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex no va a la próxima visita.",
+                    "Nadie revisa los dientes de Alex.",
+                    "La preocupación sigue ahí."
+                  ],
+                  "feedback": "Los chequeos mantienen sanos tus dientes. Haz preguntas sobre lo que te preocupa en vez de faltar a la visita."
+                },
+                {
+                  "text": "Guardar la preocupación en secreto hasta la próxima vez.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se preocupa por las fotos durante semanas.",
+                    "En la próxima visita, las fotos son una sorpresa.",
+                    "Todo vuelve a resultarle abrumador a Alex."
+                  ],
+                  "feedback": "Ayuda preguntar de antemano. Dile al dentista o a tu adulto lo que te preocupa."
+                },
+                {
+                  "text": "Pedirle al dentista que explique cómo se toman las fotos de los dientes.",
+                  "correct": true,
+                  "feedback": "Sí — preguntar qué pasará de antemano ayuda a que la próxima visita sea menos sorpresiva."
+                }
+              ]
             },
             {
               "type": "matching",

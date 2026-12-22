@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, if they ask nicely it’s fine.",
+                  "text": "Yes, if they ask nicely it’s fine.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks asking nicely makes it okay.",
@@ -126,12 +126,35 @@
                   "feedback": "Asking nicely doesn’t make it safe — that information should stay private."
                 },
                 {
-                  "text": "Say no, that information should stay private no matter how nicely they ask.",
+                  "text": "No, that information should stay private no matter how nicely they ask.",
                   "correct": true,
                   "feedback": "Exactly right — nice wording doesn’t change what needs to stay private."
                 }
               ],
               "replySpeaker": "Grown-up"
+            },
+            {
+              "type": "decision",
+              "illustration": "online-safe",
+              "kicker": "One more check",
+              "text": "Another day, a player Alex doesn’t know writes in the game, “Send me a picture of you!” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Send a picture, since it’s just a game.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sends a picture.",
+                    "Now a stranger has a picture of Alex.",
+                    "Alex can’t take the picture back."
+                  ],
+                  "feedback": "Don’t send pictures to people you only know online. Show a grown-up."
+                },
+                {
+                  "text": "Don’t send anything, and show a grown-up.",
+                  "correct": true,
+                  "feedback": "Yes — pictures of you stay private. Showing a grown-up is the right thing to do."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -345,7 +368,7 @@
                   "text": "Alex should have agreed since it’s just a different way to chat.",
                   "correct": false,
                   "outcome": [
-                    "Alex starts thinking moving apps is no big deal.",
+                    "Alex starts thinking moving apps is fine.",
                     "The next time someone asks, Alex moves to a secret app without telling anyone.",
                     "Now Alex is chatting somewhere no grown-up can see or help."
                   ],
@@ -419,6 +442,39 @@
                 }
               ],
               "replySpeaker": "Parent"
+            },
+            {
+              "type": "decision",
+              "illustration": "online-safe",
+              "kicker": "One more check",
+              "text": "A few days later, a new player says, “Tell me your game password, and I’ll give you free coins.” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Share the password to get the free coins.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex shares the password.",
+                    "The player logs in and takes Alex’s game items.",
+                    "Alex can’t get into the account anymore."
+                  ],
+                  "feedback": "Keep your password private. Only share it with a parent or trusted adult."
+                },
+                {
+                  "text": "Give the password to a best friend from school to keep it safe.",
+                  "correct": false,
+                  "outcome": [
+                    "The friend tells another kid.",
+                    "Soon other people know the password.",
+                    "Alex’s parent has to help change it."
+                  ],
+                  "feedback": "Passwords are only for you and your trusted adults, not friends."
+                },
+                {
+                  "text": "Say no, keep the password private, and tell a parent.",
+                  "correct": true,
+                  "feedback": "Yes — passwords stay private, and a parent can help with a request like this."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1131,12 +1187,35 @@
                   "feedback": "Preguntar amablemente no lo hace seguro — esa información debe seguir siendo privada."
                 },
                 {
-                  "text": "Decir que no, esa información debe seguir siendo privada sin importar qué tan amablemente pregunten.",
+                  "text": "No, esa información debe seguir siendo privada sin importar qué tan amablemente pregunten.",
                   "correct": true,
                   "feedback": "Exacto — pedirlo con amabilidad no cambia lo que debe ser privado."
                 }
               ],
               "replySpeaker": "Adulto"
+            },
+            {
+              "type": "decision",
+              "illustration": "online-safe",
+              "kicker": "Una pregunta más",
+              "text": "Otro día, un jugador que Alex no conoce escribe en el juego: “¡Envíame una foto tuya!” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Enviar una foto, porque es solo un juego.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex envía una foto.",
+                    "Ahora un desconocido tiene una foto de Alex.",
+                    "Alex no puede recuperar la foto."
+                  ],
+                  "feedback": "No envíes fotos a personas que solo conoces en línea. Muéstraselo a un adulto."
+                },
+                {
+                  "text": "No enviar nada, y mostrárselo a un adulto.",
+                  "correct": true,
+                  "feedback": "Sí — las fotos tuyas son privadas. Mostrárselo a un adulto es lo correcto."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1424,6 +1503,39 @@
                 }
               ],
               "replySpeaker": "Papá"
+            },
+            {
+              "type": "decision",
+              "illustration": "online-safe",
+              "kicker": "Una pregunta más",
+              "text": "Unos días después, un jugador nuevo dice: “Dime tu contraseña del juego y te doy monedas gratis.” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Compartir la contraseña para recibir las monedas gratis.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex comparte la contraseña.",
+                    "El jugador entra a la cuenta y se lleva las cosas del juego de Alex.",
+                    "Alex ya no puede entrar a la cuenta."
+                  ],
+                  "feedback": "Tu contraseña es privada. Solo compártela con tu mamá, tu papá o un adulto de confianza."
+                },
+                {
+                  "text": "Darle la contraseña a su mejor amigo de la escuela para que la cuide.",
+                  "correct": false,
+                  "outcome": [
+                    "El amigo se la dice a otro niño.",
+                    "Pronto otras personas saben la contraseña.",
+                    "El papá de Alex tiene que ayudar a cambiarla."
+                  ],
+                  "feedback": "Las contraseñas son solo para ti y tus adultos de confianza, no para tus amigos."
+                },
+                {
+                  "text": "Decir que no, mantener la contraseña en privado y contarle a su papá.",
+                  "correct": true,
+                  "feedback": "Sí — las contraseñas son privadas, y un papá o una mamá puede ayudar con una petición así."
+                }
+              ]
             },
             {
               "type": "matching",

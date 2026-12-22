@@ -144,6 +144,29 @@
               "replySpeaker": "Teacher"
             },
             {
+              "type": "decision",
+              "illustration": "advocacy-help",
+              "kicker": "One more check",
+              "text": "Later, in gym class, the music is too loud for Alex’s ears. The teacher has not noticed. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Stay quiet and wait for the teacher to notice.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex stays quiet.",
+                    "The teacher does not know the music is too loud for Alex.",
+                    "The music stays loud, and Alex still feels bad."
+                  ],
+                  "feedback": "Grown-ups cannot read your mind. Tell the teacher what bothers you."
+                },
+                {
+                  "text": "Tell the teacher, “The music is too loud for me.”",
+                  "correct": true,
+                  "feedback": "Yes — telling the teacher what bothers you helps the teacher help you."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "advocacy-help",
               "kicker": "Match them up!",
@@ -435,6 +458,39 @@
               "replySpeaker": "Teacher"
             },
             {
+              "type": "decision",
+              "illustration": "advocacy-uncomfortable",
+              "kicker": "One more check",
+              "text": "A few days later, the classmate starts teasing Alex again at recess. No teacher is close by. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Push the classmate so the teasing stops.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex pushes the classmate.",
+                    "The classmate pushes back, and both kids get upset.",
+                    "Now Alex is in trouble too, and the teasing is still a problem."
+                  ],
+                  "feedback": "Pushing makes things worse. Say “Please stop,” walk away, and tell a trusted adult."
+                },
+                {
+                  "text": "Say “Please stop,” walk away, and tell a trusted adult later that day.",
+                  "correct": true,
+                  "feedback": "Yes — speaking up, walking away, and telling a trusted adult again gives the problem a real chance to stop."
+                },
+                {
+                  "text": "Say nothing this time, because you already told a teacher once.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex keeps quiet.",
+                    "The teacher does not know the teasing started again.",
+                    "The teasing keeps going at recess."
+                  ],
+                  "feedback": "If it happens again, tell again. A trusted adult needs to know when a problem comes back."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "advocacy-help",
               "kicker": "Match them up!",
@@ -680,7 +736,7 @@
                   "correct": false,
                   "outcome": [
                     "Alex believes self-advocacy isn’t important unless it’s an emergency.",
-                    "So Alex stays quiet in group work, in class, and with friends whenever something isn’t a big deal.",
+                    "So Alex stays quiet in group work, in class, and with friends whenever a problem seems small.",
                     "Small problems pile up, like a seat by the noisy door that never gets changed, because no one knows Alex wants something different."
                   ],
                   "feedback": "Self-advocacy matters even when the situation isn’t an emergency — feeling heard and respected is important too."
@@ -1144,6 +1200,29 @@
               "replySpeaker": "Maestro"
             },
             {
+              "type": "decision",
+              "illustration": "advocacy-help",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, en la clase de educación física, la música está demasiado fuerte para los oídos de Alex. El maestro no se ha dado cuenta. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "No decir nada y esperar a que el maestro se dé cuenta.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex no dice nada.",
+                    "El maestro no sabe que la música está demasiado fuerte para Alex.",
+                    "La música sigue fuerte, y Alex se sigue sintiendo mal."
+                  ],
+                  "feedback": "Los adultos no pueden leer tu mente. Dile al maestro lo que te molesta."
+                },
+                {
+                  "text": "Decirle al maestro: “La música está demasiado fuerte para mí”.",
+                  "correct": true,
+                  "feedback": "Sí — decirle al maestro lo que te molesta le ayuda a ayudarte."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "advocacy-help",
               "kicker": "¡Empareja!",
@@ -1433,6 +1512,39 @@
                 }
               ],
               "replySpeaker": "Maestro"
+            },
+            {
+              "type": "decision",
+              "illustration": "advocacy-uncomfortable",
+              "kicker": "Una pregunta más",
+              "text": "Unos días después, el compañero empieza a burlarse de Alex otra vez en el recreo. No hay ningún maestro cerca. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Empujar al compañero para que deje de burlarse.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex empuja al compañero.",
+                    "El compañero empuja de vuelta, y los dos se enojan.",
+                    "Ahora Alex también está en problemas, y las burlas siguen siendo un problema."
+                  ],
+                  "feedback": "Empujar empeora las cosas. Di “Por favor, detente”, aléjate y cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "Decir “Por favor, detente”, alejarse y contarle a un adulto de confianza ese mismo día.",
+                  "correct": true,
+                  "feedback": "Sí — hablar, alejarte y volver a contarle a un adulto de confianza le da al problema una oportunidad real de detenerse."
+                },
+                {
+                  "text": "No decir nada esta vez, porque ya le contaste a un maestro una vez.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex no dice nada.",
+                    "El maestro no sabe que las burlas empezaron otra vez.",
+                    "Las burlas siguen en el recreo."
+                  ],
+                  "feedback": "Si vuelve a pasar, vuelve a contarlo. Un adulto de confianza necesita saber cuando un problema regresa."
+                }
+              ]
             },
             {
               "type": "matching",

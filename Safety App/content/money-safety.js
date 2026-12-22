@@ -65,7 +65,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, real bills don’t get paid with gift cards over the phone.",
+                  "text": "Yes, real bills don’t get paid with gift cards over the phone.",
                   "correct": true,
                   "feedback": "Exactly right — that’s a common trick."
                 },
@@ -108,6 +108,52 @@
                     "The money is gone. Alex was tricked."
                   ],
                   "feedback": "That’s the trick — never pay to get a “prize.”"
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "money-safe",
+              "kicker": "One more check",
+              "text": "Later, Alex plays a game on the tablet. A big button pops up: “Buy more coins!” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Tap the button to get more coins.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex taps the button.",
+                    "The game uses Mom’s money to buy coins.",
+                    "Mom is surprised when she sees the bill."
+                  ],
+                  "feedback": "Buttons that say “buy” use real money. Always ask a grown-up before you tap."
+                },
+                {
+                  "text": "Ask a grown-up before tapping anything.",
+                  "correct": true,
+                  "feedback": "Yes — always ask a grown-up before you buy anything in a game."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "money-alert",
+              "kicker": "One more check",
+              "text": "Mom’s phone is on the table. A message pops up: “Tap here to get free money!” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Tap the message to get the free money.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex taps the message.",
+                    "A strange page opens and asks for Mom’s password.",
+                    "Mom has to stop and fix her phone."
+                  ],
+                  "feedback": "“Free money” messages are a trick. Don’t tap. Show a grown-up."
+                },
+                {
+                  "text": "Don’t tap it, and show the phone to Mom.",
+                  "correct": true,
+                  "feedback": "Yes — showing a grown-up is the safe thing to do with any money message."
                 }
               ]
             },
@@ -384,6 +430,39 @@
                   "feedback": "Both had big warning signs: one rushed Alex, and one asked Alex to keep a secret."
                 }
               ]
+            },
+            {
+              "type": "decision",
+              "illustration": "money-safe",
+              "kicker": "One more check",
+              "text": "A video online says, “Send $5 to this account today, and you will get $50 back tomorrow!” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Send $5 of birthday money to try it.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sends the $5.",
+                    "The next day, no $50 comes.",
+                    "The $5 is gone, and the account stops answering."
+                  ],
+                  "feedback": "Promises of easy money are a trick. Don’t send anything. Tell a grown-up."
+                },
+                {
+                  "text": "Tell a friend to send money too, so you both get more.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex’s friend sends $5 too.",
+                    "No money comes back to either of them.",
+                    "Now two people have lost money."
+                  ],
+                  "feedback": "Sharing the offer spreads the trick. Don’t send anything, and tell a grown-up."
+                },
+                {
+                  "text": "Don’t send anything, and tell a grown-up about the video.",
+                  "correct": true,
+                  "feedback": "Yes — “send money and get more back” is a common trick. A grown-up can help."
+                }
+              ]
             }
           ],
           "recap": [
@@ -642,6 +721,39 @@
                     "Because Alex can’t spot the pattern, Alex has to figure out every new trick from scratch — and some get through."
                   ],
                   "feedback": "They actually share a pattern: urgency, secrecy, and discouraging independent verification."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "money-safe",
+              "kicker": "One more check",
+              "text": "Someone Alex met online offers a job: “I’ll send money to your bank account. You send it on to my friend and keep $50.” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Ask the person for proof that the job is real first.",
+                  "correct": false,
+                  "outcome": [
+                    "The person sends a paper with a company logo.",
+                    "It looks real, but anyone can make a fake logo.",
+                    "Alex still hasn’t checked with anyone outside the offer."
+                  ],
+                  "feedback": "Proof from the person asking can be faked. Say no and check with a trusted grown-up instead."
+                },
+                {
+                  "text": "Say no, don’t share any bank details, and tell a trusted grown-up.",
+                  "correct": true,
+                  "feedback": "Yes — moving money for a stranger is a scam, and it can get you in real trouble. Saying no and telling a grown-up is the safe move."
+                },
+                {
+                  "text": "Agree, since moving the money seems easy.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex lets the money come in and sends it on.",
+                    "The bank finds out the money came from a scam and locks Alex’s account.",
+                    "Alex and a parent have to explain everything to the bank."
+                  ],
+                  "feedback": "Moving money for someone you don’t know is part of a scam, even if you keep only a little. Say no and tell a trusted grown-up."
                 }
               ]
             }
@@ -941,6 +1053,52 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "money-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Alex juega un juego en la tableta. Aparece un botón grande: “¡Compra más monedas!” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Tocar el botón para tener más monedas.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex toca el botón.",
+                    "El juego usa el dinero de Mamá para comprar monedas.",
+                    "Mamá se sorprende cuando ve la cuenta."
+                  ],
+                  "feedback": "Los botones que dicen “comprar” usan dinero de verdad. Siempre pregúntale a un adulto antes de tocar."
+                },
+                {
+                  "text": "Preguntarle a un adulto antes de tocar nada.",
+                  "correct": true,
+                  "feedback": "Sí — siempre pregúntale a un adulto antes de comprar algo en un juego."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "money-alert",
+              "kicker": "Una pregunta más",
+              "text": "El teléfono de Mamá está en la mesa. Aparece un mensaje: “¡Toca aquí para recibir dinero gratis!” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Tocar el mensaje para recibir el dinero gratis.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex toca el mensaje.",
+                    "Se abre una página extraña que pide la contraseña de Mamá.",
+                    "Mamá tiene que parar y arreglar su teléfono."
+                  ],
+                  "feedback": "Los mensajes de “dinero gratis” son un engaño. No toques. Muéstraselo a un adulto."
+                },
+                {
+                  "text": "No tocarlo, y mostrarle el teléfono a Mamá.",
+                  "correct": true,
+                  "feedback": "Sí — mostrárselo a un adulto es lo más seguro ante cualquier mensaje de dinero."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "money-safe",
               "kicker": "¡Empareja!",
@@ -1213,6 +1371,39 @@
                   "feedback": "Ambos tenían grandes señales de alerta: uno apuraba a Alex y el otro le pedía guardar un secreto."
                 }
               ]
+            },
+            {
+              "type": "decision",
+              "illustration": "money-safe",
+              "kicker": "Una pregunta más",
+              "text": "Un video en línea dice: “¡Envía $5 a esta cuenta hoy y mañana recibirás $50!” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Enviar $5 del dinero de cumpleaños para probar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex envía los $5.",
+                    "Al día siguiente, no llegan $50.",
+                    "Los $5 ya no están, y la cuenta deja de responder."
+                  ],
+                  "feedback": "Las promesas de dinero fácil son un engaño. No envíes nada. Avísale a un adulto."
+                },
+                {
+                  "text": "Decirle a un amigo que también envíe dinero, para que los dos reciban más.",
+                  "correct": false,
+                  "outcome": [
+                    "El amigo de Alex también envía $5.",
+                    "No les llega dinero a ninguno de los dos.",
+                    "Ahora dos personas perdieron dinero."
+                  ],
+                  "feedback": "Compartir la oferta hace que el engaño llegue a más personas. No envíes nada, y avísale a un adulto."
+                },
+                {
+                  "text": "No enviar nada, y contarle a un adulto sobre el video.",
+                  "correct": true,
+                  "feedback": "Sí — “envía dinero y recibe más” es un engaño común. Un adulto puede ayudar."
+                }
+              ]
             }
           ],
           "recap": [
@@ -1471,6 +1662,39 @@
                     "Como Alex no ve el patrón, tiene que descifrar cada engaño desde cero — y cae en algunos."
                   ],
                   "feedback": "En realidad comparten un patrón: urgencia, secreto y desalentar la verificación independiente."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "money-safe",
+              "kicker": "Una pregunta más",
+              "text": "Alguien que Alex conoció en línea le ofrece un trabajo: “Voy a enviar dinero a tu cuenta del banco. Tú se lo envías a mi amigo y te quedas con $50.” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Pedirle a la persona una prueba de que el trabajo es real primero.",
+                  "correct": false,
+                  "outcome": [
+                    "La persona envía un papel con el logo de una empresa.",
+                    "Parece real, pero cualquiera puede hacer un logo falso.",
+                    "Alex todavía no ha verificado con nadie fuera de la oferta."
+                  ],
+                  "feedback": "Las pruebas que da quien pide algo se pueden falsificar. Di que no y verifica con un adulto de confianza."
+                },
+                {
+                  "text": "Decir que no, no compartir ningún dato del banco y avisarle a un adulto de confianza.",
+                  "correct": true,
+                  "feedback": "Sí — mover dinero para un desconocido es un engaño, y te puede meter en problemas de verdad. Decir que no y avisarle a un adulto es la decisión segura."
+                },
+                {
+                  "text": "Aceptar, porque mover el dinero parece fácil.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex deja que llegue el dinero y lo envía.",
+                    "El banco descubre que el dinero venía de un engaño y bloquea la cuenta de Alex.",
+                    "Alex y su papá o mamá tienen que explicarle todo al banco."
+                  ],
+                  "feedback": "Mover dinero para alguien que no conoces es parte de un engaño, aunque solo te quedes con un poco. Di que no y avísale a un adulto de confianza."
                 }
               ]
             }

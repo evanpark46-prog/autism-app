@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, you always have to do what the group does.",
+                  "text": "Yes, you always have to do what the group does.",
                   "correct": false,
                   "outcome": [
                     "Alex believes Alex must copy the group.",
@@ -126,12 +126,35 @@
                   "feedback": "That’s not true — you always get to choose your own safe behavior."
                 },
                 {
-                  "text": "Say no, you can always make your own safe choice.",
+                  "text": "No, you can always make your own safe choice.",
                   "correct": true,
                   "feedback": "Exactly right — that choice is always yours to make."
                 }
               ],
               "replySpeaker": "Teacher"
+            },
+            {
+              "type": "decision",
+              "illustration": "peer-pressure-safe",
+              "kicker": "One more check",
+              "text": "Later, the ball rolls out the playground gate. A friend says, “Come on, let’s go get it!” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Go out the gate with the friend.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex goes out the gate.",
+                    "Now Alex is away from the playground.",
+                    "The teacher can’t see Alex and has to come looking."
+                  ],
+                  "feedback": "Stay where the teacher can see you. Ask a grown-up to get the ball."
+                },
+                {
+                  "text": "Stay inside the gate and ask the teacher for help.",
+                  "correct": true,
+                  "feedback": "Yes — you can make your own safe choice, even when a friend wants to go."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -404,6 +427,39 @@
                 }
               ],
               "replySpeaker": "Classmate"
+            },
+            {
+              "type": "decision",
+              "illustration": "peer-pressure-safe",
+              "kicker": "One more check",
+              "text": "After school, Alex rides bikes at the park with friends. One friend says, “Take off your helmet. Nobody else wears one.” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Take the helmet off so the friends don’t laugh.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex rides without the helmet.",
+                    "Alex falls off the bike and bumps their head.",
+                    "Alex has to stop riding and get checked by a grown-up."
+                  ],
+                  "feedback": "What other people do doesn’t decide what’s right for you. Keep your helmet on."
+                },
+                {
+                  "text": "Leave the helmet on but unbuckled, so it looks like it’s off.",
+                  "correct": false,
+                  "outcome": [
+                    "The helmet slides around during the ride.",
+                    "When Alex stops fast, the helmet falls off.",
+                    "An unbuckled helmet can’t keep Alex safe."
+                  ],
+                  "feedback": "A helmet only works when it is buckled. Stick with your own safe choice."
+                },
+                {
+                  "text": "Say, “I’m keeping my helmet on,” and keep riding with it buckled.",
+                  "correct": true,
+                  "feedback": "Yes — sticking with your own safe choice, even when others push, shows real independence."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1045,12 +1101,35 @@
                   "feedback": "Eso no es cierto — siempre puedes elegir tu propio comportamiento seguro."
                 },
                 {
-                  "text": "Decir que no, siempre puedes tomar tu propia decisión segura.",
+                  "text": "No, siempre puedes tomar tu propia decisión segura.",
                   "correct": true,
                   "feedback": "Exactamente correcto — esa decisión siempre te toca a ti."
                 }
               ],
               "replySpeaker": "Maestro"
+            },
+            {
+              "type": "decision",
+              "illustration": "peer-pressure-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, la pelota sale rodando por la puerta del patio. Un amigo dice: “¡Vamos, hay que ir por ella!” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Salir por la puerta con el amigo.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sale por la puerta.",
+                    "Ahora Alex está lejos del patio.",
+                    "El maestro no puede ver a Alex y tiene que ir a buscar a Alex."
+                  ],
+                  "feedback": "Quédate donde el maestro te pueda ver. Pídele a un adulto que traiga la pelota."
+                },
+                {
+                  "text": "Quedarse dentro de la puerta y pedirle ayuda al maestro.",
+                  "correct": true,
+                  "feedback": "Sí — puedes tomar tu propia decisión segura, aunque un amigo quiera ir."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1323,6 +1402,39 @@
                 }
               ],
               "replySpeaker": "Compañero"
+            },
+            {
+              "type": "decision",
+              "illustration": "peer-pressure-safe",
+              "kicker": "Una pregunta más",
+              "text": "Después de la escuela, Alex anda en bicicleta en el parque con unos amigos. Un amigo dice: “Quítate el casco. Nadie más usa uno.” ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Quitarse el casco para que los amigos no se rían.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex anda en bicicleta sin el casco.",
+                    "Alex se cae de la bicicleta y se golpea la cabeza.",
+                    "Alex tiene que dejar de andar en bicicleta y un adulto tiene que revisar a Alex."
+                  ],
+                  "feedback": "Lo que hacen los demás no decide lo que es correcto para ti. Déjate puesto el casco."
+                },
+                {
+                  "text": "Dejarse el casco puesto pero sin abrochar, para que parezca que no lo tiene.",
+                  "correct": false,
+                  "outcome": [
+                    "El casco se mueve durante el paseo.",
+                    "Cuando Alex frena rápido, el casco se cae.",
+                    "Un casco sin abrochar no puede proteger a Alex."
+                  ],
+                  "feedback": "Un casco solo funciona si está abrochado. Mantén tu propia decisión segura."
+                },
+                {
+                  "text": "Decir: “Me voy a dejar el casco puesto”, y seguir andando con el casco abrochado.",
+                  "correct": true,
+                  "feedback": "Sí — mantener tu propia decisión segura, aunque otros insistan, muestra independencia real."
+                }
+              ]
             },
             {
               "type": "matching",

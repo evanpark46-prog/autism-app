@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, telling about someone getting hurt is tattling.",
+                  "text": "Yes, telling about someone getting hurt is tattling.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks telling is tattling.",
@@ -126,12 +126,35 @@
                   "feedback": "That’s not right — telling about safety or injuries is never tattling."
                 },
                 {
-                  "text": "Say no, that’s telling, and it’s always the right thing to do.",
+                  "text": "No, that’s telling, and it’s always the right thing to do.",
                   "correct": true,
                   "feedback": "Exactly right — telling to keep someone safe is always the correct move."
                 }
               ],
               "replySpeaker": "Teacher"
+            },
+            {
+              "type": "decision",
+              "illustration": "report-help",
+              "kicker": "One more check",
+              "text": "Later, Alex sees a kid fall down hard on the playground. The kid is crying and holding a knee. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Keep playing and say nothing.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex keeps playing.",
+                    "No grown-up sees the kid on the ground.",
+                    "The hurt kid has to wait a long time for help."
+                  ],
+                  "feedback": "When someone gets hurt, tell a grown-up right away. That is telling, not tattling."
+                },
+                {
+                  "text": "Tell a grown-up right away.",
+                  "correct": true,
+                  "feedback": "Yes — tell a grown-up right away. That is telling, not tattling. It helps keep someone safe."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -397,6 +420,39 @@
               "replySpeaker": "Teacher"
             },
             {
+              "type": "decision",
+              "illustration": "report-help",
+              "kicker": "One more check",
+              "text": "Later that week, a classmate keeps humming during reading time. It bothers Alex a little. Nobody is hurt or unsafe. What is the best choice?",
+              "choices": [
+                {
+                  "text": "Run to tell the teacher so the classmate gets in trouble.",
+                  "correct": false,
+                  "outcome": [
+                    "The teacher stops the lesson to listen.",
+                    "The classmate feels embarrassed.",
+                    "The humming was a small thing, so Alex could have asked first."
+                  ],
+                  "feedback": "That would be tattling: trying to get someone in trouble for something small. Try your words first."
+                },
+                {
+                  "text": "Ask the classmate, “Can you please hum more quietly?”",
+                  "correct": true,
+                  "feedback": "Yes — for something small, try your words with the person first. Telling a grown-up is for when someone is hurt, unsafe, or needs help."
+                },
+                {
+                  "text": "Tell other kids that the classmate is annoying.",
+                  "correct": false,
+                  "outcome": [
+                    "The other kids start whispering.",
+                    "The classmate’s feelings get hurt.",
+                    "The humming does not stop."
+                  ],
+                  "feedback": "Talking about someone behind their back can hurt their feelings. For something small, ask the person kindly first."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "report-help",
               "kicker": "Match them up!",
@@ -570,7 +626,7 @@
               "text": "This is a bigger, more serious pattern than a single incident. What’s the safest choice?",
               "choices": [
                 {
-                  "text": "Say nothing since it’s not Alex’s business and might not be a big deal.",
+                  "text": "Say nothing since it’s not Alex’s business and might not be important.",
                   "correct": false,
                   "outcome": [
                     "Alex decides it’s probably nothing and doesn’t mention it to anyone.",
@@ -1052,12 +1108,35 @@
                   "feedback": "Eso no es correcto — contar sobre seguridad o lesiones nunca es acusar."
                 },
                 {
-                  "text": "Decir que no, eso es contar, y siempre es lo correcto.",
+                  "text": "No, eso es contar, y siempre es lo correcto.",
                   "correct": true,
                   "feedback": "¡Exacto! Contar para mantener a alguien seguro siempre es lo correcto."
                 }
               ],
               "replySpeaker": "Maestra"
+            },
+            {
+              "type": "decision",
+              "illustration": "report-help",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Alex ve a un niño caerse fuerte en el patio de juegos. El niño llora y se agarra la rodilla. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Seguir jugando y no decir nada.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sigue jugando.",
+                    "Ningún adulto ve al niño en el suelo.",
+                    "El niño lastimado tiene que esperar mucho tiempo para recibir ayuda."
+                  ],
+                  "feedback": "Cuando alguien se lastima, avísale a un adulto de inmediato. Eso es contar, no acusar."
+                },
+                {
+                  "text": "Avisarle a un adulto de inmediato.",
+                  "correct": true,
+                  "feedback": "Sí — avísale a un adulto de inmediato. Eso es contar, no acusar. Ayuda a mantener a alguien seguro."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1321,6 +1400,39 @@
                 }
               ],
               "replySpeaker": "Maestra"
+            },
+            {
+              "type": "decision",
+              "illustration": "report-help",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde esa semana, un compañero tararea durante la hora de lectura. A Alex le molesta un poco. Nadie está lastimado ni en peligro. ¿Cuál es la mejor opción?",
+              "choices": [
+                {
+                  "text": "Correr a contarle a la maestra para que el compañero se meta en problemas.",
+                  "correct": false,
+                  "outcome": [
+                    "La maestra detiene la clase para escuchar.",
+                    "El compañero siente vergüenza.",
+                    "Tararear era algo pequeño, así que Alex pudo pedirlo primero."
+                  ],
+                  "feedback": "Eso sería acusar: intentar meter a alguien en problemas por algo pequeño. Primero usa tus palabras."
+                },
+                {
+                  "text": "Decirle al compañero: “¿Puedes tararear más bajito, por favor?”",
+                  "correct": true,
+                  "feedback": "Sí — para algo pequeño, primero usa tus palabras con la persona. Contarle a un adulto es para cuando alguien está lastimado, en peligro o necesita ayuda."
+                },
+                {
+                  "text": "Decirles a otros niños que el compañero es molesto.",
+                  "correct": false,
+                  "outcome": [
+                    "Los otros niños empiezan a cuchichear.",
+                    "Al compañero le lastiman los sentimientos.",
+                    "El tarareo no se detiene."
+                  ],
+                  "feedback": "Hablar de alguien a sus espaldas puede lastimar sus sentimientos. Para algo pequeño, primero pídeselo a la persona con amabilidad."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1608,7 +1720,7 @@
                   "feedback": "No necesitas tener total certeza — para investigar eso están los adultos de confianza."
                 },
                 {
-                  "text": "Decir que no necesitas tener certeza, porque los adultos de confianza investigan las preocupaciones con cuidado.",
+                  "text": "No necesitas tener certeza, porque los adultos de confianza revisan las preocupaciones con cuidado.",
                   "correct": true,
                   "feedback": "¡Exacto! Mencionar una preocupación genuina es suficiente, incluso sin certeza."
                 }

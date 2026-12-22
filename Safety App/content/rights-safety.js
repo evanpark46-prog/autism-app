@@ -134,6 +134,29 @@
               "replySpeaker": "Teacher"
             },
             {
+              "type": "decision",
+              "illustration": "rights-safe",
+              "kicker": "One more check",
+              "text": "Later, it is a friend’s turn to share. Alex has an idea too and wants to talk right away. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Start talking before the friend is done.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex starts talking loudly.",
+                    "The friend cannot finish the idea.",
+                    "The friend feels sad, the way Alex felt before."
+                  ],
+                  "feedback": "Every kid has the right to be heard. Let the friend finish, then take your turn."
+                },
+                {
+                  "text": "Let the friend finish, then share.",
+                  "correct": true,
+                  "feedback": "Yes — let the friend finish, then take your turn. Every kid has the right to be heard."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "rights-safe",
               "kicker": "Match them up!",
@@ -403,6 +426,39 @@
                 }
               ],
               "replySpeaker": "Parent"
+            },
+            {
+              "type": "decision",
+              "illustration": "rights-safe",
+              "kicker": "One more check",
+              "text": "At the next practice, the coach explains a new rule: everyone must wear shin guards to play. Alex does not like how they feel. What is a good choice?",
+              "choices": [
+                {
+                  "text": "Argue loudly until the coach changes the rule.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex argues with the coach.",
+                    "Practice stops, and the other kids have to wait.",
+                    "The rule stays the same, and Alex feels more upset."
+                  ],
+                  "feedback": "Arguing just tries to win. Asking respectfully helps you understand the rule."
+                },
+                {
+                  "text": "Ask respectfully, “Why do we need shin guards?” and listen to the answer.",
+                  "correct": true,
+                  "feedback": "Yes — asking respectfully helps you understand. Many rules have a good reason, like keeping you safe."
+                },
+                {
+                  "text": "Take the shin guards off when the coach is not looking.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex takes the shin guards off.",
+                    "Alex’s legs are not protected during the game.",
+                    "The coach notices and has Alex sit out."
+                  ],
+                  "feedback": "Safety rules protect you. If a rule is confusing, ask about it respectfully instead of breaking it."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1033,6 +1089,29 @@
               "replySpeaker": "Maestra"
             },
             {
+              "type": "decision",
+              "illustration": "rights-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, le toca a un amigo compartir. Alex también tiene una idea y quiere hablar enseguida. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Empezar a hablar antes de que el amigo termine.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex empieza a hablar fuerte.",
+                    "El amigo no puede terminar su idea.",
+                    "El amigo se siente triste, como se sintió Alex antes."
+                  ],
+                  "feedback": "Todo niño tiene el derecho de ser escuchado. Deja que tu amigo termine y después toma tu turno."
+                },
+                {
+                  "text": "Dejar que el amigo termine, y después compartir.",
+                  "correct": true,
+                  "feedback": "Sí — deja que tu amigo termine y después toma tu turno. Todo niño tiene el derecho de ser escuchado."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "rights-safe",
               "kicker": "¡Empareja!",
@@ -1302,6 +1381,39 @@
                 }
               ],
               "replySpeaker": "Mamá o papá"
+            },
+            {
+              "type": "decision",
+              "illustration": "rights-safe",
+              "kicker": "Una pregunta más",
+              "text": "En la siguiente práctica, el entrenador explica una regla nueva: todos deben usar espinilleras para jugar. A Alex no le gusta cómo se sienten. ¿Cuál es una buena opción?",
+              "choices": [
+                {
+                  "text": "Discutir en voz alta hasta que el entrenador cambie la regla.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex discute con el entrenador.",
+                    "La práctica se detiene, y los otros niños tienen que esperar.",
+                    "La regla sigue igual, y Alex se enoja más."
+                  ],
+                  "feedback": "Discutir solo intenta ganar. Preguntar respetuosamente te ayuda a entender la regla."
+                },
+                {
+                  "text": "Preguntar respetuosamente: “¿Por qué necesitamos espinilleras?”, y escuchar la respuesta.",
+                  "correct": true,
+                  "feedback": "Sí — preguntar respetuosamente te ayuda a entender. Muchas reglas tienen una buena razón, como protegerte."
+                },
+                {
+                  "text": "Quitarse las espinilleras cuando el entrenador no esté mirando.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se quita las espinilleras.",
+                    "Las piernas de Alex no están protegidas durante el partido.",
+                    "El entrenador se da cuenta y deja a Alex en la banca."
+                  ],
+                  "feedback": "Las reglas de seguridad te protegen. Si una regla te confunde, pregunta respetuosamente en vez de romperla."
+                }
+              ]
             },
             {
               "type": "matching",

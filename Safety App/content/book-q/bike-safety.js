@@ -12,6 +12,14 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at the first page.', es: '¡Buen intento! Mira la primera página.' },
         why: { en: 'Yes! Alex was excited to ride the new bike.', es: '¡Sí! Alex tenía muchas ganas de andar en su bicicleta nueva.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex forgot to put on a helmet. What do you think Alex will do?', es: 'Alex olvidó ponerse el casco. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '⛑️', en: 'Put the helmet on first', es: 'Ponerse el casco primero' },
+          { icon: '🚲', en: 'Ride without it', es: 'Andar sin casco' },
+        ],
+        clueWhy: { en: 'Good thinking! A helmet goes on before you ride.', es: '¡Bien pensado! El casco se pone antes de andar.' },
+        guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'Who said, “Come on, let’s just go”?', es: '¿Quién dijo: “¡Vamos, ya vámonos”?' },
         choices: [
@@ -20,6 +28,14 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at who was talking with Alex.', es: '¡Buen intento! Mira quién hablaba con Alex.' },
         why: { en: 'Yes! The friend wanted to go, but Alex said, “No, helmet first.”', es: '¡Sí! El amigo quería irse, pero Alex dijo: “No, casco primero.”' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'The friend said, “You can put the helmet on later!” Is that a good idea?', es: 'El amigo dijo: “¡Te pones el casco después!” ¿Es una buena idea?' },
+        choices: [
+          { ok: true, icon: '🙅', en: 'No, the helmet goes on first', es: 'No, el casco va primero' },
+          { icon: '👍', en: 'Yes, later is fine', es: 'Sí, después está bien' },
+        ],
+        hint: { en: 'Good try! Look at what Alex said on page {page:2}.', es: '¡Buen intento! Mira lo que dijo Alex en la página {page:2}.' },
+        why: { en: 'Yes! Alex said, “Helmet first, then we ride.”', es: '¡Sí! Alex dijo: “Casco primero, luego andamos.”' } },
       { kind: 'vocab', after: 3, look: 3,
         q: { en: 'Alex put the helmet on “snugly.” What does snugly mean?', es: 'Alex se puso el casco “bien ajustado”. ¿Qué quiere decir bien ajustado?' },
         choices: [
@@ -28,6 +44,14 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about a helmet that stays in place.', es: '¡Buen intento! Piensa en un casco que se queda en su lugar.' },
         why: { en: 'Yes! A snug helmet stays in place on your head.', es: '¡Sí! Un casco bien ajustado se queda en su lugar.' } },
+      { kind: 'recall', after: 4, look: 4,
+        q: { en: 'When should you wear a helmet?', es: '¿Cuándo debes usar casco?' },
+        choices: [
+          { ok: true, icon: '🔁', en: 'Every time you ride', es: 'Cada vez que andas en bicicleta' },
+          { icon: '🛣️', en: 'Only on long rides', es: 'Solo en paseos largos' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}.', es: '¡Buen intento! Mira la página {page:4}.' },
+        why: { en: 'Yes! Every ride, every time, even a short one.', es: '¡Sí! En cada paseo, cada vez, aunque sea corto.' } },
       { kind: 'cause', after: 5, look: 5,
         q: { en: 'Why did the grown-up say, “Good job”?', es: '¿Por qué el adulto dijo: “Muy bien”?' },
         choices: [
@@ -76,6 +100,15 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about which way the car was moving.', es: '¡Buen intento! Piensa hacia dónde se movía el carro.' },
         why: { en: 'Yes! The car was moving backward, out of the driveway.', es: '¡Sí! El carro se movía hacia atrás para salir de la entrada.' } },
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'What is the safest choice when a car is backing out and the driver has not seen you?', es: '¿Cuál es la opción más segura cuando un carro sale en reversa y el conductor no te ha visto?' },
+        choices: [
+          { ok: true, icon: '🛑', en: 'Slow down or stop until the driver sees you', es: 'Bajar la velocidad o detenerte hasta que el conductor te vea' },
+          { icon: '➡️', en: 'Keep riding at the same speed', es: 'Seguir andando a la misma velocidad' },
+          { icon: '💨', en: 'Ride faster to get past', es: 'Andar más rápido para pasar' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Make sure the driver sees you before you keep going.', es: '¡Sí! Asegúrate de que el conductor te vea antes de seguir.' } },
       { kind: 'infer', after: 2, look: 2,
         q: { en: 'The friend said the car “probably” sees us. What does “probably” tell you?', es: 'El amigo dijo que el carro “probablemente” ya los vio. ¿Qué te dice “probablemente”?' },
         choices: [
@@ -85,6 +118,15 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what “probably” means.', es: '¡Buen intento! Piensa en lo que quiere decir “probablemente”.' },
         why: { en: 'Yes! The friend was only guessing. Alex wanted to be sure, so they stopped.', es: '¡Sí! El amigo solo estaba adivinando. Alex quería saberlo con seguridad, así que se detuvieron.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What happened after Alex stopped?', es: '¿Qué pasó después de que Alex se detuvo?' },
+        choices: [
+          { ok: true, icon: '🚗', en: 'The driver noticed and waited, and Alex rode past safely', es: 'El conductor se dio cuenta y esperó, y Alex pasó de forma segura' },
+          { icon: '📯', en: 'The driver honked and drove away fast', es: 'El conductor tocó la bocina y se fue rápido' },
+          { icon: '🏠', en: 'Alex turned around and went home', es: 'Alex se dio la vuelta y se fue a casa' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Once the driver noticed Alex and waited, it was safe to keep riding.', es: '¡Sí! Cuando el conductor notó a Alex y esperó, ya era seguro seguir andando.' } },
       { kind: 'feeling', after: 5, look: 5,
         q: { en: 'How did the driver feel when Alex waited?', es: '¿Cómo se sintió el conductor cuando Alex esperó?' },
         choices: [
@@ -103,6 +145,15 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
           ],
           hint: { en: 'Look at what the driver said while waving.', es: 'Mira lo que dijo el conductor mientras saludaba.' },
           why: { en: 'Right! The driver’s words show how the driver felt.', es: '¡Correcto! Las palabras del conductor muestran cómo se sentía.' } } },
+      { kind: 'cause', after: 5, look: 5,
+        q: { en: 'The driver said, “Sorry, I didn’t see you at first.” Why was it good that Alex stopped?', es: 'El conductor dijo: “Perdón, no te vi al principio.” ¿Por qué fue bueno que Alex se detuviera?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'The driver really had not seen Alex yet', es: 'El conductor de verdad todavía no había visto a Alex' },
+          { icon: '🏁', en: 'Alex wanted to rest', es: 'Alex quería descansar' },
+          { icon: '🚲', en: 'The bike was broken', es: 'La bicicleta estaba descompuesta' },
+        ],
+        hint: { en: 'Good try! Look at what the driver said.', es: '¡Buen intento! Mira lo que dijo el conductor.' },
+        why: { en: 'Yes! The friend guessed the driver saw them, but the driver had not. Stopping kept Alex safe.', es: '¡Sí! El amigo pensó que el conductor los había visto, pero no era así. Detenerse mantuvo a salvo a Alex.' } },
     ],
     recap: [
       { kind: 'cause', look: 4,
@@ -127,6 +178,24 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
 
   // ---------- Level 2 (grade 4+): the left turn ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'What kind of street was Alex riding on?', es: '¿En qué tipo de calle andaba Alex?' },
+        choices: [
+          { ok: true, icon: '🚗', en: 'A street with light traffic', es: 'Una calle con tráfico ligero' },
+          { icon: '🛣️', en: 'A busy highway', es: 'Una autopista con mucho tráfico' },
+          { icon: '🌲', en: 'A dirt path in the woods', es: 'Un camino de tierra en el bosque' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! Even with light traffic, a left turn takes planning.', es: '¡Sí! Aunque haya poco tráfico, girar a la izquierda necesita planearse.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex wants to turn left in traffic. What do you predict Alex will do?', es: 'Alex quiere girar a la izquierda con tráfico. ¿Qué predices que hará Alex?' },
+        choices: [
+          { clue: true, icon: '✋', en: 'Look back, signal, and move into position early', es: 'Mirar atrás, señalizar y colocarse en posición con tiempo' },
+          { icon: '↩️', en: 'Turn suddenly at the last second', es: 'Girar de repente en el último segundo' },
+          { icon: '🚸', en: 'Hop onto the sidewalk', es: 'Subirse a la acera' },
+        ],
+        clueWhy: { en: 'Good thinking! Planning ahead gives drivers time to see what Alex will do.', es: '¡Bien pensado! Planear con tiempo les da a los conductores tiempo para ver lo que hará Alex.' },
+        guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
       { kind: 'vocab', after: 1, look: 0,
         q: { en: 'Alex needed to “signal” before turning. What does signal mean here?', es: 'Alex necesitaba “señalizar” antes de girar. ¿Qué quiere decir señalizar aquí?' },
         choices: [
@@ -172,6 +241,15 @@ BOOK_QUESTIONS['bike-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about why drivers need time.', es: '¡Buen intento! Piensa en por qué los conductores necesitan tiempo.' },
         why: { en: 'Yes! An early signal gives drivers time to notice and react.', es: '¡Sí! Una señal temprana les da tiempo a los conductores para notar y reaccionar.' } },
+      { kind: 'cause', after: 5, look: 3,
+        q: { en: 'The friend said the turn went really smoothly. Why did it go so well?', es: 'El amigo dijo que el giro salió muy bien. ¿Por qué salió tan bien?' },
+        choices: [
+          { ok: true, icon: '🗺️', en: 'Alex checked behind, signaled, and moved into position early', es: 'Alex revisó atrás, señalizó y se colocó en posición con tiempo' },
+          { icon: '⚡', en: 'Alex turned at the last second', es: 'Alex giró en el último segundo' },
+          { icon: '🚸', en: 'Alex rode through on the sidewalk', es: 'Alex pasó por la acera' },
+        ],
+        hint: { en: 'Good try! Look back at page {page:3}.', es: '¡Buen intento! Vuelve a mirar la página {page:3}.' },
+        why: { en: 'Yes! Each step gave drivers time to see the plan, so the turn was safe and smooth.', es: '¡Sí! Cada paso les dio tiempo a los conductores para ver el plan, y el giro fue seguro y tranquilo.' } },
     ],
     recap: [
       { kind: 'feeling', look: 5,

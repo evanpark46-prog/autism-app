@@ -144,6 +144,29 @@
               "replySpeaker": "Teacher"
             },
             {
+              "type": "decision",
+              "illustration": "earthquake-safe",
+              "kicker": "One more check",
+              "text": "That night, Alex is in bed when the bed starts to shake. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Get up and run to find a grown-up.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex runs down the dark hall.",
+                    "Alex trips on a toy and falls down.",
+                    "Mom finds Alex on the floor."
+                  ],
+                  "feedback": "Running in the dark while it shakes can make you fall. If you are in bed, stay there and cover your head and neck."
+                },
+                {
+                  "text": "Stay in bed and cover your head and neck with a pillow.",
+                  "correct": true,
+                  "feedback": "Yes — in bed, stay put and cover your head and neck with a pillow until the shaking stops."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "earthquake-safe",
               "kicker": "Match them up!",
@@ -433,6 +456,39 @@
                 }
               ],
               "replySpeaker": "Mom"
+            },
+            {
+              "type": "decision",
+              "illustration": "earthquake-safe",
+              "kicker": "One more check",
+              "text": "Alex and Mom wait outside in the yard. Alex wants a favorite game from the kitchen. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Run back inside quickly to grab the game.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex goes back into the kitchen.",
+                    "The gas smell is still there.",
+                    "Mom has to call Alex back outside."
+                  ],
+                  "feedback": "Things can wait. Stay outside with your grown-up until a grown-up says it is safe to go back in."
+                },
+                {
+                  "text": "Go inside and turn on the TV to hear the news.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex goes in and reaches for the TV.",
+                    "Mom calls Alex back outside right away.",
+                    "Mom explains that the TV could make a spark near the gas."
+                  ],
+                  "feedback": "When you smell gas, stay away from anything electric and stay outside until a grown-up says it is safe."
+                },
+                {
+                  "text": "Stay outside with Mom until a grown-up says it is safe to go in.",
+                  "correct": true,
+                  "feedback": "Yes — the game can wait. Staying outside with your grown-up keeps you away from the gas."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1096,6 +1152,29 @@
               "replySpeaker": "Maestro"
             },
             {
+              "type": "decision",
+              "illustration": "earthquake-safe",
+              "kicker": "Una pregunta más",
+              "text": "Esa noche, Alex está en la cama cuando la cama empieza a temblar. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Levantarse y correr a buscar a un adulto.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex corre por el pasillo oscuro.",
+                    "Alex se tropieza con un juguete y se cae.",
+                    "Mamá encuentra a Alex en el piso."
+                  ],
+                  "feedback": "Correr en la oscuridad mientras tiembla puede hacer que te caigas. Si estás en la cama, quédate ahí y cúbrete la cabeza y el cuello."
+                },
+                {
+                  "text": "Quedarse en la cama y cubrirse la cabeza y el cuello con una almohada.",
+                  "correct": true,
+                  "feedback": "Sí — en la cama, quédate ahí y cúbrete la cabeza y el cuello con una almohada hasta que el temblor se detenga."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "earthquake-safe",
               "kicker": "¡Empareja!",
@@ -1385,6 +1464,39 @@
                 }
               ],
               "replySpeaker": "Mamá"
+            },
+            {
+              "type": "decision",
+              "illustration": "earthquake-safe",
+              "kicker": "Una pregunta más",
+              "text": "Alex y mamá esperan afuera en el patio. Alex quiere un juego favorito que está en la cocina. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Entrar corriendo para agarrar el juego rápido.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex vuelve a entrar a la cocina.",
+                    "Todavía huele a gas.",
+                    "Mamá tiene que llamar a Alex para que salga otra vez."
+                  ],
+                  "feedback": "Las cosas pueden esperar. Quédate afuera con tu adulto hasta que un adulto diga que es seguro volver a entrar."
+                },
+                {
+                  "text": "Entrar y encender la televisión para oír las noticias.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex entra y va hacia la televisión.",
+                    "Mamá llama a Alex para que salga de inmediato.",
+                    "Mamá explica que la televisión podría crear una chispa cerca del gas."
+                  ],
+                  "feedback": "Cuando huele a gas, aléjate de cualquier cosa eléctrica y quédate afuera hasta que un adulto diga que es seguro."
+                },
+                {
+                  "text": "Quedarse afuera con mamá hasta que un adulto diga que es seguro entrar.",
+                  "correct": true,
+                  "feedback": "Sí — el juego puede esperar. Quedarte afuera con tu adulto te mantiene lejos del gas."
+                }
+              ]
             },
             {
               "type": "matching",

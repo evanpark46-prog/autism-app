@@ -1,5 +1,5 @@
 // Checks the hand-written reading questions in content/book-q/*.js against the lesson stories.
-// usage: node tools/check-book-questions.js [id ...]
+// usage: [MIN_INLINE=7] node tools/check-book-questions.js [id ...]   (MIN_INLINE = questions while reading, per level; default 3)
 // - every after / look / reveal names a story step that becomes a page in that level
 // - a normal question has exactly one right answer; a predict question has one `clue` guess
 // - 2 answers at level 0 (Pre-K–K), 3 at levels 1–2
@@ -41,7 +41,8 @@ for (const f of files) {
     const lvEs = sb.C.es[id] && sb.C.es[id].story.levels[li];
     if (!lvEs || lvEs.steps.length !== lv.steps.length) bad(id, `L${li} Spanish story has a different number of steps`);
     const inline = q.questions || [], recap = q.recap || [];
-    if (inline.length < 3) bad(id, `L${li} only ${inline.length} questions in the book (want 3+)`);
+    const minInline = +process.env.MIN_INLINE || 3;
+    if (inline.length < minInline) bad(id, `L${li} only ${inline.length} questions in the book (want ${minInline}+)`);
     if (recap.length !== 2) bad(id, `L${li} recap has ${recap.length} questions (want 2)`);
     const kinds = new Set([...inline, ...recap].map(x => x.kind));
     if (kinds.size < 4) bad(id, `L${li} only ${kinds.size} kinds of question (${[...kinds]}) - mix them up`);

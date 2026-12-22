@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, if you’re a good swimmer you can swim alone.",
+                  "text": "No, good swimmers can swim alone.",
                   "correct": false,
                   "outcome": [
                     "Alex tells a friend good swimmers can swim alone.",
@@ -126,12 +126,35 @@
                   "feedback": "Even good swimmers should always have a grown-up watching."
                 },
                 {
-                  "text": "Say yes, always swim with a grown-up watching, every time.",
+                  "text": "Yes, always swim with a grown-up watching, every time.",
                   "correct": true,
                   "feedback": "Exactly right — the rule is the same no matter how well you swim."
                 }
               ],
               "replySpeaker": "Grown-up"
+            },
+            {
+              "type": "decision",
+              "illustration": "water-safe",
+              "kicker": "One more check",
+              "text": "Later, the grown-up goes inside to get snacks. Alex is still in the pool. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Keep swimming while the grown-up is inside.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex keeps swimming.",
+                    "No grown-up is watching the pool now.",
+                    "When the grown-up comes back, the grown-up asks Alex to get out and wait next time."
+                  ],
+                  "feedback": "When the grown-up leaves, get out of the water and wait. Only swim with a grown-up watching."
+                },
+                {
+                  "text": "Get out of the pool and wait until the grown-up comes back.",
+                  "correct": true,
+                  "feedback": "Yes — no grown-up watching means no swimming. Get out and wait."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -418,6 +441,39 @@
                 }
               ],
               "replySpeaker": "Lifeguard"
+            },
+            {
+              "type": "decision",
+              "illustration": "water-safe",
+              "kicker": "One more check",
+              "text": "Later, Alex sees a friend near the edge of the swim area splashing hard and struggling to stay up. A floating ring is on the dock. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Jump in and swim out to pull the friend back.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex jumps in to help.",
+                    "The friend grabs onto Alex, and now both kids are struggling in the water.",
+                    "The lifeguard has to help two kids instead of one."
+                  ],
+                  "feedback": "Never go in after someone. Reach or throw something that floats, and call for help."
+                },
+                {
+                  "text": "Shout for the lifeguard and throw the floating ring, but don’t go in.",
+                  "correct": true,
+                  "feedback": "Yes — Reach or Throw, Don’t Go. Call for help and throw something that floats."
+                },
+                {
+                  "text": "Wait and watch to see if the friend gets back alone.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex watches and says nothing.",
+                    "The lifeguard does not know the friend needs help.",
+                    "Help comes later than it could."
+                  ],
+                  "feedback": "Call for help right away. Then reach or throw something that floats."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1064,7 +1120,7 @@
               ],
               "choices": [
                 {
-                  "text": "Sí, si nadas bien puedes nadar sin nadie mirando.",
+                  "text": "No, si nadas bien puedes nadar sin nadie mirando.",
                   "correct": false,
                   "outcome": [
                     "Alex le dice a un amigo que los buenos nadadores pueden nadar solos.",
@@ -1080,6 +1136,29 @@
                 }
               ],
               "replySpeaker": "Adulto"
+            },
+            {
+              "type": "decision",
+              "illustration": "water-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, el adulto entra a la casa a buscar algo de comer. Alex todavía está en la piscina. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Seguir nadando mientras el adulto está adentro.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sigue nadando.",
+                    "Ahora ningún adulto está mirando la piscina.",
+                    "Cuando el adulto regresa, le pide a Alex que la próxima vez salga y espere."
+                  ],
+                  "feedback": "Cuando el adulto se va, sal del agua y espera. Solo nada con un adulto mirando."
+                },
+                {
+                  "text": "Salir de la piscina y esperar hasta que el adulto regrese.",
+                  "correct": true,
+                  "feedback": "Sí — si ningún adulto está mirando, no se nada. Sal y espera."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1366,6 +1445,39 @@
                 }
               ],
               "replySpeaker": "Salvavidas"
+            },
+            {
+              "type": "decision",
+              "illustration": "water-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Alex ve a un amigo cerca del borde del área de natación que chapotea fuerte y le cuesta mantenerse a flote. Hay un aro salvavidas en el muelle. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Lanzarse al agua y nadar para traer de vuelta al amigo.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se lanza al agua para ayudar.",
+                    "El amigo se agarra de Alex, y ahora a los dos les cuesta mantenerse a flote.",
+                    "El salvavidas tiene que ayudar a dos niños en vez de uno."
+                  ],
+                  "feedback": "Nunca entres al agua para sacar a alguien. Alcánzale o lánzale algo que flote, y pide ayuda."
+                },
+                {
+                  "text": "Gritarle al salvavidas y lanzar el aro salvavidas, pero sin entrar al agua.",
+                  "correct": true,
+                  "feedback": "Sí — alcanza o lanza, pero no entres. Pide ayuda y lanza algo que flote."
+                },
+                {
+                  "text": "Esperar y mirar a ver si el amigo regresa sin ayuda.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex mira y no dice nada.",
+                    "El salvavidas no sabe que el amigo necesita ayuda.",
+                    "La ayuda llega más tarde de lo que podría."
+                  ],
+                  "feedback": "Pide ayuda de inmediato. Después alcánzale o lánzale algo que flote."
+                }
+              ]
             },
             {
               "type": "matching",

@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, only parking lots need extra attention.",
+                  "text": "Yes, only parking lots need extra attention.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks only parking lots need care.",
@@ -126,12 +126,35 @@
                   "feedback": "It’s not just parking lots — any place with moving cars or bikes needs extra attention."
                 },
                 {
-                  "text": "Say no, any place with moving cars or bikes needs extra attention.",
+                  "text": "No, any place with moving cars or bikes needs extra attention.",
                   "correct": true,
                   "feedback": "Exactly right — the rule applies anywhere vehicles are moving."
                 }
               ],
               "replySpeaker": "Grown-up"
+            },
+            {
+              "type": "decision",
+              "illustration": "awareness-safe",
+              "kicker": "One more check",
+              "text": "Later, Alex and the grown-up walk back to the car. Alex hears a car start nearby. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Let go of the grown-up’s hand and run to the car.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex lets go and starts to run.",
+                    "The grown-up calls, “Stop, Alex!”",
+                    "Alex stops, and the grown-up takes Alex’s hand again."
+                  ],
+                  "feedback": "In a parking lot, stay with your grown-up. Stop, hold hands, and look for the moving car."
+                },
+                {
+                  "text": "Stop, hold the grown-up’s hand, and look for the car.",
+                  "correct": true,
+                  "feedback": "Yes — the sound of a car means stop, hold hands, and look."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -384,6 +407,39 @@
                 }
               ],
               "replySpeaker": "Friend"
+            },
+            {
+              "type": "decision",
+              "illustration": "awareness-scan",
+              "kicker": "One more check",
+              "text": "Later, Alex reaches the corner of a street. Alex’s phone buzzes with a message from a friend. What is the safest choice?",
+              "choices": [
+                {
+                  "text": "Read and answer the message while crossing the street.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex looks down at the phone and steps off the curb.",
+                    "A car honks, and Alex steps back to the sidewalk.",
+                    "Alex waits and then crosses again, this time looking."
+                  ],
+                  "feedback": "A screen pulls your eyes away from the street. Read messages only when you are stopped in a safe spot, away from the street."
+                },
+                {
+                  "text": "Put the phone away, look both ways, and cross. Read the message later in a safe spot.",
+                  "correct": true,
+                  "feedback": "Yes — keep your eyes up near streets. The message can wait until you are stopped somewhere safe."
+                },
+                {
+                  "text": "Turn the music up louder and cross quickly.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex turns the music up and hurries across.",
+                    "Alex does not hear a car turning the corner.",
+                    "The driver stops and waits, but Alex did not know the car was there."
+                  ],
+                  "feedback": "Loud music makes it hard to hear cars. Keep the volume low or one ear free, and look both ways before you cross."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -987,12 +1043,35 @@
                   "feedback": "No es solo en estacionamientos — cualquier lugar con carros o bicicletas en movimiento necesita atención extra."
                 },
                 {
-                  "text": "Decir que no, cualquier lugar con carros o bicicletas en movimiento necesita atención extra.",
+                  "text": "No, cualquier lugar con carros o bicicletas en movimiento necesita atención extra.",
                   "correct": true,
                   "feedback": "Exacto — esa regla aplica en cualquier lugar con vehículos en movimiento."
                 }
               ],
               "replySpeaker": "Adulto"
+            },
+            {
+              "type": "decision",
+              "illustration": "awareness-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Alex y el adulto caminan de regreso al carro. Alex oye que un carro arranca cerca. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Soltar la mano del adulto y correr al carro.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex suelta la mano y empieza a correr.",
+                    "El adulto dice: “¡Alto, Alex!”",
+                    "Alex se detiene, y el adulto vuelve a tomar la mano de Alex."
+                  ],
+                  "feedback": "En un estacionamiento, quédate con tu adulto. Detente, toma su mano y busca el carro que se mueve."
+                },
+                {
+                  "text": "Detenerse, tomar la mano del adulto y buscar el carro.",
+                  "correct": true,
+                  "feedback": "Sí — el sonido de un carro quiere decir: detente, toma la mano y mira."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1245,6 +1324,39 @@
                 }
               ],
               "replySpeaker": "Amigo"
+            },
+            {
+              "type": "decision",
+              "illustration": "awareness-scan",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Alex llega a la esquina de una calle. El teléfono de Alex vibra con un mensaje de un amigo. ¿Cuál es la opción más segura?",
+              "choices": [
+                {
+                  "text": "Leer y contestar el mensaje mientras cruza la calle.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex mira el teléfono y baja de la acera.",
+                    "Un carro toca la bocina, y Alex regresa a la acera.",
+                    "Alex espera y vuelve a cruzar, esta vez mirando."
+                  ],
+                  "feedback": "Una pantalla te quita la vista de la calle. Lee los mensajes solo cuando te hayas detenido en un lugar seguro, lejos de la calle."
+                },
+                {
+                  "text": "Guardar el teléfono, mirar a ambos lados y cruzar. Leer el mensaje después en un lugar seguro.",
+                  "correct": true,
+                  "feedback": "Sí — mantén la vista arriba cerca de las calles. El mensaje puede esperar hasta que te detengas en un lugar seguro."
+                },
+                {
+                  "text": "Subirle más a la música y cruzar rápido.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le sube a la música y cruza deprisa.",
+                    "Alex no oye un carro que está dando la vuelta en la esquina.",
+                    "El conductor se detiene y espera, pero Alex no sabía que el carro estaba ahí."
+                  ],
+                  "feedback": "La música fuerte hace difícil oír los carros. Mantén el volumen bajo o un oído libre, y mira a ambos lados antes de cruzar."
+                }
+              ]
             },
             {
               "type": "matching",

@@ -133,6 +133,29 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "home-alone",
+              "kicker": "One more check",
+              "text": "Later, the doorbell rings again. A voice says, “I have a package for you. Open the door!” The grown-up is in the backyard. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Open the door to take the package.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex opens the door.",
+                    "A person Alex does not know is standing right there.",
+                    "The grown-up has to come running from the backyard."
+                  ],
+                  "feedback": "Even when someone says they have a package, keep the door closed and get a grown-up."
+                },
+                {
+                  "text": "Keep the door closed, and go get the grown-up.",
+                  "correct": true,
+                  "feedback": "Yes — a package can wait. Keep the door closed and let a grown-up handle it."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "home-safe",
               "kicker": "Match them up!",
@@ -396,6 +419,39 @@
                 }
               ],
               "replySpeaker": "Parent"
+            },
+            {
+              "type": "decision",
+              "illustration": "home-safe",
+              "kicker": "One more check",
+              "text": "While they cook, the sibling’s phone rings. The sibling walks out of the kitchen to talk, and the burner is still on. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Leave it, since the sibling will come back soon.",
+                  "correct": false,
+                  "outcome": [
+                    "The pan keeps getting hotter.",
+                    "A little smoke starts to rise from the pan.",
+                    "The sibling runs back to turn off the burner."
+                  ],
+                  "feedback": "Someone should always stay with a stove that is on. Tell the sibling right away."
+                },
+                {
+                  "text": "Move the hot pan off the stove alone.",
+                  "correct": false,
+                  "outcome": [
+                    "The pan handle is very hot.",
+                    "Alex pulls back fast and almost drops the pan.",
+                    "The sibling comes back and moves the pan with an oven mitt."
+                  ],
+                  "feedback": "Hot pans can burn you. Tell the sibling right away instead of moving the pan."
+                },
+                {
+                  "text": "Tell the sibling right away that the burner is still on.",
+                  "correct": true,
+                  "feedback": "Yes — a stove that is on needs someone watching it. Telling right away can stop an accident before it happens."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -956,7 +1012,7 @@
                   "feedback": "Abrir la puerta no es seguro — no abrirla fue la decisión correcta."
                 },
                 {
-                  "text": "Decir que no abrir la puerta y buscar a un adulto fue exactamente correcto.",
+                  "text": "No abrir la puerta y buscar a un adulto fue exactamente lo correcto.",
                   "correct": true,
                   "feedback": "Sí — esa es exactamente la respuesta segura."
                 }
@@ -1020,6 +1076,29 @@
                   "text": "Caminar con cuidado cerca de las escaleras fue la opción más segura.",
                   "correct": true,
                   "feedback": "Sí — caminar con cuidado cerca de las escaleras es exactamente la opción más segura."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "home-alone",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, el timbre suena otra vez. Una voz dice: “Tengo un paquete para ti. ¡Abre la puerta!” El adulto está en el patio de atrás. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Abrir la puerta para recibir el paquete.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex abre la puerta.",
+                    "Una persona que Alex no conoce está parada ahí mismo.",
+                    "El adulto tiene que venir corriendo desde el patio."
+                  ],
+                  "feedback": "Aunque alguien diga que tiene un paquete, deja la puerta cerrada y busca a un adulto."
+                },
+                {
+                  "text": "Dejar la puerta cerrada e ir a buscar al adulto.",
+                  "correct": true,
+                  "feedback": "Sí — un paquete puede esperar. Deja la puerta cerrada y que un adulto se encargue."
                 }
               ]
             },
@@ -1287,6 +1366,39 @@
                 }
               ],
               "replySpeaker": "Mamá"
+            },
+            {
+              "type": "decision",
+              "illustration": "home-safe",
+              "kicker": "Una pregunta más",
+              "text": "Mientras cocinan, suena el teléfono del hermano. El hermano sale de la cocina para hablar, y la hornilla sigue prendida. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Dejarlo así, porque el hermano va a volver pronto.",
+                  "correct": false,
+                  "outcome": [
+                    "La sartén se calienta cada vez más.",
+                    "Empieza a salir un poco de humo de la sartén.",
+                    "El hermano vuelve corriendo para apagar la hornilla."
+                  ],
+                  "feedback": "Siempre debe haber alguien junto a una estufa prendida. Avísale al hermano de inmediato."
+                },
+                {
+                  "text": "Quitar la sartén caliente de la estufa sin ayuda.",
+                  "correct": false,
+                  "outcome": [
+                    "El mango de la sartén está muy caliente.",
+                    "Alex retira la mano rápido y casi se le cae la sartén.",
+                    "El hermano vuelve y mueve la sartén con un guante de cocina."
+                  ],
+                  "feedback": "Las sartenes calientes pueden quemarte. Avísale al hermano de inmediato en vez de mover la sartén."
+                },
+                {
+                  "text": "Avisarle al hermano de inmediato que la hornilla sigue prendida.",
+                  "correct": true,
+                  "feedback": "Sí — una estufa prendida necesita a alguien que la vigile. Avisar de inmediato puede evitar un accidente antes de que pase."
+                }
+              ]
             },
             {
               "type": "matching",

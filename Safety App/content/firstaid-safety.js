@@ -112,6 +112,52 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "One more check",
+              "text": "At recess, a friend falls and bumps their head. The friend is crying. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Tell the friend to keep playing.",
+                  "correct": false,
+                  "outcome": [
+                    "The friend keeps playing.",
+                    "The friend’s head still hurts.",
+                    "No grown-up knows to check on the friend."
+                  ],
+                  "feedback": "When someone gets hurt, tell a grown-up right away so they can check."
+                },
+                {
+                  "text": "Tell a grown-up right away.",
+                  "correct": true,
+                  "feedback": "Yes — a grown-up can check the bump and help your friend."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "One more check",
+              "text": "Later, a friend gets a small scrape. Alex has a bandage in a backpack. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Put the bandage on the dirty scrape right away.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex puts the bandage on the scrape.",
+                    "Dirt is still under the bandage.",
+                    "The teacher has to take it off and clean the scrape first."
+                  ],
+                  "feedback": "A scrape needs to be cleaned before it is covered. Get a grown-up to do it."
+                },
+                {
+                  "text": "Get a grown-up to clean and cover the scrape.",
+                  "correct": true,
+                  "feedback": "Yes — a grown-up can clean the scrape and then put on the bandage."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "firstaid-safe",
               "kicker": "Match them up!",
@@ -372,6 +418,39 @@
                   "feedback": "Stay nearby in case you’re needed — don’t wander off."
                 }
               ]
+            },
+            {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "One more check",
+              "text": "The next day, a classmate says, “I feel dizzy,” and sits down on the floor. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Help the classmate stand up and walk to the nurse alone.",
+                  "correct": false,
+                  "outcome": [
+                    "The classmate stands up fast.",
+                    "The classmate feels more dizzy and sits down again.",
+                    "A teacher comes over to help."
+                  ],
+                  "feedback": "Let the classmate stay sitting, and get a teacher to come to them."
+                },
+                {
+                  "text": "Give the classmate medicine from a backpack.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex looks for medicine in a backpack.",
+                    "The teacher sees and stops Alex.",
+                    "The teacher explains that only grown-ups give medicine."
+                  ],
+                  "feedback": "Kids never give medicine. Get a teacher or adult on duty right away."
+                },
+                {
+                  "text": "Tell the classmate “I’ll be right back,” and get the teacher right away.",
+                  "correct": true,
+                  "feedback": "Yes — getting an adult fast, while helping your classmate feel calm, is exactly right."
+                }
+              ]
             }
           ],
           "recap": [
@@ -542,7 +621,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes — it meant she still had some air, but getting a grown-up right away was still the correct call.",
+                  "text": "Yes — it meant she still had some air, but getting a grown-up right away was still the right thing to do.",
                   "correct": true,
                   "feedback": "Exactly right."
                 },
@@ -614,6 +693,39 @@
                     "No one calls a grown-up, so real help arrives much later than it could have."
                   ],
                   "feedback": "That’s not the goal — getting help fast is what actually helps."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "One more check",
+              "text": "A week later, Alex’s little cousin touches a hot pan and gets a small burn on one finger. A grown-up is in the next room. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Put ice right on the burn.",
+                  "correct": false,
+                  "outcome": [
+                    "The ice makes the finger hurt more.",
+                    "The skin gets too cold.",
+                    "The grown-up takes the ice away and uses cool water instead."
+                  ],
+                  "feedback": "Ice is too cold for a burn. Call the grown-up and hold the finger under cool running water."
+                },
+                {
+                  "text": "Put butter on the burn.",
+                  "correct": false,
+                  "outcome": [
+                    "The butter keeps the heat in the skin.",
+                    "The finger still hurts.",
+                    "The grown-up has to wash the butter off."
+                  ],
+                  "feedback": "Butter and creams are not for burns. Call the grown-up and use cool running water."
+                },
+                {
+                  "text": "Call the grown-up right away, and hold the finger under cool running water.",
+                  "correct": true,
+                  "feedback": "Yes — cool running water helps a small burn, and the grown-up can check it and decide what to do next."
                 }
               ]
             }
@@ -922,6 +1034,52 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "Una pregunta más",
+              "text": "En el recreo, un amigo se cae y se golpea la cabeza. El amigo está llorando. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Decirle al amigo que siga jugando.",
+                  "correct": false,
+                  "outcome": [
+                    "El amigo sigue jugando.",
+                    "Al amigo todavía le duele la cabeza.",
+                    "Ningún adulto sabe que tiene que revisar al amigo."
+                  ],
+                  "feedback": "Cuando alguien se lastima, avísale a un adulto de inmediato para que lo revise."
+                },
+                {
+                  "text": "Avisarle a un adulto de inmediato.",
+                  "correct": true,
+                  "feedback": "Sí — un adulto puede revisar el golpe y ayudar a tu amigo."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, un amigo se hace un raspón pequeño. Alex tiene una curita en la mochila. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Ponerle la curita al raspón sucio enseguida.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le pone la curita al raspón.",
+                    "Todavía hay tierra debajo de la curita.",
+                    "El maestro tiene que quitarla y limpiar el raspón primero."
+                  ],
+                  "feedback": "Un raspón se tiene que limpiar antes de cubrirlo. Busca a un adulto para que lo haga."
+                },
+                {
+                  "text": "Buscar a un adulto para que limpie y cubra el raspón.",
+                  "correct": true,
+                  "feedback": "Sí — un adulto puede limpiar el raspón y después ponerle la curita."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "firstaid-safe",
               "kicker": "¡Empareja!",
@@ -1183,6 +1341,39 @@
                   "feedback": "Quédate cerca por si te necesitan — no te alejes."
                 }
               ]
+            },
+            {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "Una pregunta más",
+              "text": "Al día siguiente, un compañero dice: “Me siento mareado”, y se sienta en el piso. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Ayudar al compañero a pararse y caminar a la enfermería sin un adulto.",
+                  "correct": false,
+                  "outcome": [
+                    "El compañero se para rápido.",
+                    "El compañero se siente más mareado y se vuelve a sentar.",
+                    "Un maestro viene a ayudar."
+                  ],
+                  "feedback": "Deja que el compañero siga sentado, y busca a un maestro para que venga."
+                },
+                {
+                  "text": "Darle al compañero una medicina de una mochila.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex busca una medicina en una mochila.",
+                    "El maestro lo ve y detiene a Alex.",
+                    "El maestro explica que solo los adultos dan medicinas."
+                  ],
+                  "feedback": "Los niños nunca dan medicinas. Busca de inmediato a un maestro o al adulto encargado."
+                },
+                {
+                  "text": "Decirle al compañero “Ya vuelvo”, y buscar al maestro de inmediato.",
+                  "correct": true,
+                  "feedback": "Sí — buscar a un adulto rápido, mientras ayudas a tu compañero a sentirse tranquilo, es justo lo correcto."
+                }
+              ]
             }
           ],
           "recap": [
@@ -1425,6 +1616,39 @@
                     "Nadie llama a un adulto, así que la ayuda real llega mucho más tarde de lo que pudo llegar."
                   ],
                   "feedback": "Esa no es la meta — buscar ayuda rápido es lo que realmente ayuda."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "firstaid-safe",
+              "kicker": "Una pregunta más",
+              "text": "Una semana después, la primita de Alex toca una sartén caliente y se hace una quemadura pequeña en un dedo. Hay un adulto en el cuarto de al lado. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Ponerle hielo directamente en la quemadura.",
+                  "correct": false,
+                  "outcome": [
+                    "El hielo hace que le duela más el dedo.",
+                    "La piel se pone demasiado fría.",
+                    "El adulto quita el hielo y usa agua fresca."
+                  ],
+                  "feedback": "El hielo es demasiado frío para una quemadura. Llama al adulto y pon el dedo bajo agua fresca que corra."
+                },
+                {
+                  "text": "Ponerle mantequilla en la quemadura.",
+                  "correct": false,
+                  "outcome": [
+                    "La mantequilla guarda el calor en la piel.",
+                    "El dedo todavía le duele.",
+                    "El adulto tiene que lavar la mantequilla."
+                  ],
+                  "feedback": "La mantequilla y las cremas no son para quemaduras. Llama al adulto y usa agua fresca que corra."
+                },
+                {
+                  "text": "Llamar al adulto de inmediato, y poner el dedo bajo agua fresca que corra.",
+                  "correct": true,
+                  "feedback": "Sí — el agua fresca que corre ayuda con una quemadura pequeña, y el adulto puede revisarla y decidir qué hacer después."
                 }
               ]
             }

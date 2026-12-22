@@ -12,6 +12,14 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at how the story starts.', es: '¡Buen intento! Mira cómo empieza el cuento.' },
         why: { en: 'Yes! Alex was excited to jump in. The pool looked fun!', es: '¡Sí! Alex tenía muchas ganas de saltar. ¡La piscina se veía divertida!' } },
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where was the pool?', es: '¿Dónde estaba la piscina?' },
+        choices: [
+          { ok: true, icon: '🏡', en: 'At a friend’s house', es: 'En la casa de un amigo' },
+          { icon: '🏫', en: 'At school', es: 'En la escuela' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! The pool was at a friend’s house, and no grown-up was watching yet.', es: '¡Sí! La piscina estaba en la casa de un amigo, y todavía no había ningún adulto mirando.' } },
       { kind: 'vocab', after: 1, look: 0,
         q: { en: 'There was no “lifeguard” at the pool. What is a lifeguard?', es: 'No había “salvavidas” en la piscina. ¿Qué es un salvavidas?' },
         choices: [
@@ -36,6 +44,22 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! Alex is waiting for a grown-up.', es: '¡Bien pensado! Alex está esperando a un adulto.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'What happened after the grown-up came to watch?', es: '¿Qué pasó después de que el adulto vino a mirar?' },
+        choices: [
+          { ok: true, icon: '🏊', en: 'Alex swam and had fun safely', es: 'Alex nadó y se divirtió de forma segura' },
+          { icon: '🚗', en: 'Everyone went home', es: 'Todos se fueron a casa' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Once a grown-up was watching, Alex could swim and have fun.', es: '¡Sí! Cuando un adulto estuvo mirando, Alex pudo nadar y divertirse.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'Alex is a good swimmer. Does Alex still need a grown-up watching?', es: 'Alex nada bien. ¿Todavía necesita que un adulto mire?' },
+        choices: [
+          { ok: true, icon: '👀', en: 'Yes, every time', es: 'Sí, cada vez' },
+          { icon: '🙅', en: 'No, good swimmers can swim alone', es: 'No, los que nadan bien pueden nadar sin nadie' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! The rule is the same no matter how well you swim.', es: '¡Sí! La regla es la misma sin importar qué tan bien nades.' } },
     ],
     recap: [
       { kind: 'cause', look: 5,
@@ -58,6 +82,24 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
 
   // ---------- Level 1 (grades 1–3): the buoys at the lake ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where were Alex and friends swimming?', es: '¿Dónde estaban nadando Alex y sus amigos?' },
+        choices: [
+          { ok: true, icon: '🏞️', en: 'At the lake', es: 'En el lago' },
+          { icon: '🏊', en: 'In a backyard pool', es: 'En una piscina de patio' },
+          { icon: '🛁', en: 'In a hot tub', es: 'En un jacuzzi' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! They were swimming at the lake, with buoys and a lifeguard.', es: '¡Sí! Estaban nadando en el lago, con boyas y un salvavidas.' } },
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'The friends want to swim past the buoys. What do you think Alex will do?', es: 'Los amigos quieren nadar más allá de las boyas. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🛟', en: 'Stay inside the buoys', es: 'Quedarse dentro de las boyas' },
+          { icon: '➡️', en: 'Swim past the buoys too', es: 'Nadar también más allá de las boyas' },
+          { icon: '🙈', en: 'Hide under the dock', es: 'Esconderse debajo del muelle' },
+        ],
+        clueWhy: { en: 'Good thinking! Inside the buoys, the lifeguard can see and reach you.', es: '¡Bien pensado! Dentro de las boyas, el salvavidas te puede ver y alcanzar.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
       { kind: 'vocab', after: 1, look: 1,
         q: { en: 'The story talks about “buoys.” What are buoys?', es: 'El cuento habla de “boyas”. ¿Qué son las boyas?' },
         choices: [
@@ -103,6 +145,15 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
           ],
           hint: { en: 'Look at what the lifeguard said.', es: 'Mira lo que dijo el salvavidas.' },
           why: { en: 'Right! “Good job” shows the lifeguard was pleased.', es: '¡Correcto! “Muy bien” muestra que el salvavidas estaba contento.' } } },
+      { kind: 'recall', after: 5, look: 5,
+        q: { en: 'What did Alex ask the lifeguard?', es: '¿Qué le preguntó Alex al salvavidas?' },
+        choices: [
+          { ok: true, icon: '❓', en: 'If the buoys were just there to look nice', es: 'Si las boyas solo estaban ahí para que se viera bonito' },
+          { icon: '➡️', en: 'If Alex could swim past the buoys', es: 'Si Alex podía nadar más allá de las boyas' },
+          { icon: '🕐', en: 'What time it was', es: 'Qué hora era' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! Alex asked about the buoys. They show where a lifeguard can watch and reach swimmers.', es: '¡Sí! Alex preguntó por las boyas. Muestran dónde un salvavidas puede vigilar y alcanzar a los nadadores.' } },
     ],
     recap: [
       { kind: 'cause', look: 4,
@@ -154,6 +205,24 @@ BOOK_QUESTIONS['water-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about how swimming sideways gets you out of the pull.', es: '¡Buen intento! Piensa en cómo nadar de lado te saca del tirón.' },
         why: { en: 'Yes! Parallel means going alongside the shore, not straight at it.', es: '¡Sí! En paralelo quiere decir ir junto a la orilla, no directo hacia ella.' } },
+      { kind: 'recall', after: 2, look: 2,
+        q: { en: 'Who told Alex to swim parallel to the shore?', es: '¿Quién le dijo a Alex que nadara en paralelo a la orilla?' },
+        choices: [
+          { ok: true, icon: '🛟', en: 'The lifeguard, from a distance', es: 'El salvavidas, a distancia' },
+          { icon: '🚤', en: 'A friend on a boat', es: 'Un amigo en un bote' },
+          { icon: '📻', en: 'A voice on the radio', es: 'Una voz en la radio' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! The lifeguard called out from a distance.', es: '¡Sí! El salvavidas le gritó desde lejos.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'What did Alex do to rest for a moment?', es: '¿Qué hizo Alex para descansar un momento?' },
+        choices: [
+          { ok: true, icon: '🫧', en: 'Floated', es: 'Flotó' },
+          { icon: '💪', en: 'Swam as hard as possible', es: 'Nadó con toda su fuerza' },
+          { icon: '⬇️', en: 'Tried to touch the bottom', es: 'Intentó tocar el fondo' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Floating saves energy while you wait for help.', es: '¡Sí! Flotar ahorra energía mientras esperas ayuda.' } },
       { kind: 'sequence', after: 4, look: 4,
         q: { en: 'Alex swam sideways and got clear of the current. What was the next step?', es: 'Alex nadó de lado y salió de la corriente. ¿Cuál era el siguiente paso?' },
         choices: [

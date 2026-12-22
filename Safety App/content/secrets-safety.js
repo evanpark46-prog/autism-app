@@ -133,6 +133,29 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "secret-worried",
+              "kicker": "One more check",
+              "text": "Later, a kid at the park pushes Alex and says, “Don’t tell your grown-up, or I won’t be your friend.” Is that a safe secret to keep?",
+              "choices": [
+                {
+                  "text": "Yes. Keep it so the kid stays your friend.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex keeps the secret.",
+                    "Alex feels worried inside.",
+                    "The kid could push again, and no grown-up knows."
+                  ],
+                  "feedback": "A secret about someone getting hurt is not a safe secret. Tell a trusted grown-up."
+                },
+                {
+                  "text": "No. Tell a trusted grown-up.",
+                  "correct": true,
+                  "feedback": "Yes — a secret about getting hurt is not safe to keep. Tell a trusted grown-up right away."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "secret-safe",
               "kicker": "Match them up!",
@@ -405,6 +428,39 @@
                 }
               ],
               "replySpeaker": "Friend"
+            },
+            {
+              "type": "decision",
+              "illustration": "secret-safe",
+              "kicker": "One more check",
+              "text": "The next week, a classmate tells Alex, “An older kid on my bus keeps hurting me. Please don’t tell anyone.” What is the best choice?",
+              "choices": [
+                {
+                  "text": "Promise to keep it secret so the classmate is not upset.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex promises and says nothing.",
+                    "The older kid keeps hurting the classmate.",
+                    "No grown-up knows, so no one can help."
+                  ],
+                  "feedback": "A secret about someone being hurt is one a trusted adult needs to know, even if you promised."
+                },
+                {
+                  "text": "Tell a trusted adult, like the teacher, because someone is being hurt.",
+                  "correct": true,
+                  "feedback": "Yes — someone is being hurt, so a trusted adult needs to know. Telling is how the classmate gets help."
+                },
+                {
+                  "text": "Try to fix it alone by yelling at the older kid.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex yells at the older kid on the bus.",
+                    "The older kid gets angry, and things get worse.",
+                    "Still, no grown-up knows what is happening."
+                  ],
+                  "feedback": "You do not have to fix it alone. A secret about someone being hurt is one to tell a trusted adult."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -682,7 +738,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, almost keeping the secret means you’re in trouble.",
+                  "text": "Yes, almost keeping the secret means you’re in trouble.",
                   "correct": false,
                   "outcome": [
                     "Alex believes almost keeping the secret means Alex is in trouble.",
@@ -692,7 +748,7 @@
                   "feedback": "That’s not true — you’re never in trouble for telling a trusted adult about this."
                 },
                 {
-                  "text": "Say no, you’re never in trouble for telling a trusted adult about this.",
+                  "text": "No, you’re never in trouble for telling a trusted adult about this.",
                   "correct": true,
                   "feedback": "Exactly right — telling always helps, and it’s never something to get in trouble for."
                 }
@@ -1061,6 +1117,29 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "secret-worried",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, un niño en el parque empuja a Alex y dice: “No le digas a tu adulto, o ya no seré tu amigo.” ¿Es un secreto seguro para guardar?",
+              "choices": [
+                {
+                  "text": "Sí. Guardarlo para seguir siendo amigos.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex guarda el secreto.",
+                    "Alex siente preocupación por dentro.",
+                    "El niño podría empujar otra vez, y ningún adulto lo sabe."
+                  ],
+                  "feedback": "Un secreto sobre alguien que se lastima no es un secreto seguro. Cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "No. Contarle a un adulto de confianza.",
+                  "correct": true,
+                  "feedback": "Sí — un secreto sobre lastimar a alguien no es seguro de guardar. Cuéntale a un adulto de confianza de inmediato."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "secret-safe",
               "kicker": "¡Empareja!",
@@ -1333,6 +1412,39 @@
                 }
               ],
               "replySpeaker": "Amigo"
+            },
+            {
+              "type": "decision",
+              "illustration": "secret-safe",
+              "kicker": "Una pregunta más",
+              "text": "La semana siguiente, un compañero le dice a Alex: “Un niño más grande en mi autobús me sigue lastimando. Por favor no le digas a nadie.” ¿Cuál es la mejor opción?",
+              "choices": [
+                {
+                  "text": "Prometer guardar el secreto para que el compañero no se moleste.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex promete y no dice nada.",
+                    "El niño más grande sigue lastimando al compañero.",
+                    "Ningún adulto lo sabe, así que nadie puede ayudar."
+                  ],
+                  "feedback": "Un secreto sobre alguien que está siendo lastimado es algo que un adulto de confianza necesita saber, aunque hayas prometido."
+                },
+                {
+                  "text": "Contarle a un adulto de confianza, como la maestra, porque alguien está siendo lastimado.",
+                  "correct": true,
+                  "feedback": "Sí — alguien está siendo lastimado, así que un adulto de confianza necesita saberlo. Contarlo es la forma de que el compañero reciba ayuda."
+                },
+                {
+                  "text": "Intentar arreglarlo sin ayuda gritándole al niño más grande.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le grita al niño más grande en el autobús.",
+                    "El niño más grande se enoja, y las cosas empeoran.",
+                    "Todavía ningún adulto sabe lo que está pasando."
+                  ],
+                  "feedback": "No tienes que arreglarlo sin ayuda. Un secreto sobre alguien que está siendo lastimado es para contárselo a un adulto de confianza."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1620,7 +1732,7 @@
                   "feedback": "Eso no es cierto — nunca estás en problemas por contarle esto a un adulto de confianza."
                 },
                 {
-                  "text": "Decir que no, nunca estás en problemas por contarle esto a un adulto de confianza.",
+                  "text": "No, nunca estás en problemas por contarle esto a un adulto de confianza.",
                   "correct": true,
                   "feedback": "Exacto — contarlo siempre ayuda, y nunca es algo por lo que te vayas a meter en problemas."
                 }

@@ -134,6 +134,29 @@
               "replySpeaker": "Parent"
             },
             {
+              "type": "decision",
+              "illustration": "privacy-safe",
+              "kicker": "One more check",
+              "text": "Later, the cousin is in the bathroom with the door closed. Alex needs a toothbrush from in there. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Open the door and walk right in.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex opens the door.",
+                    "The cousin says, “Hey! I need privacy!”",
+                    "The cousin feels upset."
+                  ],
+                  "feedback": "Knock and wait first. Everyone deserves privacy, the same as you."
+                },
+                {
+                  "text": "Knock and wait until the cousin is done.",
+                  "correct": true,
+                  "feedback": "Yes — knock and wait. Everyone deserves privacy, the same as you."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "privacy-safe",
               "kicker": "Match them up!",
@@ -425,6 +448,39 @@
                 }
               ],
               "replySpeaker": "Parent"
+            },
+            {
+              "type": "decision",
+              "illustration": "privacy-safe",
+              "kicker": "One more check",
+              "text": "A few days later, a new player in the game asks, “What’s your phone number? I want to text you.” What should Alex do?",
+              "choices": [
+                {
+                  "text": "Give the phone number, since texting is fun.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex types the phone number.",
+                    "Now someone Alex only knows online can text Alex at any time.",
+                    "Alex’s parent is worried and has to block that number."
+                  ],
+                  "feedback": "A phone number is private information. Say “I don’t share that kind of info online,” and tell a trusted adult."
+                },
+                {
+                  "text": "Say “I don’t share that kind of info online,” and tell a parent.",
+                  "correct": true,
+                  "feedback": "Yes — a phone number stays private online, and telling a parent helps keep you safe."
+                },
+                {
+                  "text": "Keep playing and don’t tell anyone about the question.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex says nothing and keeps playing.",
+                    "The player keeps asking for the number.",
+                    "No grown-up knows, so no one can help."
+                  ],
+                  "feedback": "Telling a trusted adult is part of staying safe. Keep the number private and tell a grown-up."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1098,6 +1154,29 @@
               "replySpeaker": "Mamá o papá"
             },
             {
+              "type": "decision",
+              "illustration": "privacy-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, el primo está en el baño con la puerta cerrada. Alex necesita su cepillo de dientes, que está ahí. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Abrir la puerta y entrar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex abre la puerta.",
+                    "El primo dice: “¡Oye! ¡Necesito privacidad!”",
+                    "El primo se siente molesto."
+                  ],
+                  "feedback": "Primero toca la puerta y espera. Todos merecen privacidad, igual que tú."
+                },
+                {
+                  "text": "Tocar la puerta y esperar a que el primo termine.",
+                  "correct": true,
+                  "feedback": "Sí — toca la puerta y espera. Todos merecen privacidad, igual que tú."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "privacy-safe",
               "kicker": "¡Empareja!",
@@ -1389,6 +1468,39 @@
                 }
               ],
               "replySpeaker": "Mamá o papá"
+            },
+            {
+              "type": "decision",
+              "illustration": "privacy-safe",
+              "kicker": "Una pregunta más",
+              "text": "Unos días después, un jugador nuevo en el juego pregunta: “¿Cuál es tu número de teléfono? Quiero mandarte mensajes.” ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Darle el número de teléfono, porque mandar mensajes es divertido.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex escribe su número de teléfono.",
+                    "Ahora alguien a quien Alex solo conoce en línea le puede mandar mensajes en cualquier momento.",
+                    "Su mamá o papá se preocupa y tiene que bloquear ese número."
+                  ],
+                  "feedback": "El número de teléfono es información privada. Di: “No comparto ese tipo de información en línea”, y cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "Decir: “No comparto ese tipo de información en línea”, y contarle a su mamá o papá.",
+                  "correct": true,
+                  "feedback": "Sí — el número de teléfono se mantiene privado en línea, y contarle a tu mamá o papá te ayuda a estar a salvo."
+                },
+                {
+                  "text": "Seguir jugando y no contarle a nadie sobre la pregunta.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex no dice nada y sigue jugando.",
+                    "El jugador sigue pidiendo el número.",
+                    "Ningún adulto lo sabe, así que nadie puede ayudar."
+                  ],
+                  "feedback": "Contarle a un adulto de confianza es parte de estar a salvo. Mantén el número privado y cuéntale a un adulto."
+                }
+              ]
             },
             {
               "type": "matching",

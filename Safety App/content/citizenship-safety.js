@@ -134,6 +134,29 @@
               "replySpeaker": "Grown-up"
             },
             {
+              "type": "decision",
+              "illustration": "citizenship-help",
+              "kicker": "One more check",
+              "text": "Later, Alex sees a kid drop a big box of crayons. The crayons spill all over the ground. What is a kind, helpful thing to do?",
+              "choices": [
+                {
+                  "text": "Keep playing and do not look.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex keeps playing.",
+                    "The kid picks up all the crayons alone.",
+                    "The kid looks sad."
+                  ],
+                  "feedback": "When someone needs help, do something small. Help pick things up, or get a grown-up."
+                },
+                {
+                  "text": "Help pick up the crayons.",
+                  "correct": true,
+                  "feedback": "Yes — a small action, like helping pick things up, makes a real difference."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "citizenship-help",
               "kicker": "Match them up!",
@@ -402,6 +425,39 @@
                 }
               ],
               "replySpeaker": "New student"
+            },
+            {
+              "type": "decision",
+              "illustration": "citizenship-help",
+              "kicker": "One more check",
+              "text": "The next week, the new student sits down at Alex’s table. Another kid says, “There’s no room for you here.” But there is an empty seat. What is a good choice?",
+              "choices": [
+                {
+                  "text": "Stay quiet so there is no argument.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex says nothing.",
+                    "The new student gets up and walks away.",
+                    "The new student eats lunch alone again."
+                  ],
+                  "feedback": "Good citizens speak up kindly. Say there is room, and tell a grown-up if someone keeps leaving others out."
+                },
+                {
+                  "text": "Say kindly, “There’s an empty seat. Everyone can sit here.”",
+                  "correct": true,
+                  "feedback": "Yes — speaking up kindly helps everyone feel included."
+                },
+                {
+                  "text": "Tell the other kid to go sit somewhere else.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex tells the other kid to leave.",
+                    "Now that kid feels left out.",
+                    "The table does not feel friendly."
+                  ],
+                  "feedback": "Leaving out a different person does not fix it. Make room for everyone, and speak up kindly."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1041,6 +1097,29 @@
               "replySpeaker": "Adulto"
             },
             {
+              "type": "decision",
+              "illustration": "citizenship-help",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Alex ve a un niño que deja caer una caja grande de crayones. Los crayones se riegan por todo el piso. ¿Qué es lo amable y útil que se puede hacer?",
+              "choices": [
+                {
+                  "text": "Seguir jugando y no mirar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sigue jugando.",
+                    "El niño recoge todos los crayones sin ayuda.",
+                    "El niño se ve triste."
+                  ],
+                  "feedback": "Cuando alguien necesita ayuda, haz algo pequeño. Ayuda a recoger las cosas o busca a un adulto."
+                },
+                {
+                  "text": "Ayudar a recoger los crayones.",
+                  "correct": true,
+                  "feedback": "Sí — una acción pequeña, como ayudar a recoger las cosas, hace una gran diferencia."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "citizenship-help",
               "kicker": "¡Empareja!",
@@ -1309,6 +1388,39 @@
                 }
               ],
               "replySpeaker": "Estudiante nuevo"
+            },
+            {
+              "type": "decision",
+              "illustration": "citizenship-help",
+              "kicker": "Una pregunta más",
+              "text": "La semana siguiente, el estudiante nuevo se sienta en la mesa de Alex. Otro niño dice: “Aquí no hay lugar para ti.” Pero hay una silla vacía. ¿Cuál es una buena opción?",
+              "choices": [
+                {
+                  "text": "No decir nada para que no haya una discusión.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex no dice nada.",
+                    "El estudiante nuevo se levanta y se va.",
+                    "El estudiante nuevo vuelve a almorzar solo."
+                  ],
+                  "feedback": "Un buen ciudadano habla con amabilidad. Di que hay lugar, y avísale a un adulto si alguien sigue dejando fuera a otros."
+                },
+                {
+                  "text": "Decir con amabilidad: “Hay una silla vacía. Todos podemos sentarnos aquí.”",
+                  "correct": true,
+                  "feedback": "Sí — hablar con amabilidad ayuda a que todos se sientan incluidos."
+                },
+                {
+                  "text": "Decirle al otro niño que se vaya a sentar a otro lado.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le dice al otro niño que se vaya.",
+                    "Ahora ese niño se siente excluido.",
+                    "La mesa no se siente amigable."
+                  ],
+                  "feedback": "Dejar fuera a otra persona no lo arregla. Haz lugar para todos y habla con amabilidad."
+                }
+              ]
             },
             {
               "type": "matching",

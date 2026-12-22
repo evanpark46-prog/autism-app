@@ -134,6 +134,29 @@
               "replySpeaker": "Mom"
             },
             {
+              "type": "decision",
+              "illustration": "store-together",
+              "kicker": "One more check",
+              "text": "Later, Mom is paying at the checkout. Alex sees a cookie sample table by the door. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Walk to the cookie table alone.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex walks to the cookie table.",
+                    "Mom looks up and cannot see Alex.",
+                    "Mom has to stop paying and look all around the store."
+                  ],
+                  "feedback": "Stay where Mom can see you. Ask first, then go together."
+                },
+                {
+                  "text": "Wait with Mom, then ask “Can we go see the cookies?”",
+                  "correct": true,
+                  "feedback": "Yes — waiting with Mom and asking first keeps you together and safe."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "store-together",
               "kicker": "Match them up!",
@@ -391,6 +414,39 @@
                 }
               ],
               "replySpeaker": "Dad"
+            },
+            {
+              "type": "decision",
+              "illustration": "park-together",
+              "kicker": "One more check",
+              "text": "Later, Dad sits on a bench at the playground. Alex wants to go to the swings on the other side. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Run to the swings without telling Dad.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex runs to the swings.",
+                    "Dad looks up and cannot see Alex.",
+                    "Dad walks all around the playground calling Alex’s name."
+                  ],
+                  "feedback": "Check with your safe adult before you go somewhere new, even somewhere close."
+                },
+                {
+                  "text": "Go to the swings, and tell Dad about it afterward.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex goes to the swings first.",
+                    "Dad cannot see Alex and starts to look.",
+                    "Dad feels worried until Alex comes back."
+                  ],
+                  "feedback": "Telling afterward is too late. Tell your safe adult before you go, so they always know where you are."
+                },
+                {
+                  "text": "Tell Dad “I’m going to the swings,” and wait for Dad to say okay.",
+                  "correct": true,
+                  "feedback": "Yes — telling Dad first and waiting for a yes means Dad always knows where you are."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1030,6 +1086,29 @@
               "replySpeaker": "Mamá"
             },
             {
+              "type": "decision",
+              "illustration": "store-together",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Mamá está pagando en la caja. Alex ve una mesa con galletas para probar junto a la puerta. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Ir a solas a la mesa de las galletas.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex camina hacia la mesa de las galletas.",
+                    "Mamá levanta la vista y no ve a Alex.",
+                    "Mamá tiene que dejar de pagar y buscar por toda la tienda."
+                  ],
+                  "feedback": "Quédate donde Mamá pueda verte. Pregunta primero, y luego vayan juntos."
+                },
+                {
+                  "text": "Esperar con Mamá, y luego preguntar “¿Podemos ir a ver las galletas?”",
+                  "correct": true,
+                  "feedback": "Sí — esperar con Mamá y preguntar primero los mantiene juntos y seguros."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "store-together",
               "kicker": "¡Empareja!",
@@ -1293,6 +1372,39 @@
                 }
               ],
               "replySpeaker": "Papá"
+            },
+            {
+              "type": "decision",
+              "illustration": "park-together",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Papá se sienta en una banca del parque de juegos. Alex quiere ir a los columpios del otro lado. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Correr a los columpios sin decirle nada a Papá.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex corre a los columpios.",
+                    "Papá levanta la vista y no ve a Alex.",
+                    "Papá recorre todo el parque llamando a Alex."
+                  ],
+                  "feedback": "Consulta con tu adulto de confianza antes de ir a otro lugar, aunque esté cerca."
+                },
+                {
+                  "text": "Ir a los columpios y contarle a Papá después.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex va primero a los columpios.",
+                    "Papá no ve a Alex y empieza a buscar.",
+                    "Papá se preocupa hasta que Alex regresa."
+                  ],
+                  "feedback": "Avisar después es demasiado tarde. Avísale a tu adulto de confianza antes de ir, para que siempre sepa dónde estás."
+                },
+                {
+                  "text": "Decirle a Papá “Voy a los columpios” y esperar a que Papá diga que sí.",
+                  "correct": true,
+                  "feedback": "Sí — avisarle primero a Papá y esperar un sí significa que Papá siempre sabe dónde estás."
+                }
+              ]
             },
             {
               "type": "matching",

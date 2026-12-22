@@ -116,7 +116,7 @@
               ],
               "choices": [
                 {
-                  "text": "Say yes, Alex must have done something to deserve it.",
+                  "text": "Yes, Alex must have done something to deserve it.",
                   "correct": false,
                   "outcome": [
                     "Alex thinks Alex deserved the mean names.",
@@ -126,12 +126,35 @@
                   "feedback": "That’s not true — bullying is never the fault of the person being bullied."
                 },
                 {
-                  "text": "Say no, bullying is never the fault of the person being bullied.",
+                  "text": "No, bullying is never the fault of the person being bullied.",
                   "correct": true,
                   "feedback": "Exactly right — it’s always the bully’s choice, never the victim’s fault."
                 }
               ],
               "replySpeaker": "Teacher"
+            },
+            {
+              "type": "decision",
+              "illustration": "bully-uncomfortable",
+              "kicker": "One more check",
+              "text": "A few days later, the bigger kid calls Alex the mean name again. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Call the bigger kid a mean name back.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex says a mean name back.",
+                    "Now both kids are upset and yelling.",
+                    "The name-calling does not stop."
+                  ],
+                  "feedback": "Saying mean things back makes it worse. Tell a trusted adult again. It is okay to tell more than once."
+                },
+                {
+                  "text": "Tell the teacher again.",
+                  "correct": true,
+                  "feedback": "Yes — if it happens again, tell a trusted adult again."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -424,12 +447,45 @@
                   "feedback": "That’s not accurate — exclusion is a real form of bullying too."
                 },
                 {
-                  "text": "Say yes, social exclusion is a real form of bullying too.",
+                  "text": "Yes, leaving someone out on purpose is a real form of bullying too.",
                   "correct": true,
                   "feedback": "Exactly right — social exclusion counts just as much."
                 }
               ],
               "replySpeaker": "Counselor"
+            },
+            {
+              "type": "decision",
+              "illustration": "bully-help",
+              "kicker": "One more check",
+              "text": "A few weeks later, Alex sees the same group leaving out a different classmate and whispering, day after day. What can Alex do?",
+              "choices": [
+                {
+                  "text": "Join the group in leaving the classmate out, so the group will like Alex.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex joins the group and whispers too.",
+                    "The classmate sits alone and looks sad.",
+                    "Alex remembers how it felt to be left out."
+                  ],
+                  "feedback": "Leaving someone out on purpose, again and again, is bullying. Include the classmate, and tell a trusted adult."
+                },
+                {
+                  "text": "Do nothing, because it is not happening to Alex now.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex looks away.",
+                    "The group keeps leaving the classmate out every day.",
+                    "The classmate feels alone."
+                  ],
+                  "feedback": "When you see someone left out again and again, you can help. Invite them to join you, and tell a trusted adult."
+                },
+                {
+                  "text": "Invite the classmate to play with Alex’s friends, and tell the counselor.",
+                  "correct": true,
+                  "feedback": "Yes — including the classmate and telling a trusted adult both help stop exclusion."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1071,12 +1127,35 @@
                   "feedback": "Eso no es cierto — el acoso nunca es culpa de la persona que lo sufre."
                 },
                 {
-                  "text": "Decir que no, el acoso nunca es culpa de la persona que lo sufre.",
+                  "text": "No, el acoso nunca es culpa de la persona que lo sufre.",
                   "correct": true,
                   "feedback": "Exactamente correcto — siempre es decisión de quien acosa, nunca culpa de la víctima."
                 }
               ],
               "replySpeaker": "Maestra"
+            },
+            {
+              "type": "decision",
+              "illustration": "bully-uncomfortable",
+              "kicker": "Una pregunta más",
+              "text": "Unos días después, el niño más grande vuelve a llamar a Alex con el apodo feo. ¿Qué debe hacer Alex?",
+              "choices": [
+                {
+                  "text": "Decirle un apodo feo al niño más grande también.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le dice un apodo feo.",
+                    "Ahora los dos niños están molestos y gritando.",
+                    "Los apodos no se detienen."
+                  ],
+                  "feedback": "Decir cosas feas de vuelta lo empeora. Cuéntale otra vez a un adulto de confianza. Está bien contar más de una vez."
+                },
+                {
+                  "text": "Contarle a la maestra otra vez.",
+                  "correct": true,
+                  "feedback": "Sí — si vuelve a pasar, cuéntale otra vez a un adulto de confianza."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1375,6 +1454,39 @@
                 }
               ],
               "replySpeaker": "Consejero"
+            },
+            {
+              "type": "decision",
+              "illustration": "bully-help",
+              "kicker": "Una pregunta más",
+              "text": "Unas semanas después, Alex ve que el mismo grupo deja fuera a otro compañero y susurra sobre él, día tras día. ¿Qué puede hacer Alex?",
+              "choices": [
+                {
+                  "text": "Unirse al grupo para dejar fuera al compañero, así el grupo querrá a Alex.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se une al grupo y también susurra.",
+                    "El compañero se sienta solo y se ve triste.",
+                    "Alex recuerda cómo se sentía que le dejaran fuera."
+                  ],
+                  "feedback": "Dejar a alguien fuera a propósito, una y otra vez, es acoso. Incluye al compañero y cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "No hacer nada, porque ahora no le está pasando a Alex.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex mira para otro lado.",
+                    "El grupo sigue dejando fuera al compañero todos los días.",
+                    "El compañero se siente solo."
+                  ],
+                  "feedback": "Cuando ves que dejan fuera a alguien una y otra vez, puedes ayudar. Invítalo a estar contigo y cuéntale a un adulto de confianza."
+                },
+                {
+                  "text": "Invitar al compañero a jugar con los amigos de Alex y contarle al consejero.",
+                  "correct": true,
+                  "feedback": "Sí — incluir al compañero y contarle a un adulto de confianza ayudan a detener la exclusión."
+                }
+              ]
             },
             {
               "type": "matching",

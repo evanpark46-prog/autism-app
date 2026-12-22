@@ -112,6 +112,52 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "seizure-alert",
+              "kicker": "One more check",
+              "text": "Another day, on the playground, a friend falls down and starts shaking. Alex does not see the teacher. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Stand still and wait for the shaking to stop.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex stands and watches.",
+                    "No grown-up knows that the friend needs help.",
+                    "Help comes later than it could."
+                  ],
+                  "feedback": "A friend who is shaking needs a grown-up. Find the nearest grown-up and tell them right away."
+                },
+                {
+                  "text": "Find the nearest grown-up and tell them right away.",
+                  "correct": true,
+                  "feedback": "Yes — any grown-up nearby can help. Telling them fast is your job."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "seizure-safe",
+              "kicker": "One more check",
+              "text": "Later, Riley is resting and feels tired. Some kids crowd around to look at Riley. What can Alex do to help?",
+              "choices": [
+                {
+                  "text": "Stand close to Riley and look too.",
+                  "correct": false,
+                  "outcome": [
+                    "Lots of kids stand close around Riley.",
+                    "Riley feels tired and a little embarrassed.",
+                    "The teacher asks everyone to step back."
+                  ],
+                  "feedback": "Riley needs quiet and space to rest. Give Riley space and let the teacher help."
+                },
+                {
+                  "text": "Give Riley space and let the teacher help.",
+                  "correct": true,
+                  "feedback": "Yes — giving Riley space and quiet helps Riley rest."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "seizure-safe",
               "kicker": "Match them up!",
@@ -367,6 +413,39 @@
                     "The next week, Casey doesn’t come back to club."
                   ],
                   "feedback": "That’s not kind — seizures aren’t something to tease someone about."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "seizure-alert",
+              "kicker": "One more check",
+              "text": "Weeks later, Casey has another seizure at club, right next to a table and some chairs. The club leader is hurrying over. What can Alex do to help right now?",
+              "choices": [
+                {
+                  "text": "Hold Casey’s arms and legs still.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex holds Casey’s arms tight.",
+                    "The shaking does not stop.",
+                    "The club leader asks Alex to let go, because holding tight can hurt Casey."
+                  ],
+                  "feedback": "Never hold someone down during a seizure. Move hard things away and stay close."
+                },
+                {
+                  "text": "Move the chairs away and stay near Casey.",
+                  "correct": true,
+                  "feedback": "Yes — moving hard things away keeps Casey from bumping into them, and staying near helps the grown-up."
+                },
+                {
+                  "text": "Shake Casey and yell to wake Casey up.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex shakes Casey and calls Casey’s name loudly.",
+                    "Casey cannot wake up until the seizure is over.",
+                    "The loud yelling scares the other kids."
+                  ],
+                  "feedback": "Shaking or yelling cannot stop a seizure. Stay calm, move hard things away, and wait with a grown-up."
                 }
               ]
             }
@@ -638,6 +717,39 @@
                     "No one finds out why Morgan had a first-ever seizure, or whether it might happen again."
                   ],
                   "feedback": "A first-ever seizure is still a reason to call 911, even after the shaking stops."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "seizure-safe",
+              "kicker": "One more check",
+              "text": "Later in the season, a teammate named Jordan, who has epilepsy, has a seizure. The coach is with Jordan and asks Alex for help. What is the most useful job?",
+              "choices": [
+                {
+                  "text": "Press down on Jordan’s head so it stops moving.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex presses down on Jordan’s head.",
+                    "The shaking does not stop.",
+                    "The coach asks Alex to let go, because pressing down can hurt Jordan."
+                  ],
+                  "feedback": "Never hold someone still during a seizure. Put something soft under the head, and help by timing how long the seizure lasts."
+                },
+                {
+                  "text": "Check the time the seizure started and tell the coach how long it lasts.",
+                  "correct": true,
+                  "feedback": "Yes — timing it matters. If a seizure lasts more than 5 minutes, call 911."
+                },
+                {
+                  "text": "Hold a water bottle to Jordan’s mouth to help.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex holds a water bottle up to Jordan’s mouth.",
+                    "Jordan is not awake enough to swallow.",
+                    "The coach stops Alex and says nothing goes in the mouth."
+                  ],
+                  "feedback": "Never put anything in the mouth, not even water, until the person is fully awake. Timing the seizure is a useful job."
                 }
               ]
             }
@@ -960,6 +1072,52 @@
               ]
             },
             {
+              "type": "decision",
+              "illustration": "seizure-alert",
+              "kicker": "Una pregunta más",
+              "text": "Otro día, en el patio de recreo, un amigo se cae y empieza a temblar. Alex no ve al maestro. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Solo mirar y esperar a que el temblor se detenga.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se queda mirando.",
+                    "Ningún adulto sabe que el amigo necesita ayuda.",
+                    "La ayuda llega más tarde de lo que podría."
+                  ],
+                  "feedback": "Un amigo que está temblando necesita a un adulto. Busca al adulto más cercano y avísale de inmediato."
+                },
+                {
+                  "text": "Buscar al adulto más cercano y avisarle de inmediato.",
+                  "correct": true,
+                  "feedback": "Sí — cualquier adulto cercano puede ayudar. Avisarle rápido es tu trabajo."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "seizure-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más tarde, Riley está descansando y se siente cansado. Algunos niños se amontonan alrededor para mirar a Riley. ¿Qué puede hacer Alex para ayudar?",
+              "choices": [
+                {
+                  "text": "Acercarse a Riley y mirar también.",
+                  "correct": false,
+                  "outcome": [
+                    "Muchos niños se quedan muy cerca de Riley.",
+                    "Riley se siente cansado y un poco avergonzado.",
+                    "El maestro les pide a todos que se alejen."
+                  ],
+                  "feedback": "Riley necesita calma y espacio para descansar. Dale espacio a Riley y deja que el maestro ayude."
+                },
+                {
+                  "text": "Darle espacio a Riley y dejar que el maestro ayude.",
+                  "correct": true,
+                  "feedback": "Sí — darle espacio y calma a Riley le ayuda a descansar."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "seizure-safe",
               "kicker": "¡Empareja!",
@@ -1215,6 +1373,39 @@
                     "La semana siguiente, Casey no vuelve al club."
                   ],
                   "feedback": "Eso no es amable — las convulsiones no son motivo de burla."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "seizure-alert",
+              "kicker": "Una pregunta más",
+              "text": "Unas semanas después, Casey tiene otra convulsión en el club, justo al lado de una mesa y unas sillas. El líder del club viene rápido. ¿Qué puede hacer Alex para ayudar ahora mismo?",
+              "choices": [
+                {
+                  "text": "Sujetarle los brazos y las piernas a Casey para que no se muevan.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le sujeta los brazos a Casey con fuerza.",
+                    "El temblor no se detiene.",
+                    "El líder del club le pide a Alex que la suelte, porque sujetarla con fuerza puede lastimarla."
+                  ],
+                  "feedback": "Nunca sujetes a alguien durante una convulsión. Aparta las cosas duras y quédate cerca."
+                },
+                {
+                  "text": "Apartar las sillas y quedarse cerca de Casey.",
+                  "correct": true,
+                  "feedback": "Sí — apartar las cosas duras evita que Casey se golpee con ellas, y quedarse cerca ayuda al adulto."
+                },
+                {
+                  "text": "Sacudir a Casey y gritarle para despertarla.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sacude a Casey y dice su nombre muy fuerte.",
+                    "Casey no puede despertar hasta que termine la convulsión.",
+                    "Los gritos asustan a los otros niños."
+                  ],
+                  "feedback": "Sacudir o gritar no detiene una convulsión. Mantén la calma, aparta las cosas duras y espera con un adulto."
                 }
               ]
             }
@@ -1486,6 +1677,39 @@
                     "Nadie averigua por qué Morgan tuvo su primera convulsión, ni si podría volver a pasar."
                   ],
                   "feedback": "Una primera convulsión sigue siendo una razón para llamar al 911, incluso después de que el temblor se detiene."
+                }
+              ]
+            },
+            {
+              "type": "decision",
+              "illustration": "seizure-safe",
+              "kicker": "Una pregunta más",
+              "text": "Más adelante en la temporada, un compañero de equipo llamado Jordan, que tiene epilepsia, tiene una convulsión. El entrenador está con Jordan y le pide ayuda a Alex. ¿Cuál es el trabajo más útil?",
+              "choices": [
+                {
+                  "text": "Presionar la cabeza de Jordan para que deje de moverse.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex presiona la cabeza de Jordan.",
+                    "El temblor no se detiene.",
+                    "El entrenador le pide a Alex que lo suelte, porque presionar puede lastimar a Jordan."
+                  ],
+                  "feedback": "Nunca sujetes a alguien durante una convulsión. Pon algo suave bajo la cabeza y ayuda midiendo cuánto dura la convulsión."
+                },
+                {
+                  "text": "Ver la hora en que empezó la convulsión y decirle al entrenador cuánto dura.",
+                  "correct": true,
+                  "feedback": "Sí — medir el tiempo importa. Si una convulsión dura más de 5 minutos, hay que llamar al 911."
+                },
+                {
+                  "text": "Acercarle una botella de agua a la boca de Jordan para ayudar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le acerca una botella de agua a la boca de Jordan.",
+                    "Jordan no está lo bastante despierto para tragar.",
+                    "El entrenador detiene a Alex y dice que no se pone nada en la boca."
+                  ],
+                  "feedback": "Nunca pongas nada en la boca, ni siquiera agua, hasta que la persona esté completamente despierta. Medir el tiempo de la convulsión es un trabajo útil."
                 }
               ]
             }

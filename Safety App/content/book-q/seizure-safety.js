@@ -4,6 +4,14 @@
 BOOK_QUESTIONS['seizure-safety'] = { levels: [
   // ---------- Level 0 (Pre-K–K): Riley in class ----------
   { questions: [
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where were Alex and Riley when the shaking started?', es: '¿Dónde estaban Alex y Riley cuando empezó el temblor?' },
+        choices: [
+          { ok: true, icon: '🏫', en: 'In class', es: 'En clase' },
+          { icon: '🏖️', en: 'At the beach', es: 'En la playa' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! Alex and Riley were in class, so the teacher was close by.', es: '¡Sí! Alex y Riley estaban en clase, así que el maestro estaba cerca.' } },
       { kind: 'predict', after: 0, reveal: 1,
         q: { en: 'Riley is shaking and not answering. What do you think Alex will do?', es: 'Riley está temblando y no responde. ¿Qué crees que hará Alex?' },
         choices: [
@@ -28,6 +36,14 @@ BOOK_QUESTIONS['seizure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about why Alex asked that.', es: '¡Buen intento! Piensa en por qué Alex preguntó eso.' },
         why: { en: 'Yes! Alex cared about Riley and wanted Riley to be okay.', es: '¡Sí! Alex se preocupaba por Riley y quería que estuviera bien.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'The teacher said, “Thank you for telling me right away.” What does that tell you?', es: 'El maestro dijo: “Gracias por avisarme de inmediato”. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '👍', en: 'Telling a grown-up fast was the right thing to do', es: 'Avisarle rápido a un adulto fue lo correcto' },
+          { icon: '🙁', en: 'Alex did something wrong', es: 'Alex hizo algo mal' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! The teacher was glad Alex told right away.', es: '¡Sí! El maestro se alegró de que Alex le avisara de inmediato.' } },
       { kind: 'sequence', after: 3, look: 3,
         q: { en: 'What did the teacher do after Alex told?', es: '¿Qué hizo el maestro después de que Alex le avisó?' },
         choices: [
@@ -36,6 +52,14 @@ BOOK_QUESTIONS['seizure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the teacher moved.', es: '¡Buen intento! Mira lo que apartó el maestro.' },
         why: { en: 'Yes! The teacher moved the chairs and stayed close until the shaking stopped.', es: '¡Sí! El maestro apartó las sillas y se quedó cerca hasta que el temblor se detuvo.' } },
+      { kind: 'recall', after: 4, look: 3,
+        q: { en: 'How long did the teacher stay close to Riley?', es: '¿Cuánto tiempo se quedó el maestro cerca de Riley?' },
+        choices: [
+          { ok: true, icon: '⏳', en: 'Until the shaking stopped', es: 'Hasta que el temblor se detuvo' },
+          { icon: '⚡', en: 'Just for one second', es: 'Solo un segundo' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The teacher stayed close to Riley until the shaking stopped.', es: '¡Sí! El maestro se quedó cerca de Riley hasta que el temblor se detuvo.' } },
     ],
     recap: [
       { kind: 'cause', look: 4,
@@ -67,6 +91,15 @@ BOOK_QUESTIONS['seizure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what Alex noticed first.', es: '¡Buen intento! Mira lo primero que notó Alex.' },
         why: { en: 'Yes! First Casey stared and did not answer. Then the shaking started.', es: '¡Sí! Primero Casey miró fijamente sin responder. Después empezó a temblar.' } },
+      { kind: 'recall', after: 0, look: 0,
+        q: { en: 'Where was Alex when Casey started to shake?', es: '¿Dónde estaba Alex cuando Casey empezó a temblar?' },
+        choices: [
+          { ok: true, icon: '🏫', en: 'At after-school club', es: 'En el club después de clases' },
+          { icon: '🏊', en: 'At the swimming pool', es: 'En la piscina' },
+          { icon: '🛒', en: 'At the grocery store', es: 'En el supermercado' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! It happened at after-school club, and the club leader came to help.', es: '¡Sí! Pasó en el club después de clases, y el líder del club vino a ayudar.' } },
       { kind: 'cause', after: 1, look: 1,
         q: { en: 'Why should you never put anything in someone’s mouth during a seizure?', es: '¿Por qué nunca hay que poner nada en la boca de alguien durante una convulsión?' },
         choices: [
@@ -103,6 +136,24 @@ BOOK_QUESTIONS['seizure-safety'] = { levels: [
           ],
           hint: { en: 'Look at the end of that page.', es: 'Mira el final de esa página.' },
           why: { en: 'Right! Not remembering what happened is a sign of being confused.', es: '¡Correcto! No recordar lo que pasó es una señal de estar confundida.' } } },
+      { kind: 'predict', after: 3, reveal: 4,
+        q: { en: 'Casey is tired and confused. What do you think Alex will do?', es: 'Casey está cansada y confundida. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🤝', en: 'Stay nearby and speak gently', es: 'Quedarse cerca y hablar con suavidad' },
+          { icon: '❓', en: 'Ask Casey lots of questions', es: 'Hacerle muchas preguntas a Casey' },
+          { icon: '🏃', en: 'Run off to play', es: 'Irse corriendo a jugar' },
+        ],
+        clueWhy: { en: 'Good thinking! A tired friend needs calm and kindness.', es: '¡Bien pensado! Una amiga cansada necesita calma y amabilidad.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
+      { kind: 'recall', after: 5, look: 5,
+        q: { en: 'What is the kind thing to do the next day?', es: '¿Qué es lo amable al día siguiente?' },
+        choices: [
+          { ok: true, icon: '😊', en: 'Treat Casey normally and do not tease', es: 'Tratar a Casey con normalidad y no burlarse' },
+          { icon: '😝', en: 'Tell jokes about what happened', es: 'Hacer chistes sobre lo que pasó' },
+          { icon: '🙈', en: 'Stop talking to Casey', es: 'Dejar de hablarle a Casey' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! Being kind means treating Casey normally, not teasing.', es: '¡Sí! Ser amable significa tratar a Casey con normalidad, sin burlarse.' } },
     ],
     recap: [
       { kind: 'infer', look: 4,
@@ -127,6 +178,15 @@ BOOK_QUESTIONS['seizure-safety'] = { levels: [
 
   // ---------- Level 2 (grade 4+): Morgan at sports practice ----------
   { questions: [
+      { kind: 'infer', after: 0, look: 0,
+        q: { en: 'Alex “remembers hearing about” the Stay, Safe, Side steps. What does that tell you?', es: 'Alex “recuerda haber escuchado sobre” los pasos Quédate, Seguro, de Lado. ¿Qué te dice eso?' },
+        choices: [
+          { ok: true, icon: '📚', en: 'Alex learned about seizure help before', es: 'Alex aprendió antes cómo ayudar en una convulsión' },
+          { icon: '🤷', en: 'Alex had never heard of seizures', es: 'Alex nunca había oído hablar de las convulsiones' },
+          { icon: '💭', en: 'Alex made up the steps right then', es: 'Alex inventó los pasos en ese momento' },
+        ],
+        hint: { en: 'Good try! Look at page {page:0}.', es: '¡Buen intento! Mira la página {page:0}.' },
+        why: { en: 'Yes! Alex had heard about the steps before, so Alex knew what to do.', es: '¡Sí! Alex ya había escuchado sobre los pasos, así que sabía qué hacer.' } },
       { kind: 'recall', after: 1, look: 1,
         q: { en: 'In the “Stay, Safe, Side” steps, what does the “Safe” step mean?', es: 'En los pasos “Quédate, Seguro, de Lado”, ¿qué quiere decir el paso “Seguro”?' },
         choices: [
@@ -145,6 +205,15 @@ BOOK_QUESTIONS['seizure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at the answer to Alex’s question.', es: '¡Buen intento! Mira la respuesta a la pregunta de Alex.' },
         why: { en: 'Yes! A soft cushion helps protect the head. But never put anything in the mouth.', es: '¡Sí! Un cojín suave ayuda a proteger la cabeza. Pero nunca hay que poner nada en la boca.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'About how long did Morgan’s shaking last?', es: '¿Más o menos cuánto duró el temblor de Morgan?' },
+        choices: [
+          { ok: true, icon: '⏱️', en: 'About two minutes', es: 'Casi dos minutos' },
+          { icon: '⚡', en: 'About two seconds', es: 'Unos dos segundos' },
+          { icon: '🕐', en: 'About two hours', es: 'Unas dos horas' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The shaking stopped after about two minutes.', es: '¡Sí! El temblor se detuvo después de casi dos minutos.' } },
       { kind: 'predict', after: 3, reveal: 4,
         q: { en: 'The shaking has stopped, but Morgan is not fully awake. Stay and Safe are done. What do you predict comes next?', es: 'El temblor se detuvo, pero Morgan todavía no está completamente despierto. Ya hicieron Quédate y Seguro. ¿Qué predices que sigue?' },
         choices: [
@@ -163,6 +232,15 @@ BOOK_QUESTIONS['seizure-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the “Side” step helps Morgan do.', es: '¡Buen intento! Mira lo que el paso “de Lado” ayuda a hacer a Morgan.' },
         why: { en: 'Yes! A clear airway helps Morgan breathe safely while waking up.', es: '¡Sí! Una vía respiratoria despejada ayuda a Morgan a respirar de forma segura mientras despierta.' } },
+      { kind: 'sequence', after: 4, look: 4,
+        q: { en: 'What is the order of the three steps?', es: '¿En qué orden van los tres pasos?' },
+        choices: [
+          { ok: true, icon: '1️⃣', en: 'Stay, Safe, Side', es: 'Quédate, Seguro, de Lado' },
+          { icon: '🔀', en: 'Side, Stay, Safe', es: 'De Lado, Quédate, Seguro' },
+          { icon: '↩️', en: 'Safe, Side, Stay', es: 'Seguro, de Lado, Quédate' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1} and page {page:4}.', es: '¡Buen intento! Mira la página {page:1} y la página {page:4}.' },
+        why: { en: 'Yes! First stay with the person, then make the area safe, then turn them on their side when the shaking stops.', es: '¡Sí! Primero quédate con la persona, luego haz que el área sea segura y después gírala de lado cuando el temblor se detenga.' } },
     ],
     recap: [
       { kind: 'infer', look: 5,

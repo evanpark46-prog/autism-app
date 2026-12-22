@@ -145,6 +145,29 @@
               "replySpeaker": "Crossing Guard"
             },
             {
+              "type": "decision",
+              "illustration": "street-corner",
+              "kicker": "One more check",
+              "text": "On the way home, Alex’s ball bounces out of Alex’s hands and rolls into the street. What should Alex do?",
+              "choices": [
+                {
+                  "text": "Let go of the grown-up’s hand and run to get the ball.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex lets go and runs toward the street.",
+                    "The grown-up calls, “Stop!”",
+                    "Alex stops at the curb, and the grown-up explains that drivers would not see Alex coming."
+                  ],
+                  "feedback": "Never run into the street, even for a ball. Stay on the sidewalk and ask your grown-up to get it."
+                },
+                {
+                  "text": "Stay on the sidewalk and ask the grown-up to get the ball.",
+                  "correct": true,
+                  "feedback": "Yes — a ball can be replaced. Stay on the sidewalk and let your grown-up help."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "street-crossing",
               "kicker": "Match them up!",
@@ -449,6 +472,39 @@
                 }
               ],
               "replySpeaker": "Grown-up"
+            },
+            {
+              "type": "decision",
+              "illustration": "street-corner",
+              "kicker": "One more check",
+              "text": "On the walk home, a friend across the street waves and calls Alex’s name. A parked van is blocking Alex’s view of the road. What is the safest choice?",
+              "choices": [
+                {
+                  "text": "Step out from behind the van to wave and say hi.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex steps out from behind the van.",
+                    "A driver coming down the street cannot see Alex until the last second.",
+                    "The driver has to stop fast, and the grown-up brings Alex back to the sidewalk."
+                  ],
+                  "feedback": "Never step out from behind a parked van or truck. Drivers cannot see you there. Stay with your grown-up and cross where you can see and be seen."
+                },
+                {
+                  "text": "Start crossing as soon as the friend yells, “It’s clear!”",
+                  "correct": false,
+                  "outcome": [
+                    "Alex listens to the friend and starts to cross.",
+                    "The friend cannot see the cars coming on Alex’s side of the van.",
+                    "The grown-up calls Alex back so they can check together."
+                  ],
+                  "feedback": "Check for yourself with your grown-up. A friend across the street cannot see what you can see."
+                },
+                {
+                  "text": "Wave from the sidewalk, stay with the grown-up, and cross together at a spot with a clear view.",
+                  "correct": true,
+                  "feedback": "Yes — you can wave from the sidewalk. Then cross with your grown-up where you can see the cars and drivers can see you."
+                }
+              ]
             },
             {
               "type": "matching",
@@ -1118,6 +1174,29 @@
               "replySpeaker": "Guardia de cruce"
             },
             {
+              "type": "decision",
+              "illustration": "street-corner",
+              "kicker": "Una pregunta más",
+              "text": "De regreso a casa, la pelota de Alex se le escapa de las manos y rueda hacia la calle. ¿Qué debería hacer Alex?",
+              "choices": [
+                {
+                  "text": "Soltar la mano del adulto y correr por la pelota.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex se suelta y corre hacia la calle.",
+                    "El adulto dice: “¡Alto!”",
+                    "Alex se detiene en la acera, y el adulto le explica que los conductores no verían venir a Alex."
+                  ],
+                  "feedback": "Nunca corras hacia la calle, ni siquiera por una pelota. Quédate en la acera y pídele a tu adulto que la traiga."
+                },
+                {
+                  "text": "Quedarse en la acera y pedirle al adulto que traiga la pelota.",
+                  "correct": true,
+                  "feedback": "Sí — una pelota se puede reemplazar. Quédate en la acera y deja que tu adulto te ayude."
+                }
+              ]
+            },
+            {
               "type": "matching",
               "illustration": "street-crossing",
               "kicker": "¡Empareja!",
@@ -1422,6 +1501,39 @@
                 }
               ],
               "replySpeaker": "Adulto"
+            },
+            {
+              "type": "decision",
+              "illustration": "street-corner",
+              "kicker": "Una pregunta más",
+              "text": "De regreso a casa, un amigo al otro lado de la calle saluda y llama a Alex por su nombre. Una camioneta estacionada no deja que Alex vea la calle. ¿Cuál es la opción más segura?",
+              "choices": [
+                {
+                  "text": "Salir de detrás de la camioneta para saludar.",
+                  "correct": false,
+                  "outcome": [
+                    "Alex sale de detrás de la camioneta.",
+                    "Un conductor que viene por la calle no puede ver a Alex hasta el último segundo.",
+                    "El conductor tiene que frenar rápido, y el adulto lleva a Alex de vuelta a la acera."
+                  ],
+                  "feedback": "Nunca salgas de detrás de una camioneta o un camión estacionado. Los conductores no te pueden ver ahí. Quédate con tu adulto y cruza donde puedas ver y ser visto."
+                },
+                {
+                  "text": "Empezar a cruzar en cuanto el amigo grite: “¡No viene nadie!”",
+                  "correct": false,
+                  "outcome": [
+                    "Alex le hace caso al amigo y empieza a cruzar.",
+                    "El amigo no puede ver los carros que vienen del lado de Alex, detrás de la camioneta.",
+                    "El adulto llama a Alex para que revisen juntos."
+                  ],
+                  "feedback": "Revisa tú con tu adulto. Un amigo al otro lado de la calle no puede ver lo que tú ves."
+                },
+                {
+                  "text": "Saludar desde la acera, quedarse con el adulto y cruzar juntos en un lugar con buena vista.",
+                  "correct": true,
+                  "feedback": "Sí — puedes saludar desde la acera. Después cruza con tu adulto donde puedas ver los carros y los conductores te puedan ver."
+                }
+              ]
             },
             {
               "type": "matching",
