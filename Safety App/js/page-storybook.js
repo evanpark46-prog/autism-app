@@ -128,6 +128,11 @@ const BOOK_EXTRA = {
     { id: 'the-rainy-walk', band: 1, title: { en: 'The Rainy Walk', es: 'Una caminata bajo la lluvia' } },
     { id: 'flood-warning', band: 2, title: { en: 'Flood Warning', es: 'Aviso de inundación' } },
   ],
+  'medical-safety': [
+    { id: 'my-checkup', band: 0, title: { en: 'My Checkup', es: 'Mi chequeo' } },
+    { id: 'the-dentist-plan', band: 1, title: { en: 'The Dentist Plan', es: 'El plan para el dentista' } },
+    { id: 'my-questions-list', band: 2, title: { en: 'My Questions List', es: 'Mi lista de preguntas' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
