@@ -33,6 +33,7 @@ server.listen(0, async () => {
       'safehelper-safety': [['helper-in-the-vest', 0, /(Helper in the Vest|ayudante del chaleco)/], ['help-for-grandma', 1, /(Help for Grandma|Ayuda para la abuela)/], ['you-choose-the-helper', 2, /(You Choose the Helper|escoges al ayudante)/]],
       'body-boundaries-safety': [['hug-high-five-or-wave', 0, /(Hug, High-Five, or Wave|Abrazo, chócala o saludo)/], ['stop-means-stop', 1, /(Stop Means Stop|Alto quiere decir alto)/], ['my-safety-hand', 2, /(My Safety Hand|Mi mano de seguridad)/]],
       'home-safety': [['whos-at-the-door', 0, /(Who’s at the Door|Quién está en la puerta)/], ['safety-detectives', 1, /(Safety Detectives|Detectives de seguridad)/], ['the-one-hour-plan', 2, /(The One-Hour Plan|El plan de una hora)/]],
+      'bike-safety': [['eyes-ears-mouth', 0, /(Eyes, Ears, Mouth|Ojos, orejas, boca)/], ['abc-quick-check', 1, /(The ABC Quick Check|La revisión rápida de la bici)/], ['ride-right', 2, /(Ride Right|Anda por la derecha)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
