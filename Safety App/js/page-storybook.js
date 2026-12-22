@@ -113,6 +113,11 @@ const BOOK_EXTRA = {
     { id: 'abc-quick-check', band: 1, title: { en: 'The ABC Quick Check', es: 'La revisión rápida de la bici' } },
     { id: 'ride-right', band: 2, title: { en: 'Ride Right', es: 'Anda por la derecha' } },
   ],
+  'firstaid-safety': [
+    { id: 'the-first-aid-kit', band: 0, title: { en: 'Where’s the First Aid Kit?', es: '¿Dónde está el botiquín?' } },
+    { id: 'lean-forward-pinch', band: 1, title: { en: 'Lean Forward, Pinch', es: 'Inclínate y aprieta' } },
+    { id: 'the-allergy-plan', band: 2, title: { en: 'The Allergy Plan', es: 'El plan de alergia' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));

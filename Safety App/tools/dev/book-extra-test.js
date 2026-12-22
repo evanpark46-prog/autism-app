@@ -34,6 +34,7 @@ server.listen(0, async () => {
       'body-boundaries-safety': [['hug-high-five-or-wave', 0, /(Hug, High-Five, or Wave|Abrazo, chócala o saludo)/], ['stop-means-stop', 1, /(Stop Means Stop|Alto quiere decir alto)/], ['my-safety-hand', 2, /(My Safety Hand|Mi mano de seguridad)/]],
       'home-safety': [['whos-at-the-door', 0, /(Who’s at the Door|Quién está en la puerta)/], ['safety-detectives', 1, /(Safety Detectives|Detectives de seguridad)/], ['the-one-hour-plan', 2, /(The One-Hour Plan|El plan de una hora)/]],
       'bike-safety': [['eyes-ears-mouth', 0, /(Eyes, Ears, Mouth|Ojos, orejas, boca)/], ['abc-quick-check', 1, /(The ABC Quick Check|La revisión rápida de la bici)/], ['ride-right', 2, /(Ride Right|Anda por la derecha)/]],
+      'firstaid-safety': [['the-first-aid-kit', 0, /(Where’s the First Aid Kit|Dónde está el botiquín)/], ['lean-forward-pinch', 1, /(Lean Forward, Pinch|Inclínate y aprieta)/], ['the-allergy-plan', 2, /(The Allergy Plan|El plan de alergia)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
@@ -43,7 +44,10 @@ server.listen(0, async () => {
       const want = STORIES.map(([s, b]) => `storybook.html?id=${lesson}&story=${s}&level=${b}`);
       if (row.join('|') !== want.join('|')) problems.push(`${tag} ${lesson}: shelf row is ${row.join(', ')}`);
       const grades = await p.$$eval('a.sb-shelf-book--story', (as, l) => as.filter(a => a.href.includes('id=' + l + '&')).map(a => a.textContent.replace(/\s+/g, ' ').trim()), lesson);
-      if (!/(Pre-K|Preescolar)/.test(grades[0] || '') || !/1/.test(grades[1] || '') || !/4/.test(grades[2] || '')) problems.push(`${tag} ${lesson}: grade labels ${JSON.stringify(grades)}`);
+      // Labels follow the lesson's ageBands: toddler lessons show Pre-K / 1st / 4th, youth–teen lessons show 1st / 4th / Teens.
+      const young = /(Pre-K|Preescolar)/.test(grades[0] || '') && /1/.test(grades[1] || '') && /4/.test(grades[2] || '');
+      const older = /1/.test(grades[0] || '') && /4/.test(grades[1] || '') && /(Teens|Adolescentes)/.test(grades[2] || '');
+      if (!young && !older) problems.push(`${tag} ${lesson}: grade labels ${JSON.stringify(grades)}`);
       const spine = await p.$(`a[href*="id=${lesson}&story=${STORIES[1][0]}"]`);
       if (spine) { await spine.scrollIntoViewIfNeeded(); await wait(200); await p.screenshot({ path: path.join(OUT, `${lang}-${tag}-${lesson}-shelf.png`) }); }
       for (const [story, lv, re] of STORIES) {
