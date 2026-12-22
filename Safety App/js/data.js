@@ -1506,6 +1506,14 @@ const CONTENT = {
                     feedback: 'Yes — the meeting spot is exactly where to go so you can be found and counted.' },
                 ],
                 replySpeaker: 'Teacher' },
+              { type: 'decision', illustration: 'fire-safe', kicker: 'One more check',
+                text: 'Outside at the meeting spot, Alex remembers that the backpack is still inside. What should Alex do?',
+                choices: [
+                  { text: 'Stay outside with the class. Never go back inside.', correct: true,
+                    feedback: 'Yes — once you are out, stay out. Things can be replaced; you can’t.' },
+                  { text: 'Run back inside quickly to get it.', correct: false, outcome: ['Alex runs back toward the school door.', 'The teacher counts the class. Alex is missing.', 'Now a firefighter has to go inside to look for Alex.'],
+                    feedback: 'Never go back inside during a fire alarm. Stay out and tell your teacher what you left.' },
+                ] },
               { type: 'matching', illustration: 'fire-safe', kicker: 'Match them up!',
                 text: 'Tap an idea on the left, then tap what it means on the right.',
                 pairs: [
@@ -1593,6 +1601,16 @@ const CONTENT = {
                     feedback: 'Exactly right — a hot door means keep it closed. Use another way out if there is one; if not, stay put, seal the gaps, and call for help.' },
                 ],
                 replySpeaker: 'Mom' },
+              { type: 'decision', illustration: 'fire-safe', kicker: 'One more check',
+                text: 'Later, Mom points to the smoke alarm on the ceiling. What should Alex do if it ever beeps loudly at home?',
+                choices: [
+                  { text: 'Hide in the bedroom until the beeping stops.', correct: false, outcome: ['Alex hides under the bed.', 'Mom and Dad call Alex’s name, but Alex doesn’t answer.', 'They can’t find Alex, and the smoke is getting closer.'],
+                    feedback: 'Hiding makes it hard for your family and firefighters to find you. Get out instead.' },
+                  { text: 'Get out of the house fast, go to the family meeting spot outside, and stay out.', correct: true,
+                    feedback: 'Yes — get out, go to your meeting spot, and stay out. That way your family knows you are safe.' },
+                  { text: 'Go find a favorite toy first.', correct: false, outcome: ['Alex looks for the toy all over the room.', 'The beeping keeps going, and smoke comes in.', 'Getting out takes much longer than it should.'],
+                    feedback: 'Toys can be replaced. When the alarm beeps, get out right away.' },
+                ] },
               { type: 'matching', illustration: 'fire-safe', kicker: 'Match them up!',
                 text: 'Tap an idea on the left, then tap what it means on the right.',
                 pairs: [
@@ -10865,6 +10883,14 @@ const CONTENT = {
                     feedback: 'Sí — el punto de encuentro es justo donde debes ir para que te encuentren y sepan que estás ahí.' },
                 ],
                 replySpeaker: 'Maestro' },
+              { type: 'decision', illustration: 'fire-safe', kicker: 'Una pregunta más',
+                text: 'Afuera, en el punto de encuentro, Alex se acuerda de que la mochila se quedó adentro. ¿Qué debería hacer Alex?',
+                choices: [
+                  { text: 'Quedarse afuera con la clase. Nunca volver a entrar.', correct: true,
+                    feedback: 'Sí — cuando ya saliste, quédate afuera. Las cosas se pueden reemplazar; tú no.' },
+                  { text: 'Entrar corriendo rápido para buscarla.', correct: false, outcome: ['Alex corre de vuelta a la puerta de la escuela.', 'El maestro cuenta a la clase. Falta Alex.', 'Ahora un bombero tiene que entrar a buscar a Alex.'],
+                    feedback: 'Nunca vuelvas a entrar durante una alarma de incendios. Quédate afuera y dile a tu maestro lo que dejaste.' },
+                ] },
               { type: 'matching', illustration: 'fire-safe', kicker: '¡Empareja!',
                 text: 'Toca una idea a la izquierda, luego toca lo que significa a la derecha.',
                 pairs: [
@@ -10952,6 +10978,16 @@ const CONTENT = {
                     feedback: '¡Así es! Una puerta caliente significa mantenerla cerrada. Usa otra salida si la hay; si no, quédate en el cuarto, sella las rendijas y pide ayuda.' },
                 ],
                 replySpeaker: 'Mamá' },
+              { type: 'decision', illustration: 'fire-safe', kicker: 'Una pregunta más',
+                text: 'Más tarde, mamá señala la alarma de humo en el techo. ¿Qué debería hacer Alex si alguna vez suena fuerte en casa?',
+                choices: [
+                  { text: 'Esconderse en el cuarto hasta que deje de sonar.', correct: false, outcome: ['Alex se esconde debajo de la cama.', 'Mamá y papá llaman a Alex, pero Alex no contesta.', 'No encuentran a Alex, y el humo se acerca.'],
+                    feedback: 'Si te escondes, a tu familia y a los bomberos les cuesta encontrarte. Mejor sal.' },
+                  { text: 'Salir rápido de la casa, ir al punto de encuentro de la familia afuera y quedarse afuera.', correct: true,
+                    feedback: 'Sí — sal, ve a tu punto de encuentro y quédate afuera. Así tu familia sabe que estás a salvo.' },
+                  { text: 'Ir a buscar primero un juguete favorito.', correct: false, outcome: ['Alex busca el juguete por todo el cuarto.', 'La alarma sigue sonando, y entra humo.', 'Salir tarda mucho más de lo que debería.'],
+                    feedback: 'Los juguetes se pueden reemplazar. Cuando suene la alarma, sal de inmediato.' },
+                ] },
               { type: 'matching', illustration: 'fire-safe', kicker: '¡Empareja!',
                 text: 'Toca una idea a la izquierda, luego toca lo que significa a la derecha.',
                 pairs: [

@@ -23,13 +23,16 @@ from multiprocessing import Pool
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
-OUT = os.path.join(ROOT, 'audio', 'voice')
 MODEL_DIR = os.path.join(HERE, 'model')
 MODEL_URL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
 FILES = ['kokoro-v1.0.onnx', 'voices-v1.0.bin']
 
-VOICES = {'en': ('af_heart', 'en-us', 0.92), 'es': ('ef_dora', 'es', 0.95)}
-BITRATE = 32
+# Narrators picked by the owner (2026-12-15) from tools/voice/sample_voices.py:
+# English = Bella (warm American), Spanish = Dora + Heart blended (warmer).
+# A tuple of voices = an even blend of their styles.
+VOICES = {'en': ('af_bella', 'en-us', 0.88), 'es': (('ef_dora', 'af_heart'), 'es', 0.88)}
+BITRATE = 40
+OUT = os.path.join(ROOT, 'audio', 'narrator')
 
 def say_fix(lang, text):
     """Small pronunciation helps (the on-screen text is unchanged)."""
@@ -51,6 +54,7 @@ def ensure_model(model_dir):
             os.replace(p + '.part', p)
 
 _k = None
+_styles = {}
 def init_worker(model_dir, threads):
     global _k
     import onnxruntime as ort
@@ -59,6 +63,9 @@ def init_worker(model_dir, threads):
     opts.intra_op_num_threads = threads
     sess = ort.InferenceSession(os.path.join(model_dir, FILES[0]), opts, providers=['CPUExecutionProvider'])
     _k = Kokoro.from_session(sess, os.path.join(model_dir, FILES[1]))
+    import numpy as np
+    for lang, (voice, _, _) in VOICES.items():
+        _styles[lang] = np.mean([_k.get_voice_style(v) for v in voice], axis=0) if isinstance(voice, tuple) else voice
 
 def record(row):
     import numpy as np, lameenc
@@ -66,9 +73,9 @@ def record(row):
     path = os.path.join(OUT, lang, key + '.mp3')
     if os.path.exists(path):
         return 0.0
-    voice, code, speed = VOICES[lang]
+    _, code, speed = VOICES[lang]
     try:
-        samples, sr = _k.create(say_fix(lang, text), voice=voice, speed=speed, lang=code)
+        samples, sr = _k.create(say_fix(lang, text), voice=_styles[lang], speed=speed, lang=code)
     except Exception as e:  # odd input: skip, the app falls back to the device voice
         print('  skip', repr(text), e, flush=True)
         return 0.0

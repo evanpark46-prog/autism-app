@@ -12,6 +12,14 @@ BOOK_QUESTIONS['fire-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! An alarm means it is time to go outside.', es: '¡Bien pensado! Una alarma quiere decir que hay que salir.' },
         guessWhy: { en: 'Hmm, let’s turn the page and see!', es: 'Mmm, ¡pasemos la página y veamos!' } },
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'How did Alex’s class go outside?', es: '¿Cómo salió la clase de Alex?' },
+        choices: [
+          { ok: true, icon: '🚶', en: 'They walked calmly with the teacher', es: 'Caminaron con calma con el maestro' },
+          { icon: '🏃', en: 'They ran and pushed', es: 'Corrieron y se empujaron' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! Walking calmly keeps everyone safe.', es: '¡Sí! Caminar con calma mantiene a todos a salvo.' } },
       { kind: 'recall', after: 2, look: 2,
         q: { en: 'What did Alex want to grab?', es: '¿Qué quería agarrar Alex?' },
         choices: [
@@ -28,6 +36,14 @@ BOOK_QUESTIONS['fire-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what the teacher did there.', es: '¡Buen intento! Mira lo que hizo el maestro allí.' },
         why: { en: 'Yes! At the meeting spot, the teacher checks that everyone is there.', es: '¡Sí! En el punto de encuentro, el maestro revisa que estén todos.' } },
+      { kind: 'recall', after: 3, look: 3,
+        q: { en: 'Who checked that everyone was there?', es: '¿Quién revisó que estuvieran todos?' },
+        choices: [
+          { ok: true, icon: '🧑‍🏫', en: 'The teacher', es: 'El maestro' },
+          { icon: '🐶', en: 'A dog', es: 'Un perro' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! The teacher counts everyone at the meeting spot.', es: '¡Sí! El maestro cuenta a todos en el punto de encuentro.' } },
       { kind: 'cause', after: 4, look: 4,
         q: { en: 'Why do we get down low when there is smoke?', es: '¿Por qué nos agachamos cuando hay humo?' },
         choices: [
@@ -36,6 +52,14 @@ BOOK_QUESTIONS['fire-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about where smoke goes.', es: '¡Buen intento! Piensa en adónde va el humo.' },
         why: { en: 'Yes! Smoke rises, so the air down low is easier to breathe.', es: '¡Sí! El humo sube, así que el aire de abajo es más fácil de respirar.' } },
+      { kind: 'infer', after: 5, look: 5,
+        q: { en: 'What if Alex gets separated from the class? Where should Alex go?', es: '¿Y si Alex se separa de la clase? ¿Adónde debe ir?' },
+        choices: [
+          { ok: true, icon: '📍', en: 'To the meeting spot', es: 'Al punto de encuentro' },
+          { icon: '🌳', en: 'To hide behind a tree', es: 'A esconderse detrás de un árbol' },
+        ],
+        hint: { en: 'Good try! Look at page {page:5}.', es: '¡Buen intento! Mira la página {page:5}.' },
+        why: { en: 'Yes! The meeting spot is where the teacher will look for Alex.', es: '¡Sí! En el punto de encuentro el maestro buscará a Alex.' } },
     ],
     recap: [
       { kind: 'sequence', look: 3,
@@ -58,6 +82,15 @@ BOOK_QUESTIONS['fire-safety'] = { levels: [
 
   // ---------- Level 1 (grades 1–3): smoke in the kitchen ----------
   { questions: [
+      { kind: 'predict', after: 0, reveal: 1,
+        q: { en: 'Alex smells burning, but there is no alarm. What do you think Alex will do?', es: 'Alex huele a quemado, pero no suena ninguna alarma. ¿Qué crees que hará Alex?' },
+        choices: [
+          { clue: true, icon: '🗣️', en: 'Tell a grown-up right away', es: 'Avisarle a un adulto enseguida' },
+          { icon: '⏳', en: 'Wait for the alarm', es: 'Esperar a que suene la alarma' },
+          { icon: '🍳', en: 'Open the oven to look', es: 'Abrir el horno para mirar' },
+        ],
+        clueWhy: { en: 'Good thinking! You don’t need an alarm to tell a grown-up.', es: '¡Bien pensado! No necesitas una alarma para avisarle a un adulto.' },
+        guessWhy: { en: 'That could happen! Let’s see.', es: '¡Eso podría pasar! Vamos a ver.' } },
       { kind: 'recall', after: 1, look: 0,
         q: { en: 'What clues told Alex something was wrong?', es: '¿Qué pistas le dijeron a Alex que algo andaba mal?' },
         choices: [
@@ -94,6 +127,24 @@ BOOK_QUESTIONS['fire-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Look at what Mom found.', es: '¡Buen intento! Mira lo que encontró mamá.' },
         why: { en: 'Yes! The pan overheated, so Mom turned off the stove and opened a window.', es: '¡Sí! La sartén se sobrecalentó, así que mamá apagó la estufa y abrió una ventana.' } },
+      { kind: 'vocab', after: 3, look: 3,
+        q: { en: 'The pan “overheated.” What does overheated mean?', es: 'La sartén se “sobrecalentó”. ¿Qué quiere decir sobrecalentarse?' },
+        choices: [
+          { ok: true, icon: '🌡️', en: 'It got too hot', es: 'Se calentó demasiado' },
+          { icon: '🧊', en: 'It got too cold', es: 'Se enfrió demasiado' },
+          { icon: '💔', en: 'It broke in half', es: 'Se partió en dos' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}. “Over” means too much.', es: '¡Buen intento! Mira la página {page:3}. “Sobre” quiere decir demasiado.' },
+        why: { en: 'Yes! The pan got too hot, and that made the smoke.', es: '¡Sí! La sartén se calentó demasiado, y eso hizo el humo.' } },
+      { kind: 'recall', after: 4, look: 4,
+        q: { en: 'In a fire, what should you check before you open a closed door?', es: 'En un incendio, ¿qué debes revisar antes de abrir una puerta cerrada?' },
+        choices: [
+          { ok: true, icon: '✋', en: 'If the door is hot, or smoke comes through the gaps', es: 'Si la puerta está caliente o si entra humo por las rendijas' },
+          { icon: '🔒', en: 'If the door is locked', es: 'Si la puerta tiene llave' },
+          { icon: '🎨', en: 'What color the door is', es: 'De qué color es la puerta' },
+        ],
+        hint: { en: 'Good try! Look at page {page:4}.', es: '¡Buen intento! Mira la página {page:4}.' },
+        why: { en: 'Yes! Feel the door with the back of your hand and look for smoke first.', es: '¡Sí! Primero toca la puerta con el dorso de la mano y busca humo.' } },
       { kind: 'infer', after: 5, look: 5,
         q: { en: 'A hot door during a fire means…', es: 'Una puerta caliente durante un incendio quiere decir…' },
         choices: [
@@ -136,6 +187,24 @@ BOOK_QUESTIONS['fire-safety'] = { levels: [
         ],
         clueWhy: { en: 'Good thinking! The warm door is a big clue.', es: '¡Bien pensado! La puerta caliente es una gran pista.' },
         guessWhy: { en: 'That’s a guess! Turn the page to check.', es: '¡Es una idea! Pasa la página para comprobarlo.' } },
+      { kind: 'recall', after: 1, look: 1,
+        q: { en: 'The door feels warm. What are Alex’s safe choices?', es: 'La puerta se siente caliente. ¿Qué opciones seguras tiene Alex?' },
+        choices: [
+          { ok: true, icon: '🪟', en: 'Use or signal from a safe window, or cover the gap under the door and call 911', es: 'Usar una ventana segura o hacer señas desde ella, o tapar la rendija de la puerta y llamar al 911' },
+          { icon: '🚪', en: 'Open the door a little to peek', es: 'Abrir un poquito la puerta para mirar' },
+          { icon: '🙈', en: 'Hide in the closet', es: 'Esconderse en el clóset' },
+        ],
+        hint: { en: 'Good try! Look at page {page:1}.', es: '¡Buen intento! Mira la página {page:1}.' },
+        why: { en: 'Yes! With a warm door, stay in the room and get help.', es: '¡Sí! Con la puerta caliente, quédate en el cuarto y pide ayuda.' } },
+      { kind: 'infer', after: 2, look: 2,
+        q: { en: 'Alex thought, “The door feels warm… I shouldn’t open it.” What does that show?', es: 'Alex pensó: “La puerta se siente caliente… No debo abrirla”. ¿Qué muestra eso?' },
+        choices: [
+          { ok: true, icon: '🧠', en: 'Alex stayed calm and used clues to decide', es: 'Alex mantuvo la calma y usó pistas para decidir' },
+          { icon: '😱', en: 'Alex panicked', es: 'Alex entró en pánico' },
+          { icon: '😴', en: 'Alex wasn’t paying attention', es: 'Alex no estaba poniendo atención' },
+        ],
+        hint: { en: 'Good try! Look at page {page:2}.', es: '¡Buen intento! Mira la página {page:2}.' },
+        why: { en: 'Yes! Noticing the warm door and stopping to think kept Alex safe.', es: '¡Sí! Notar la puerta caliente y pensar antes de actuar mantuvo a salvo a Alex.' } },
       { kind: 'vocab', after: 2, look: 1,
         q: { en: 'Alex covered the “gap” under the door. What is a gap?', es: 'Alex tapó la “rendija” debajo de la puerta. ¿Qué es una rendija?' },
         choices: [
@@ -154,6 +223,15 @@ BOOK_QUESTIONS['fire-safety'] = { levels: [
         ],
         hint: { en: 'Good try! Think about what firefighters need to know.', es: '¡Buen intento! Piensa en lo que necesitan saber los bomberos.' },
         why: { en: 'Yes! The room and address told firefighters exactly where to go.', es: '¡Sí! El cuarto y la dirección les dijeron a los bomberos adónde ir.' } },
+      { kind: 'sequence', after: 3, look: 3,
+        q: { en: 'How did Alex get out of the room?', es: '¿Cómo salió Alex del cuarto?' },
+        choices: [
+          { ok: true, icon: '🚒', en: 'Firefighters helped Alex out through the window', es: 'Los bomberos ayudaron a Alex a salir por la ventana' },
+          { icon: '🏃', en: 'Alex ran down the smoky hall', es: 'Alex corrió por el pasillo con humo' },
+          { icon: '🪜', en: 'Alex climbed down alone', es: 'Alex bajó sin ayuda' },
+        ],
+        hint: { en: 'Good try! Look at page {page:3}.', es: '¡Buen intento! Mira la página {page:3}.' },
+        why: { en: 'Yes! Alex called 911, and the firefighters came to the window.', es: '¡Sí! Alex llamó al 911, y los bomberos llegaron a la ventana.' } },
       { kind: 'infer', after: 5, look: 5,
         q: { en: 'The firefighter said Alex did everything right. What does that tell you?', es: 'El bombero dijo que Alex hizo todo bien. ¿Qué te dice eso?' },
         choices: [
