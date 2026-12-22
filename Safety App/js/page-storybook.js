@@ -118,6 +118,11 @@ const BOOK_EXTRA = {
     { id: 'lean-forward-pinch', band: 1, title: { en: 'Lean Forward, Pinch', es: 'Inclínate y aprieta' } },
     { id: 'the-allergy-plan', band: 2, title: { en: 'The Allergy Plan', es: 'El plan de alergia' } },
   ],
+  'earthquake-safety': [
+    { id: 'be-a-turtle', band: 0, title: { en: 'Be a Turtle!', es: '¡Sé una tortuga!' } },
+    { id: 'the-shake-drill', band: 1, title: { en: 'The Shake Drill', es: 'El simulacro de terremoto' } },
+    { id: 'ready-before-the-shake', band: 2, title: { en: 'Ready Before the Shake', es: 'Un plan antes del terremoto' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
