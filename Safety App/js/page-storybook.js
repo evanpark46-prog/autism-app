@@ -103,6 +103,11 @@ const BOOK_EXTRA = {
     { id: 'stop-means-stop', band: 1, title: { en: 'Stop Means Stop', es: 'Alto quiere decir alto' } },
     { id: 'my-safety-hand', band: 2, title: { en: 'My Safety Hand', es: 'Mi mano de seguridad' } },
   ],
+  'home-safety': [
+    { id: 'whos-at-the-door', band: 0, title: { en: 'Who’s at the Door?', es: '¿Quién está en la puerta?' } },
+    { id: 'safety-detectives', band: 1, title: { en: 'Safety Detectives', es: 'Detectives de seguridad' } },
+    { id: 'the-one-hour-plan', band: 2, title: { en: 'The One-Hour Plan', es: 'El plan de una hora' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
