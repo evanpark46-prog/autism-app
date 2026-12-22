@@ -7,3 +7,7 @@ tools/voice/model/
 node_modules/
 tools/dev/out/
 __pycache__/
+
+# Hero Movie film clips: exported here, but published from the separate
+# safety-films repository (GitHub Pages, 1 GB limit). Copy new clips there.
+video/

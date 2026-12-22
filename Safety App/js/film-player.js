@@ -14,7 +14,14 @@
    Two stacked <video>s crossfade so a clip change never flashes black, and
    the clips that can come next are fetched ahead of time.
    Captions are WebVTT tracks; Slow mode plays at 0.85x. Data: js/film-data.js.
+   Film files live on their own GitHub Pages site (repo safety-films) so the
+   main site stays under the 1 GB Pages limit. FILM_HOST is put in front of
+   each episode's base path; set window.FILM_HOST = '' to use local files.
+   The videos are cross-origin, so they need crossorigin="anonymous" or the
+   browser will not load their caption tracks.
    ========================================================================== */
+
+const FILM_HOST = (typeof window !== 'undefined' && typeof window.FILM_HOST === 'string') ? window.FILM_HOST : 'https://evanpark46-prog.github.io/safety-films/';
 
 class FilmPlayer {
   constructor(root, id){
@@ -31,8 +38,8 @@ class FilmPlayer {
     const U = this.U, title = this.ep.title[this.lang] || this.ep.title.en;
     this.root.innerHTML = `<section class="film${this.reduced ? ' is-calm' : ''}" aria-label="${mvEsc(title)}">
       <div class="film__stage">
-        <video class="film__v is-on" playsinline preload="auto"></video>
-        <video class="film__v" playsinline preload="auto"></video>
+        <video class="film__v is-on" playsinline preload="auto" crossorigin="anonymous"></video>
+        <video class="film__v" playsinline preload="auto" crossorigin="anonymous"></video>
         <div class="film__banner" data-banner hidden></div>
         <div class="film__overlay" data-overlay hidden></div>
         <div class="film__ask" data-ask hidden></div>
@@ -95,7 +102,7 @@ class FilmPlayer {
       const url = this.src(c, 'mp4');
       if (this.fetched.has(url)) return;
       this.fetched.add(url);
-      const l = document.createElement('link'); l.rel = 'prefetch'; l.as = 'video'; l.href = url;
+      const l = document.createElement('link'); l.rel = 'prefetch'; l.as = 'video'; l.crossOrigin = 'anonymous'; l.href = url;   // same CORS mode as the <video>, so the prefetched copy is reused
       document.head.appendChild(l);
     });
   }
@@ -108,7 +115,7 @@ class FilmPlayer {
   }
   saveOpts(){ if (typeof saveMovieOpts === 'function') saveMovieOpts(Object.assign(movieOpts(), { slow: this.slow, cc: this.cc })); }
   cur(){ return this.v[this.front]; }
-  src(clip, ext){ return `${this.ep.base}${clip}.${this.lang}.${ext}`; }
+  src(clip, ext){ return `${FILM_HOST}${this.ep.base}${clip}.${this.lang}.${ext}`; }
   applyCC(v){ for (const tr of v.textTracks) tr.mode = this.cc ? 'showing' : 'hidden'; }
   // load a clip into the hidden video, crossfade to it, play; resolves when it ends
   playClip(clip){
