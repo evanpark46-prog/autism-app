@@ -183,6 +183,11 @@ const BOOK_EXTRA = {
     { id: 'one-step-at-a-time', band: 1, title: { en: 'One Step at a Time', es: 'Paso a paso' } },
     { id: 'extra-time', band: 2, title: { en: 'Extra Time', es: 'Tiempo extra' } },
   ],
+  'peer-pressure-safety': [
+    { id: 'not-on-the-wall', band: 0, title: { en: 'Not on the Wall!', es: '¡En la pared no!' } },
+    { id: 'the-cookie-jar', band: 1, title: { en: 'The Cookie Jar', es: 'El frasco de galletas' } },
+    { id: 'the-x-plan', band: 2, title: { en: 'The X Plan', es: 'El plan X' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
