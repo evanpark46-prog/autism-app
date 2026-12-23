@@ -52,6 +52,7 @@ server.listen(0, async () => {
       'citizenship-safety': [['the-lost-teddy', 0, /(The Lost Teddy|El osito perdido)/], ['papers-everywhere', 1, /(Papers Everywhere|Papeles por todas partes)/], ['i-can-be-the-somebody', 2, /(I Can Be the Somebody|Puedo ser ese alguien)/]],
       'rights-safety': [['i-like-what-i-like', 0, /(I Like What I Like|Me gusta lo que me gusta)/], ['i-can-tell-you', 1, /(I Can Tell You|Yo le puedo decir)/], ['i-get-to-go-too', 2, /(I Get to Go Too|Yo también voy)/]],
       'money-safety': [['double-your-money', 0, /(Double Your Money\?|¿Duplicar tu dinero\?)/], ['one-dollar-headphones', 1, /(One-Dollar Headphones|Audífonos de un dólar)/], ['the-easy-job', 2, /(The Easy Job|El trabajo fácil)/]],
+      'dating-safety': [['no-thanks', 0, /(No Thanks|No, gracias)/], ['too-fast', 1, /(Too Fast|Demasiado rápido)/], ['is-ruby-okay', 2, /(Is Ruby Okay\?|¿Ruby está bien\?)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
@@ -64,7 +65,9 @@ server.listen(0, async () => {
       // Labels follow the lesson's ageBands: toddler lessons show Pre-K / 1st / 4th, youth–teen lessons show 1st / 4th / Teens.
       const young = /(Pre-K|Preescolar)/.test(grades[0] || '') && /1/.test(grades[1] || '') && /4/.test(grades[2] || '');
       const older = /1/.test(grades[0] || '') && /4/.test(grades[1] || '') && /(Teens|Adolescentes)/.test(grades[2] || '');
-      if (!young && !older) problems.push(`${tag} ${lesson}: grade labels ${JSON.stringify(grades)}`);
+      // Teen-only lessons: all three say Teens, each with its own difficulty note.
+      const teenOnly = grades.length === 3 && grades.every(x => /(Teens|Adolescentes)/.test(x)) && new Set(grades).size === 3;
+      if (!young && !older && !teenOnly) problems.push(`${tag} ${lesson}: grade labels ${JSON.stringify(grades)}`);
       const spine = await p.$(`a[href*="id=${lesson}&story=${STORIES[1][0]}"]`);
       if (spine) { await spine.scrollIntoViewIfNeeded(); await wait(200); await p.screenshot({ path: path.join(OUT, `${lang}-${tag}-${lesson}-shelf.png`) }); }
       for (const [story, lv, re] of STORIES) {

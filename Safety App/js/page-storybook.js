@@ -203,6 +203,11 @@ const BOOK_EXTRA = {
     { id: 'one-dollar-headphones', band: 1, title: { en: 'One-Dollar Headphones', es: 'Audífonos de un dólar' } },
     { id: 'the-easy-job', band: 2, title: { en: 'The Easy Job', es: 'El trabajo fácil' } },
   ],
+  'dating-safety': [
+    { id: 'no-thanks', band: 0, title: { en: 'No Thanks', es: 'No, gracias' } },
+    { id: 'too-fast', band: 1, title: { en: 'Too Fast', es: 'Demasiado rápido' } },
+    { id: 'is-ruby-okay', band: 2, title: { en: 'Is Ruby Okay?', es: '¿Ruby está bien?' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
@@ -722,7 +727,12 @@ function sbPortrait(st, size){
   return typeof heroPortraitHtml === 'function' ? heroPortraitHtml(st.id, getLang(), st.theme, size) : '';
 }
 
-function bookGrades(i, id){ return t(levelDescKey(i, id)).split(' — ')[0]; }
+// Teen-only lessons have three "Teens (13+)" bands, so add the first words of the band note
+// ("easier reading", "trickier situations") to tell the three books apart.
+function bookGrades(i, id){
+  const key = levelDescKey(i, id), [grade, note] = t(key).split(' — ');
+  return (/_teen$/.test(key) && note) ? `${grade} · ${note.split(',')[0]}` : grade;
+}
 
 /* ---------- Pictures --------------------------------------------------------- */
 // A picture that isn't painted yet (or fails to load) never shows a broken
