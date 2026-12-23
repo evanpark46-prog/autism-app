@@ -178,6 +178,11 @@ const BOOK_EXTRA = {
     { id: 'my-headphones', band: 1, title: { en: 'My Headphones', es: 'Mis audífonos' } },
     { id: 'write-it-down', band: 2, title: { en: 'Write It Down', es: 'Escríbelo' } },
   ],
+  'selfadvocacy-safety': [
+    { id: 'can-you-help-me', band: 0, title: { en: 'Can You Help Me?', es: '¿Me ayudas?' } },
+    { id: 'one-step-at-a-time', band: 1, title: { en: 'One Step at a Time', es: 'Paso a paso' } },
+    { id: 'extra-time', band: 2, title: { en: 'Extra Time', es: 'Tiempo extra' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
