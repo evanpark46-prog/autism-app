@@ -49,6 +49,7 @@ server.listen(0, async () => {
       'bullying-safety': [['oops-or-on-purpose', 0, /(Oops or On Purpose\?|¿Sin querer o a propósito\?)/], ['my-headphones', 1, /(My Headphones|Mis audífonos)/], ['write-it-down', 2, /(Write It Down|Escríbelo)/]],
       'selfadvocacy-safety': [['can-you-help-me', 0, /(Can You Help Me\?|¿Me ayudas\?)/], ['one-step-at-a-time', 1, /(One Step at a Time|Paso a paso)/], ['extra-time', 2, /(Extra Time|Tiempo extra)/]],
       'peer-pressure-safety': [['not-on-the-wall', 0, /(Not on the Wall!|¡En la pared no!)/], ['the-cookie-jar', 1, /(The Cookie Jar|El frasco de galletas)/], ['the-x-plan', 2, /(The X Plan|El plan X)/]],
+      'citizenship-safety': [['the-lost-teddy', 0, /(The Lost Teddy|El osito perdido)/], ['papers-everywhere', 1, /(Papers Everywhere|Papeles por todas partes)/], ['i-can-be-the-somebody', 2, /(I Can Be the Somebody|Puedo ser ese alguien)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {

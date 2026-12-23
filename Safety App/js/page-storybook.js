@@ -188,6 +188,11 @@ const BOOK_EXTRA = {
     { id: 'the-cookie-jar', band: 1, title: { en: 'The Cookie Jar', es: 'El frasco de galletas' } },
     { id: 'the-x-plan', band: 2, title: { en: 'The X Plan', es: 'El plan X' } },
   ],
+  'citizenship-safety': [
+    { id: 'the-lost-teddy', band: 0, title: { en: 'The Lost Teddy', es: 'El osito perdido' } },
+    { id: 'papers-everywhere', band: 1, title: { en: 'Papers Everywhere', es: 'Papeles por todas partes' } },
+    { id: 'i-can-be-the-somebody', band: 2, title: { en: 'I Can Be the Somebody', es: 'Puedo ser ese alguien' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
