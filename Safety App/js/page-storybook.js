@@ -198,6 +198,11 @@ const BOOK_EXTRA = {
     { id: 'i-can-tell-you', band: 1, title: { en: 'I Can Tell You', es: 'Yo le puedo decir' } },
     { id: 'i-get-to-go-too', band: 2, title: { en: 'I Get to Go Too', es: 'Yo también voy' } },
   ],
+  'money-safety': [
+    { id: 'double-your-money', band: 0, title: { en: 'Double Your Money?', es: '¿Duplicar tu dinero?' } },
+    { id: 'one-dollar-headphones', band: 1, title: { en: 'One-Dollar Headphones', es: 'Audífonos de un dólar' } },
+    { id: 'the-easy-job', band: 2, title: { en: 'The Easy Job', es: 'El trabajo fácil' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
