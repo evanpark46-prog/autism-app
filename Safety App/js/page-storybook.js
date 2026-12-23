@@ -138,6 +138,11 @@ const BOOK_EXTRA = {
     { id: 'stay-safe-side', band: 1, title: { en: 'Stay, Safe, Side', es: 'Quédate, Seguro, de Lado' } },
     { id: 'help-dont-film', band: 2, title: { en: 'Help, Don’t Film', es: 'Ayuda, no grabes' } },
   ],
+  'secrets-safety': [
+    { id: 'surprise-or-secret', band: 0, title: { en: 'Surprise or Secret?', es: '¿Sorpresa o secreto?' } },
+    { id: 'telling-not-tattling', band: 1, title: { en: 'Telling, Not Tattling', es: 'Avisar no es acusar' } },
+    { id: 'just-between-us', band: 2, title: { en: 'Just Between Us', es: 'Solo entre nosotros' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));

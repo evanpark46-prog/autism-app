@@ -39,6 +39,7 @@ server.listen(0, async () => {
       'rainyweather-safety': [['when-thunder-roars', 0, /(When Thunder Roars|Cuando truena)/], ['the-rainy-walk', 1, /(The Rainy Walk|Una caminata bajo la lluvia)/], ['flood-warning', 2, /(Flood Warning|Aviso de inundación)/]],
       'medical-safety': [['my-checkup', 0, /(My Checkup|Mi chequeo)/], ['the-dentist-plan', 1, /(The Dentist Plan|El plan para el dentista)/], ['my-questions-list', 2, /(My Questions List|Mi lista de preguntas)/]],
       'seizure-safety': [['storytime', 0, /(Storytime|La hora del cuento)/], ['stay-safe-side', 1, /(Stay, Safe, Side|Quédate, Seguro, de Lado)/], ['help-dont-film', 2, /(Help, Don’t Film|Ayuda, no grabes)/]],
+      'secrets-safety': [['surprise-or-secret', 0, /(Surprise or Secret\?|¿Sorpresa o secreto\?)/], ['telling-not-tattling', 1, /(Telling, Not Tattling|Avisar no es acusar)/], ['just-between-us', 2, /(Just Between Us|Solo entre nosotros)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
