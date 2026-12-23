@@ -153,6 +153,11 @@ const BOOK_EXTRA = {
     { id: 'the-noticing-walk', band: 1, title: { en: 'The Noticing Walk', es: 'Paseo con ojos atentos' } },
     { id: 'look-around', band: 2, title: { en: 'Look Around', es: 'Mira a tu alrededor' } },
   ],
+  'plan-safety': [
+    { id: 'ask-first', band: 0, title: { en: 'Ask First!', es: '¡Primero pregunta!' } },
+    { id: 'the-plan-card', band: 1, title: { en: 'The Plan Card', es: 'La tarjeta del plan' } },
+    { id: 'change-of-plans', band: 2, title: { en: 'Change of Plans', es: 'Cambio de planes' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));

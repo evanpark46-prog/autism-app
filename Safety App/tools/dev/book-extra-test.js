@@ -42,6 +42,7 @@ server.listen(0, async () => {
       'secrets-safety': [['surprise-or-secret', 0, /(Surprise or Secret\?|¿Sorpresa o secreto\?)/], ['telling-not-tattling', 1, /(Telling, Not Tattling|Avisar no es acusar)/], ['just-between-us', 2, /(Just Between Us|Solo entre nosotros)/]],
       'reporting-safety': [['small-problem-big-problem', 0, /(Small Problem, Big Problem|Problema chico, problema grande)/], ['the-broken-swing', 1, /(The Broken Swing|El columpio roto)/], ['no-badge', 2, /(No Badge|Sin gafete)/]],
       'awareness-safety': [['i-spy-at-the-store', 0, /(I Spy at the Store|Veo, veo en la tienda)/], ['the-noticing-walk', 1, /(The Noticing Walk|Paseo con ojos atentos)/], ['look-around', 2, /(Look Around|Mira a tu alrededor)/]],
+      'plan-safety': [['ask-first', 0, /(Ask First!|¡Primero pregunta!)/], ['the-plan-card', 1, /(The Plan Card|La tarjeta del plan)/], ['change-of-plans', 2, /(Change of Plans|Cambio de planes)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
