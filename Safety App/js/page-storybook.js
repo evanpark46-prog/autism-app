@@ -168,6 +168,11 @@ const BOOK_EXTRA = {
     { id: 'free-coins', band: 1, title: { en: 'Free Coins?', es: '¿Monedas gratis?' } },
     { id: 'red-flags-in-the-chat', band: 2, title: { en: 'Red Flags in the Chat', es: 'Señales de alerta en el chat' } },
   ],
+  'cyberbullying-safety': [
+    { id: 'the-mean-message', band: 0, title: { en: 'The Mean Message', es: 'El mensaje feo' } },
+    { id: 'dont-pass-it-on', band: 1, title: { en: 'Don’t Pass It On', es: 'No lo compartas' } },
+    { id: 'the-poll', band: 2, title: { en: 'The Poll', es: 'La encuesta' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
