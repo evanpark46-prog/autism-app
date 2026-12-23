@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hero Stories: "Ask First!" — an ORIGINAL picture book for the Making a
+   Hero Stories: "Where, What, Who?" — an ORIGINAL picture book for the Making a
    Safety P.L.A.N. lesson (not the lesson story).
    The Pre-K–K story (band 0) of the lesson's three original stories.
 
@@ -152,7 +152,7 @@
 
   BOOK_STORIES['plan-safety--ask-first'] = {
     topic: 'plan-safety',
-    title: { en: 'Ask First!', es: '¡Primero pregunta!' },
+    title: { en: 'Where, What, Who?', es: '¿Dónde, qué y quién?' },
     blurb: { en: 'A new story: Leo invites Alex over, and Alex runs back to ask Mom first, with where, what and who.', es: 'Un cuento nuevo: Leo invita a Alex, y Alex regresa a preguntarle primero a mamá, diciendo dónde, qué y quién.' },
     scenes: S, cover: 'cover', band: 0, levels: [L1],
   };

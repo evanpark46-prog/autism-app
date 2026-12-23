@@ -154,9 +154,14 @@ const BOOK_EXTRA = {
     { id: 'look-around', band: 2, title: { en: 'Look Around', es: 'Mira a tu alrededor' } },
   ],
   'plan-safety': [
-    { id: 'ask-first', band: 0, title: { en: 'Ask First!', es: '¡Primero pregunta!' } },
+    { id: 'ask-first', band: 0, title: { en: 'Where, What, Who?', es: '¿Dónde, qué y quién?' } },
     { id: 'the-plan-card', band: 1, title: { en: 'The Plan Card', es: 'La tarjeta del plan' } },
-    { id: 'change-of-plans', band: 2, title: { en: 'Change of Plans', es: 'Cambio de planes' } },
+    { id: 'change-of-plans', band: 2, title: { en: 'New Plan? Check In!', es: '¿Plan nuevo? ¡Avisa!' } },
+  ],
+  'privacy-safety': [
+    { id: 'knock-knock', band: 0, title: { en: 'Knock, Knock!', es: '¡Toc, toc!' } },
+    { id: 'ask-before-you-share', band: 1, title: { en: 'Ask Before You Share', es: 'Pregunta antes de compartir' } },
+    { id: 'check-the-background', band: 2, title: { en: 'Check the Background', es: 'Revisa el fondo' } },
   ],
 };
 const BOOK_EXTRA_INFO = {};

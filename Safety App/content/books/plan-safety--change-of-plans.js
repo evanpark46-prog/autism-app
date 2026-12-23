@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hero Stories: "Change of Plans" — an ORIGINAL picture book for the Making
+   Hero Stories: "New Plan? Check In!" — an ORIGINAL picture book for the Making
    a Safety P.L.A.N. lesson (not the lesson story).
    The 4th–6th story (band 2) of the lesson's three original stories.
 
@@ -164,7 +164,7 @@
 
   BOOK_STORIES['plan-safety--change-of-plans'] = {
     topic: 'plan-safety',
-    title: { en: 'Change of Plans', es: 'Cambio de planes' },
+    title: { en: 'New Plan? Check In!', es: '¿Plan nuevo? ¡Avisa!' },
     blurb: { en: 'A new story: Alex texts Mom a full P.L.A.N. for the plaza, then checks in again when Finn wants everyone at his empty house.', es: 'Un cuento nuevo: Alex le manda a mamá un P.L.A.N. completo para ir a la plaza, y vuelve a avisar cuando Finn quiere que todos vayan a su casa sin adultos.' },
     scenes: S, cover: 'cover', band: 2, levels: [L1],
   };
