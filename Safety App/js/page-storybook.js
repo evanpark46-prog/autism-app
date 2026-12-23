@@ -173,6 +173,11 @@ const BOOK_EXTRA = {
     { id: 'dont-pass-it-on', band: 1, title: { en: 'Don’t Pass It On', es: 'No lo compartas' } },
     { id: 'the-poll', band: 2, title: { en: 'The Poll', es: 'La encuesta' } },
   ],
+  'bullying-safety': [
+    { id: 'oops-or-on-purpose', band: 0, title: { en: 'Oops or On Purpose?', es: '¿Sin querer o a propósito?' } },
+    { id: 'my-headphones', band: 1, title: { en: 'My Headphones', es: 'Mis audífonos' } },
+    { id: 'write-it-down', band: 2, title: { en: 'Write It Down', es: 'Escríbelo' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));

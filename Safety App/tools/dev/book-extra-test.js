@@ -46,6 +46,7 @@ server.listen(0, async () => {
       'privacy-safety': [['knock-knock', 0, /(Knock, Knock!|¡Toc, toc!)/], ['ask-before-you-share', 1, /(Ask Before You Share|Pregunta antes de compartir)/], ['check-the-background', 2, /(Check the Background|Revisa el fondo)/]],
       'online-safety': [['stop-and-show', 0, /(Stop and Show|Para y enseña)/], ['free-coins', 1, /(Free Coins\?|¿Monedas gratis\?)/], ['red-flags-in-the-chat', 2, /(Red Flags in the Chat|Señales de alerta en el chat)/]],
       'cyberbullying-safety': [['the-mean-message', 0, /(The Mean Message|El mensaje feo)/], ['dont-pass-it-on', 1, /(Don’t Pass It On|No lo compartas)/], ['the-poll', 2, /(The Poll|La encuesta)/]],
+      'bullying-safety': [['oops-or-on-purpose', 0, /(Oops or On Purpose\?|¿Sin querer o a propósito\?)/], ['my-headphones', 1, /(My Headphones|Mis audífonos)/], ['write-it-down', 2, /(Write It Down|Escríbelo)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
     for (const lesson of only) {
