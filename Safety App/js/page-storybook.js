@@ -193,6 +193,11 @@ const BOOK_EXTRA = {
     { id: 'papers-everywhere', band: 1, title: { en: 'Papers Everywhere', es: 'Papeles por todas partes' } },
     { id: 'i-can-be-the-somebody', band: 2, title: { en: 'I Can Be the Somebody', es: 'Puedo ser ese alguien' } },
   ],
+  'rights-safety': [
+    { id: 'i-like-what-i-like', band: 0, title: { en: 'I Like What I Like', es: 'Me gusta lo que me gusta' } },
+    { id: 'i-can-tell-you', band: 1, title: { en: 'I Can Tell You', es: 'Yo le puedo decir' } },
+    { id: 'i-get-to-go-too', band: 2, title: { en: 'I Get to Go Too', es: 'Yo también voy' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
