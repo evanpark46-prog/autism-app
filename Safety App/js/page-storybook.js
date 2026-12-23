@@ -143,6 +143,11 @@ const BOOK_EXTRA = {
     { id: 'telling-not-tattling', band: 1, title: { en: 'Telling, Not Tattling', es: 'Avisar no es acusar' } },
     { id: 'just-between-us', band: 2, title: { en: 'Just Between Us', es: 'Solo entre nosotros' } },
   ],
+  'reporting-safety': [
+    { id: 'small-problem-big-problem', band: 0, title: { en: 'Small Problem, Big Problem', es: 'Problema chico, problema grande' } },
+    { id: 'the-broken-swing', band: 1, title: { en: 'The Broken Swing', es: 'El columpio roto' } },
+    { id: 'no-badge', band: 2, title: { en: 'No Badge', es: 'Sin gafete' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
