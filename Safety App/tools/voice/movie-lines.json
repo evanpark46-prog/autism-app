@@ -97,6 +97,102 @@
  },
  {
   "lang": "en",
+  "who": "narrator",
+  "text": "Alex smells smoke, but the alarm isn't beeping. What should Alex do?",
+  "key": "34f80f7e26"
+ },
+ {
+  "lang": "es",
+  "who": "narrator",
+  "text": "Alex huele humo, pero la alarma no suena. ¿Qué debería hacer Alex?",
+  "key": "0b53cb5824"
+ },
+ {
+  "lang": "en",
+  "who": "hero",
+  "text": "You don't need to wait for an alarm. If you smell smoke, tell a grown-up right away!",
+  "key": "096189532i"
+ },
+ {
+  "lang": "es",
+  "who": "hero",
+  "text": "No necesitas esperar a la alarma. Si hueles humo, ¡avísale a un adulto enseguida!",
+  "key": "c02eb9ef2f"
+ },
+ {
+  "lang": "en",
+  "who": "hero",
+  "text": "Checking a fire yourself isn't safe. Let a grown-up check it.",
+  "key": "ad7092471v"
+ },
+ {
+  "lang": "es",
+  "who": "hero",
+  "text": "Revisar un fuego tú solo no es seguro. Deja que un adulto lo revise.",
+  "key": "9e90f3ad22"
+ },
+ {
+  "lang": "en",
+  "who": "narrator",
+  "text": "The alarm is beeping and the door is closed. What should Alex do first?",
+  "key": "01d0ca8729"
+ },
+ {
+  "lang": "es",
+  "who": "narrator",
+  "text": "La alarma suena y la puerta está cerrada. ¿Qué debería hacer Alex primero?",
+  "key": "acaf870b2c"
+ },
+ {
+  "lang": "en",
+  "who": "hero",
+  "text": "Feel the door first. If it's hot, keep it closed and use another way out.",
+  "key": "d5816f8927"
+ },
+ {
+  "lang": "es",
+  "who": "hero",
+  "text": "Primero toca la puerta. Si está caliente, déjala cerrada y usa otra salida.",
+  "key": "2e48e7e729"
+ },
+ {
+  "lang": "en",
+  "who": "narrator",
+  "text": "Alex's toy is still inside. What should Alex do?",
+  "key": "419cacb51m"
+ },
+ {
+  "lang": "es",
+  "who": "narrator",
+  "text": "El juguete de Alex se quedó adentro. ¿Qué debería hacer Alex?",
+  "key": "d0ac64121z"
+ },
+ {
+  "lang": "en",
+  "who": "hero",
+  "text": "Once you're out, stay out. Toys can wait!",
+  "key": "9f47202b1b"
+ },
+ {
+  "lang": "es",
+  "who": "hero",
+  "text": "Cuando ya saliste, quédate afuera. ¡Los juguetes pueden esperar!",
+  "key": "00fdc8581y"
+ },
+ {
+  "lang": "en",
+  "who": "hero",
+  "text": "If you smell smoke, tell a grown-up right away. In a fire, get low, get out, and stay out!",
+  "key": "5b919a6d2o"
+ },
+ {
+  "lang": "es",
+  "who": "hero",
+  "text": "Si hueles humo, avísale a un adulto enseguida. En un incendio, ¡agáchate, sal y quédate afuera!",
+  "key": "4b9aca442t"
+ },
+ {
+  "lang": "en",
   "who": "nutty",
   "text": "One acorn for now... one acorn for later... and one acorn for... oops!",
   "key": "d513b5be25"
@@ -920,8 +1016,8 @@
  {
   "lang": "es",
   "who": "hero",
-  "text": "¡Sé precavido, sé súper!",
-  "key": "ae594e72u"
+  "text": "¡Cuídate, sé súper!",
+  "key": "cd64ec78p"
  },
  {
   "lang": "en",

@@ -133,6 +133,11 @@ const BOOK_EXTRA = {
     { id: 'the-dentist-plan', band: 1, title: { en: 'The Dentist Plan', es: 'El plan para el dentista' } },
     { id: 'my-questions-list', band: 2, title: { en: 'My Questions List', es: 'Mi lista de preguntas' } },
   ],
+  'seizure-safety': [
+    { id: 'storytime', band: 0, title: { en: 'Storytime', es: 'La hora del cuento' } },
+    { id: 'stay-safe-side', band: 1, title: { en: 'Stay, Safe, Side', es: 'Quédate, Seguro, de Lado' } },
+    { id: 'help-dont-film', band: 2, title: { en: 'Help, Don’t Film', es: 'Ayuda, no grabes' } },
+  ],
 };
 const BOOK_EXTRA_INFO = {};
 Object.keys(BOOK_EXTRA).forEach(id => BOOK_EXTRA[id].forEach(x => { BOOK_EXTRA_INFO[`${id}--${x.id}`] = x; }));
