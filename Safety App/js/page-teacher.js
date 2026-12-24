@@ -15,8 +15,8 @@ const TG = {
     what: 'What’s inside',
     what_items: [
       '<strong>31 lessons</strong> on stranger safety, streets, fire, water, body boundaries, online safety, bullying, feelings and more.',
-      '<strong>Hero Stories:</strong> each lesson as a book at 3 reading levels, read aloud on request, with reading-comprehension questions.',
-      '<strong>Practice:</strong> “What should Alex do?” scenarios that show what happens after each choice, and interactive Hero Movies.',
+      '<strong>Hero Stories:</strong> each lesson as a book at 3 reading levels, plus 3 new picture books per lesson (one per grade band), read aloud, with reading-comprehension questions.',
+      '<strong>Practice:</strong> “What should Alex do?” scenarios that show what happens after each choice, and interactive Hero Movies for stranger, fire and street safety.',
       '<strong>Printables:</strong> worksheets, Fun Practice sheets with review tips, and certificates.',
       '<strong>Review:</strong> flashcards, Word Builder, games and a Super Reader challenge.',
     ],
@@ -54,6 +54,7 @@ const TG = {
     diff: ['Preview the topic first with learners who may find it upsetting; offer “I need a break”.', 'Pre-K–K: 2 answer choices, short sentences. Act it out with toys or role-play.', 'Grades 4+: ask “How do you know?” and let students explain the clue in the story.', 'Switch to Spanish for families at home: every page has both languages.'],
     links: ['Hero Story', 'Scenario practice', 'Worksheets', 'Fun Practice', 'Certificate'],
     sensitive: 'Sensitive topic: preview first and share with families.',
+    note_btn: 'Note for families',
   },
   es: {
     title: 'Guía para docentes', kicker: 'Safety Superheroes · Para docentes',
@@ -63,8 +64,8 @@ const TG = {
     what: 'Qué incluye',
     what_items: [
       '<strong>31 lecciones</strong> sobre desconocidos, la calle, el fuego, el agua, los límites del cuerpo, internet, el acoso, los sentimientos y más.',
-      '<strong>Cuentos de héroes:</strong> cada lección como libro en 3 niveles de lectura, leído en voz alta si se pide, con preguntas de comprensión.',
-      '<strong>Práctica:</strong> situaciones de “¿Qué debería hacer Alex?” que muestran qué pasa después de cada decisión, y películas de héroes interactivas.',
+      '<strong>Cuentos de héroes:</strong> cada lección como libro en 3 niveles de lectura, y además 3 cuentos ilustrados nuevos por lección (uno por grupo de grados), leídos en voz alta, con preguntas de comprensión.',
+      '<strong>Práctica:</strong> situaciones de “¿Qué debería hacer Alex?” que muestran qué pasa después de cada decisión, y películas de héroes interactivas sobre desconocidos, el fuego y la calle.',
       '<strong>Para imprimir:</strong> hojas de trabajo, hojas de práctica divertida con consejos de repaso y certificados.',
       '<strong>Repaso:</strong> tarjetas, Constructor de palabras, juegos y el reto de Súper Lector.',
     ],
@@ -101,6 +102,7 @@ const TG = {
     diff: ['Anticipa el tema con estudiantes a quienes pueda inquietar; ofrece “Necesito un descanso”.', 'Preescolar–kínder: 2 opciones, oraciones cortas. Represéntenlo con juguetes o actuando.', '4.º en adelante: pregunta “¿Cómo lo sabes?” y que expliquen la pista del cuento.', 'Cambia a español para las familias: cada página tiene los dos idiomas.'],
     links: ['Cuento de héroes', 'Práctica con situaciones', 'Hojas de trabajo', 'Práctica divertida', 'Certificado'],
     sensitive: 'Tema delicado: revísalo antes y compártelo con las familias.',
+    note_btn: 'Nota para las familias',
   },
 };
 const TG_SENSITIVE = ['body-boundaries-safety', 'secrets-safety', 'dating-safety', 'seizure-safety', 'bullying-safety', 'cyberbullying-safety'];
@@ -115,6 +117,7 @@ function renderTeacherOverview(root){
     <div class="tg-toolbar no-print">
       <button type="button" class="btn btn-primary" data-tg-print>🖨️ ${tgT('print')}</button>
       <a class="btn btn-secondary" href="certificate.html?class=1">🏅 ${tgT('certs_btn')}</a>
+      <a class="btn btn-secondary" href="teacher.html?note=family">🏠 ${tgT('note_btn')}</a>
     </div>
     <article class="tg-sheet">
       <p class="tg-kicker">${tgT('kicker')}</p>
@@ -203,11 +206,81 @@ function renderTeacherLesson(root, id){
   root.querySelector('[data-tg-print]').addEventListener('click', () => window.print());
 }
 
+/* ---------- One-page note for families (teacher.html?note=family[&both=1]) ---------- */
+const TGN = {
+  en: {
+    kicker: 'Safety Superheroes · For Families', title: 'A note for families',
+    lead: 'Our class is learning safety skills with Safety Superheroes, a free app with calm lessons for neurodivergent learners and every young learner, in English and Spanish.',
+    week_h: 'This week’s lesson', week_practice: 'Practice at home:',
+    learn_h: 'What your child is learning',
+    learn: ['What to do when a stranger talks to you, and who the safe helpers are', 'Street, fire, water and home safety', 'Body boundaries, secrets that should be told, and how to ask for help', 'Online safety, bullying and calming big feelings'],
+    home_h: 'Try it at home (10 minutes)',
+    home: ['Scan the code or type the web address below. It works on a phone, tablet, Chromebook or computer.', 'Open the lesson your child is learning at school.', 'Read a Hero Story together. Tap “Read to me” to hear it aloud, in English or Spanish.', 'Try the Hero Challenge: one small thing to practice this week.'],
+    help_h: 'Small ways to help',
+    help: ['Say the lesson’s hero motto together, at home or in the car.', 'Act it out with toys or role-play: “What would you do if…?”', 'Notice safe choices and praise them out loud.', 'If a topic is upsetting, stop and take a break. Calm Mode and “I need a break” are on every page.'],
+    privacy_h: 'Free and private',
+    privacy: 'No accounts, no logins, no ads, no tracking. Progress stays on your device. Works offline after the first visit.',
+    scan: 'Scan to open the app', questions: 'Questions? Contact your child’s teacher:',
+    print_both: 'Print in English and Spanish', print_one: 'Print this language only', back: '← Teacher Guide',
+  },
+  es: {
+    kicker: 'Safety Superheroes · Para las familias', title: 'Una nota para las familias',
+    lead: 'Nuestra clase está aprendiendo habilidades de seguridad con Safety Superheroes, una app gratuita con lecciones tranquilas para estudiantes neurodivergentes y para todos los niños, en inglés y español.',
+    week_h: 'La lección de esta semana', week_practice: 'Para practicar en casa:',
+    learn_h: 'Lo que su hija o hijo está aprendiendo',
+    learn: ['Qué hacer si un desconocido le habla, y quiénes son las personas que pueden ayudar', 'Seguridad en la calle, con el fuego, en el agua y en casa', 'Los límites del cuerpo, los secretos que se deben contar y cómo pedir ayuda', 'Seguridad en internet, el acoso y cómo calmar las emociones fuertes'],
+    home_h: 'Pruébenlo en casa (10 minutos)',
+    home: ['Escaneen el código o escriban la dirección de abajo. Funciona en un teléfono, una tableta, una Chromebook o una computadora.', 'Abran la lección que está aprendiendo en la escuela.', 'Lean juntos un cuento de héroes. Toquen “Léeme” para escucharlo en voz alta, en inglés o en español.', 'Hagan el Reto de héroe: una cosa pequeña para practicar esta semana.'],
+    help_h: 'Pequeñas formas de ayudar',
+    help: ['Digan juntos el lema del héroe de la lección, en casa o en el carro.', 'Represéntenlo con juguetes o actuando: “¿Qué harías si…?”', 'Noten las decisiones seguras y elógienlas en voz alta.', 'Si un tema causa inquietud, paren y tomen un descanso. El Modo calma y “Necesito un descanso” están en cada página.'],
+    privacy_h: 'Gratis y privada',
+    privacy: 'Sin cuentas, sin inicio de sesión, sin anuncios, sin rastreo. El progreso se queda en su dispositivo. Funciona sin conexión después de la primera visita.',
+    scan: 'Escaneen para abrir la app', questions: '¿Preguntas? Comuníquense con la escuela:',
+    print_both: 'Imprimir en inglés y español', print_one: 'Imprimir solo este idioma', back: '← Guía para docentes',
+  },
+};
+function tgnSheet(lang){
+  const N = TGN[lang] || TGN.en, url = tgAppUrl();
+  const qr = typeof cwQr === 'function' ? cwQr(url) : '';
+  const list = a => `<ul>${a.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ul>`;
+  return `
+    <article class="tg-sheet tg-note" lang="${lang}">
+      <p class="tg-kicker">${escapeHtml(N.kicker)}</p>
+      <h1>${escapeHtml(N.title)}</h1>
+      <p class="tg-lead">${escapeHtml(N.lead)}</p>
+      <section class="tg-box tg-box--yellow tg-note-week"><h2>⭐ ${escapeHtml(N.week_h)}</h2>
+        <p class="tg-fill"><span class="tg-line"></span></p>
+        <p class="tg-fill"><strong>${escapeHtml(N.week_practice)}</strong> <span class="tg-line"></span></p></section>
+      <div class="tg-grid">
+        <section class="tg-box tg-box--blue"><h2>📚 ${escapeHtml(N.learn_h)}</h2>${list(N.learn)}</section>
+        <section class="tg-box tg-box--green"><h2>🏠 ${escapeHtml(N.home_h)}</h2><ol>${N.home.map(x => `<li>${escapeHtml(x)}</li>`).join('')}</ol></section>
+      </div>
+      <div class="tg-grid">
+        <section class="tg-box tg-box--orange"><h2>💚 ${escapeHtml(N.help_h)}</h2>${list(N.help)}</section>
+        <section class="tg-box tg-box--plain tg-note-open"><h2>🔒 ${escapeHtml(N.privacy_h)}</h2><p>${escapeHtml(N.privacy)}</p>
+          <div class="tg-note-qr">${qr ? `<div class="tg-qr" aria-hidden="true">${qr}</div>` : ''}<p><strong>${escapeHtml(N.scan)}</strong><br><span class="tg-url">${escapeHtml(url)}</span></p></div></section>
+      </div>
+      <p class="tg-fill tg-note-ask">${escapeHtml(N.questions)} <span class="tg-line"></span></p>
+    </article>`;
+}
+function renderFamilyNote(root, both){
+  const lang = getLang() === 'es' ? 'es' : 'en', other = lang === 'es' ? 'en' : 'es', N = TGN[lang];
+  root.innerHTML = `
+    <div class="tg-toolbar no-print">
+      <a class="btn btn-ghost" href="teacher.html">${escapeHtml(N.back)}</a>
+      <button type="button" class="btn btn-primary" data-tg-print>🖨️ ${escapeHtml(tgT('print'))}</button>
+      <a class="btn btn-secondary" href="teacher.html?note=family${both ? '' : '&both=1'}">${escapeHtml(both ? N.print_one : N.print_both)}</a>
+    </div>
+    <div class="tg-notes">${tgnSheet(lang)}${both ? tgnSheet(other) : ''}</div>`;
+  root.querySelector('[data-tg-print]').addEventListener('click', () => window.print());
+}
+
 function initTeacherPage(){
   const root = document.querySelector('[data-teacher-root]');
   if (!root) return;
-  const id = new URLSearchParams(location.search).get('id');
+  const qs = new URLSearchParams(location.search), id = qs.get('id');
   const render = () => {
+    if (qs.get('note') === 'family') { renderFamilyNote(root, qs.get('both') === '1'); return; }
     if (!id || !getTopicMeta(id)) { renderTeacherOverview(root); return; }
     root.innerHTML = `<p>${escapeHtml(t('practice_ws_loading'))}</p>`;
     loadPracticeExtras(id).then(() => renderTeacherLesson(root, id))

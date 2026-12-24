@@ -2160,6 +2160,7 @@ section[id]{scroll-margin-top:120px;}
    already switches the playful look off entirely).
    ========================================================================== */
 .pl-sky{display:none;}
+@media print{ .pl-sky{display:none !important;} }
 :root[data-look="playful"]:not([data-calm-mode="on"]):not([data-contrast]) .pl-sky{display:block; position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden;}
 :root[data-look="playful"]:not([data-calm-mode="on"]):not([data-contrast]) .pl-sun{
   position:absolute; top:-120px; left:-110px; width:360px; height:360px; border-radius:50%;
@@ -3492,6 +3493,30 @@ section[id]{scroll-margin-top:120px;}
   .tg-box li{margin:1px 0; line-height:1.28;}
   .tg-grid{gap:7px; margin-bottom:7px;} .tg-box--yellow, .tg-box--plain{margin-bottom:7px;}
   .tg-plan-head{margin-bottom:4px;} .tg-hero svg, .tg-hero img{max-width:64px; max-height:64px;}
+}
+
+/* family note (teacher.html?note=family) */
+.tg-notes{display:grid; gap:24px;}
+.tg-fill{display:flex; flex-wrap:wrap; align-items:flex-end; gap:8px; margin:8px 0 2px;}
+.tg-line{flex:1 1 10em; border-bottom:2px solid var(--ink); min-height:1.4em;}
+.tg-note-ask{margin-top:12px;}
+.tg-note-qr{display:flex; gap:12px; align-items:center; margin-top:8px;}
+.tg-qr{flex:0 0 96px; width:96px; background:#fff; line-height:0;}
+.tg-qr svg{width:100%; height:auto; display:block;}
+.tg-note-qr .tg-url{margin:0; font-size:.85rem;}
+@media print{
+  .tg-notes{display:block;}
+  .tg-note{break-after:page; font-size:12pt; line-height:1.38;}
+  .tg-note:last-child{break-after:auto;}
+  .tg-note h1{font-size:22pt; margin:2px 0 6px;}
+  .tg-note .tg-lead{font-size:12.5pt; margin:0 0 12px;}
+  .tg-note .tg-box{padding:9px 13px;}
+  .tg-note .tg-box h2{font-size:13pt; margin:0 0 5px;}
+  .tg-note .tg-box li{margin:4px 0; line-height:1.38;}
+  .tg-note .tg-grid{gap:12px; margin-bottom:12px;} .tg-note .tg-box--yellow{margin-bottom:12px;}
+  .tg-note .tg-fill{margin:14px 0 4px;}
+  .tg-note .tg-note-ask{margin-top:18px;}
+  .tg-qr{flex-basis:1.1in; width:1.1in;}
 }
 
 /* ---------- Class certificates (certificate.html?class=1) ---------- */
