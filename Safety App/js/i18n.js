@@ -766,6 +766,7 @@ const UI_STRINGS = {
     about_linkedin_btn: 'Connect on LinkedIn →',
 
     privacy_title: 'Privacy Policy',
+    privacy_updated: 'Last updated: December 24, 2026',
     privacy_lead: 'Safety Superheroes is built to need as little information about you as possible. Here is exactly what that means.',
     privacy_noaccounts_heading: 'No accounts, no logins',
     privacy_noaccounts_body: 'You never create an account or sign in to use Safety Superheroes. There is no username, password, email address, or profile stored anywhere for using the app.',
@@ -776,7 +777,7 @@ const UI_STRINGS = {
     privacy_offline_heading: 'Works offline, by design',
     privacy_offline_body: 'Once you’ve visited the site, a service worker saves the app’s files so it keeps working without an internet connection. This is a standard web feature (a Progressive Web App) and does not involve sending any additional information anywhere.',
     privacy_outside_heading: 'Outside services',
-    privacy_outside_body: 'Everything the app needs (pages, pictures, fonts, voices, songs, movies) is served from this website. The only exception: some lessons offer a YouTube video. Nothing is loaded from YouTube until the learner presses play on that video; after that, YouTube’s own privacy policy applies. Schools that block YouTube can still use every other part of the app.',
+    privacy_outside_body: 'Everything the app needs (pages, pictures, fonts, voices, songs) is served from this website, and the Hero Movies come from its companion film site; both are hosted on GitHub Pages. Like any web host, GitHub may keep standard server logs (such as IP addresses) for security; see GitHub’s privacy statement. The app itself adds no tracking. The only exception: some lessons offer a YouTube video. Nothing is loaded from YouTube until the learner presses play on that video; after that, YouTube’s own privacy policy applies. Schools that block YouTube can still use every other part of the app.',
     privacy_class_heading: 'Sharing with a teacher',
     privacy_class_body: 'A teacher’s practice link only holds the lessons picked, an age group, and the teacher’s optional name and note. The progress report is made on the learner’s device and is only shared if the family chooses to send it (by QR code or link). It contains the lesson results and, if one was typed into My Profile, the learner’s first name. The app never sends it anywhere by itself.',
     privacy_laws_heading: 'For schools: COPPA and FERPA',
@@ -1568,6 +1569,7 @@ const UI_STRINGS = {
     about_linkedin_btn: 'Conéctate en LinkedIn →',
 
     privacy_title: 'Política de Privacidad',
+    privacy_updated: 'Última actualización: 24 de diciembre de 2026',
     privacy_lead: 'Safety Superheroes está diseñado para necesitar la menor cantidad de información posible sobre ti. Esto es exactamente lo que eso significa.',
     privacy_noaccounts_heading: 'Sin cuentas, sin inicios de sesión',
     privacy_noaccounts_body: 'Nunca creas una cuenta ni inicias sesión para usar Safety Superheroes. No se guarda ningún nombre de usuario, contraseña, correo electrónico, ni perfil para usar la aplicación.',
@@ -1578,7 +1580,7 @@ const UI_STRINGS = {
     privacy_offline_heading: 'Funciona sin conexión, por diseño',
     privacy_offline_body: 'Una vez que has visitado el sitio, un service worker guarda los archivos de la aplicación para que siga funcionando sin conexión a internet. Esta es una función web estándar (una Aplicación Web Progresiva) y no implica enviar información adicional a ningún lado.',
     privacy_outside_heading: 'Servicios externos',
-    privacy_outside_body: 'Todo lo que la app necesita (páginas, dibujos, letras, voces, canciones, películas) se sirve desde este sitio web. La única excepción: algunas lecciones ofrecen un video de YouTube. No se carga nada de YouTube hasta que el estudiante presiona reproducir en ese video; a partir de ahí, aplica la política de privacidad de YouTube. Las escuelas que bloquean YouTube pueden usar todo lo demás de la app.',
+    privacy_outside_body: 'Todo lo que la app necesita (páginas, dibujos, letras, voces, canciones) se sirve desde este sitio web, y las películas de héroes vienen de su sitio de películas asociado; los dos están alojados en GitHub Pages. Como cualquier servicio de alojamiento, GitHub puede guardar registros normales del servidor (como direcciones IP) por seguridad; consulta la declaración de privacidad de GitHub. La app no agrega ningún rastreo. La única excepción: algunas lecciones ofrecen un video de YouTube. No se carga nada de YouTube hasta que el estudiante presiona reproducir en ese video; a partir de ahí, aplica la política de privacidad de YouTube. Las escuelas que bloquean YouTube pueden usar todo lo demás de la app.',
     privacy_class_heading: 'Compartir con un maestro',
     privacy_class_body: 'El enlace de práctica de un maestro solo contiene las lecciones elegidas, un grupo de edad y, si lo desea, el nombre y una nota del maestro. El informe de progreso se crea en el dispositivo del estudiante y solo se comparte si la familia decide enviarlo (con código QR o enlace). Contiene los resultados de las lecciones y, si se escribió en Mi perfil, el primer nombre del estudiante. La app nunca lo envía por su cuenta.',
     privacy_laws_heading: 'Para escuelas: COPPA y FERPA',
