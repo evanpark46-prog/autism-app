@@ -5,7 +5,7 @@
    tools/voice/sentences.json for tools/voice/generate.py to record.
 
      node tools/build-voice-list.js          # write the sentence list
-     node tools/build-voice-list.js --index  # rebuild audio/voice/<lang>/index.json
+     node tools/build-voice-list.js --index  # rebuild audio/narrator/<lang>/index.json (then copy to the safety-voice repo)
                                              # from the .mp3 files present
 
    Sentences are ordered by how often kids hear them (games and level 1
@@ -21,7 +21,7 @@ const LANGS = ['en', 'es'];
 
 function writeIndexes(){
   for (const lang of LANGS){
-    const dir = path.join(ROOT, 'audio', 'voice', lang);
+    const dir = path.join(ROOT, 'audio', 'narrator', lang);
     if (!fs.existsSync(dir)) continue;
     const keys = fs.readdirSync(dir).filter(f => f.endsWith('.mp3')).map(f => f.slice(0, -4)).sort();
     fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify(keys));
@@ -169,6 +169,28 @@ for (const id of Object.keys(ctx.TOPIC_CONTENT)){
         out.forEach(t => add(lang, t, 2 + Math.min(i, 2)));
       });
     }
+  }
+}
+
+// 2: book covers and "The End" (js/page-storybook.js reads the cover as its
+// title, "With <hero>" and "Starring <name>", each with a full stop). Only the
+// default name Alex can be recorded; a learner's own name uses the device voice.
+{
+  const ui = loadGlobals('js/i18n.js').UI_STRINGS, sbui = loadGlobals('js/page-storybook.js').SB_UI || {}, heroes = loadGlobals('js/heroes.js').HEROES || {};
+  const stop = s => /[.!?…:;]["”»’)]*$/.test(s.trim()) ? s.trim() : s.trim() + '.';
+  const bdir = path.join(ROOT, 'content', 'books');
+  const bctx = vm.createContext({ BOOK_STORIES: {} });
+  if (fs.existsSync(bdir)) for (const f of fs.readdirSync(bdir).filter(f => f.endsWith('.js'))) vm.runInContext(fs.readFileSync(path.join(bdir, f), 'utf8'), bctx);
+  for (const lang of LANGS){
+    const T = ui[lang] || ui.en, S = sbui[lang] || sbui.en || {};
+    const titles = new Set();
+    for (const id of Object.keys(ctx.TOPIC_CONTENT)){ const c = ctx.TOPIC_CONTENT[id][lang]; if (c && c.title) titles.add(c.title); }
+    for (const book of Object.values(bctx.BOOK_STORIES)) [book].concat(book.levels || []).forEach(lv => { const tt = lv.title && (typeof lv.title === 'string' ? lv.title : (lv.title[lang] || lv.title.en)); if (tt) titles.add(tt); });
+    const out = [...titles].map(stop);
+    if (S.with_hero) for (const h of Object.values(heroes)){ const hl = h && (h[lang] || h.en); if (hl && hl.name) out.push(stop(S.with_hero.replace('{hero}', hl.name))); }
+    if (T.book_starring) out.push(stop(T.book_starring.replace('{name}', 'Alex')));
+    if (T.book_the_end) out.push(stop(T.book_the_end));
+    out.forEach(t => add(lang, t, 2));
   }
 }
 
