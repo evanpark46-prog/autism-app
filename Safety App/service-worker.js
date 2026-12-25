@@ -10,7 +10,7 @@
    returning visitors pick up the change instead of an old cached copy.
    ========================================================================== */
 
-const CACHE_NAME = 'safety-superheroes-shell-v139';
+const CACHE_NAME = 'safety-superheroes-shell-v140';
 
 // Recorded read-aloud voice clips (audio/voice/<lang>/*.mp3) live in their
 // own cache that survives shell updates -- a clip never changes (its file
@@ -46,6 +46,7 @@ const SHELL_FILES = [
   'songs.html',
   'hero-rush.html',
   'vocab-quiz.html',
+  'learn.html',
   'sort-it-out.html',
   '404.html',
   'manifest.json',
@@ -113,6 +114,7 @@ const SHELL_FILES = [
   'js/page-boss-battle.js',
   'js/page-hero-rush.js',
   'js/page-vocab-quiz.js',
+  'js/page-learn.js',
   'js/page-sort-it-out.js',
   'js/boot.js',
   'js/pwa.js',

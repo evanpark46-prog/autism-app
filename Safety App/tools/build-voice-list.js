@@ -84,6 +84,8 @@ for (const lang of LANGS){
   out.push(ui.bag_done + ' ' + games.GO_BAG[lang].end);
   out.push(ui.call_tips.replace(/ · /g, '. ') + '.');
   out.forEach(s => add(lang, s, 0));
+  // Hero Learn reads a card's situation, then this question.
+  add(lang, loadGlobals('js/page-learn.js').LN_UI[lang].what_say, 0);
 }
 
 // 1: Word Builder (word, meaning, example, the fill-in sentence read with a

@@ -1177,7 +1177,7 @@ function initTopicPage(){
 
     panel.innerHTML = `
       <div class="flashcard-wrap">
-        <div class="flash-level-bar">${changeLevelBtn}</div>
+        <div class="flash-level-bar">${changeLevelBtn}${flashLearnLink()}</div>
         ${flashModeToggleHtml('alone')}
         <div class="flashcard ${flashState.flipped ? 'flipped' : ''}" data-flashcard tabindex="0" role="button"
              aria-pressed="${flashState.flipped}" aria-label="${t('flash_flip')}">
@@ -1356,7 +1356,13 @@ function initTopicPage(){
 
   function sayChrome(){
     const changeLevelBtn = `<button type="button" class="btn btn-ghost" data-flash-change-level>${t('level_change')}</button>`;
-    return `<div class="flash-level-bar">${changeLevelBtn}</div>${flashModeToggleHtml('say')}`;
+    return `<div class="flash-level-bar">${changeLevelBtn}${flashLearnLink()}</div>${flashModeToggleHtml('say')}`;
+  }
+
+  // Hero Learn (learn.html) teaches these same cards step by step and
+  // remembers which ones the learner has mastered.
+  function flashLearnLink(){
+    return `<a class="btn btn-secondary" href="learn.html?id=${encodeURIComponent(meta.id)}&amp;level=${flashState.level || 0}">🧠 ${escapeHtml(t('flash_learn_link'))}</a>`;
   }
 
   function renderSay(panel){
