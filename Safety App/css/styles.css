@@ -2216,6 +2216,8 @@ section[id]{scroll-margin-top:120px;}
 .stop-reading-btn:hover{background:#ffebee;}
 .stop-reading-btn[hidden]{display:none !important;}
 :root[data-contrast] .stop-reading-btn{border-color:#000; color:#000;}
+/* phones: sit above the break button, so the two never overlap (Spanish labels are longer) */
+@media (max-width:480px){ .stop-reading-btn{bottom:calc(80px + env(safe-area-inset-bottom, 0px));} }
 
 /* ==========================================================================
    PLAYFUL SKY — drifting clouds, a glowing sun with slowly turning light
@@ -3013,6 +3015,43 @@ section[id]{scroll-margin-top:120px;}
 .hg-address p{margin:4px 0;}
 .hg-adult-note{font-size:.92rem; color:var(--muted, #5b6474);}
 .hg-tips{font-weight:800;}
+
+/* painted pictures in the hero games (img/games + story pages from img/book) */
+.hg-pic{position:relative; display:block; width:100%; max-width:560px; margin:10px auto 6px; aspect-ratio:3 / 2; border-radius:20px; overflow:hidden; border:3px solid #3a3f55; background:#dfeaf5;}
+.hg-pic img{display:block; width:100%; height:100%; object-fit:cover;}
+.hg-pic__add{position:absolute; transform:translate(-50%, -50%); font-size:clamp(2.6rem, 11vw, 4.4rem); line-height:1; filter:drop-shadow(0 3px 2px rgba(0,0,0,.3));}
+.hg-pic--tile{margin:0; border:0; border-radius:16px 16px 0 0;}
+.hg-pic--tile .hg-pic__add{font-size:2.4rem;}
+.hg-tile.has-pic{padding:0 0 16px; overflow:hidden;}
+.hg-tile.has-pic .hg-tile__hero{margin-top:-36px; position:relative; border-radius:50%; background:#fff; padding:3px; line-height:0;}
+.hg-tile.has-pic .hg-tile__title, .hg-tile.has-pic .hg-tile__blurb{padding:0 14px;}
+.hg-tile.has-pic .hg-tile__done{box-shadow:0 2px 5px rgba(0,0,0,.25);}
+.hg-intro__hero.on-pic{margin-top:-58px; position:relative;}
+.hg-room.has-pic{border-color:#3a3f55; container-type:inline-size; max-width:clamp(480px, calc((100vh - 430px) * 1.333), 720px);}
+.hg-room__pic{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+.hg-room.has-pic .hg-item{background:rgba(255,255,255,.86); border-color:#fff; box-shadow:0 3px 8px rgba(20,25,45,.3);}
+.hg-item--who{flex-direction:column; gap:2px; padding:4px 6px;}
+.hg-item__who{display:block; height:clamp(50px, 14cqw, 104px); width:auto; pointer-events:none;}
+.hg-item__clue{position:absolute; right:-10px; top:-12px; font-size:1.6rem; line-height:1; padding:3px; border-radius:50%; background:#fff; border:2px solid #c9d6e8;}
+.hg-room.has-pic .hg-item.is-danger{border-color:#e5484d; background:#ffe1df; box-shadow:0 0 0 4px rgba(229,72,77,.35);}
+.hg-room.has-pic .hg-item.is-safe{border-color:#3fae6a; background:#e3f6e9;}
+.hg-room.has-pic .hg-item.is-meh{border-color:#a9a9a9; background:#ededed; opacity:1;}
+@media (min-width:900px){
+  .hg-route.has-pic{max-width:1060px; display:grid; grid-template-columns:minmax(0, 1.05fr) minmax(0, 1fr); column-gap:26px; align-items:start;}
+  .hg-route.has-pic > .hg-route__top, .hg-route.has-pic > .hg-path{grid-column:1 / -1;}
+  .hg-route.has-pic > .hg-pic{margin-top:14px;}
+}
+@media (min-width:800px){
+  .hg-call{max-width:980px;}
+  .hg-call__cols{display:grid; grid-template-columns:minmax(0, 1fr) 340px; gap:10px 26px; align-items:start;}
+  .hg-call__cols .hg-phone{grid-column:2; grid-row:1 / span 2; margin-top:12px; width:100%;}
+}
+@media (max-width:480px){
+  .hg-room.has-pic{width:calc(100% + 20px); margin-left:-10px;}
+  .hg-room.has-pic .hg-item{min-width:46px; min-height:46px; padding:1px;}
+  .hg-room.has-pic .hg-item__e{font-size:1.75rem;}
+  .hg-room.has-pic .hg-item__label{font-size:.72rem;}
+}
 
 [data-calm-mode="on"] .hg-choice.is-glow, [data-calm-mode="on"] .hg-callbtn.is-ready, [data-calm-mode="on"] .hg-phone__ringing, [data-calm-mode="on"] .hg-burst{animation:none;}
 @media (prefers-reduced-motion: reduce){

@@ -133,6 +133,47 @@ function hgHero(topicId, size){
   return heroPortraitHtml(topicId, getLang(), meta.theme, size || 64);
 }
 
+/* ---------- painted pictures ----------
+   Same pictures for both languages, so they live here and not in the text
+   data. Rooms and a few scenes come from tools/dev/game-rooms.js
+   (img/games); the rest are pages from the Hero Stories (img/book).
+   pos = where each item sits on the painted room, in % (same order as the
+   items in hero-games-data.js). who = a cast portrait (img/games/who-*)
+   instead of the emoji; the emoji stays as a small corner clue on people
+   who are not safe helpers. add = emoji stickers on top: [emoji, x, y]. */
+const HG_ROOMS = {
+  kitchen:  { pic: 'games/kitchen',  pos: [[18, 53], [53, 51], [87, 82], [86, 61], [89, 28], [36, 54], [30, 84]] },
+  bathroom: { pic: 'games/bathroom', pos: [[9, 46], [41, 46], [81, 59], [38, 84], [25, 46], [54, 40]] },
+  living:   { pic: 'games/living',   pos: [[74, 52], [63, 84], [17, 34], [46, 57], [26, 86], [87, 27]] },
+  outside:  { pic: 'games/outside',  pos: [[70, 91], [14, 77], [86, 78], [57, 69], [38, 79], [30, 17], [57, 34]] },
+  store:    { pic: 'games/store',    pos: [[37, 54], [64, 50], [13, 80], [88, 86], [38, 85], [62, 88]], who: ['worker', 'cashier', 'parent', '', 'stranger', ''] },
+  park:     { pic: 'games/park',     pos: [[43, 80], [56, 58], [20, 61], [16, 88], [85, 87], [71, 60]], who: ['police', 'teacher', 'dadkid', 'stranger', '', ''] },
+  school:   { pic: 'games/school',   pos: [[29, 63], [55, 65], [82, 66], [17, 87], [80, 86], [49, 88]], who: ['teacher', 'nurse', 'guard', '', 'kid', ''] },
+};
+const HG_SCENES = {
+  route: {
+    park: { cover: { pic: 'games/walk-with-dad' }, steps: [{ pic: 'games/walk-with-dad' }, null, { pic: 'book/street-safety--stop-at-the-curb/07-curb' }, { pic: 'games/meet-dog', add: [['🐕', 55, 82]] }] },
+    store: { cover: { pic: 'book/stranger-safety--ask-mom/04-think' }, steps: [{ pic: 'book/stranger-safety--ask-mom/04-think' }, { pic: 'games/store-who' }, { pic: 'games/store-tell' }, { pic: 'games/store-tell', add: [['📢', 74, 48]] }] },
+    fire: { cover: { pic: 'book/fire-safety--hot-stay-back/08-alarm' }, steps: [{ pic: 'book/fire-safety--hot-stay-back/08-alarm' }, { pic: 'book/fire-safety--two-ways-out/07-crawl' }, { pic: 'book/fire-safety--two-ways-out/06-door' }, { pic: 'book/fire-safety--two-ways-out/09-meet' }] },
+    pool: { cover: { pic: 'book/water-safety--wait-for-grown-up/01-pool' }, steps: [{ pic: 'book/water-safety--wait-for-grown-up/01-pool' }, { pic: 'book/water-safety--wait-for-grown-up/02-walk' }, { pic: 'book/water-safety--reach-or-throw/02-quiet' }, { pic: 'book/water-safety--inside-the-buoys/10-thunder' }] },
+  },
+  danger: { online: { cover: { pic: 'games/tablet', add: [['📱', 38, 48], ['💬', 63, 32]] } } },
+  call: {
+    fall: { cover: { pic: 'games/grandpa-fell' } },
+    smoke: { cover: { pic: 'games/outside', add: [['🔥', 16, 47], ['💨', 24, 28]] } },
+    hurt: { cover: { pic: 'games/park', add: [['🩹', 32, 82]] } },
+  },
+};
+function hgCover(game, id){
+  const sc = HG_SCENES[game] && HG_SCENES[game][id];
+  return sc ? sc.cover : ((game === 'danger' || game === 'helper') && HG_ROOMS[id]) || null;
+}
+// The picture only repeats what the words say, so screen readers skip it.
+function hgPic(art, cls){
+  if (!art) return '';
+  return `<span class="hg-pic ${cls || ''}" aria-hidden="true"><img src="img/${art.pic}.webp" alt="" decoding="async">${(art.add || []).map(([e, x, y]) => `<span class="hg-pic__add" style="left:${x}%;top:${y}%">${e}</span>`).join('')}</span>`;
+}
+
 function hgTopBar(backHref){
   return `<div class="hg-toolbar">${backHref ? `<a class="hg-back" href="${backHref}">${escapeHtml(hgT('back'))}</a>` : `<button type="button" class="hg-back" data-hg-list>${escapeHtml(hgT('back_list'))}</button>`}</div>`;
 }
@@ -146,9 +187,10 @@ function hgShelf(root, title, lead, items, game, open){
     </section>
     <ul class="hg-shelf">
       ${items.map(it => `
-        <li><button type="button" class="hg-tile ${hgDone(game, it.id) ? 'is-done' : ''}" data-hg-open="${escapeHtml(it.id)}">
+        <li><button type="button" class="hg-tile ${hgCover(game, it.id) ? 'has-pic' : ''} ${hgDone(game, it.id) ? 'is-done' : ''}" data-hg-open="${escapeHtml(it.id)}">
+          ${hgPic(hgCover(game, it.id), 'hg-pic--tile')}
           <span class="hg-tile__hero">${hgHero(it.hero || 'emergency-safety', 56)}</span>
-          <span class="hg-tile__emoji" aria-hidden="true">${it.emoji}</span>
+          ${hgCover(game, it.id) ? '' : `<span class="hg-tile__emoji" aria-hidden="true">${it.emoji}</span>`}
           <span class="hg-tile__title">${escapeHtml(it.title)}</span>
           ${it.blurb ? `<span class="hg-tile__blurb">${escapeHtml(it.blurb)}</span>` : ''}
           ${hgDone(game, it.id) ? `<span class="hg-tile__done">${escapeHtml(hgT('done_badge'))}</span>` : ''}
@@ -228,7 +270,8 @@ function routeIntro(root, id){
   root.innerHTML = `
     ${hgTopBar()}
     <section class="hg-card hg-intro">
-      <div class="hg-intro__hero">${hgHero(r.hero, 110)}</div>
+      ${hgPic(hgCover('route', id))}
+      <div class="hg-intro__hero ${hgCover('route', id) ? 'on-pic' : ''}">${hgHero(r.hero, 110)}</div>
       <h1>${r.emoji} ${escapeHtml(r.title)}</h1>
       <p>${escapeHtml(r.blurb)}</p>
       <div class="hg-actions">
@@ -265,19 +308,24 @@ function routeRender(root){
   if (st.step >= r.steps.length){ routeFinish(root, r); return; }
   const step = r.steps[st.step];
   const isLast = st.step === r.steps.length - 1;
+  const arts = (HG_SCENES.route[r.id] || { steps: [] }).steps;
+  const art = arts[st.step];
+  if (arts[st.step + 1]) new Image().src = `img/${arts[st.step + 1].pic}.webp`;   // have the next picture ready
   root.innerHTML = `
     ${hgTopBar()}
-    <section class="hg-card hg-route ${st.demo ? 'is-demo' : ''}">
+    <section class="hg-card hg-route ${st.demo ? 'is-demo' : ''} ${art ? 'has-pic' : ''}">
       <div class="hg-route__top">
         <p class="hg-kicker">${st.demo ? `👀 ${escapeHtml(hgT('watching'))} · ` : ''}${escapeHtml(hgT('steps', { n: st.step + 1, total: r.steps.length }))}</p>
         <button type="button" class="hg-read" data-hg-read>${escapeHtml(hgT('read'))}</button>
       </div>
       ${routePathHtml(r, st.step)}
-      ${step.type === 'cross' ? '' : `<div class="hg-scene" aria-hidden="true">${step.scene}</div>`}
-      <p class="hg-say">${escapeHtml(step.say)}</p>
-      ${step.prompt ? `<h2 class="hg-prompt">${escapeHtml(step.prompt)}</h2>` : ''}
-      <div data-hg-step></div>
-      <div class="hg-actions hg-next" hidden><button type="button" class="btn btn-primary btn-lg" data-hg-next>${escapeHtml(isLast ? hgT('finish') : hgT('next'))}</button></div>
+      ${step.type === 'cross' ? '' : hgPic(art) || `<div class="hg-scene" aria-hidden="true">${step.scene}</div>`}
+      <div class="hg-route__ask">
+        <p class="hg-say">${escapeHtml(step.say)}</p>
+        ${step.prompt ? `<h2 class="hg-prompt">${escapeHtml(step.prompt)}</h2>` : ''}
+        <div data-hg-step></div>
+        <div class="hg-actions hg-next" hidden><button type="button" class="btn btn-primary btn-lg" data-hg-next>${escapeHtml(isLast ? hgT('finish') : hgT('next'))}</button></div>
+      </div>
     </section>`;
   const box = root.querySelector('[data-hg-step]');
   const nextWrap = root.querySelector('.hg-next');
@@ -470,6 +518,8 @@ function dangerPlay(root, id, mode){
   const rules = H ? ['hrule1', 'hrule2', 'hrule3'] : ['rule1', 'rule2', 'rule3'];
   const icon = H ? '🦸' : '⚠️';
   const dangers = sc.items.filter(isGood);
+  const room = HG_ROOMS[sc.id];
+  const face = i => (room && room.who && room.who[i]) || '';
   const found = new Set();
   root.innerHTML = `
     ${hgTopBar()}
@@ -482,10 +532,11 @@ function dangerPlay(root, id, mode){
       <ul class="hg-rule" aria-label="${escapeHtml(hgT(H ? 'hrule_title' : 'rule_title'))}">
         ${rules.map(r => `<li>${escapeHtml(hgT(r))}</li>`).join('')}
       </ul>
-      <div class="hg-room ${sc.screen ? 'hg-room--screen' : ''}" style="--wall:${sc.wall};--floor:${sc.floor}">
+      <div class="hg-room ${sc.screen ? 'hg-room--screen' : ''} ${room ? 'has-pic' : ''}" style="--wall:${sc.wall};--floor:${sc.floor}">
+        ${room ? `<img class="hg-room__pic" src="img/${room.pic}.webp" alt="" aria-hidden="true">` : ''}
         ${sc.items.map((it, i) => `
-          <button type="button" class="hg-item ${it.label ? (sc.screen ? 'hg-item--msg' : 'hg-item--tag') : ''}" data-hg-item="${i}" style="left:${it.x}%;top:${it.y}%" aria-label="${escapeHtml(it.name)}">
-            <span class="hg-item__e" aria-hidden="true">${it.e}</span>${it.label ? `<span class="hg-item__label">${escapeHtml(it.label)}</span>` : ''}
+          <button type="button" class="hg-item ${face(i) ? 'hg-item--who' : ''} ${it.label ? (sc.screen ? 'hg-item--msg' : 'hg-item--tag') : ''}" data-hg-item="${i}" style="left:${room ? room.pos[i][0] : it.x}%;top:${room ? room.pos[i][1] : it.y}%" aria-label="${escapeHtml(it.name)}">
+            ${face(i) ? `<img class="hg-item__who" src="img/games/who-${face(i)}.webp" alt="">${face(i) === 'stranger' ? `<span class="hg-item__clue" aria-hidden="true">${it.e}</span>` : ''}` : `<span class="hg-item__e" aria-hidden="true">${it.e}</span>`}${it.label ? `<span class="hg-item__label">${escapeHtml(it.label)}</span>` : ''}
           </button>`).join('')}
       </div>
       <div class="hg-danger__bar">
@@ -593,8 +644,9 @@ function callPlay(root, id){
     ${hgTopBar()}
     <section class="hg-card hg-call">
       <p class="hg-banner">${escapeHtml(hgT('practice_banner'))}</p>
+      <div class="hg-call__cols">
       <div class="hg-call__situation">
-        <span class="hg-scene hg-scene--sm" aria-hidden="true">${call.emoji}</span>
+        ${hgPic(hgCover('call', id)) || `<span class="hg-scene hg-scene--sm" aria-hidden="true">${call.emoji}</span>`}
         <p class="hg-say">${escapeHtml(call.situation)}</p>
         <button type="button" class="hg-read" data-hg-read>${escapeHtml(hgT('read'))}</button>
       </div>
@@ -606,6 +658,7 @@ function callPlay(root, id){
         <div data-hg-pad></div>
       </div>
       <div data-hg-answer></div>
+      </div>
     </section>`;
   const readSituation = () => hgSay(`${call.situation} ${hgT('dial_prompt')}`);
   root.querySelector('[data-hg-read]').addEventListener('click', readSituation);
