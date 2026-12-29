@@ -175,7 +175,7 @@ function tourFind(sel){
 
 /* ---------- read aloud ----------
    Same warm recorded voice as the lessons (Kokoro, tools/voice/generate.py):
-   each sentence is looked up in audio/voice/<lang>/ via js/voice-audio.js.
+   each sentence is looked up in the safety-voice clips via js/voice-audio.js.
    Falls back to the device voice only if a recording is missing. */
 let tourAudio = null, tourRun = 0;
 function tourStopVoice(){

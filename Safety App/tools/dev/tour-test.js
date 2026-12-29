@@ -1,7 +1,7 @@
 // Guided tour walkthrough: welcome card, kid + grown-up tours on home, topic
 // and parents pages, desk + phone, EN + ES. Checks the lit-up part is on
 // screen and not hidden under the hero's card. Screenshots: out/tour/.
-// node tools/dev/tour-test.js [--all-shots]
+// [ONLY=phone-es] node tools/dev/tour-test.js [--all-shots]
 const root = require('path').resolve(__dirname, '../..');
 const { chromium } = require(root + '/node_modules/playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
@@ -39,7 +39,9 @@ async function walk(page, tag, problems){
 }
 server.listen(0, async () => {
   const port = server.address().port, browser = await chromium.launch(), errors = [], problems = [];
-  for (const [dev, w, h] of [['desk', 1280, 860], ['phone', 390, 844]]) for (const lang of ['en', 'es']) {
+  // the four device + language runs don't depend on each other, so they go side by side
+  const runs = [['desk', 1280, 860, 'en'], ['desk', 1280, 860, 'es'], ['phone', 390, 844, 'en'], ['phone', 390, 844, 'es']].filter(r => !process.env.ONLY || process.env.ONLY === `${r[0]}-${r[3]}`);   // ONLY=phone-es for one
+  await Promise.all(runs.map(async ([dev, w, h, lang]) => {
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, serviceWorkers: 'block' });
     await ctx.addInitScript(l => { try { if (!sessionStorage.getItem('t')) { sessionStorage.setItem('t', 1); localStorage.clear(); localStorage.setItem('safetylib_lang', l); } } catch (e) {} }, lang);
     const page = await ctx.newPage();
@@ -77,7 +79,7 @@ server.listen(0, async () => {
     const ok = await page.evaluate(() => document.querySelector('.tour').hidden && document.activeElement && document.activeElement.hasAttribute('data-tour-help'));
     if (!ok) problems.push(tag + ': Esc/focus return failed');
     await ctx.close();
-  }
+  }));
   console.log('problems', problems.length ? problems : 'none');
   console.log('errors', errors.length ? errors : 'none');
   await browser.close(); server.close();

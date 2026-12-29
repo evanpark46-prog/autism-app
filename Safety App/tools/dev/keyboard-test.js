@@ -15,10 +15,11 @@ const TABS = 60;
 server.listen(0, async () => {
   const base = `http://localhost:${server.address().port}/`;
   const browser = await chromium.launch();
-  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
-  await ctx.addInitScript(l => { try { localStorage.setItem('safetylib_lang', l); localStorage.setItem('safetylib_tour_seen', '1'); localStorage.setItem('safetylib_ageband', 'all'); } catch (e) { /* */ } }, lang);
   const report = [], errors = [];
-  for (const pg of PAGES) {
+  const testPage = async pg => {
+    // own context per page: keyboard focus stays separate while pages run side by side
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    await ctx.addInitScript(l => { try { localStorage.setItem('safetylib_lang', l); localStorage.setItem('safetylib_tour_seen', '1'); localStorage.setItem('safetylib_ageband', 'all'); } catch (e) { /* */ } }, lang);
     const p = await ctx.newPage();
     p.on('pageerror', e => errors.push(pg + ': ' + e.message));
     await p.goto(base + pg, { waitUntil: 'load' }); await p.waitForTimeout(700);
@@ -46,8 +47,10 @@ server.listen(0, async () => {
       if (!info.on && info.w > 0 && info.h > 0) offscreen.push(info.label);
     }
     report.push(`${pg}: ${seen.size} stops${invisible.length ? `, NO VISIBLE FOCUS on ${invisible.length}: ${invisible.slice(0, 6).join('; ')}` : ''}${offscreen.length ? `, OFF-SCREEN ${offscreen.length}: ${offscreen.slice(0, 4).join('; ')}` : ''}`);
-    await p.close();
-  }
+    await ctx.close();
+  };
+  const queue = [...PAGES];
+  await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) await testPage(queue.shift()); }));
   await browser.close(); server.close();
   console.log(report.join('\n'));
   console.log('errors:', errors.length ? errors.join('\n  ') : 'none');

@@ -2,7 +2,7 @@
    Safety Superheroes — natural recorded voice
    Every sentence the app reads aloud is pre-recorded once with a neural
    text-to-speech voice (Kokoro, open source / Apache-2.0) by
-   tools/voice/generate.py and saved as audio/voice/<lang>/<key>.mp3.
+   tools/voice/generate.py and saved as audio/narrator/<lang>/<key>.mp3 (published from the safety-voice repo).
    At read-aloud time js/speech.js looks each sentence up here; when every
    sentence of a read has a recording it plays those (a warm, human-sounding
    voice that is the same on every device), otherwise it falls back to the
@@ -13,7 +13,13 @@
    sentence splitting and keys always match what the browser asks for.
    ========================================================================== */
 
-const VOICE_AUDIO_BASE = 'audio/voice/';
+// The clips live on their own GitHub Pages site (repo safety-voice) so the
+// main site stays under the 1 GB Pages limit; same github.io origin, so the
+// service worker caches them like local files. Local dev (localhost) uses the
+// gitignored audio/narrator/ copy. Override with window.VOICE_HOST.
+const VOICE_AUDIO_BASE = (typeof window !== 'undefined' && typeof window.VOICE_HOST === 'string') ? window.VOICE_HOST
+  : (typeof location !== 'undefined' && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) ? 'audio/narrator/'
+  : 'https://evanpark46-prog.github.io/safety-voice/';
 
 // Make text sound right WITHOUT changing its length (word highlighting maps
 // character offsets back onto the page): emoji and symbols become spaces
@@ -72,7 +78,7 @@ function loadVoiceManifest(lang){
     voiceManifestLoading[lang] = fetch(VOICE_AUDIO_BASE + lang + '/index.json')
       .then(r => r.ok ? r.json() : [])
       .then(list => { voiceManifest[lang] = new Set(list || []); return voiceManifest[lang]; })
-      .catch(() => { voiceManifest[lang] = new Set(); return voiceManifest[lang]; });
+      .catch(() => { delete voiceManifestLoading[lang]; return null; });   // no network: try again on the next read
   }
   return voiceManifestLoading[lang];
 }

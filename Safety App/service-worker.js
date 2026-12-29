@@ -10,12 +10,12 @@
    returning visitors pick up the change instead of an old cached copy.
    ========================================================================== */
 
-const CACHE_NAME = 'safety-superheroes-shell-v141';
+const CACHE_NAME = 'safety-superheroes-shell-v142';
 
-// Recorded read-aloud voice clips (audio/voice/<lang>/*.mp3) live in their
+// Recorded read-aloud voice clips (safety-voice site, or audio/narrator/ locally) live in their
 // own cache that survives shell updates -- a clip never changes (its file
 // name is a hash of the sentence), so there's no reason to download it twice.
-const VOICE_CACHE = 'safety-superheroes-voice-v1';
+const VOICE_CACHE = 'safety-superheroes-voice-v2';
 
 const SHELL_FILES = [
   'index.html',
@@ -158,7 +158,7 @@ self.addEventListener('fetch', event => {
   // Voice clips: cache-first in the long-lived voice cache. The list of
   // recorded sentences (index.json) grows over time, so check the network
   // first for that.
-  if (path.includes('/audio/voice/')){
+  if (path.includes('/safety-voice/') || path.includes('/audio/narrator/')){
     if (path.endsWith('index.json')){
       event.respondWith(
         fetch(request).then(response => {

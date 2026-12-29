@@ -11,3 +11,6 @@ __pycache__/
 # Hero Movie film clips: exported here, but published from the separate
 # safety-films repository (GitHub Pages, 1 GB limit). Copy new clips there.
 video/
+
+# Old read-aloud clips: replaced by the safety-voice repository (GitHub Pages)
+audio/voice/

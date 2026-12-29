@@ -41,13 +41,13 @@ server.listen(0, async () => {
     await wait(800);
     await page.$eval('[data-start]', el => el.click());
     await wait(2600);
-    await page.screenshot({ path: `${OUT}/film-${tag}-1-opener.png` });
+    await page.screenshot({ path: `${OUT}/film-${id}-${lang}-${tag}-1-opener.png` });
     // Skip ahead: jump the playing clip to its end so the question comes up.
     await page.waitForFunction(() => { const v = document.querySelector('.film__v.is-on'); return v && v.readyState >= 2 && !document.querySelector('[data-open]:not([hidden])'); }, null, { timeout: 20000 });
     await page.evaluate(() => { const v = document.querySelector('.film__v.is-on'); v.currentTime = Math.max(0, v.duration - 0.6); });
     await page.waitForSelector('[data-ask]:not([hidden]) .film-choice', { timeout: 15000 });
     await wait(500);
-    await page.screenshot({ path: `${OUT}/film-${tag}-2-question.png` });
+    await page.screenshot({ path: `${OUT}/film-${id}-${lang}-${tag}-2-question.png` });
     // A wrong answer: consequence -> rescue -> tip -> question again.
     await page.$eval('[data-ask] .film-choice:not(.is-crossed)[data-i="1"]', el => el.click());
     for (let k = 0; k < 2; k++) {
@@ -56,14 +56,14 @@ server.listen(0, async () => {
     }
     await page.waitForSelector('.film-tip--bubble', { timeout: 20000 });
     await wait(400);
-    await page.screenshot({ path: `${OUT}/film-${tag}-3-tip.png` });
+    await page.screenshot({ path: `${OUT}/film-${id}-${lang}-${tag}-3-tip.png` });
     await page.waitForSelector('[data-ask]:not([hidden]) .film-choice.is-crossed', { timeout: 30000 });
     // The right answer: refrain banner.
     const okIndex = await page.evaluate(i => FILM_EPISODES[i].questions[0].choices.findIndex(c => c.ok), id);
     await page.$eval(`[data-ask] .film-choice[data-i="${okIndex}"]`, el => el.click());
     const sang = await page.waitForSelector('[data-sing]:not([hidden])', { timeout: 6000 }).then(() => true, () => false);
     await wait(900);
-    await page.screenshot({ path: `${OUT}/film-${tag}-4-refrain.png` });
+    await page.screenshot({ path: `${OUT}/film-${id}-${lang}-${tag}-4-refrain.png` });
     console.log(tag, 'refrain shown:', sang, '| overflow:', await page.evaluate(() => document.documentElement.scrollWidth > innerWidth));
     await ctx.close();
   }

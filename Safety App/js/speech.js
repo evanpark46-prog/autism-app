@@ -107,6 +107,20 @@ function speakQueue(text, profile, hooks){
   const run = ++speechRun;
   const clean = cleanForSpeech(text);
   const lang = getLang();
+  // The list of recordings may still be downloading on the first tap of a
+  // visit. Give it a moment instead of dropping to the device voice.
+  if (typeof loadVoiceManifest === 'function' && !voiceManifest[lang] && naturalVoiceOn(lang)){
+    if (SPEECH_SUPPORTED) window.speechSynthesis.cancel();
+    speechBusy = true;
+    fireSpeech('safetylib:speechstart');
+    Promise.race([loadVoiceManifest(lang), new Promise(r => setTimeout(r, 2500))])
+      .then(() => { if (run === speechRun) startSpeech(run, lang, clean, profile, hooks); });
+    return;
+  }
+  startSpeech(run, lang, clean, profile, hooks);
+}
+
+function startSpeech(run, lang, clean, profile, hooks){
   if (typeof recordedKeys === 'function'){
     const sentences = speechSentences(clean);
     const keys = sentences.length ? recordedKeys(lang, sentences) : null;
@@ -118,9 +132,8 @@ function speakQueue(text, profile, hooks){
       return;
     }
   }
-  if (!SPEECH_SUPPORTED) return;
-  const chunks = speechChunks(clean);
-  if (!chunks.length) return;
+  const chunks = SPEECH_SUPPORTED ? speechChunks(clean) : [];
+  if (!chunks.length){ if (speechBusy) finishSpeechRun(run, hooks); return; }
   window.speechSynthesis.cancel();
   speechBusy = true;
   fireSpeech('safetylib:speechstart');
