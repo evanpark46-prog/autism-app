@@ -217,7 +217,7 @@ function wbLearn(root){
   root.innerHTML = `
     ${wbTop(root)}
     <section class="hg-card wb-card wb-card--${st.lv.color}">
-      <p class="hg-kicker">${st.unit.e} ${escapeHtml(st.unit.title[getLang()])} · ${escapeHtml(wbT('word_n', { n: st.i + 1, total: st.ids.length }))}</p>
+      <h1 class="hg-kicker">${st.unit.e} ${escapeHtml(st.unit.title[getLang()])} · ${escapeHtml(wbT('word_n', { n: st.i + 1, total: st.ids.length }))}</h1>
       <div class="wb-dots" aria-hidden="true">${st.ids.map((x, i) => `<span class="${i < st.i ? 'is-done' : i === st.i ? 'is-now' : ''}"></span>`).join('')}</div>
       <div class="wb-pic" aria-hidden="true">${w.e}</div>
       <h1 class="wb-word" tabindex="-1">${escapeHtml(w.w)}</h1>
@@ -297,7 +297,7 @@ function wbPractice(root){
     ${wbTop(root)}
     <section class="hg-card wb-card wb-card--${color}">
       <div class="hg-route__top">
-        <p class="hg-kicker">${escapeHtml(wbT('q_n', { n: st.qi + 1, total: st.qs.length }))}</p>
+        <h1 class="hg-kicker">${escapeHtml(wbT('q_n', { n: st.qi + 1, total: st.qs.length }))}</h1>
         <button type="button" class="hg-read" data-wb-read>🔊</button>
       </div>
       ${q.kind === 'fill' ? `<p class="hg-kicker">${escapeHtml(wbT('fill'))}</p>` : ''}

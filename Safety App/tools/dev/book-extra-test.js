@@ -1,5 +1,5 @@
 // Original stories in Hero Stories (one per grade band): shelf row, each reads to the end with its pictures, progress kept apart.
-// usage: node tools/dev/book-extra-test.js [en|es]  -> tools/dev/out/book-extra/*.png
+// usage: [LESSONS=a,b] [JOBS=3] node tools/dev/book-extra-test.js [en|es]  -> tools/dev/out/book-extra/*.png
 const ROOT = require('path').resolve(__dirname, '../..');
 const { chromium } = require(ROOT + '/node_modules/playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
@@ -16,11 +16,6 @@ server.listen(0, async () => {
   const port = server.address().port, base = `http://localhost:${port}`;
   let browser; for (const channel of ['msedge', 'chrome']) { try { browser = await chromium.launch({ channel }); break; } catch (e) { /* next */ } }
   const errors = [], problems = [];
-  for (const [tag, w, h] of [['desk', 1280, 900], ['phone', 390, 844]]) {
-    const ctx = await browser.newContext({ viewport: { width: w, height: h }, serviceWorkers: 'block' });
-    const p = await ctx.newPage();
-    p.on('pageerror', e => errors.push(tag + ': ' + e.message));
-    await p.addInitScript(l => { try { localStorage.setItem('safetylib_lang', l); localStorage.setItem('safetylib_tour_seen', '1'); localStorage.setItem('safetylib_ageband', 'all'); } catch (e) { /* */ } }, lang);
     const LESSONS = {
       'stranger-safety': [['ask-mom', 0, /Alex (Asks Mom|le pregunta a mamá)/], ['check-first', 1, /Alex (Checks First|pregunta primero)/], ['code-word', 2, /Alex (Knows the Code Word|sabe la palabra clave)/]],
       'fire-safety': [['hot-stay-back', 0, /(Hot Means Stay Back|Caliente quiere decir)/], ['fire-drill', 1, /(Fire Drill|simulacro de incendio)/], ['two-ways-out', 2, /(Two Ways Out|Dos salidas)/]],
@@ -55,7 +50,13 @@ server.listen(0, async () => {
       'dating-safety': [['no-thanks', 0, /(No Thanks|No, gracias)/], ['too-fast', 1, /(Too Fast|Demasiado rápido)/], ['is-ruby-okay', 2, /(Is Ruby Okay\?|¿Ruby está bien\?)/]],
     };
     const only = process.env.LESSONS ? process.env.LESSONS.split(',') : Object.keys(LESSONS);
-    for (const lesson of only) {
+  const testLesson = async (tag, w, h, lesson) => {
+    const errors = [], problems = [];
+    const ctx = await browser.newContext({ viewport: { width: w, height: h }, serviceWorkers: 'block' });
+    const p = await ctx.newPage();
+    p.on('pageerror', e => errors.push(tag + ': ' + e.message));
+    await p.addInitScript(l => { try { localStorage.setItem('safetylib_lang', l); localStorage.setItem('safetylib_tour_seen', '1'); localStorage.setItem('safetylib_ageband', 'all'); } catch (e) { /* */ } }, lang);
+    {
       const STORIES = LESSONS[lesson];
       await p.goto(`${base}/storybook.html`, { waitUntil: 'load' }); await wait(700);
       const row = await p.$$eval('a[href*="&story="]', (as, l) => as.filter(a => a.href.includes('id=' + l + '&')).map(a => a.getAttribute('href')), lesson);
@@ -80,13 +81,16 @@ server.listen(0, async () => {
         const fresh = await p.$('.sb-resume [data-sb-restart], .sb-resume button:last-child'); if (fresh) { await fresh.click(); await wait(300); }
         let shots = 0, guard = 0, imgs = new Set();
         while (guard++ < 80) {
-          for (let k = 0; k < 10; k++) { const c = await p.$('.sb-choices:not([data-done]) [data-choice]:not([disabled])'); if (!c || !(await c.isVisible())) break; await c.click().catch(() => {}); await wait(160); }
+          for (let k = 0; k < 10; k++) { const c = await p.$('.sb-choices:not([data-done]) [data-choice]:not([disabled])'); if (!c || !(await c.isVisible())) break; await c.click().catch(() => {}); await wait(90); }
+          await p.waitForFunction(() => [...document.querySelectorAll('.sb img')].every(i => i.complete), null, { timeout: 4000 }).catch(() => {});
           for (const src of await p.$$eval('.sb img', is => is.filter(i => i.complete && i.naturalWidth > 0).map(i => i.getAttribute('src')))) imgs.add(src);
           if (shots < 2 && guard % 6 === 2) { await p.screenshot({ path: path.join(OUT, `${lang}-${tag}-${story}-${shots++}.png`) }); }
           const next = await p.$('[data-sb-next]:not([disabled])');
           if (!next || !(await next.isVisible())) break;
           const before = await p.$eval('[data-sb-status]', e => e.textContent).catch(() => '');
-          await next.click().catch(() => {}); await wait(260);
+          await next.click().catch(() => {});
+          await p.waitForFunction(b => { const e = document.querySelector('[data-sb-status]'); return !e || e.textContent !== b; }, before, { timeout: 1500 }).catch(() => {});
+          await wait(60);
           const after = await p.$eval('[data-sb-status]', e => e.textContent).catch(() => '');
           if (before === after && guard > 3) break;
         }
@@ -99,9 +103,20 @@ server.listen(0, async () => {
       for (const [story, lv] of STORIES) if (!keys.includes(`${lesson}--${story}:${lv}`)) problems.push(`${tag}: no bookmark '${lesson}--${story}:${lv}' (${keys.join(',')})`);
       if (keys.some(k => k === `${lesson}:0`)) problems.push(`${tag}: the ${lesson} lesson book got a bookmark`);
     }
-    await p.goto(`${base}/storybook.html`, { waitUntil: 'load' }); await wait(600);
     await ctx.close();
-  }
+    return { errors, problems };
+  };
+  // lessons don't depend on each other: a few run side by side, each in its own clean browser profile (JOBS=n)
+  const units = [['desk', 1280, 900], ['phone', 390, 844]].flatMap(v => only.map(l => [...v, l])), total = units.length; let done = 0;
+  await Promise.all(Array.from({ length: Math.min(+(process.env.JOBS || 3), total) }, async () => {
+    while (units.length) {
+      const u = units.shift(), name = `${u[0]} ${u[3]}`; let r;
+      try { r = await testLesson(...u); }
+      catch (e) { console.log(`  ${name}: ${e.message.split('\n')[0]} -> trying once more`); try { r = await testLesson(...u); } catch (e2) { r = { errors: [], problems: [`${name}: stopped twice, ${e2.message.split('\n')[0]}`] }; } }
+      errors.push(...r.errors); problems.push(...r.problems);
+      console.log(`${++done}/${total} ${name}${r.problems.length ? '  PROBLEM ' + r.problems.join('; ') : ''}`);
+    }
+  }));
   await browser.close(); server.close();
   console.log('missing files:', [...missing].filter(m => !/favicon/.test(m)).join(', ') || 'none');
   console.log('problems:', problems.length ? '\n  ' + problems.join('\n  ') : 'none');

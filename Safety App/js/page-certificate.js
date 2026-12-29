@@ -32,7 +32,7 @@ function initCertificatePage(){
     if (!done){
       root.innerHTML = `
         <section class="hero">
-          <h1 data-i18n="certificate_locked_title">Not finished yet</h1>
+          <h1 data-i18n="certificate_locked_title">${t('certificate_locked_title')}</h1>
           <p>${escapeHtml(t('certificate_locked_body', { title: getTopicSummary(meta.id, lang).title }))}</p>
           <p class="hero-actions">
             <a class="btn btn-primary" href="topic.html?id=${encodeURIComponent(meta.id)}">${t('certificate_locked_cta')}</a>
@@ -49,8 +49,8 @@ function initCertificatePage(){
 
     root.innerHTML = `
       <section class="hero no-print">
-        <h1 data-i18n="certificate_title">Certificate of Achievement</h1>
-        <p data-i18n="certificate_lead">Print this out, or just admire it on screen.</p>
+        <h1 data-i18n="certificate_title">${t('certificate_title')}</h1>
+        <p data-i18n="certificate_lead">${t('certificate_lead')}</p>
       </section>
       <div class="certificate-sheet comic-panel" data-theme="${meta.theme}">
         ${heroData ? heroPortraitHtml(meta.id, lang, meta.theme, 110) : ''}

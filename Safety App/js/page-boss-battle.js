@@ -118,13 +118,15 @@ function renderBattle(){
     let feedbackHtml = '';
     let footerHtml = '';
     if (battleState.answered){
-      feedbackHtml = `
-        <div class="comic-panel power-hit">
+      feedbackHtml = !round.choices[battleState.chosenIndex].correct
+        ? `<div class="comic-panel" id="qz-feedback"><p class="power-hit__text">${t('rush_miss_text', { hero: round.hero.name })}</p></div>`
+        : `
+        <div class="comic-panel power-hit" id="qz-feedback">
           <div class="comic-burst power-hit__burst"><span class="font-comic">${t('battle_pow_label')}</span></div>
           <p class="font-comic power-hit__text">${t('battle_hit_text', { hero: round.hero.name, power: round.hero.power })}</p>
         </div>`;
       const isLast = battleState.index >= battleState.rounds.length - 1;
-      footerHtml = `<button type="button" class="btn btn-primary" data-battle-next>${isLast ? t('battle_finish_btn') : t('flash_next')}</button>`;
+      footerHtml = `<button type="button" class="btn btn-primary btn-lg" data-battle-next aria-describedby="qz-feedback">${isLast ? t('battle_finish_btn') : t('flash_next')}</button>`;
     }
 
     const healthPct = Math.round(100 - (battleState.index / battleState.rounds.length) * 100);
@@ -135,8 +137,8 @@ function renderBattle(){
           <div class="battle-health__bar" style="width:${healthPct}%"></div>
         </div>
       </div>
-      <div class="card">
-        <p class="review-progress">${t('battle_round_progress', { current: battleState.index + 1, total: battleState.rounds.length })}</p>
+      <div class="card qz-card">
+        <h1 class="review-progress" tabindex="-1">${t('battle_round_progress', { current: battleState.index + 1, total: battleState.rounds.length })}</h1>
         <div class="battle-question-row">${heroBadgeHtml(round.topicId, lang, round.theme, 48)}<h2 class="review-question">${escapeHtml(round.question)}</h2></div>
         <div class="story-choices">${choicesHtml}</div>
         ${feedbackHtml}
@@ -149,6 +151,7 @@ function renderBattle(){
           battleState.answered = true;
           battleState.chosenIndex = Number(btn.dataset.battleChoice);
           renderBattle();
+          quizFocus(root, '[data-battle-next]');
         });
       });
     } else {
@@ -161,6 +164,7 @@ function renderBattle(){
           battleState.chosenIndex = null;
         }
         renderBattle();
+        quizFocus(root, 'h1');
       });
     }
     return;
@@ -170,8 +174,8 @@ function renderBattle(){
   root.innerHTML = `
     <section class="hero">
       <div class="battle-monster battle-monster--defeated">${monsterSvg(true)}</div>
-      <h1>${t('battle_done_title')}</h1>
-      <p>${t('battle_done_body')}</p>
+      <h1 tabindex="-1">${t('battle_done_title')}</h1>
+      <p>${t('battle_done_body', { total: TOPICS.length })}</p>
       <div class="hero-actions">
         <button type="button" class="btn btn-secondary" data-battle-again>${t('battle_again_btn')}</button>
         <a class="btn btn-primary btn-lg" href="badges.html">${t('battle_done_cta')}</a>

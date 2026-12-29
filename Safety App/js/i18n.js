@@ -138,7 +138,7 @@ const UI_STRINGS = {
     battle_health_label: 'Safety Monster confusion meter',
     battle_round_progress: 'Round {current} of {total}',
     battle_done_title: 'You did it — the Safety Monster gets it now!',
-    battle_done_body: 'Every hero on your team helped out. You’ve completed all 23 Safety Superheroes lessons — that’s a real achievement!',
+    battle_done_body: 'Every hero on your team helped out. You’ve completed all {total} Safety Superheroes lessons — that’s a real achievement!',
     battle_done_cta: '← Back to my badges',
     battle_again_btn: 'Play the Showdown again',
 
@@ -968,7 +968,7 @@ const UI_STRINGS = {
     battle_health_label: 'Medidor de confusión del Monstruo de la Seguridad',
     battle_round_progress: 'Ronda {current} de {total}',
     battle_done_title: '¡Lo lograste — el Monstruo de la Seguridad ya lo entiende!',
-    battle_done_body: 'Todos los héroes de tu equipo ayudaron. Has completado las 23 lecciones de Superhéroes de la Seguridad — ¡eso es un gran logro!',
+    battle_done_body: 'Todos los héroes de tu equipo ayudaron. Has completado las {total} lecciones de Superhéroes de la Seguridad — ¡eso es un gran logro!',
     battle_done_cta: '← Volver a mis insignias',
     battle_again_btn: 'Jugar el Enfrentamiento de nuevo',
 

@@ -26,11 +26,11 @@ function buildSortCards(lang){
     const cp = content.video && content.video.checkpoints && content.video.checkpoints[0];
     if (!cp || !cp.choices) return;
     cp.choices.forEach(choice => {
-      cards.push({ text: choice.text, correct: choice.correct, topicId: meta.id, theme: meta.theme });
+      cards.push({ text: choice.text, question: cp.question, correct: choice.correct, topicId: meta.id, theme: meta.theme });
     });
   });
   const order = sortShuffledOrder(cards.length);
-  return order.map(i => cards[i]);
+  return order.slice(0, QUIZ_ROUND).map(i => cards[i]);
 }
 
 function getSortBestStreak(){
@@ -52,6 +52,7 @@ function resetSort(){
     answered: false,
     chosenSafe: null,
     correctCount: 0,
+    results: [],
     streak: 0,
     bestStreak: 0,
   };
@@ -66,13 +67,14 @@ function renderSort(){
   if (sortState.phase === 'intro'){
     root.innerHTML = `
       <section class="hero">
-        <h1 data-i18n="sort_title">Sort It Out</h1>
-        <p data-i18n="sort_intro_body">Read each choice and sort it into the right zone.</p>
+        <h1 data-i18n="sort_title">${t('sort_title')}</h1>
+        <p data-i18n="sort_intro_body">${t('sort_intro_body')}</p>
         <div class="hero-actions"><button type="button" class="btn btn-primary btn-lg" data-sort-start>${t('sort_intro_cta')}</button></div>
       </section>`;
     root.querySelector('[data-sort-start]').addEventListener('click', () => {
       sortState.phase = 'playing';
       renderSort();
+      quizFocus(root, 'h1');
     });
     return;
   }
@@ -85,11 +87,11 @@ function renderSort(){
     if (sortState.answered){
       const gotItRight = sortState.chosenSafe === card.correct;
       feedbackHtml = `
-        <div class="comic-panel power-hit">
+        <div class="comic-panel power-hit" id="qz-feedback">
           <p class="power-hit__text">${gotItRight ? t('sort_correct_text') : t('sort_incorrect_text')}</p>
         </div>`;
       const isLast = sortState.index >= sortState.cards.length - 1;
-      footerHtml = `<button type="button" class="btn btn-primary" data-sort-next>${isLast ? t('sort_finish_btn') : t('sort_next_btn')}</button>`;
+      footerHtml = `<button type="button" class="btn btn-primary btn-lg" data-sort-next aria-describedby="qz-feedback">${isLast ? t('sort_finish_btn') : t('sort_next_btn')}</button>`;
       binsHtml = `
         <div class="sort-bins">
           <div class="sort-bin sort-bin--safe ${card.correct ? 'is-answer' : ''}">${t('sort_safe_label')}</div>
@@ -104,16 +106,25 @@ function renderSort(){
     }
 
     root.innerHTML = `
-      <div class="card">
+      <div class="card qz-card">
         <div class="rush-status-row">
-          <p class="review-progress">${t('sort_progress', { current: sortState.index + 1, total: sortState.cards.length })}</p>
+          <h1 class="review-progress" tabindex="-1">${t('sort_title')} · ${t('sort_progress', { current: sortState.index + 1, total: sortState.cards.length })}</h1>
           <span class="rush-streak" title="${t('rush_streak_label')}">🔥 ${sortState.streak}</span>
         </div>
-        <div class="battle-question-row">${heroBadgeHtml(card.topicId, lang, card.theme, 48)}<h2 class="review-question sort-card-text">${escapeHtml(card.text)}</h2></div>
-        ${binsHtml}
-        ${feedbackHtml}
-        <div class="flashcard-controls">${footerHtml}</div>
+        ${quizDots(sortState.results, sortState.index, sortState.cards.length)}
+        <div class="qz-cols">
+          ${lessonPicHtml(card.topicId)}
+          <div class="qz-ask">
+            <div class="battle-question-row">${heroBadgeHtml(card.topicId, lang, card.theme, 48)}<p class="qz-context">${escapeHtml(card.question)}</p></div>
+            <h2 class="qz-slip">${escapeHtml(card.text)}</h2>
+            ${binsHtml}
+            ${feedbackHtml}
+            <div class="flashcard-controls">${footerHtml}</div>
+          </div>
+        </div>
       </div>`;
+    const upNext = sortState.cards[sortState.index + 1];
+    if (upNext) new Image().src = lessonPicSrc(upNext.topicId);
 
     if (!sortState.answered){
       root.querySelectorAll('[data-sort-choice]').forEach(btn => {
@@ -128,7 +139,9 @@ function renderSort(){
           } else {
             sortState.streak = 0;
           }
+          sortState.results.push(sortState.chosenSafe === card.correct);
           renderSort();
+          quizFocus(root, '[data-sort-next]');
         });
       });
     } else {
@@ -141,6 +154,7 @@ function renderSort(){
           sortState.chosenSafe = null;
         }
         renderSort();
+        quizFocus(root, 'h1');
       });
     }
     return;
@@ -150,7 +164,7 @@ function renderSort(){
   saveSortBestStreak(sortState.bestStreak);
   root.innerHTML = `
     <section class="hero">
-      <h1 data-i18n="sort_done_title">Sorting complete!</h1>
+      <h1 data-i18n="sort_done_title" tabindex="-1">${t('sort_done_title')}</h1>
       <p>${t('sort_done_body', { correct: sortState.correctCount, total: sortState.cards.length, streak: sortState.bestStreak })}</p>
       <p class="rush-alltime-best">${t('rush_alltime_best', { streak: getSortBestStreak() })}</p>
       <div class="hero-actions">

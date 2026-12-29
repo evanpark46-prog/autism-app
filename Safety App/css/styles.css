@@ -1617,7 +1617,7 @@ main{max-width:1080px; margin:0 auto; padding:28px 20px 64px;}
 .gm-grownups{margin:34px auto 26px; max-width:80ch; background:var(--panel); border:2px solid var(--border); border-radius:16px; padding:12px 18px;}
 .gm-grownups summary{cursor:pointer; font-weight:800; color:var(--ink);}
 .gm-grownups p{margin:10px 0 2px; line-height:1.5;}
-.games-external .resource-list{grid-template-columns:repeat(auto-fit, minmax(300px,1fr));}
+.games-external .resource-list{grid-template-columns:repeat(auto-fit, minmax(min(300px,100%),1fr));}
 .games-external .resource-list li{max-width:none;}
 @media (max-width:560px){
   .gm-group h2{font-size:1.4rem;}
@@ -1700,6 +1700,28 @@ button.sort-bin:hover{transform:translateY(-3px); box-shadow:0 6px 0 rgba(0,0,0,
 button.sort-bin:active{transform:translateY(1px);}
 .sort-bin.is-answer{box-shadow:0 0 0 4px #fff, 0 0 0 7px currentColor;}
 div.sort-bin{cursor:default;}
+
+/* Sort It Out + Hero Quiz Rush: lesson picture beside the question */
+.qz-card{max-width:1060px; margin-inline:auto;}
+.qz-card h1.review-progress{font-family:inherit; font-size:1rem; line-height:1.4; letter-spacing:normal;}
+/* headings get focus from the script so screen readers start there; they are not controls, so no ring */
+h1[tabindex="-1"]:focus, h1[tabindex="-1"]:focus-visible{outline:none; box-shadow:none;}
+.qz-card .rush-streak{white-space:nowrap; flex-shrink:0;}
+.qz-card .qz-dots + .review-question{margin-top:14px;}
+.qz-card .flashcard-controls .btn{scroll-margin-bottom:96px;}   /* Next stops above the floating break button */
+.qz-card h1{scroll-margin-top:24px;}
+.qz-dots{display:flex; gap:6px; margin:10px 0 4px;}
+.qz-dots span{flex:1; height:10px; border-radius:999px; background:#e6e0d2;}
+.qz-dots .is-right{background:var(--green);}
+.qz-dots .is-seen{background:#f0b64d;}
+.qz-dots .is-now{box-shadow:0 0 0 2px #fff, 0 0 0 4px var(--ink);}
+.qz-context{margin:0; font-size:1.08rem;}
+.qz-slip{margin:6px 0 0; padding:18px 20px; border-radius:18px; border:3px solid var(--ink); background:#fff; color:var(--ink); font-size:clamp(1.2rem, 2.6vw, 1.5rem); line-height:1.35; text-wrap:balance; box-shadow:0 5px 0 rgba(0,0,0,.12);}
+.qz-ask .flashcard-controls{margin-top:14px;}
+@media (min-width:900px){
+  .qz-cols{display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.1fr); gap:28px; align-items:start; margin-top:14px;}
+  .qz-cols .hg-pic{margin-top:4px;}
+}
 
 /* ---------- Word Power Quiz + Sky Chase bonus mission ---------- */
 .vocab-bonus-toggle{display:flex; align-items:center; justify-content:center; gap:10px; margin:16px 0; flex-wrap:wrap;}
@@ -2907,6 +2929,8 @@ section[id]{scroll-margin-top:120px;}
 .hg-actions[hidden]{display:none;}
 .hg-route__top{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;}
 .hg-kicker{margin:0; font-weight:800; color:var(--muted, #5b6474);}
+h1.hg-kicker{font-family:inherit; font-size:1rem; line-height:1.4; letter-spacing:normal; text-align:left;}
+.hg-call > h1.hg-kicker{text-align:center;}
 .hg-read{min-height:44px; padding:6px 14px; border-radius:999px; border:2px solid var(--border, #d8dde6); background:#fff; color:var(--ink, #1d2330); font:inherit; font-weight:800; cursor:pointer;}
 .hg-route.is-demo{border-color:#b9d7f7; background:#f5faff;}
 .hg-scene{font-size:clamp(3rem, 12vw, 4.6rem); line-height:1.15; margin:8px 0 4px; letter-spacing:.06em;}
@@ -3861,7 +3885,7 @@ section[id]{scroll-margin-top:120px;}
   /* The header scrolls away on phones so lessons get the whole screen. */
   .site-header{position:relative;}
   .site-header__bar{
-    grid-template-columns:auto auto auto auto minmax(0,1fr);
+    grid-template-columns:auto auto auto minmax(0,1fr) auto;   /* the name gives way, Help keeps its width */
     grid-template-areas:"brand brand brand brand help" "nav nav nav nav nav" "music profile display lang .";
   }
   .brand{grid-area:brand;}

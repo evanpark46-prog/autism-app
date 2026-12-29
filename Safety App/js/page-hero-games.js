@@ -315,7 +315,7 @@ function routeRender(root){
     ${hgTopBar()}
     <section class="hg-card hg-route ${st.demo ? 'is-demo' : ''} ${art ? 'has-pic' : ''}">
       <div class="hg-route__top">
-        <p class="hg-kicker">${st.demo ? `👀 ${escapeHtml(hgT('watching'))} · ` : ''}${escapeHtml(hgT('steps', { n: st.step + 1, total: r.steps.length }))}</p>
+        <h1 class="hg-kicker">${st.demo ? `👀 ${escapeHtml(hgT('watching'))} · ` : ''}${escapeHtml(r.title)} · ${escapeHtml(hgT('steps', { n: st.step + 1, total: r.steps.length }))}</h1>
         <button type="button" class="hg-read" data-hg-read>${escapeHtml(hgT('read'))}</button>
       </div>
       ${routePathHtml(r, st.step)}
@@ -525,7 +525,7 @@ function dangerPlay(root, id, mode){
     ${hgTopBar()}
     <section class="hg-card hg-danger">
       <div class="hg-route__top">
-        <p class="hg-kicker">${sc.emoji} ${escapeHtml(sc.title)}</p>
+        <h1 class="hg-kicker">${sc.emoji} ${escapeHtml(sc.title)}</h1>
         <button type="button" class="hg-read" data-hg-read>${escapeHtml(hgT('read'))}</button>
       </div>
       <p class="hg-say">${escapeHtml(sc.intro)}</p>
@@ -643,6 +643,7 @@ function callPlay(root, id){
   root.innerHTML = `
     ${hgTopBar()}
     <section class="hg-card hg-call">
+      <h1 class="hg-kicker">📞 ${escapeHtml(call.title)}</h1>
       <p class="hg-banner">${escapeHtml(hgT('practice_banner'))}</p>
       <div class="hg-call__cols">
       <div class="hg-call__situation">
@@ -810,7 +811,7 @@ function signMatchPlay(root, level, backToIntro){
     ${hgTopBar()}
     <section class="hg-card sm-card">
       <div class="hg-route__top">
-        <p class="hg-kicker">🚸 ${escapeHtml(hgT('signs_title'))} · <span data-sm-pairs></span> · <span data-sm-tries></span></p>
+        <h1 class="hg-kicker">🚸 ${escapeHtml(hgT('signs_title'))} · <span data-sm-pairs></span> · <span data-sm-tries></span></h1>
         <button type="button" class="hg-read" data-hg-read>${escapeHtml(hgT('read'))}</button>
       </div>
       <p class="hg-say">${escapeHtml(hgT('signs_pick'))}</p>
@@ -933,7 +934,7 @@ function freezePlay(root, backToIntro){
     ${hgTopBar()}
     <section class="hg-card fz-card">
       <div class="hg-route__top">
-        <p class="hg-kicker" data-fz-round></p>
+        <h1 class="hg-kicker">🛑 ${escapeHtml(hgT('freeze_title'))} · <span data-fz-round></span></h1>
         <p class="hg-kicker fz-stars" data-fz-stars aria-live="polite"></p>
       </div>
       <div class="fz-world is-walking" data-fz-world>
@@ -1062,7 +1063,7 @@ function goBagPlay(root){
     ${hgTopBar('games.html')}
     <section class="hg-card gb-card">
       <div class="hg-route__top">
-        <p class="hg-kicker">🎒 ${escapeHtml(hgT('bag_title'))}</p>
+        <h1 class="hg-kicker">🎒 ${escapeHtml(hgT('bag_title'))}</h1>
         <button type="button" class="hg-read" data-hg-read>${escapeHtml(hgT('read'))}</button>
       </div>
       <p class="hg-say">${escapeHtml(data.intro)}</p>

@@ -19,11 +19,17 @@ server.listen(0, async () => {
   const base = `http://localhost:${server.address().port}/`;
   const browser = await chromium.launch();
   const all = [], errors = [];
+  const ctxs = {};
   for (const [vname, viewport] of Object.entries(VIEWS)) {
-    const ctx = await browser.newContext({ viewport, serviceWorkers: 'block', reducedMotion: 'reduce' });
-    await ctx.addInitScript(l => { try { localStorage.setItem('safetylib_lang', l); localStorage.setItem('safetylib_tour_seen', '1'); localStorage.setItem('safetylib_ageband', 'all'); } catch (e) { /* */ } }, lang);
-    for (const pg of PAGES) {
-      const p = await ctx.newPage();
+    ctxs[vname] = await browser.newContext({ viewport, serviceWorkers: 'block', reducedMotion: 'reduce' });
+    await ctxs[vname].addInitScript(l => { try { localStorage.setItem('safetylib_lang', l); localStorage.setItem('safetylib_tour_seen', '1'); localStorage.setItem('safetylib_ageband', 'all'); } catch (e) { /* */ } }, lang);
+  }
+  // every page is checked by itself, so a few go side by side (JOBS=n)
+  const queue = Object.keys(VIEWS).flatMap(v => PAGES.map(pg => [v, pg])); let checked = 0;
+  await Promise.all(Array.from({ length: +(process.env.JOBS || 3) }, async () => {
+    while (queue.length) {
+      const [vname, pg] = queue.shift();
+      const p = await ctxs[vname].newPage();
       p.on('pageerror', e => errors.push(vname + ' ' + pg + ': ' + e.message));
       try {
         await p.goto(base + pg, { waitUntil: 'load' }); await p.waitForTimeout(900);
@@ -34,10 +40,10 @@ server.listen(0, async () => {
         });
         for (const v of r) all.push(Object.assign({ page: pg, view: vname }, v));
       } catch (e) { errors.push(vname + ' ' + pg + ': ' + e.message.split('\n')[0]); }
-      await p.close();
+      await p.close(); checked++;
     }
-    await ctx.close();
-  }
+  }));
+  console.log(`${checked} page-views checked`);
   await browser.close(); server.close();
   const out = path.join(__dirname, 'out/axe'); fs.mkdirSync(out, { recursive: true });
   fs.writeFileSync(path.join(out, lang + '.json'), JSON.stringify(all, null, 1));

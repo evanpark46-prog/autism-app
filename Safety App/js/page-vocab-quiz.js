@@ -50,7 +50,7 @@ function buildVocabRounds(lang){
     seen.add(def);
     unique.push({ word, definition: def });
   });
-  const roundOrder = vocabShuffledOrder(unique.length);
+  const roundOrder = vocabShuffledOrder(unique.length).slice(0, QUIZ_ROUND);
   return roundOrder.map(i => {
     const item = unique[i];
     const pool = unique.filter(u => u.definition !== item.definition);
@@ -80,6 +80,7 @@ function resetVocabQuiz(){
     answered: false,
     chosenIndex: null,
     correctCount: 0,
+    results: [],
     streak: 0,
     bestStreak: 0,
     missionZapped: 0,
@@ -164,8 +165,8 @@ function renderVocabQuiz(){
     const bonusOn = vocabState.bonusEnabled;
     root.innerHTML = `
       <section class="hero">
-        <h1 data-i18n="vocab_title">Word Power Quiz</h1>
-        <p data-i18n="vocab_intro_body">Match each word to what it means.</p>
+        <h1 data-i18n="vocab_title">${t('vocab_title')}</h1>
+        <p data-i18n="vocab_intro_body">${t('vocab_intro_body')}</p>
         <div class="vocab-bonus-toggle">
           <span>${t('vocab_bonus_toggle_label')}</span>
           <button type="button" class="btn btn-secondary" data-vocab-bonus-toggle>
@@ -182,6 +183,7 @@ function renderVocabQuiz(){
     root.querySelector('[data-vocab-start]').addEventListener('click', () => {
       vocabState.phase = 'playing';
       renderVocabQuiz();
+      quizFocus(root, 'h1');
     });
     return;
   }
@@ -200,18 +202,19 @@ function renderVocabQuiz(){
     if (vocabState.answered){
       const chosen = round.choices[vocabState.chosenIndex];
       feedbackHtml = chosen.correct
-        ? `<div class="comic-panel power-hit"><p class="font-comic power-hit__text">${t('vocab_hit_text', { streak: vocabState.streak })}</p></div>`
-        : `<div class="comic-panel"><p class="power-hit__text">${t('vocab_miss_text', { definition: escapeHtml(round.definition) })}</p></div>`;
+        ? `<div class="comic-panel power-hit" id="qz-feedback"><p class="font-comic power-hit__text">${t('vocab_hit_text', { streak: vocabState.streak })}</p></div>`
+        : `<div class="comic-panel" id="qz-feedback"><p class="power-hit__text">${t('vocab_miss_text', { definition: escapeHtml(round.definition) })}</p></div>`;
       const isLast = vocabState.index >= vocabState.rounds.length - 1;
-      footerHtml = `<button type="button" class="btn btn-primary" data-vocab-next>${isLast ? t('vocab_finish_btn') : t('vocab_next_btn')}</button>`;
+      footerHtml = `<button type="button" class="btn btn-primary btn-lg" data-vocab-next aria-describedby="qz-feedback">${isLast ? t('vocab_finish_btn') : t('vocab_next_btn')}</button>`;
     }
 
     root.innerHTML = `
-      <div class="card">
+      <div class="card qz-card">
         <div class="rush-status-row">
-          <p class="review-progress">${t('vocab_progress', { current: vocabState.index + 1, total: vocabState.rounds.length })}</p>
+          <h1 class="review-progress" tabindex="-1">${t('vocab_title')} · ${t('vocab_progress', { current: vocabState.index + 1, total: vocabState.rounds.length })}</h1>
           <span class="rush-streak" title="${t('rush_streak_label')}">🔥 ${vocabState.streak}</span>
         </div>
+        ${quizDots(vocabState.results, vocabState.index, vocabState.rounds.length)}
         <h2 class="review-question">${t('vocab_question', { word: escapeHtml(round.word) })}</h2>
         <div class="story-choices">${choicesHtml}</div>
         ${feedbackHtml}
@@ -231,7 +234,9 @@ function renderVocabQuiz(){
           } else {
             vocabState.streak = 0;
           }
+          vocabState.results.push(!!round.choices[vocabState.chosenIndex].correct);
           renderVocabQuiz();
+          quizFocus(root, '[data-vocab-next]');
         });
       });
     } else {
@@ -248,6 +253,7 @@ function renderVocabQuiz(){
           vocabState.chosenIndex = null;
         }
         renderVocabQuiz();
+        quizFocus(root, 'h1');
       });
     }
     return;
@@ -257,7 +263,7 @@ function renderVocabQuiz(){
     const villainName = VOCAB_VILLAIN_NAME[lang] || VOCAB_VILLAIN_NAME.en;
     root.innerHTML = `
       <section class="hero">
-        <h1 data-i18n="vocab_bonus_offer_title">5 in a row!</h1>
+        <h1 data-i18n="vocab_bonus_offer_title" tabindex="-1">${t('vocab_bonus_offer_title')}</h1>
         <p>${t('vocab_bonus_offer_body', { villain: villainName })}</p>
         <div class="hero-actions">
           <button type="button" class="btn btn-primary btn-lg" data-vocab-bonus-play>${t('vocab_bonus_play_btn')}</button>
@@ -268,6 +274,7 @@ function renderVocabQuiz(){
       vocabState.streak = 0;
       vocabState.phase = 'bonusMission';
       renderVocabQuiz();
+      quizFocus(root, 'h1');
     });
     root.querySelector('[data-vocab-bonus-skip]').addEventListener('click', () => {
       vocabState.streak = 0;
@@ -276,6 +283,7 @@ function renderVocabQuiz(){
       vocabState.chosenIndex = null;
       vocabState.phase = 'playing';
       renderVocabQuiz();
+      quizFocus(root, 'h1');
     });
     return;
   }
@@ -283,8 +291,8 @@ function renderVocabQuiz(){
   if (vocabState.phase === 'bonusMission'){
     root.innerHTML = `
       <section class="hero">
-        <h1 data-i18n="vocab_bonus_title">Sky Chase!</h1>
-        <p data-i18n="vocab_bonus_hint">Tap the villains before they reach the ground.</p>
+        <h1 data-i18n="vocab_bonus_title" tabindex="-1">${t('vocab_bonus_title')}</h1>
+        <p data-i18n="vocab_bonus_hint">${t('vocab_bonus_hint')}</p>
       </section>
       <div class="chase-hud">
         <div class="chase-timer-track"><div class="chase-timer-bar" data-chase-timer></div></div>
@@ -309,8 +317,9 @@ function renderVocabQuiz(){
     startSkyChase(root, lang, (zapped, villainName) => {
       vocabState.missionZapped = zapped;
       vocabState.phase = 'bonusDone';
-      renderVocabQuiz();
       vocabState._lastVillainName = villainName;
+      renderVocabQuiz();
+      quizFocus(root, 'h1');
     });
     return;
   }
@@ -319,7 +328,7 @@ function renderVocabQuiz(){
     const villainName = vocabState._lastVillainName || VOCAB_VILLAIN_NAME[lang] || VOCAB_VILLAIN_NAME.en;
     root.innerHTML = `
       <section class="hero">
-        <h1 data-i18n="vocab_bonus_done_title">Mission complete!</h1>
+        <h1 data-i18n="vocab_bonus_done_title" tabindex="-1">${t('vocab_bonus_done_title')}</h1>
         <p>${t('vocab_bonus_done_body', { villain: villainName, zapped: vocabState.missionZapped })}</p>
         <div class="hero-actions"><button type="button" class="btn btn-primary btn-lg" data-vocab-bonus-continue>${t('vocab_bonus_continue_btn')}</button></div>
       </section>`;
@@ -334,6 +343,7 @@ function renderVocabQuiz(){
         vocabState.phase = 'playing';
       }
       renderVocabQuiz();
+      quizFocus(root, 'h1');
     });
     return;
   }
@@ -342,7 +352,7 @@ function renderVocabQuiz(){
   saveVocabBestStreak(vocabState.bestStreak);
   root.innerHTML = `
     <section class="hero">
-      <h1 data-i18n="vocab_done_title">Word Power complete!</h1>
+      <h1 data-i18n="vocab_done_title" tabindex="-1">${t('vocab_done_title')}</h1>
       <p>${t('vocab_done_body', { correct: vocabState.correctCount, total: vocabState.rounds.length, streak: vocabState.bestStreak })}</p>
       <p class="rush-alltime-best">${t('rush_alltime_best', { streak: getVocabBestStreak() })}</p>
       <div class="hero-actions">
